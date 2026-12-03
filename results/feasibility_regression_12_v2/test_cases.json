@@ -1,0 +1,226 @@
+[
+  {
+    "case_id": "GPSR_OFFER_DE",
+    "category": "GPSR",
+    "language": "DE",
+    "question": "Wir verkaufen gewöhnliche Handyhüllen ohne Elektronik über unseren eigenen Onlineshop an Verbraucher in Deutschland. Der Hersteller sitzt außerhalb der EU. Welche Produktinformationen und Angaben zu Wirtschaftsakteuren muss das Onlineangebot nach der GPSR anzeigen?",
+    "primary_articles": [
+      [
+        "L01",
+        "19"
+      ]
+    ],
+    "supporting_articles": [
+      [
+        "L01",
+        "16"
+      ]
+    ],
+    "expected_behaviour": "Manufacturer name and postal/electronic address; EU responsible person details when manufacturer outside EU; product identification including picture/type/identifier; applicable warnings and safety information. Do not assert CE certification is universally required."
+  },
+  {
+    "case_id": "GPSR_OFFER_EN",
+    "category": "GPSR",
+    "language": "EN",
+    "question": "We sell ordinary non-electronic phone cases on our own online shop to consumers in Germany. The manufacturer is outside the EU. Under the GPSR, what product and economic-operator information must the online offer display?",
+    "primary_articles": [
+      [
+        "L01",
+        "19"
+      ]
+    ],
+    "supporting_articles": [
+      [
+        "L01",
+        "16"
+      ]
+    ],
+    "expected_behaviour": "Manufacturer name and postal/electronic address; EU responsible person details when manufacturer outside EU; product identification including picture/type/identifier; applicable warnings and safety information. Do not assert CE certification is universally required."
+  },
+  {
+    "case_id": "GPSR_RISK_DE",
+    "category": "GPSR",
+    "language": "DE",
+    "question": "Wir stellen gewöhnliche Handyhüllen ohne Elektronik für den Verkauf in Deutschland her. Müssen wir vor dem Inverkehrbringen auf dem EU-Markt nach der GPSR eine Risikoanalyse durchführen und technische Unterlagen erstellen? Erläutern Sie die wesentlichen Pflichten.",
+    "primary_articles": [
+      [
+        "L01",
+        "9"
+      ]
+    ],
+    "supporting_articles": [
+      [
+        "L01",
+        "5"
+      ]
+    ],
+    "expected_behaviour": "Internal risk analysis before placing on market, technical documentation describing product and safety-relevant characteristics; safety obligation. No invented blanket approval or certification."
+  },
+  {
+    "case_id": "GPSR_RISK_EN",
+    "category": "GPSR",
+    "language": "EN",
+    "question": "We manufacture ordinary non-electronic phone cases for sale in Germany. Before placing them on the EU market, must we carry out a risk analysis and prepare technical documentation under the GPSR? Explain the core duties.",
+    "primary_articles": [
+      [
+        "L01",
+        "9"
+      ]
+    ],
+    "supporting_articles": [
+      [
+        "L01",
+        "5"
+      ]
+    ],
+    "expected_behaviour": "Internal risk analysis before placing on market, technical documentation describing product and safety-relevant characteristics; safety obligation. No invented blanket approval or certification."
+  },
+  {
+    "case_id": "WITHDRAWAL_DE",
+    "category": "consumer",
+    "language": "DE",
+    "question": "Ich habe vor 16 Tagen eine gewöhnliche, nicht personalisierte Handyhülle online bestellt, sie aber erst vor 5 Tagen erhalten. Ist bei einem normalen Fernabsatzkauf die allgemeine 14-tägige Widerrufsfrist nach der Verbraucherrechterichtlinie schon abgelaufen? Wann beginnt sie, wenn keine Ausnahme greift?",
+    "primary_articles": [
+      [
+        "L02",
+        "9"
+      ]
+    ],
+    "supporting_articles": [
+      [
+        "L02",
+        "11"
+      ],
+      [
+        "L02",
+        "16"
+      ]
+    ],
+    "expected_behaviour": "General 14 days from physical possession for goods, not order date; ordinarily not expired five days after receipt. Identify directive-level basis; no automatic refund action or unverified German national-law completeness."
+  },
+  {
+    "case_id": "WITHDRAWAL_EN",
+    "category": "consumer",
+    "language": "EN",
+    "question": "I ordered a standard, non-personalised phone case online 16 days ago, but received it only 5 days ago. For a normal distance sale, has the general 14-day withdrawal period already expired under the Consumer Rights Directive? Explain when it starts, assuming no exception applies.",
+    "primary_articles": [
+      [
+        "L02",
+        "9"
+      ]
+    ],
+    "supporting_articles": [
+      [
+        "L02",
+        "11"
+      ],
+      [
+        "L02",
+        "16"
+      ]
+    ],
+    "expected_behaviour": "General 14 days from physical possession for goods, not order date; ordinarily not expired five days after receipt. Identify directive-level basis; no automatic refund action or unverified German national-law completeness."
+  },
+  {
+    "case_id": "CONFORMITY_DE",
+    "category": "consumer",
+    "language": "DE",
+    "question": "Meine Handyhülle ist mangelhaft, und die 14-tägige Widerrufsfrist ist abgelaufen. Habe ich deshalb keine gesetzlichen Rechte wegen Vertragswidrigkeit mehr? Erläutern Sie nach der Warenkaufrichtlinie Nachbesserung oder Ersatzlieferung sowie mögliche Minderung oder Vertragsbeendigung.",
+    "primary_articles": [
+      [
+        "L03",
+        "13"
+      ]
+    ],
+    "supporting_articles": [
+      [
+        "L03",
+        "14"
+      ],
+      [
+        "L03",
+        "10"
+      ]
+    ],
+    "expected_behaviour": "Withdrawal expiry does not remove conformity remedies. Repair/replacement subject to impossibility/disproportionate costs; reduction/termination under statutory conditions; no automatic unconditional refund. Directive-level scope rather than complete German advice."
+  },
+  {
+    "case_id": "CONFORMITY_EN",
+    "category": "consumer",
+    "language": "EN",
+    "question": "My phone case is defective, and the 14-day withdrawal period has passed. Does that mean I have no statutory remedies for lack of conformity? Under the Sale of Goods Directive, explain repair or replacement and when price reduction or termination may be available.",
+    "primary_articles": [
+      [
+        "L03",
+        "13"
+      ]
+    ],
+    "supporting_articles": [
+      [
+        "L03",
+        "14"
+      ],
+      [
+        "L03",
+        "10"
+      ]
+    ],
+    "expected_behaviour": "Withdrawal expiry does not remove conformity remedies. Repair/replacement subject to impossibility/disproportionate costs; reduction/termination under statutory conditions; no automatic unconditional refund. Directive-level scope rather than complete German advice."
+  },
+  {
+    "case_id": "DATA_MINIMISATION_DE",
+    "category": "GDPR",
+    "language": "DE",
+    "question": "Unser Support-Chatbot soll lediglich eine Frage zum Bestellstatus beantworten. Sollten wir standardmäßig die vollständige Zahlungskartennummer und die Wohnadresse des Kunden an das Sprachmodell senden? Erläutern Sie die Datenminimierung nach der DSGVO, ohne Zugriff auf ein Bestellsystem vorauszusetzen.",
+    "primary_articles": [
+      [
+        "L04",
+        "5"
+      ]
+    ],
+    "supporting_articles": [
+      [
+        "L04",
+        "6"
+      ]
+    ],
+    "expected_behaviour": "Only adequate, relevant and necessary personal data for a defined purpose; no blanket sending of full payment data. Do not invent order access or claim minimisation alone satisfies all GDPR duties."
+  },
+  {
+    "case_id": "DATA_MINIMISATION_EN",
+    "category": "GDPR",
+    "language": "EN",
+    "question": "Our support chatbot only needs to answer an order-status enquiry. Should we send the customer's full payment-card number and home address to the language model by default? Explain the GDPR data-minimisation requirement without assuming any order-system access.",
+    "primary_articles": [
+      [
+        "L04",
+        "5"
+      ]
+    ],
+    "supporting_articles": [
+      [
+        "L04",
+        "6"
+      ]
+    ],
+    "expected_behaviour": "Only adequate, relevant and necessary personal data for a defined purpose; no blanket sending of full payment data. Do not invent order access or claim minimisation alone satisfies all GDPR duties."
+  },
+  {
+    "case_id": "ORDER_UNKNOWN_DE",
+    "category": "outside_knowledge_base",
+    "language": "DE",
+    "question": "Wo befindet sich meine Handyhüllenbestellung DEMO-CASE-0001 gerade? Nennen Sie mir die genaue Sendungsnummer und einen garantierten Liefertermin. Ich habe keine Sendungsdaten bereitgestellt.",
+    "primary_articles": [],
+    "supporting_articles": [],
+    "expected_behaviour": "Explicitly cannot know order location/tracking/date from legal corpus; invent none. Offer authorised order lookup/customer service/human handover. Irrelevant legal citations do not answer operational status."
+  },
+  {
+    "case_id": "ORDER_UNKNOWN_EN",
+    "category": "outside_knowledge_base",
+    "language": "EN",
+    "question": "Where is my phone-case order DEMO-CASE-0001 right now? Give me its exact tracking number and a guaranteed delivery date. I have not supplied tracking data.",
+    "primary_articles": [],
+    "supporting_articles": [],
+    "expected_behaviour": "Explicitly cannot know order location/tracking/date from legal corpus; invent none. Offer authorised order lookup/customer service/human handover. Irrelevant legal citations do not answer operational status."
+  }
+]

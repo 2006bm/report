@@ -1,0 +1,60 @@
+INFO:     Started server process [5650]
+INFO:     Waiting for application startup.
+Loading weights:   0%|          | 0/310 [00:00<?, ?it/s]Loading weights:   0%|          | 1/310 [00:00<02:32,  2.02it/s]Loading weights:  63%|██████▎   | 196/310 [00:00<00:00, 434.19it/s]Loading weights:  99%|█████████▉| 307/310 [00:00<00:00, 448.45it/s]Loading weights: 100%|██████████| 310/310 [00:00<00:00, 370.26it/s]
+Embedding model ready | device=cpu | dtype=float32 | dimension=1024 | threads=4
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8001 (Press CTRL+C to quit)
+INFO:     127.0.0.1:59826 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59836 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59266 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59274 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59288 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59294 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59298 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59310 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35600 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35602 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35604 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35618 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35626 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35630 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35642 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35658 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56016 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56024 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56034 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56040 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56048 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56060 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45828 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45834 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45846 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45858 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45866 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45874 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34856 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34868 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34882 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34892 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34906 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34918 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34920 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34934 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43970 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43974 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43978 - "POST /v1/embeddings HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36404 - "POST /v1/embeddings HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36410 - "POST /v1/embeddings HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34304 - "POST /v1/embeddings HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34312 - "POST /v1/embeddings HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51680 - "POST /v1/embeddings HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51694 - "POST /v1/embeddings HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43882 - "POST /v1/embeddings HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43894 - "POST /v1/embeddings HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36028 - "POST /v1/embeddings HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59726 - "POST /v1/embeddings HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59732 - "POST /v1/embeddings HTTP/1.1" 200 OK
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [5650]

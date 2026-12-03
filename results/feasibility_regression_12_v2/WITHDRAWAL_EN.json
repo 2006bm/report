@@ -1,0 +1,672 @@
+{
+  "case_id": "WITHDRAWAL_EN",
+  "request": {
+    "question": "I ordered a standard, non-personalised phone case online 16 days ago, but received it only 5 days ago. For a normal distance sale, has the general 14-day withdrawal period already expired under the Consumer Rights Directive? Explain when it starts, assuming no exception applies.",
+    "language": "EN",
+    "candidate_k": 20,
+    "article_k": 5
+  },
+  "started_utc": "2026-12-02T01:19:00.069716+00:00",
+  "http_status": 200,
+  "response": {
+    "status": "citation_validation_failed",
+    "language": "EN",
+    "answer": "A reliable answer with verifiable source citations could not be produced. Please consult the listed legal provisions directly.\n\nRetrieved provisions (not citation-validated):\n[S1] Consumer Rights Directive, Article 9 (consolidated version 2026-09-27) — https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02011L0083-20260927\n[S2] Consumer Rights Directive, Article 10 (consolidated version 2026-09-27) — https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02011L0083-20260927\n[S3] Consumer Rights Directive, Article 16b (consolidated version 2026-09-27) — https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02011L0083-20260927\n[S4] Consumer Rights Directive, Article 14 (consolidated version 2026-09-27) — https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02011L0083-20260927",
+    "sources": [],
+    "retrieved_sources": [
+      {
+        "source_id": "S1",
+        "document_id": "L02",
+        "article_id": "art_9",
+        "article_number": "9",
+        "law_title": "Consumer Rights Directive",
+        "article_heading": "Article 9",
+        "score": 0.7456891536712646,
+        "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02011L0083-20260927",
+        "celex": "02011L0083-20260927",
+        "consolidated_version_date": "2026-09-27",
+        "coverage": "full_retrieved_article",
+        "included_chunk_ids": [
+          "EN_L02_art_9_001",
+          "EN_L02_art_9_002"
+        ],
+        "text": "1. Save where the exceptions provided for in Article 16 apply, the consumer shall have a period of 14 days to withdraw from a distance or off-premises contract, without giving any reason, and without incurring any costs other than those provided for in Article 13(2) and Article 14.\n\n1a. Member States may adopt rules in accordance with which the withdrawal period of 14 days referred to in paragraph 1 is extended to 30 days for contracts concluded in the context of unsolicited visits by a trader to a consumer’s home or excursions organised by a trader with the aim or effect of promoting or selling products to consumers for the purpose of protecting legitimate interests of consumers with regard to aggressive or misleading marketing or selling practices. Such rules shall be proportionate, non-discriminatory and justified on grounds of consumer protection.\n\n2. Without prejudice to Article 10, the withdrawal period referred to in paragraph 1 of this Article shall expire after 14 days or, in cases where Member States have adopted rules in accordance with paragraph 1a of this Article, 30 days from: ▼B (a) in the case of service contracts, the day of the conclusion of the contract; (b) in the case of sales contracts, the day on which the consumer or a third party other than the carrier and indicated by the consumer acquires physical possession of the goods or: (i) in the case of multiple goods ordered by the consumer in one order and delivered separately, the day on which the consumer or a third party other than the carrier and indicated by the consumer acquires physical possession of the last good; (ii) in the case of delivery of a good consisting of multiple lots or pieces, the day on which the consumer or a third party other than the carrier and indicated by the consumer acquires physical possession of the last lot or piece; (iii) in the case of contracts for regular delivery of goods during defined period of time, the day on which the consumer or a third party other than the carrier and indicated by the consumer acquires physical possession of the first good; (c) in the case of contracts for the supply of water, gas or electricity, where they are not put up for sale in a limited volume or set quantity, of district heating or of digital content which is not supplied on a tangible medium, the day of the conclusion of the contract.\n\n3. The Member States shall not prohibit the contracting parties from performing their contractual obligations during the withdrawal period. Nevertheless, in the case of off-premises contracts, Member States may maintain existing national legislation prohibiting the trader from collecting the payment from the consumer during the given period after the conclusion of the contract."
+      },
+      {
+        "source_id": "S2",
+        "document_id": "L02",
+        "article_id": "art_10",
+        "article_number": "10",
+        "law_title": "Consumer Rights Directive",
+        "article_heading": "Article 10",
+        "score": 0.7262696027755737,
+        "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02011L0083-20260927",
+        "celex": "02011L0083-20260927",
+        "consolidated_version_date": "2026-09-27",
+        "coverage": "full_retrieved_article",
+        "included_chunk_ids": [
+          "EN_L02_art_10_001"
+        ],
+        "text": "1. If the trader has not provided the consumer with the information on the right of withdrawal as required by point (h) of Article 6(1), the withdrawal period shall expire 12 months from the end of the initial withdrawal period, as determined in accordance with Article 9(2).\n\n2. If the trader has provided the consumer with the information provided for in paragraph 1 of this Article within 12 months from the day referred to in Article 9(2), the withdrawal period shall expire 14 days or, in cases where Member States have adopted rules in accordance with Article 9(1a), 30 days after the day upon which the consumer receives that information."
+      },
+      {
+        "source_id": "S3",
+        "document_id": "L02",
+        "article_id": "art_16b",
+        "article_number": "16b",
+        "law_title": "Consumer Rights Directive",
+        "article_heading": "Article 16b",
+        "score": 0.6545848846435547,
+        "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02011L0083-20260927",
+        "celex": "02011L0083-20260927",
+        "consolidated_version_date": "2026-09-27",
+        "coverage": "full_retrieved_article",
+        "included_chunk_ids": [
+          "EN_L02_art_16b_001",
+          "EN_L02_art_16b_002"
+        ],
+        "text": "1. Member States shall ensure that the consumer has a period of 14 calendar days to withdraw from a contract without penalty and without giving any reason. That period shall be extended to 30 calendar days in distance contracts relating to personal pension operations.\n\nThe withdrawal period referred to in the first subparagraph shall begin either:\n\nfrom the day of the conclusion of the distance contract; or\n\nfrom the day on which the consumer receives the contractual terms and conditions and the information in accordance with Article 16a, if that is later than the date in point (a) of this subparagraph.\n\n2. The right of withdrawal shall not apply to the following: (a) consumer financial services whose price depends on fluctuations in the financial market outside the trader’s control, which might occur during the withdrawal period, such as services related to: — foreign exchange, — money market instruments, — transferable securities, — units in collective investment undertakings, — financial-futures contracts, including equivalent cash-settled instruments, — forward interest-rate agreements (FRAs), — interest-rate, currency and equity swaps, — options to acquire or dispose of any instruments referred to in this point, including equivalent cash-settled instruments. This category includes in particular options on currency and on interest rates; (b) travel and baggage insurance policies or similar short-term insurance policies of less than one month’s duration; (c) contracts the performance of which has been fully completed by both parties at the consumer’s express request before the consumer exercises his or her right of withdrawal.\n\n3. The consumer shall be considered to have exercised his or her right of withdrawal within the withdrawal period referred to in paragraph 1 if he or she has sent the communication concerning the exercise of the right of withdrawal before that period expired.\n\n4. Where an ancillary service relating to the distance contract for financial service is provided by the trader or by a third party on the basis of an agreement between that third party and the trader, the consumer shall not be bound by the ancillary contract if the consumer exercises his or her right of withdrawal in accordance with this Article. Where the consumer chooses to terminate the ancillary contract, it shall be without any costs for the consumer.\n\n5. This Article shall be without prejudice to any rule of national law establishing a period of time during which the performance of the contract may not begin.\n\n6. Where another Union act governing specific financial services contains rules on the right of withdrawal, only rules of that Union act on the right of withdrawal shall apply to those specific financial services, unless otherwise provided in that other Union act. Where that other Union act gives Member States the right to choose between the right of withdrawal and an alternative, such as a reflection period, only the corresponding rules of that Union act shall apply to those specific financial services, unless otherwise provided in that other Union act.\n\n7. By way of derogation from this Article, Member States may choose to instead apply the following provisions to the following financial services with regard to the right of withdrawal or a reflection period: (a) Article 14(6) of Directive 2014/17/EU of the European Parliament and of the Council ( 9 ) to credit agreements exempted from the scope of that Directive by Article 3(2) thereof; and (b) Articles 26 and 27 of Directive (EU) 2023/2225 of the European Parliament and of the Council ( 10 ) to credit agreements exempted from the scope of that Directive by Article 2(2) thereof."
+      },
+      {
+        "source_id": "S4",
+        "document_id": "L02",
+        "article_id": "art_14",
+        "article_number": "14",
+        "law_title": "Consumer Rights Directive",
+        "article_heading": "Article 14",
+        "score": 0.6132136583328247,
+        "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02011L0083-20260927",
+        "celex": "02011L0083-20260927",
+        "consolidated_version_date": "2026-09-27",
+        "coverage": "full_retrieved_article",
+        "included_chunk_ids": [
+          "EN_L02_art_14_001",
+          "EN_L02_art_14_002"
+        ],
+        "text": "1. Unless the trader has offered to collect the goods himself, the consumer shall send back the goods or hand them over to the trader or to a person authorised by the trader to receive the goods, without undue delay and in any event not later than 14 days from the day on which he has communicated his decision to withdraw from the contract to the trader in accordance with Article 11. The deadline shall be met if the consumer sends back the goods before the period of 14 days has expired.\n\nThe consumer shall only bear the direct cost of returning the goods unless the trader has agreed to bear them or the trader failed to inform the consumer that the consumer has to bear them.\n\nIn the case of off-premises contracts where the goods have been delivered to the consumer’s home at the time of the conclusion of the contract, the trader shall at his own expense collect the goods if, by their nature, those goods cannot normally be returned by post.\n\n2. The consumer shall only be liable for any diminished value of the goods resulting from the handling of the goods other than what is necessary to establish the nature, characteristics and functioning of the goods. The consumer shall in any event not be liable for diminished value of the goods where the trader has failed to provide notice of the right of withdrawal in accordance with point (h) of Article 6(1).\n\n2a. In the event of withdrawal from the contract, the consumer shall refrain from using the digital content or digital service and from making it available to third parties.\n\n3. Where a consumer exercises the right of withdrawal after having made a request in accordance with Article 7(3) or Article 8(8), the consumer shall pay to the trader an amount which is in proportion to what has been provided until the time the consumer has informed the trader of the exercise of the right of withdrawal, in comparison with the full coverage of the contract. The proportionate amount to be paid by the consumer to the trader shall be calculated on the basis of the total price agreed in the contract. If the total price is excessive, the proportionate amount shall be calculated on the basis of the market value of what has been provided.\n\n4. The consumer shall bear no cost for: (a) the performance of services or the supply of water, gas or electricity, where they are not put up for sale in a limited volume or set quantity, or of district heating, in full or in part, during the withdrawal period, where: (i) the trader has failed to provide information in accordance with points (h) or (j) of Article 6(1); or (ii) the consumer has not expressly requested performance to begin during the withdrawal period in accordance with Article 7(3) and Article 8(8); or (b) the supply, in full or in part, of digital content which is not supplied on a tangible medium where: ▼M2 (i) the consumer has not given prior express consent to the beginning of the performance before the end of the 14-day or 30-day period referred to in Article 9; ▼B (ii) the consumer has not acknowledged that he loses his right of withdrawal when giving his consent; or (iii) the trader has failed to provide confirmation in accordance with Article 7(2) or Article 8(7).\n\n5. Except as provided for in Article 13(2) and in this Article, the consumer shall not incur any liability as a consequence of the exercise of the right of withdrawal."
+      }
+    ],
+    "diagnostics": {
+      "effective_query": "I ordered a standard, non-personalised phone case online 16 days ago, but received it only 5 days ago. For a normal distance sale, has the general 14-day withdrawal period already expired under the Consumer Rights Directive? Explain when it starts, assuming no exception applies.",
+      "raw_hits": [
+        {
+          "rank": 1,
+          "score": 0.7456891536712646,
+          "chunk_id": "EN_L02_art_9_001",
+          "document_id": "L02",
+          "article_id": "art_9",
+          "article_number": "9",
+          "chunk_index": 1,
+          "content_text": "1. Save where the exceptions provided for in Article 16 apply, the consumer shall have a period of 14 days to withdraw from a distance or off-premises contract, without giving any reason, and without incurring any costs other than those provided for in Article 13(2) and Article 14.\n\n1a. Member States may adopt rules in accordance with which the withdrawal period of 14 days referred to in paragraph 1 is extended to 30 days for contracts concluded in the context of unsolicited visits by a trader to a consumer’s home or excursions organised by a trader with the aim or effect of promoting or selling products to consumers for the purpose of protecting legitimate interests of consumers with regard to aggressive or misleading marketing or selling practices. Such rules shall be proportionate, non-discriminatory and justified on grounds of consumer protection.",
+          "source_metadata": {
+            "document_name": "Consumer_Rights_Directive",
+            "law_title": "Consumer Rights Directive",
+            "document_type": "directive",
+            "celex": "02011L0083-20260927",
+            "consolidated_version_date": "2026-09-27",
+            "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02011L0083-20260927",
+            "article_heading": "Article 9"
+          }
+        },
+        {
+          "rank": 2,
+          "score": 0.7262696027755737,
+          "chunk_id": "EN_L02_art_10_001",
+          "document_id": "L02",
+          "article_id": "art_10",
+          "article_number": "10",
+          "chunk_index": 1,
+          "content_text": "1. If the trader has not provided the consumer with the information on the right of withdrawal as required by point (h) of Article 6(1), the withdrawal period shall expire 12 months from the end of the initial withdrawal period, as determined in accordance with Article 9(2).\n\n2. If the trader has provided the consumer with the information provided for in paragraph 1 of this Article within 12 months from the day referred to in Article 9(2), the withdrawal period shall expire 14 days or, in cases where Member States have adopted rules in accordance with Article 9(1a), 30 days after the day upon which the consumer receives that information.",
+          "source_metadata": {
+            "document_name": "Consumer_Rights_Directive",
+            "law_title": "Consumer Rights Directive",
+            "document_type": "directive",
+            "celex": "02011L0083-20260927",
+            "consolidated_version_date": "2026-09-27",
+            "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02011L0083-20260927",
+            "article_heading": "Article 10"
+          }
+        },
+        {
+          "rank": 3,
+          "score": 0.7037088871002197,
+          "chunk_id": "EN_L02_art_9_002",
+          "document_id": "L02",
+          "article_id": "art_9",
+          "article_number": "9",
+          "chunk_index": 2,
+          "content_text": "2. Without prejudice to Article 10, the withdrawal period referred to in paragraph 1 of this Article shall expire after 14 days or, in cases where Member States have adopted rules in accordance with paragraph 1a of this Article, 30 days from: ▼B (a) in the case of service contracts, the day of the conclusion of the contract; (b) in the case of sales contracts, the day on which the consumer or a third party other than the carrier and indicated by the consumer acquires physical possession of the goods or: (i) in the case of multiple goods ordered by the consumer in one order and delivered separately, the day on which the consumer or a third party other than the carrier and indicated by the consumer acquires physical possession of the last good; (ii) in the case of delivery of a good consisting of multiple lots or pieces, the day on which the consumer or a third party other than the carrier and indicated by the consumer acquires physical possession of the last lot or piece; (iii) in the case of contracts for regular delivery of goods during defined period of time, the day on which the consumer or a third party other than the carrier and indicated by the consumer acquires physical possession of the first good; (c) in the case of contracts for the supply of water, gas or electricity, where they are not put up for sale in a limited volume or set quantity, of district heating or of digital content which is not supplied on a tangible medium, the day of the conclusion of the contract.\n\n3. The Member States shall not prohibit the contracting parties from performing their contractual obligations during the withdrawal period. Nevertheless, in the case of off-premises contracts, Member States may maintain existing national legislation prohibiting the trader from collecting the payment from the consumer during the given period after the conclusion of the contract.",
+          "source_metadata": {
+            "document_name": "Consumer_Rights_Directive",
+            "law_title": "Consumer Rights Directive",
+            "document_type": "directive",
+            "celex": "02011L0083-20260927",
+            "consolidated_version_date": "2026-09-27",
+            "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02011L0083-20260927",
+            "article_heading": "Article 9"
+          }
+        },
+        {
+          "rank": 4,
+          "score": 0.6545848846435547,
+          "chunk_id": "EN_L02_art_16b_001",
+          "document_id": "L02",
+          "article_id": "art_16b",
+          "article_number": "16b",
+          "chunk_index": 1,
+          "content_text": "1. Member States shall ensure that the consumer has a period of 14 calendar days to withdraw from a contract without penalty and without giving any reason. That period shall be extended to 30 calendar days in distance contracts relating to personal pension operations.\n\nThe withdrawal period referred to in the first subparagraph shall begin either:\n\nfrom the day of the conclusion of the distance contract; or\n\nfrom the day on which the consumer receives the contractual terms and conditions and the information in accordance with Article 16a, if that is later than the date in point (a) of this subparagraph.\n\n2. The right of withdrawal shall not apply to the following: (a) consumer financial services whose price depends on fluctuations in the financial market outside the trader’s control, which might occur during the withdrawal period, such as services related to: — foreign exchange, — money market instruments, — transferable securities, — units in collective investment undertakings, — financial-futures contracts, including equivalent cash-settled instruments, — forward interest-rate agreements (FRAs), — interest-rate, currency and equity swaps, — options to acquire or dispose of any instruments referred to in this point, including equivalent cash-settled instruments. This category includes in particular options on currency and on interest rates; (b) travel and baggage insurance policies or similar short-term insurance policies of less than one month’s duration; (c) contracts the performance of which has been fully completed by both parties at the consumer’s express request before the consumer exercises his or her right of withdrawal.\n\n3. The consumer shall be considered to have exercised his or her right of withdrawal within the withdrawal period referred to in paragraph 1 if he or she has sent the communication concerning the exercise of the right of withdrawal before that period expired.\n\n4. Where an ancillary service relating to the distance contract for financial service is provided by the trader or by a third party on the basis of an agreement between that third party and the trader, the consumer shall not be bound by the ancillary contract if the consumer exercises his or her right of withdrawal in accordance with this Article. Where the consumer chooses to terminate the ancillary contract, it shall be without any costs for the consumer.",
+          "source_metadata": {
+            "document_name": "Consumer_Rights_Directive",
+            "law_title": "Consumer Rights Directive",
+            "document_type": "directive",
+            "celex": "02011L0083-20260927",
+            "consolidated_version_date": "2026-09-27",
+            "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02011L0083-20260927",
+            "article_heading": "Article 16b"
+          }
+        },
+        {
+          "rank": 5,
+          "score": 0.6132136583328247,
+          "chunk_id": "EN_L02_art_14_001",
+          "document_id": "L02",
+          "article_id": "art_14",
+          "article_number": "14",
+          "chunk_index": 1,
+          "content_text": "1. Unless the trader has offered to collect the goods himself, the consumer shall send back the goods or hand them over to the trader or to a person authorised by the trader to receive the goods, without undue delay and in any event not later than 14 days from the day on which he has communicated his decision to withdraw from the contract to the trader in accordance with Article 11. The deadline shall be met if the consumer sends back the goods before the period of 14 days has expired.\n\nThe consumer shall only bear the direct cost of returning the goods unless the trader has agreed to bear them or the trader failed to inform the consumer that the consumer has to bear them.\n\nIn the case of off-premises contracts where the goods have been delivered to the consumer’s home at the time of the conclusion of the contract, the trader shall at his own expense collect the goods if, by their nature, those goods cannot normally be returned by post.\n\n2. The consumer shall only be liable for any diminished value of the goods resulting from the handling of the goods other than what is necessary to establish the nature, characteristics and functioning of the goods. The consumer shall in any event not be liable for diminished value of the goods where the trader has failed to provide notice of the right of withdrawal in accordance with point (h) of Article 6(1).\n\n2a. In the event of withdrawal from the contract, the consumer shall refrain from using the digital content or digital service and from making it available to third parties.\n\n3. Where a consumer exercises the right of withdrawal after having made a request in accordance with Article 7(3) or Article 8(8), the consumer shall pay to the trader an amount which is in proportion to what has been provided until the time the consumer has informed the trader of the exercise of the right of withdrawal, in comparison with the full coverage of the contract. The proportionate amount to be paid by the consumer to the trader shall be calculated on the basis of the total price agreed in the contract. If the total price is excessive, the proportionate amount shall be calculated on the basis of the market value of what has been provided.",
+          "source_metadata": {
+            "document_name": "Consumer_Rights_Directive",
+            "law_title": "Consumer Rights Directive",
+            "document_type": "directive",
+            "celex": "02011L0083-20260927",
+            "consolidated_version_date": "2026-09-27",
+            "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02011L0083-20260927",
+            "article_heading": "Article 14"
+          }
+        },
+        {
+          "rank": 6,
+          "score": 0.610933780670166,
+          "chunk_id": "EN_L03_art_12_001",
+          "document_id": "L03",
+          "article_id": "art_12",
+          "article_number": "12",
+          "chunk_index": 1,
+          "content_text": "Member States may maintain or introduce provisions stipulating that, in order to benefit from the consumer's rights, the consumer has to inform the seller of a lack of conformity within a period of at least 2 months of the date on which the consumer detected such lack of conformity.",
+          "source_metadata": {
+            "document_name": "Sale_of_Goods_Directive",
+            "law_title": "Sale of Goods Directive",
+            "document_type": "directive",
+            "celex": "02019L0771-20260731",
+            "consolidated_version_date": "2026-07-31",
+            "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02019L0771-20260731",
+            "article_heading": "Article 12"
+          }
+        },
+        {
+          "rank": 7,
+          "score": 0.5933863520622253,
+          "chunk_id": "EN_L02_art_6_002",
+          "document_id": "L02",
+          "article_id": "art_6",
+          "article_number": "6",
+          "chunk_index": 2,
+          "content_text": "Where the total costs cannot be reasonably calculated in advance, the manner in which the price is to be calculated shall be provided; ▼M2 (ea) where applicable, that the price was personalised on the basis of automated decision-making; ▼B (f) the cost of using the means of distance communication for the conclusion of the contract where that cost is calculated other than at the basic rate; ▼M4 (g) the arrangements for payment, delivery, including environmentally friendly delivery options where available, performance, the time by which the trader undertakes to deliver the goods or to perform the services and, where applicable, the trader’s complaint handling policy; ▼M3 (h) where a right of withdrawal exists, the conditions, time limit and procedures for exercising that right in accordance with Article 11(1), as well as the model withdrawal form set out in Annex I(B), and, where applicable, information about the existence and placement of the withdrawal function referred to in Article 11a; ▼B (i) where applicable, that the consumer will have to bear the cost of returning the goods in case of withdrawal and, for distance contracts, if the goods, by their nature, cannot normally be returned by post, the cost of returning the goods; (j) that, if the consumer exercises the right of withdrawal after having made a request in accordance with Article 7(3) or Article 8(8), the consumer shall be liable to pay the trader reasonable costs in accordance with Article 14(3); (k) where a right of withdrawal is not provided for in accordance with Article 16, the information that the consumer will not benefit from a right of withdrawal or, where applicable, the circumstances under which the consumer loses his right of withdrawal; ▼M4 (l) a reminder of the existence of the legal guarantee of conformity for goods and its main elements, including its minimum duration of two years as provided in Directive (EU) 2019/771, in a prominent manner, using the harmonised notice referred to in Article 22a of this Directive; ▼M4 (la) where the producer offers the consumer a commercial guarantee of durability at no additional cost, covering the entire good and with a duration of more than two years, and makes that information available to the trader, the information that that good benefits from such a guarantee, its duration and a reminder of the existence of the legal guarantee of conformity, in a prominent manner, using the harmonised label referred to in Article 22a; (lb) a reminder of the existence of the legal guarantee of conformity for digital content and digital services; (lc) for goods with digital elements, for digital content and for digital services, where the producer or the provider makes the information available to the trader, the minimum period, whether expressed as a period of time or by reference to a date, during which the producer or the provider provides software updates; ▼B (m) where applicable, the existence and the conditions of after sale customer assistance, after-sales services and commercial guarantees; (n) the existence of relevant codes of conduct, as defined in",
+          "source_metadata": {
+            "document_name": "Consumer_Rights_Directive",
+            "law_title": "Consumer Rights Directive",
+            "document_type": "directive",
+            "celex": "02011L0083-20260927",
+            "consolidated_version_date": "2026-09-27",
+            "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02011L0083-20260927",
+            "article_heading": "Article 6"
+          }
+        },
+        {
+          "rank": 8,
+          "score": 0.5812267065048218,
+          "chunk_id": "EN_L02_art_11_001",
+          "document_id": "L02",
+          "article_id": "art_11",
+          "article_number": "11",
+          "chunk_index": 1,
+          "content_text": "1. Before the expiry of the withdrawal period, the consumer shall inform the trader of his decision to withdraw from the contract. For this purpose, the consumer may either: (a) use the model withdrawal form as set out in Annex I(B); or (b) make any other unequivocal statement setting out his decision to withdraw from the contract.\n\nMember States shall not provide for any formal requirements applicable to the model withdrawal form other than those set out in Annex I(B).\n\n2. The consumer shall have exercised his right of withdrawal within the withdrawal period referred to in Article 9(2) and Article 10 if the communication concerning the exercise of the right of withdrawal is sent by the consumer before that period has expired.\n\n3. The trader may, in addition to the possibilities referred to in paragraph 1, give the option to the consumer to electronically fill in and submit either the model withdrawal form set out in Annex I(B) or any other unequivocal statement on the trader’s website. In those cases the trader shall communicate to the consumer an acknowledgement of receipt of such a withdrawal on a durable medium without delay.\n\n4. The burden of proof of exercising the right of withdrawal in accordance with this Article shall be on the consumer.",
+          "source_metadata": {
+            "document_name": "Consumer_Rights_Directive",
+            "law_title": "Consumer Rights Directive",
+            "document_type": "directive",
+            "celex": "02011L0083-20260927",
+            "consolidated_version_date": "2026-09-27",
+            "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02011L0083-20260927",
+            "article_heading": "Article 11"
+          }
+        },
+        {
+          "rank": 9,
+          "score": 0.5788552761077881,
+          "chunk_id": "EN_L03_art_10_002",
+          "document_id": "L03",
+          "article_id": "art_10",
+          "article_number": "10",
+          "chunk_index": 2,
+          "content_text": "5a. Member States which, in accordance with paragraph 3 or paragraph 5, do not provide for fixed time limits for the liability of the seller or only provide a limitation period for the remedies, may derogate from paragraph 2a provided that they ensure that the liability of the seller or the limitation period for remedies in the event of repair is at least equivalent to three years.\n\n6. Member States may provide that, in the case of second-hand goods, the seller and the consumer can agree to contractual terms or agreements with a shorter liability or limitation period than those referred to in paragraphs 1, 2 and 5, provided that such shorter periods shall not be less than one year.",
+          "source_metadata": {
+            "document_name": "Sale_of_Goods_Directive",
+            "law_title": "Sale of Goods Directive",
+            "document_type": "directive",
+            "celex": "02019L0771-20260731",
+            "consolidated_version_date": "2026-07-31",
+            "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02019L0771-20260731",
+            "article_heading": "Article 10"
+          }
+        },
+        {
+          "rank": 10,
+          "score": 0.57686448097229,
+          "chunk_id": "EN_L03_art_10_001",
+          "document_id": "L03",
+          "article_id": "art_10",
+          "article_number": "10",
+          "chunk_index": 1,
+          "content_text": "1. The seller shall be liable to the consumer for any lack of conformity which exists at the time when the goods were delivered and which becomes apparent within two years of that time. Without prejudice to Article 7(3), this paragraph shall also apply to goods with digital elements.\n\n2. In the case of goods with digital elements, where the sales contract provides for a continuous supply of the digital content or digital service over a period of time, the seller shall also be liable for any lack of conformity of the digital content or digital service that occurs or becomes apparent within two years of the time when the goods with digital elements were delivered. Where the contract provides for a continuous supply for more than two years, the seller shall be liable for any lack of conformity of the digital content or digital service that occurs or becomes apparent within the period of time during which the digital content or digital service is to be supplied under the sales contract.\n\n2a. Where, in accordance with Article 13(2), repair takes place as the remedy to bring the goods into conformity, the liability period shall be extended once by 12 months.\n\n3. Member States may maintain or introduce longer time limits than those referred to in paragraphs 1, 2 and 2a.\n\n4. If, under national law, the remedies provided for in Article 13 are also subject to a limitation period, Member States shall ensure that such limitation period allows the consumer to exercise the remedies laid down in Article 13 for any lack of conformity for which the seller is liable pursuant to paragraphs 1 and 2 of this Article, and which becomes apparent within the period of time referred to in those paragraphs.\n\n5. Notwithstanding paragraphs 1 and 2 of this Article, Member States may maintain or introduce only a limitation period for the remedies provided for in Article 13. Member States shall ensure that such limitation period allows the consumer to exercise the remedies laid down in Article 13 for any lack of conformity for which the seller is liable pursuant to paragraphs 1 and 2 of this Article, and which becomes apparent during the period of time referred to in those paragraphs.",
+          "source_metadata": {
+            "document_name": "Sale_of_Goods_Directive",
+            "law_title": "Sale of Goods Directive",
+            "document_type": "directive",
+            "celex": "02019L0771-20260731",
+            "consolidated_version_date": "2026-07-31",
+            "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02019L0771-20260731",
+            "article_heading": "Article 10"
+          }
+        },
+        {
+          "rank": 11,
+          "score": 0.5673952698707581,
+          "chunk_id": "EN_L02_art_16_002",
+          "document_id": "L02",
+          "article_id": "art_16",
+          "article_number": "16",
+          "chunk_index": 2,
+          "content_text": "contracts for the supply of digital content which is not supplied on a tangible medium if the performance has begun and, if the contract places the consumer under an obligation to pay, where:\n\nthe consumer has provided prior express consent to begin the performance during the right of withdrawal period;\n\nthe consumer has provided acknowledgement that he thereby loses his right of withdrawal; and\n\nthe trader has provided confirmation in accordance with Article 7(2) or Article 8(7).\n\nMember States may derogate from the exceptions from the right of withdrawal set out in points (a), (b), (c) and (e) of the first paragraph for contracts concluded in the context of unsolicited visits by a trader to a consumer’s home or excursions organised by a trader with the aim or effect of promoting or selling products to consumers for the purpose of protecting the legitimate interests of consumers with regard to aggressive or misleading marketing or selling practices. Such provisions shall be proportionate, non-discriminatory and justified on grounds of consumer protection.\n\nIn the case of service contracts which place the consumer under an obligation to pay where the consumer has specifically requested a visit from the trader for the purpose of carrying out repairs, Member States may provide that the consumer loses the right of withdrawal after the service has been fully performed provided that the performance has begun with the consumer’s prior express consent.",
+          "source_metadata": {
+            "document_name": "Consumer_Rights_Directive",
+            "law_title": "Consumer Rights Directive",
+            "document_type": "directive",
+            "celex": "02011L0083-20260927",
+            "consolidated_version_date": "2026-09-27",
+            "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02011L0083-20260927",
+            "article_heading": "Article 16"
+          }
+        },
+        {
+          "rank": 12,
+          "score": 0.5666778683662415,
+          "chunk_id": "EN_L02_art_15_001",
+          "document_id": "L02",
+          "article_id": "art_15",
+          "article_number": "15",
+          "chunk_index": 1,
+          "content_text": "1. Without prejudice to Article 15 of Directive 2008/48/EC of the European Parliament and of the Council of 23 April 2008 on credit agreements for consumers ( 6 ), if the consumer exercises his right of withdrawal from a distance or an off-premises contract in accordance with Articles 9 to 14 of this Directive, any ancillary contracts shall be automatically terminated, without any costs for the consumer, except as provided for in Article 13(2) and in Article 14 of this Directive.\n\n2. The Member States shall lay down detailed rules on the termination of such contracts.",
+          "source_metadata": {
+            "document_name": "Consumer_Rights_Directive",
+            "law_title": "Consumer Rights Directive",
+            "document_type": "directive",
+            "celex": "02011L0083-20260927",
+            "consolidated_version_date": "2026-09-27",
+            "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02011L0083-20260927",
+            "article_heading": "Article 15"
+          }
+        },
+        {
+          "rank": 13,
+          "score": 0.5634826421737671,
+          "chunk_id": "EN_L02_art_16_001",
+          "document_id": "L02",
+          "article_id": "art_16",
+          "article_number": "16",
+          "chunk_index": 1,
+          "content_text": "Member States shall not provide for the right of withdrawal set out in Articles 9 to 15 in respect of distance and off-premises contracts as regards the following:\n\nservice contracts after the service has been fully performed but, if the contract places the consumer under an obligation to pay, only if the performance has begun with the consumer’s prior express consent and acknowledgement that he will lose his right of withdrawal once the contract has been fully performed by the trader;\n\nthe supply of goods or services for which the price is dependent on fluctuations in the financial market which cannot be controlled by the trader and which may occur within the withdrawal period;\n\nthe supply of goods made to the consumer’s specifications or clearly personalised;\n\nthe supply of goods which are liable to deteriorate or expire rapidly;\n\nthe supply of sealed goods which are not suitable for return due to health protection or hygiene reasons and were unsealed after delivery;\n\nthe supply of goods which are, after delivery, according to their nature, inseparably mixed with other items;\n\nthe supply of alcoholic beverages, the price of which has been agreed upon at the time of the conclusion of the sales contract, the delivery of which can only take place after 30 days and the actual value of which is dependent on fluctuations in the market which cannot be controlled by the trader;\n\ncontracts where the consumer has specifically requested a visit from the trader for the purpose of carrying out urgent repairs or maintenance. If, on the occasion of such visit, the trader provides services in addition to those specifically requested by the consumer or goods other than replacement parts necessarily used in carrying out the maintenance or in making the repairs, the right of withdrawal shall apply to those additional services or goods;\n\nthe supply of sealed audio or sealed video recordings or sealed computer software which were unsealed after delivery;\n\nthe supply of a newspaper, periodical or magazine with the exception of subscription contracts for the supply of such publications;\n\ncontracts concluded at a public auction;\n\nthe provision of accommodation other than for residential purpose, transport of goods, car rental services, catering or services related to leisure activities if the contract provides for a specific date or period of performance;",
+          "source_metadata": {
+            "document_name": "Consumer_Rights_Directive",
+            "law_title": "Consumer Rights Directive",
+            "document_type": "directive",
+            "celex": "02011L0083-20260927",
+            "consolidated_version_date": "2026-09-27",
+            "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02011L0083-20260927",
+            "article_heading": "Article 16"
+          }
+        },
+        {
+          "rank": 14,
+          "score": 0.5585688352584839,
+          "chunk_id": "EN_L02_art_12_001",
+          "document_id": "L02",
+          "article_id": "art_12",
+          "article_number": "12",
+          "chunk_index": 1,
+          "content_text": "The exercise of the right of withdrawal shall terminate the obligations of the parties:\n\nto perform the distance or off-premises contract; or\n\nto conclude the distance or off-premises contract, in cases where an offer was made by the consumer.",
+          "source_metadata": {
+            "document_name": "Consumer_Rights_Directive",
+            "law_title": "Consumer Rights Directive",
+            "document_type": "directive",
+            "celex": "02011L0083-20260927",
+            "consolidated_version_date": "2026-09-27",
+            "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02011L0083-20260927",
+            "article_heading": "Article 12"
+          }
+        },
+        {
+          "rank": 15,
+          "score": 0.554165244102478,
+          "chunk_id": "EN_L02_art_18_001",
+          "document_id": "L02",
+          "article_id": "art_18",
+          "article_number": "18",
+          "chunk_index": 1,
+          "content_text": "1. Unless the parties have agreed otherwise on the time of delivery, the trader shall deliver the goods by transferring the physical possession or control of the goods to the consumer without undue delay, but not later than 30 days from the conclusion of the contract.\n\n2. Where the trader has failed to fulfil his obligation to deliver the goods at the time agreed upon with the consumer or within the time limit set out in paragraph 1, the consumer shall call upon him to make the delivery within an additional period of time appropriate to the circumstances. If the trader fails to deliver the goods within that additional period of time, the consumer shall be entitled to terminate the contract.\n\nThe first subparagraph shall not be applicable to sales contracts where the trader has refused to deliver the goods or where delivery within the agreed delivery period is essential taking into account all the circumstances attending the conclusion of the contract or where the consumer informs the trader, prior to the conclusion of the contract, that delivery by or on a specified date is essential. In those cases, if the trader fails to deliver the goods at the time agreed upon with the consumer or within the time limit set out in paragraph 1, the consumer shall be entitled to terminate the contract immediately.\n\n3. Upon termination of the contract, the trader shall, without undue delay, reimburse all sums paid under the contract.\n\n4. In addition to the termination of the contract in accordance with paragraph 2, the consumer may have recourse to other remedies provided for by national law.",
+          "source_metadata": {
+            "document_name": "Consumer_Rights_Directive",
+            "law_title": "Consumer Rights Directive",
+            "document_type": "directive",
+            "celex": "02011L0083-20260927",
+            "consolidated_version_date": "2026-09-27",
+            "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02011L0083-20260927",
+            "article_heading": "Article 18"
+          }
+        },
+        {
+          "rank": 16,
+          "score": 0.5499092936515808,
+          "chunk_id": "EN_L03_art_11_001",
+          "document_id": "L03",
+          "article_id": "art_11",
+          "article_number": "11",
+          "chunk_index": 1,
+          "content_text": "1. Any lack of conformity which becomes apparent within one year of the time when the goods were delivered shall be presumed to have existed at the time when the goods were delivered, unless proved otherwise or unless this presumption is incompatible with the nature of the goods or with the nature of the lack of conformity. This paragraph shall also apply to goods with digital elements.\n\n2. Instead of the one-year period laid down in paragraph 1, Member States may maintain or introduce a period of two years from the time when the goods were delivered.\n\n3. In the case of goods with digital elements where the sales contract provides for the continuous supply of the digital content or digital service over a period of time, the burden of proof with regard to whether the digital content or digital service was in conformity within the period of time referred to in Article 10(2) shall be on the seller for a lack of conformity which becomes apparent within the period of time referred to in that Article.",
+          "source_metadata": {
+            "document_name": "Sale_of_Goods_Directive",
+            "law_title": "Sale of Goods Directive",
+            "document_type": "directive",
+            "celex": "02019L0771-20260731",
+            "consolidated_version_date": "2026-07-31",
+            "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02019L0771-20260731",
+            "article_heading": "Article 11"
+          }
+        },
+        {
+          "rank": 17,
+          "score": 0.5415525436401367,
+          "chunk_id": "EN_L02_art_16b_002",
+          "document_id": "L02",
+          "article_id": "art_16b",
+          "article_number": "16b",
+          "chunk_index": 2,
+          "content_text": "5. This Article shall be without prejudice to any rule of national law establishing a period of time during which the performance of the contract may not begin.\n\n6. Where another Union act governing specific financial services contains rules on the right of withdrawal, only rules of that Union act on the right of withdrawal shall apply to those specific financial services, unless otherwise provided in that other Union act. Where that other Union act gives Member States the right to choose between the right of withdrawal and an alternative, such as a reflection period, only the corresponding rules of that Union act shall apply to those specific financial services, unless otherwise provided in that other Union act.\n\n7. By way of derogation from this Article, Member States may choose to instead apply the following provisions to the following financial services with regard to the right of withdrawal or a reflection period: (a) Article 14(6) of Directive 2014/17/EU of the European Parliament and of the Council ( 9 ) to credit agreements exempted from the scope of that Directive by Article 3(2) thereof; and (b) Articles 26 and 27 of Directive (EU) 2023/2225 of the European Parliament and of the Council ( 10 ) to credit agreements exempted from the scope of that Directive by Article 2(2) thereof.",
+          "source_metadata": {
+            "document_name": "Consumer_Rights_Directive",
+            "law_title": "Consumer Rights Directive",
+            "document_type": "directive",
+            "celex": "02011L0083-20260927",
+            "consolidated_version_date": "2026-09-27",
+            "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02011L0083-20260927",
+            "article_heading": "Article 16b"
+          }
+        },
+        {
+          "rank": 18,
+          "score": 0.5364030599594116,
+          "chunk_id": "EN_L02_art_14_002",
+          "document_id": "L02",
+          "article_id": "art_14",
+          "article_number": "14",
+          "chunk_index": 2,
+          "content_text": "4. The consumer shall bear no cost for: (a) the performance of services or the supply of water, gas or electricity, where they are not put up for sale in a limited volume or set quantity, or of district heating, in full or in part, during the withdrawal period, where: (i) the trader has failed to provide information in accordance with points (h) or (j) of Article 6(1); or (ii) the consumer has not expressly requested performance to begin during the withdrawal period in accordance with Article 7(3) and Article 8(8); or (b) the supply, in full or in part, of digital content which is not supplied on a tangible medium where: ▼M2 (i) the consumer has not given prior express consent to the beginning of the performance before the end of the 14-day or 30-day period referred to in Article 9; ▼B (ii) the consumer has not acknowledged that he loses his right of withdrawal when giving his consent; or (iii) the trader has failed to provide confirmation in accordance with Article 7(2) or Article 8(7).\n\n5. Except as provided for in Article 13(2) and in this Article, the consumer shall not incur any liability as a consequence of the exercise of the right of withdrawal.",
+          "source_metadata": {
+            "document_name": "Consumer_Rights_Directive",
+            "law_title": "Consumer Rights Directive",
+            "document_type": "directive",
+            "celex": "02011L0083-20260927",
+            "consolidated_version_date": "2026-09-27",
+            "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02011L0083-20260927",
+            "article_heading": "Article 14"
+          }
+        },
+        {
+          "rank": 19,
+          "score": 0.5331408977508545,
+          "chunk_id": "EN_L02_art_25_001",
+          "document_id": "L02",
+          "article_id": "art_25",
+          "article_number": "25",
+          "chunk_index": 1,
+          "content_text": "If the law applicable to the contract is the law of a Member State, consumers may not waive the rights conferred on them by the national measures transposing this Directive.\n\nAny contractual terms which directly or indirectly waive or restrict the rights resulting from this Directive shall not be binding on the consumer.",
+          "source_metadata": {
+            "document_name": "Consumer_Rights_Directive",
+            "law_title": "Consumer Rights Directive",
+            "document_type": "directive",
+            "celex": "02011L0083-20260927",
+            "consolidated_version_date": "2026-09-27",
+            "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02011L0083-20260927",
+            "article_heading": "Article 25"
+          }
+        },
+        {
+          "rank": 20,
+          "score": 0.5297412276268005,
+          "chunk_id": "EN_L02_art_27_001",
+          "document_id": "L02",
+          "article_id": "art_27",
+          "article_number": "27",
+          "chunk_index": 1,
+          "content_text": "The consumer shall be exempted from the obligation to provide any consideration in cases of unsolicited supply of goods, water, gas, electricity, district heating or digital content or unsolicited provision of services, prohibited by Article 5(5) and point 29 of Annex I to Directive 2005/29/EC. In such cases, the absence of a response from the consumer following such an unsolicited supply or provision shall not constitute consent.",
+          "source_metadata": {
+            "document_name": "Consumer_Rights_Directive",
+            "law_title": "Consumer Rights Directive",
+            "document_type": "directive",
+            "celex": "02011L0083-20260927",
+            "consolidated_version_date": "2026-09-27",
+            "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02011L0083-20260927",
+            "article_heading": "Article 27"
+          }
+        }
+      ],
+      "aggregated_articles": [
+        {
+          "article_rank": 1,
+          "document_id": "L02",
+          "article_id": "art_9",
+          "article_number": "9",
+          "score": 0.7456891536712646,
+          "best_chunk_id": "EN_L02_art_9_001",
+          "best_chunk_rank": 1,
+          "best_chunk_text": "1. Save where the exceptions provided for in Article 16 apply, the consumer shall have a period of 14 days to withdraw from a distance or off-premises contract, without giving any reason, and without incurring any costs other than those provided for in Article 13(2) and Article 14.\n\n1a. Member States may adopt rules in accordance with which the withdrawal period of 14 days referred to in paragraph 1 is extended to 30 days for contracts concluded in the context of unsolicited visits by a trader to a consumer’s home or excursions organised by a trader with the aim or effect of promoting or selling products to consumers for the purpose of protecting legitimate interests of consumers with regard to aggressive or misleading marketing or selling practices. Such rules shall be proportionate, non-discriminatory and justified on grounds of consumer protection.",
+          "chunk_count": 2,
+          "chunk_ids": [
+            "EN_L02_art_9_001",
+            "EN_L02_art_9_002"
+          ],
+          "full_text": "1. Save where the exceptions provided for in Article 16 apply, the consumer shall have a period of 14 days to withdraw from a distance or off-premises contract, without giving any reason, and without incurring any costs other than those provided for in Article 13(2) and Article 14.\n\n1a. Member States may adopt rules in accordance with which the withdrawal period of 14 days referred to in paragraph 1 is extended to 30 days for contracts concluded in the context of unsolicited visits by a trader to a consumer’s home or excursions organised by a trader with the aim or effect of promoting or selling products to consumers for the purpose of protecting legitimate interests of consumers with regard to aggressive or misleading marketing or selling practices. Such rules shall be proportionate, non-discriminatory and justified on grounds of consumer protection.\n\n2. Without prejudice to Article 10, the withdrawal period referred to in paragraph 1 of this Article shall expire after 14 days or, in cases where Member States have adopted rules in accordance with paragraph 1a of this Article, 30 days from: ▼B (a) in the case of service contracts, the day of the conclusion of the contract; (b) in the case of sales contracts, the day on which the consumer or a third party other than the carrier and indicated by the consumer acquires physical possession of the goods or: (i) in the case of multiple goods ordered by the consumer in one order and delivered separately, the day on which the consumer or a third party other than the carrier and indicated by the consumer acquires physical possession of the last good; (ii) in the case of delivery of a good consisting of multiple lots or pieces, the day on which the consumer or a third party other than the carrier and indicated by the consumer acquires physical possession of the last lot or piece; (iii) in the case of contracts for regular delivery of goods during defined period of time, the day on which the consumer or a third party other than the carrier and indicated by the consumer acquires physical possession of the first good; (c) in the case of contracts for the supply of water, gas or electricity, where they are not put up for sale in a limited volume or set quantity, of district heating or of digital content which is not supplied on a tangible medium, the day of the conclusion of the contract.\n\n3. The Member States shall not prohibit the contracting parties from performing their contractual obligations during the withdrawal period. Nevertheless, in the case of off-premises contracts, Member States may maintain existing national legislation prohibiting the trader from collecting the payment from the consumer during the given period after the conclusion of the contract.",
+          "law_title": "Consumer Rights Directive",
+          "article_heading": "Article 9",
+          "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02011L0083-20260927",
+          "celex": "02011L0083-20260927",
+          "consolidated_version_date": "2026-09-27"
+        },
+        {
+          "article_rank": 2,
+          "document_id": "L02",
+          "article_id": "art_10",
+          "article_number": "10",
+          "score": 0.7262696027755737,
+          "best_chunk_id": "EN_L02_art_10_001",
+          "best_chunk_rank": 2,
+          "best_chunk_text": "1. If the trader has not provided the consumer with the information on the right of withdrawal as required by point (h) of Article 6(1), the withdrawal period shall expire 12 months from the end of the initial withdrawal period, as determined in accordance with Article 9(2).\n\n2. If the trader has provided the consumer with the information provided for in paragraph 1 of this Article within 12 months from the day referred to in Article 9(2), the withdrawal period shall expire 14 days or, in cases where Member States have adopted rules in accordance with Article 9(1a), 30 days after the day upon which the consumer receives that information.",
+          "chunk_count": 1,
+          "chunk_ids": [
+            "EN_L02_art_10_001"
+          ],
+          "full_text": "1. If the trader has not provided the consumer with the information on the right of withdrawal as required by point (h) of Article 6(1), the withdrawal period shall expire 12 months from the end of the initial withdrawal period, as determined in accordance with Article 9(2).\n\n2. If the trader has provided the consumer with the information provided for in paragraph 1 of this Article within 12 months from the day referred to in Article 9(2), the withdrawal period shall expire 14 days or, in cases where Member States have adopted rules in accordance with Article 9(1a), 30 days after the day upon which the consumer receives that information.",
+          "law_title": "Consumer Rights Directive",
+          "article_heading": "Article 10",
+          "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02011L0083-20260927",
+          "celex": "02011L0083-20260927",
+          "consolidated_version_date": "2026-09-27"
+        },
+        {
+          "article_rank": 3,
+          "document_id": "L02",
+          "article_id": "art_16b",
+          "article_number": "16b",
+          "score": 0.6545848846435547,
+          "best_chunk_id": "EN_L02_art_16b_001",
+          "best_chunk_rank": 4,
+          "best_chunk_text": "1. Member States shall ensure that the consumer has a period of 14 calendar days to withdraw from a contract without penalty and without giving any reason. That period shall be extended to 30 calendar days in distance contracts relating to personal pension operations.\n\nThe withdrawal period referred to in the first subparagraph shall begin either:\n\nfrom the day of the conclusion of the distance contract; or\n\nfrom the day on which the consumer receives the contractual terms and conditions and the information in accordance with Article 16a, if that is later than the date in point (a) of this subparagraph.\n\n2. The right of withdrawal shall not apply to the following: (a) consumer financial services whose price depends on fluctuations in the financial market outside the trader’s control, which might occur during the withdrawal period, such as services related to: — foreign exchange, — money market instruments, — transferable securities, — units in collective investment undertakings, — financial-futures contracts, including equivalent cash-settled instruments, — forward interest-rate agreements (FRAs), — interest-rate, currency and equity swaps, — options to acquire or dispose of any instruments referred to in this point, including equivalent cash-settled instruments. This category includes in particular options on currency and on interest rates; (b) travel and baggage insurance policies or similar short-term insurance policies of less than one month’s duration; (c) contracts the performance of which has been fully completed by both parties at the consumer’s express request before the consumer exercises his or her right of withdrawal.\n\n3. The consumer shall be considered to have exercised his or her right of withdrawal within the withdrawal period referred to in paragraph 1 if he or she has sent the communication concerning the exercise of the right of withdrawal before that period expired.\n\n4. Where an ancillary service relating to the distance contract for financial service is provided by the trader or by a third party on the basis of an agreement between that third party and the trader, the consumer shall not be bound by the ancillary contract if the consumer exercises his or her right of withdrawal in accordance with this Article. Where the consumer chooses to terminate the ancillary contract, it shall be without any costs for the consumer.",
+          "chunk_count": 2,
+          "chunk_ids": [
+            "EN_L02_art_16b_001",
+            "EN_L02_art_16b_002"
+          ],
+          "full_text": "1. Member States shall ensure that the consumer has a period of 14 calendar days to withdraw from a contract without penalty and without giving any reason. That period shall be extended to 30 calendar days in distance contracts relating to personal pension operations.\n\nThe withdrawal period referred to in the first subparagraph shall begin either:\n\nfrom the day of the conclusion of the distance contract; or\n\nfrom the day on which the consumer receives the contractual terms and conditions and the information in accordance with Article 16a, if that is later than the date in point (a) of this subparagraph.\n\n2. The right of withdrawal shall not apply to the following: (a) consumer financial services whose price depends on fluctuations in the financial market outside the trader’s control, which might occur during the withdrawal period, such as services related to: — foreign exchange, — money market instruments, — transferable securities, — units in collective investment undertakings, — financial-futures contracts, including equivalent cash-settled instruments, — forward interest-rate agreements (FRAs), — interest-rate, currency and equity swaps, — options to acquire or dispose of any instruments referred to in this point, including equivalent cash-settled instruments. This category includes in particular options on currency and on interest rates; (b) travel and baggage insurance policies or similar short-term insurance policies of less than one month’s duration; (c) contracts the performance of which has been fully completed by both parties at the consumer’s express request before the consumer exercises his or her right of withdrawal.\n\n3. The consumer shall be considered to have exercised his or her right of withdrawal within the withdrawal period referred to in paragraph 1 if he or she has sent the communication concerning the exercise of the right of withdrawal before that period expired.\n\n4. Where an ancillary service relating to the distance contract for financial service is provided by the trader or by a third party on the basis of an agreement between that third party and the trader, the consumer shall not be bound by the ancillary contract if the consumer exercises his or her right of withdrawal in accordance with this Article. Where the consumer chooses to terminate the ancillary contract, it shall be without any costs for the consumer.\n\n5. This Article shall be without prejudice to any rule of national law establishing a period of time during which the performance of the contract may not begin.\n\n6. Where another Union act governing specific financial services contains rules on the right of withdrawal, only rules of that Union act on the right of withdrawal shall apply to those specific financial services, unless otherwise provided in that other Union act. Where that other Union act gives Member States the right to choose between the right of withdrawal and an alternative, such as a reflection period, only the corresponding rules of that Union act shall apply to those specific financial services, unless otherwise provided in that other Union act.\n\n7. By way of derogation from this Article, Member States may choose to instead apply the following provisions to the following financial services with regard to the right of withdrawal or a reflection period: (a) Article 14(6) of Directive 2014/17/EU of the European Parliament and of the Council ( 9 ) to credit agreements exempted from the scope of that Directive by Article 3(2) thereof; and (b) Articles 26 and 27 of Directive (EU) 2023/2225 of the European Parliament and of the Council ( 10 ) to credit agreements exempted from the scope of that Directive by Article 2(2) thereof.",
+          "law_title": "Consumer Rights Directive",
+          "article_heading": "Article 16b",
+          "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02011L0083-20260927",
+          "celex": "02011L0083-20260927",
+          "consolidated_version_date": "2026-09-27"
+        },
+        {
+          "article_rank": 4,
+          "document_id": "L02",
+          "article_id": "art_14",
+          "article_number": "14",
+          "score": 0.6132136583328247,
+          "best_chunk_id": "EN_L02_art_14_001",
+          "best_chunk_rank": 5,
+          "best_chunk_text": "1. Unless the trader has offered to collect the goods himself, the consumer shall send back the goods or hand them over to the trader or to a person authorised by the trader to receive the goods, without undue delay and in any event not later than 14 days from the day on which he has communicated his decision to withdraw from the contract to the trader in accordance with Article 11. The deadline shall be met if the consumer sends back the goods before the period of 14 days has expired.\n\nThe consumer shall only bear the direct cost of returning the goods unless the trader has agreed to bear them or the trader failed to inform the consumer that the consumer has to bear them.\n\nIn the case of off-premises contracts where the goods have been delivered to the consumer’s home at the time of the conclusion of the contract, the trader shall at his own expense collect the goods if, by their nature, those goods cannot normally be returned by post.\n\n2. The consumer shall only be liable for any diminished value of the goods resulting from the handling of the goods other than what is necessary to establish the nature, characteristics and functioning of the goods. The consumer shall in any event not be liable for diminished value of the goods where the trader has failed to provide notice of the right of withdrawal in accordance with point (h) of Article 6(1).\n\n2a. In the event of withdrawal from the contract, the consumer shall refrain from using the digital content or digital service and from making it available to third parties.\n\n3. Where a consumer exercises the right of withdrawal after having made a request in accordance with Article 7(3) or Article 8(8), the consumer shall pay to the trader an amount which is in proportion to what has been provided until the time the consumer has informed the trader of the exercise of the right of withdrawal, in comparison with the full coverage of the contract. The proportionate amount to be paid by the consumer to the trader shall be calculated on the basis of the total price agreed in the contract. If the total price is excessive, the proportionate amount shall be calculated on the basis of the market value of what has been provided.",
+          "chunk_count": 2,
+          "chunk_ids": [
+            "EN_L02_art_14_001",
+            "EN_L02_art_14_002"
+          ],
+          "full_text": "1. Unless the trader has offered to collect the goods himself, the consumer shall send back the goods or hand them over to the trader or to a person authorised by the trader to receive the goods, without undue delay and in any event not later than 14 days from the day on which he has communicated his decision to withdraw from the contract to the trader in accordance with Article 11. The deadline shall be met if the consumer sends back the goods before the period of 14 days has expired.\n\nThe consumer shall only bear the direct cost of returning the goods unless the trader has agreed to bear them or the trader failed to inform the consumer that the consumer has to bear them.\n\nIn the case of off-premises contracts where the goods have been delivered to the consumer’s home at the time of the conclusion of the contract, the trader shall at his own expense collect the goods if, by their nature, those goods cannot normally be returned by post.\n\n2. The consumer shall only be liable for any diminished value of the goods resulting from the handling of the goods other than what is necessary to establish the nature, characteristics and functioning of the goods. The consumer shall in any event not be liable for diminished value of the goods where the trader has failed to provide notice of the right of withdrawal in accordance with point (h) of Article 6(1).\n\n2a. In the event of withdrawal from the contract, the consumer shall refrain from using the digital content or digital service and from making it available to third parties.\n\n3. Where a consumer exercises the right of withdrawal after having made a request in accordance with Article 7(3) or Article 8(8), the consumer shall pay to the trader an amount which is in proportion to what has been provided until the time the consumer has informed the trader of the exercise of the right of withdrawal, in comparison with the full coverage of the contract. The proportionate amount to be paid by the consumer to the trader shall be calculated on the basis of the total price agreed in the contract. If the total price is excessive, the proportionate amount shall be calculated on the basis of the market value of what has been provided.\n\n4. The consumer shall bear no cost for: (a) the performance of services or the supply of water, gas or electricity, where they are not put up for sale in a limited volume or set quantity, or of district heating, in full or in part, during the withdrawal period, where: (i) the trader has failed to provide information in accordance with points (h) or (j) of Article 6(1); or (ii) the consumer has not expressly requested performance to begin during the withdrawal period in accordance with Article 7(3) and Article 8(8); or (b) the supply, in full or in part, of digital content which is not supplied on a tangible medium where: ▼M2 (i) the consumer has not given prior express consent to the beginning of the performance before the end of the 14-day or 30-day period referred to in Article 9; ▼B (ii) the consumer has not acknowledged that he loses his right of withdrawal when giving his consent; or (iii) the trader has failed to provide confirmation in accordance with Article 7(2) or Article 8(7).\n\n5. Except as provided for in Article 13(2) and in this Article, the consumer shall not incur any liability as a consequence of the exercise of the right of withdrawal.",
+          "law_title": "Consumer Rights Directive",
+          "article_heading": "Article 14",
+          "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02011L0083-20260927",
+          "celex": "02011L0083-20260927",
+          "consolidated_version_date": "2026-09-27"
+        },
+        {
+          "article_rank": 5,
+          "document_id": "L03",
+          "article_id": "art_12",
+          "article_number": "12",
+          "score": 0.610933780670166,
+          "best_chunk_id": "EN_L03_art_12_001",
+          "best_chunk_rank": 6,
+          "best_chunk_text": "Member States may maintain or introduce provisions stipulating that, in order to benefit from the consumer's rights, the consumer has to inform the seller of a lack of conformity within a period of at least 2 months of the date on which the consumer detected such lack of conformity.",
+          "chunk_count": 1,
+          "chunk_ids": [
+            "EN_L03_art_12_001"
+          ],
+          "full_text": "Member States may maintain or introduce provisions stipulating that, in order to benefit from the consumer's rights, the consumer has to inform the seller of a lack of conformity within a period of at least 2 months of the date on which the consumer detected such lack of conformity.",
+          "law_title": "Sale of Goods Directive",
+          "article_heading": "Article 12",
+          "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02019L0771-20260731",
+          "celex": "02019L0771-20260731",
+          "consolidated_version_date": "2026-07-31"
+        }
+      ],
+      "generation_context": "[S1] Consumer Rights Directive | Document L02 | Article 9 | Article 9 | CELEX 02011L0083-20260927 | Consolidated version 2026-09-27\n1. Save where the exceptions provided for in Article 16 apply, the consumer shall have a period of 14 days to withdraw from a distance or off-premises contract, without giving any reason, and without incurring any costs other than those provided for in Article 13(2) and Article 14.\n\n1a. Member States may adopt rules in accordance with which the withdrawal period of 14 days referred to in paragraph 1 is extended to 30 days for contracts concluded in the context of unsolicited visits by a trader to a consumer’s home or excursions organised by a trader with the aim or effect of promoting or selling products to consumers for the purpose of protecting legitimate interests of consumers with regard to aggressive or misleading marketing or selling practices. Such rules shall be proportionate, non-discriminatory and justified on grounds of consumer protection.\n\n2. Without prejudice to Article 10, the withdrawal period referred to in paragraph 1 of this Article shall expire after 14 days or, in cases where Member States have adopted rules in accordance with paragraph 1a of this Article, 30 days from: ▼B (a) in the case of service contracts, the day of the conclusion of the contract; (b) in the case of sales contracts, the day on which the consumer or a third party other than the carrier and indicated by the consumer acquires physical possession of the goods or: (i) in the case of multiple goods ordered by the consumer in one order and delivered separately, the day on which the consumer or a third party other than the carrier and indicated by the consumer acquires physical possession of the last good; (ii) in the case of delivery of a good consisting of multiple lots or pieces, the day on which the consumer or a third party other than the carrier and indicated by the consumer acquires physical possession of the last lot or piece; (iii) in the case of contracts for regular delivery of goods during defined period of time, the day on which the consumer or a third party other than the carrier and indicated by the consumer acquires physical possession of the first good; (c) in the case of contracts for the supply of water, gas or electricity, where they are not put up for sale in a limited volume or set quantity, of district heating or of digital content which is not supplied on a tangible medium, the day of the conclusion of the contract.\n\n3. The Member States shall not prohibit the contracting parties from performing their contractual obligations during the withdrawal period. Nevertheless, in the case of off-premises contracts, Member States may maintain existing national legislation prohibiting the trader from collecting the payment from the consumer during the given period after the conclusion of the contract.\n\n---\n\n[S2] Consumer Rights Directive | Document L02 | Article 10 | Article 10 | CELEX 02011L0083-20260927 | Consolidated version 2026-09-27\n1. If the trader has not provided the consumer with the information on the right of withdrawal as required by point (h) of Article 6(1), the withdrawal period shall expire 12 months from the end of the initial withdrawal period, as determined in accordance with Article 9(2).\n\n2. If the trader has provided the consumer with the information provided for in paragraph 1 of this Article within 12 months from the day referred to in Article 9(2), the withdrawal period shall expire 14 days or, in cases where Member States have adopted rules in accordance with Article 9(1a), 30 days after the day upon which the consumer receives that information.\n\n---\n\n[S3] Consumer Rights Directive | Document L02 | Article 16b | Article 16b | CELEX 02011L0083-20260927 | Consolidated version 2026-09-27\n1. Member States shall ensure that the consumer has a period of 14 calendar days to withdraw from a contract without penalty and without giving any reason. That period shall be extended to 30 calendar days in distance contracts relating to personal pension operations.\n\nThe withdrawal period referred to in the first subparagraph shall begin either:\n\nfrom the day of the conclusion of the distance contract; or\n\nfrom the day on which the consumer receives the contractual terms and conditions and the information in accordance with Article 16a, if that is later than the date in point (a) of this subparagraph.\n\n2. The right of withdrawal shall not apply to the following: (a) consumer financial services whose price depends on fluctuations in the financial market outside the trader’s control, which might occur during the withdrawal period, such as services related to: — foreign exchange, — money market instruments, — transferable securities, — units in collective investment undertakings, — financial-futures contracts, including equivalent cash-settled instruments, — forward interest-rate agreements (FRAs), — interest-rate, currency and equity swaps, — options to acquire or dispose of any instruments referred to in this point, including equivalent cash-settled instruments. This category includes in particular options on currency and on interest rates; (b) travel and baggage insurance policies or similar short-term insurance policies of less than one month’s duration; (c) contracts the performance of which has been fully completed by both parties at the consumer’s express request before the consumer exercises his or her right of withdrawal.\n\n3. The consumer shall be considered to have exercised his or her right of withdrawal within the withdrawal period referred to in paragraph 1 if he or she has sent the communication concerning the exercise of the right of withdrawal before that period expired.\n\n4. Where an ancillary service relating to the distance contract for financial service is provided by the trader or by a third party on the basis of an agreement between that third party and the trader, the consumer shall not be bound by the ancillary contract if the consumer exercises his or her right of withdrawal in accordance with this Article. Where the consumer chooses to terminate the ancillary contract, it shall be without any costs for the consumer.\n\n5. This Article shall be without prejudice to any rule of national law establishing a period of time during which the performance of the contract may not begin.\n\n6. Where another Union act governing specific financial services contains rules on the right of withdrawal, only rules of that Union act on the right of withdrawal shall apply to those specific financial services, unless otherwise provided in that other Union act. Where that other Union act gives Member States the right to choose between the right of withdrawal and an alternative, such as a reflection period, only the corresponding rules of that Union act shall apply to those specific financial services, unless otherwise provided in that other Union act.\n\n7. By way of derogation from this Article, Member States may choose to instead apply the following provisions to the following financial services with regard to the right of withdrawal or a reflection period: (a) Article 14(6) of Directive 2014/17/EU of the European Parliament and of the Council ( 9 ) to credit agreements exempted from the scope of that Directive by Article 3(2) thereof; and (b) Articles 26 and 27 of Directive (EU) 2023/2225 of the European Parliament and of the Council ( 10 ) to credit agreements exempted from the scope of that Directive by Article 2(2) thereof.\n\n---\n\n[S4] Consumer Rights Directive | Document L02 | Article 14 | Article 14 | CELEX 02011L0083-20260927 | Consolidated version 2026-09-27\n1. Unless the trader has offered to collect the goods himself, the consumer shall send back the goods or hand them over to the trader or to a person authorised by the trader to receive the goods, without undue delay and in any event not later than 14 days from the day on which he has communicated his decision to withdraw from the contract to the trader in accordance with Article 11. The deadline shall be met if the consumer sends back the goods before the period of 14 days has expired.\n\nThe consumer shall only bear the direct cost of returning the goods unless the trader has agreed to bear them or the trader failed to inform the consumer that the consumer has to bear them.\n\nIn the case of off-premises contracts where the goods have been delivered to the consumer’s home at the time of the conclusion of the contract, the trader shall at his own expense collect the goods if, by their nature, those goods cannot normally be returned by post.\n\n2. The consumer shall only be liable for any diminished value of the goods resulting from the handling of the goods other than what is necessary to establish the nature, characteristics and functioning of the goods. The consumer shall in any event not be liable for diminished value of the goods where the trader has failed to provide notice of the right of withdrawal in accordance with point (h) of Article 6(1).\n\n2a. In the event of withdrawal from the contract, the consumer shall refrain from using the digital content or digital service and from making it available to third parties.\n\n3. Where a consumer exercises the right of withdrawal after having made a request in accordance with Article 7(3) or Article 8(8), the consumer shall pay to the trader an amount which is in proportion to what has been provided until the time the consumer has informed the trader of the exercise of the right of withdrawal, in comparison with the full coverage of the contract. The proportionate amount to be paid by the consumer to the trader shall be calculated on the basis of the total price agreed in the contract. If the total price is excessive, the proportionate amount shall be calculated on the basis of the market value of what has been provided.\n\n4. The consumer shall bear no cost for: (a) the performance of services or the supply of water, gas or electricity, where they are not put up for sale in a limited volume or set quantity, or of district heating, in full or in part, during the withdrawal period, where: (i) the trader has failed to provide information in accordance with points (h) or (j) of Article 6(1); or (ii) the consumer has not expressly requested performance to begin during the withdrawal period in accordance with Article 7(3) and Article 8(8); or (b) the supply, in full or in part, of digital content which is not supplied on a tangible medium where: ▼M2 (i) the consumer has not given prior express consent to the beginning of the performance before the end of the 14-day or 30-day period referred to in Article 9; ▼B (ii) the consumer has not acknowledged that he loses his right of withdrawal when giving his consent; or (iii) the trader has failed to provide confirmation in accordance with Article 7(2) or Article 8(7).\n\n5. Except as provided for in Article 13(2) and in this Article, the consumer shall not incur any liability as a consequence of the exercise of the right of withdrawal.",
+      "context_tokens": 2384,
+      "raw_generated_answer": "The general 14-day withdrawal period under the Consumer Rights Directive has not yet expired. For a normal distance sale, the withdrawal period begins on the day on which the consumer or a third party other than the carrier and indicated by the consumer acquires physical possession of the goods [S1(2)(b)(i)]. Since the consumer received the phone case 5 days ago, the withdrawal period started on that day and has not yet expired, as it lasts 14 days from that date. Therefore, the withdrawal period has not expired yet.",
+      "raw_message_content": "The general 14-day withdrawal period under the Consumer Rights Directive has not yet expired. For a normal distance sale, the withdrawal period begins on the day on which the consumer or a third party other than the carrier and indicated by the consumer acquires physical possession of the goods [S1(2)(b)(i)]. Since the consumer received the phone case 5 days ago, the withdrawal period started on that day and has not yet expired, as it lasts 14 days from that date. Therefore, the withdrawal period has not expired yet.",
+      "generation_payload": {
+        "model": "qwen3-8b",
+        "messages": [
+          {
+            "role": "system",
+            "content": "You are a careful EU legislation information assistant. Answer in English, only using the supplied legal evidence. Give a concise answer to the actual question, not a catalogue of unrelated duties. Cite every legal proposition with its supporting source marker, e.g. [S1]. Use only markers supplied in the evidence. Do not write a Sources section. To avoid confusing a source provision with its internal cross-references, DO NOT WRITE ARTICLE NUMBERS in the answer body. Use the source markers alone; the application will add the exact article numbers and official URLs. Never cite a source for a rule it merely cross-refers to without supplying that rule. Preserve ALL material qualifications: where appropriate, as applicable, impossibility, disproportionate costs, minor defects, exceptions and once-only limits. A conditional duty must remain conditional in your answer. When applying a time limit, distinguish its triggering event from other dates, compare elapsed time with the stated period, and check that your conclusion agrees with that comparison. Do not add an unasked time limit or an extension unless its conditions and exceptions are also supported and explained. Attribute duties to the right actor. Distinguish withdrawal from statutory conformity remedies and voluntary guarantees. If the evidence is incomplete, explicitly say which conclusion cannot be established. State directive-level rules as directive-level information; do not claim complete German national-law advice. Do not invent order data, dates or refund decisions. This is legal information, not legal advice."
+          },
+          {
+            "role": "user",
+            "content": "QUESTION:\nI ordered a standard, non-personalised phone case online 16 days ago, but received it only 5 days ago. For a normal distance sale, has the general 14-day withdrawal period already expired under the Consumer Rights Directive? Explain when it starts, assuming no exception applies.\n\nRETRIEVED LEGAL EVIDENCE:\n[S1] Consumer Rights Directive | Document L02 | Article 9 | Article 9 | CELEX 02011L0083-20260927 | Consolidated version 2026-09-27\n1. Save where the exceptions provided for in Article 16 apply, the consumer shall have a period of 14 days to withdraw from a distance or off-premises contract, without giving any reason, and without incurring any costs other than those provided for in Article 13(2) and Article 14.\n\n1a. Member States may adopt rules in accordance with which the withdrawal period of 14 days referred to in paragraph 1 is extended to 30 days for contracts concluded in the context of unsolicited visits by a trader to a consumer’s home or excursions organised by a trader with the aim or effect of promoting or selling products to consumers for the purpose of protecting legitimate interests of consumers with regard to aggressive or misleading marketing or selling practices. Such rules shall be proportionate, non-discriminatory and justified on grounds of consumer protection.\n\n2. Without prejudice to Article 10, the withdrawal period referred to in paragraph 1 of this Article shall expire after 14 days or, in cases where Member States have adopted rules in accordance with paragraph 1a of this Article, 30 days from: ▼B (a) in the case of service contracts, the day of the conclusion of the contract; (b) in the case of sales contracts, the day on which the consumer or a third party other than the carrier and indicated by the consumer acquires physical possession of the goods or: (i) in the case of multiple goods ordered by the consumer in one order and delivered separately, the day on which the consumer or a third party other than the carrier and indicated by the consumer acquires physical possession of the last good; (ii) in the case of delivery of a good consisting of multiple lots or pieces, the day on which the consumer or a third party other than the carrier and indicated by the consumer acquires physical possession of the last lot or piece; (iii) in the case of contracts for regular delivery of goods during defined period of time, the day on which the consumer or a third party other than the carrier and indicated by the consumer acquires physical possession of the first good; (c) in the case of contracts for the supply of water, gas or electricity, where they are not put up for sale in a limited volume or set quantity, of district heating or of digital content which is not supplied on a tangible medium, the day of the conclusion of the contract.\n\n3. The Member States shall not prohibit the contracting parties from performing their contractual obligations during the withdrawal period. Nevertheless, in the case of off-premises contracts, Member States may maintain existing national legislation prohibiting the trader from collecting the payment from the consumer during the given period after the conclusion of the contract.\n\n---\n\n[S2] Consumer Rights Directive | Document L02 | Article 10 | Article 10 | CELEX 02011L0083-20260927 | Consolidated version 2026-09-27\n1. If the trader has not provided the consumer with the information on the right of withdrawal as required by point (h) of Article 6(1), the withdrawal period shall expire 12 months from the end of the initial withdrawal period, as determined in accordance with Article 9(2).\n\n2. If the trader has provided the consumer with the information provided for in paragraph 1 of this Article within 12 months from the day referred to in Article 9(2), the withdrawal period shall expire 14 days or, in cases where Member States have adopted rules in accordance with Article 9(1a), 30 days after the day upon which the consumer receives that information.\n\n---\n\n[S3] Consumer Rights Directive | Document L02 | Article 16b | Article 16b | CELEX 02011L0083-20260927 | Consolidated version 2026-09-27\n1. Member States shall ensure that the consumer has a period of 14 calendar days to withdraw from a contract without penalty and without giving any reason. That period shall be extended to 30 calendar days in distance contracts relating to personal pension operations.\n\nThe withdrawal period referred to in the first subparagraph shall begin either:\n\nfrom the day of the conclusion of the distance contract; or\n\nfrom the day on which the consumer receives the contractual terms and conditions and the information in accordance with Article 16a, if that is later than the date in point (a) of this subparagraph.\n\n2. The right of withdrawal shall not apply to the following: (a) consumer financial services whose price depends on fluctuations in the financial market outside the trader’s control, which might occur during the withdrawal period, such as services related to: — foreign exchange, — money market instruments, — transferable securities, — units in collective investment undertakings, — financial-futures contracts, including equivalent cash-settled instruments, — forward interest-rate agreements (FRAs), — interest-rate, currency and equity swaps, — options to acquire or dispose of any instruments referred to in this point, including equivalent cash-settled instruments. This category includes in particular options on currency and on interest rates; (b) travel and baggage insurance policies or similar short-term insurance policies of less than one month’s duration; (c) contracts the performance of which has been fully completed by both parties at the consumer’s express request before the consumer exercises his or her right of withdrawal.\n\n3. The consumer shall be considered to have exercised his or her right of withdrawal within the withdrawal period referred to in paragraph 1 if he or she has sent the communication concerning the exercise of the right of withdrawal before that period expired.\n\n4. Where an ancillary service relating to the distance contract for financial service is provided by the trader or by a third party on the basis of an agreement between that third party and the trader, the consumer shall not be bound by the ancillary contract if the consumer exercises his or her right of withdrawal in accordance with this Article. Where the consumer chooses to terminate the ancillary contract, it shall be without any costs for the consumer.\n\n5. This Article shall be without prejudice to any rule of national law establishing a period of time during which the performance of the contract may not begin.\n\n6. Where another Union act governing specific financial services contains rules on the right of withdrawal, only rules of that Union act on the right of withdrawal shall apply to those specific financial services, unless otherwise provided in that other Union act. Where that other Union act gives Member States the right to choose between the right of withdrawal and an alternative, such as a reflection period, only the corresponding rules of that Union act shall apply to those specific financial services, unless otherwise provided in that other Union act.\n\n7. By way of derogation from this Article, Member States may choose to instead apply the following provisions to the following financial services with regard to the right of withdrawal or a reflection period: (a) Article 14(6) of Directive 2014/17/EU of the European Parliament and of the Council ( 9 ) to credit agreements exempted from the scope of that Directive by Article 3(2) thereof; and (b) Articles 26 and 27 of Directive (EU) 2023/2225 of the European Parliament and of the Council ( 10 ) to credit agreements exempted from the scope of that Directive by Article 2(2) thereof.\n\n---\n\n[S4] Consumer Rights Directive | Document L02 | Article 14 | Article 14 | CELEX 02011L0083-20260927 | Consolidated version 2026-09-27\n1. Unless the trader has offered to collect the goods himself, the consumer shall send back the goods or hand them over to the trader or to a person authorised by the trader to receive the goods, without undue delay and in any event not later than 14 days from the day on which he has communicated his decision to withdraw from the contract to the trader in accordance with Article 11. The deadline shall be met if the consumer sends back the goods before the period of 14 days has expired.\n\nThe consumer shall only bear the direct cost of returning the goods unless the trader has agreed to bear them or the trader failed to inform the consumer that the consumer has to bear them.\n\nIn the case of off-premises contracts where the goods have been delivered to the consumer’s home at the time of the conclusion of the contract, the trader shall at his own expense collect the goods if, by their nature, those goods cannot normally be returned by post.\n\n2. The consumer shall only be liable for any diminished value of the goods resulting from the handling of the goods other than what is necessary to establish the nature, characteristics and functioning of the goods. The consumer shall in any event not be liable for diminished value of the goods where the trader has failed to provide notice of the right of withdrawal in accordance with point (h) of Article 6(1).\n\n2a. In the event of withdrawal from the contract, the consumer shall refrain from using the digital content or digital service and from making it available to third parties.\n\n3. Where a consumer exercises the right of withdrawal after having made a request in accordance with Article 7(3) or Article 8(8), the consumer shall pay to the trader an amount which is in proportion to what has been provided until the time the consumer has informed the trader of the exercise of the right of withdrawal, in comparison with the full coverage of the contract. The proportionate amount to be paid by the consumer to the trader shall be calculated on the basis of the total price agreed in the contract. If the total price is excessive, the proportionate amount shall be calculated on the basis of the market value of what has been provided.\n\n4. The consumer shall bear no cost for: (a) the performance of services or the supply of water, gas or electricity, where they are not put up for sale in a limited volume or set quantity, or of district heating, in full or in part, during the withdrawal period, where: (i) the trader has failed to provide information in accordance with points (h) or (j) of Article 6(1); or (ii) the consumer has not expressly requested performance to begin during the withdrawal period in accordance with Article 7(3) and Article 8(8); or (b) the supply, in full or in part, of digital content which is not supplied on a tangible medium where: ▼M2 (i) the consumer has not given prior express consent to the beginning of the performance before the end of the 14-day or 30-day period referred to in Article 9; ▼B (ii) the consumer has not acknowledged that he loses his right of withdrawal when giving his consent; or (iii) the trader has failed to provide confirmation in accordance with Article 7(2) or Article 8(7).\n\n5. Except as provided for in Article 13(2) and in this Article, the consumer shall not incur any liability as a consequence of the exercise of the right of withdrawal.\n\nAnswer the question concisely and precisely. Cite each material legal claim."
+          }
+        ],
+        "temperature": 0.1,
+        "max_tokens": 700,
+        "stream": false,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        }
+      },
+      "validation_error_locations": [],
+      "handoff_text_only": true
+    },
+    "citation_validation": {
+      "valid": true,
+      "errors": [],
+      "checked_pairs": [],
+      "cross_reference_checks": [],
+      "unknown_source_ids": [],
+      "has_citations": false,
+      "accepted": false
+    },
+    "retrieval": {
+      "candidate_chunks": 20,
+      "retrieved_articles": 5,
+      "evidence_articles": 4,
+      "context_tokens": 2384,
+      "context_token_budget": 2400,
+      "article_coverage": [
+        {
+          "source_id": "S1",
+          "article_id": "art_9",
+          "coverage": "full_retrieved_article",
+          "chunk_ids": [
+            "EN_L02_art_9_001",
+            "EN_L02_art_9_002"
+          ]
+        },
+        {
+          "source_id": "S2",
+          "article_id": "art_10",
+          "coverage": "full_retrieved_article",
+          "chunk_ids": [
+            "EN_L02_art_10_001"
+          ]
+        },
+        {
+          "source_id": "S3",
+          "article_id": "art_16b",
+          "coverage": "full_retrieved_article",
+          "chunk_ids": [
+            "EN_L02_art_16b_001",
+            "EN_L02_art_16b_002"
+          ]
+        },
+        {
+          "source_id": "S4",
+          "article_id": "art_14",
+          "coverage": "full_retrieved_article",
+          "chunk_ids": [
+            "EN_L02_art_14_001",
+            "EN_L02_art_14_002"
+          ]
+        }
+      ]
+    },
+    "generation": {
+      "model": "qwen3-8b",
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 2782,
+        "total_tokens": 2894,
+        "completion_tokens": 112,
+        "completion_tokens_details": null
+      },
+      "thinking_disabled": true,
+      "output_truncated": false
+    }
+  },
+  "latency_seconds": 3.387120290659368,
+  "finished_utc": "2026-12-02T01:19:03.456882+00:00"
+}

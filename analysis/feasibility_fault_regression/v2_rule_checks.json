@@ -1,0 +1,10 @@
+{
+  "no_rule_for_general_privacy": true,
+  "en_personal_tracking_handoff": true,
+  "de_personal_tracking_handoff": true,
+  "general_tracking_law_not_handoff": true,
+  "de_defect_terms_mapped": true,
+  "withdrawal_query_unchanged": true,
+  "en_query_unchanged": true,
+  "validator_not_relaxed": true
+}

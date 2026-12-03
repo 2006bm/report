@@ -1,0 +1,21 @@
+﻿pair_id,topic,document_id,relevant_article_ids,query_EN,query_DE
+GPSR-01,GPSR,L01,art_9,What obligations must a manufacturer fulfil before placing a consumer product on the EU market?,"Welche Pflichten muss ein Hersteller erfüllen, bevor er ein Verbraucherprodukt auf dem EU-Markt in Verkehr bringt?"
+GPSR-02,GPSR,L01,art_11,What obligations apply to an importer placing a product on the EU market?,"Welche Pflichten gelten für einen Importeur, der ein Produkt auf dem Unionsmarkt in Verkehr bringt?"
+GPSR-03,GPSR,L01,art_12,What must a distributor do before making a product available on the market?,"Welche Pflichten muss ein Händler erfüllen, bevor er ein Produkt auf dem Markt bereitstellt?"
+GPSR-04,GPSR,L01,art_16,What role and obligations does the responsible person have for a product placed on the EU market?,"Welche Funktion und Pflichten hat die verantwortliche Person für ein Produkt, das auf dem Unionsmarkt in Verkehr gebracht wird?"
+GPSR-05,GPSR,L01,art_19,What product details and safety warnings must appear in an online product offer?,Welche Produktangaben und Sicherheitswarnungen müssen in einem Online-Angebot erscheinen?
+CRD-01,Consumer_Rights,L02,art_6,What pre-contract information must a trader provide to a consumer in a distance contract?,Welche vorvertraglichen Informationen muss ein Unternehmer einem Verbraucher bei einem Fernabsatzvertrag bereitstellen?
+CRD-02,Consumer_Rights,L02,art_9,What is the general withdrawal period for a consumer in a distance contract?,Wie lange beträgt die allgemeine Widerrufsfrist für einen Verbraucher bei einem Fernabsatzvertrag?
+CRD-03,Consumer_Rights,L02,art_11,How must a consumer exercise the right of withdrawal?,Wie muss ein Verbraucher sein Widerrufsrecht ausüben?
+CRD-04,Consumer_Rights,L02,art_12,What are the legal effects of exercising the right of withdrawal?,Welche rechtlichen Folgen hat die Ausübung des Widerrufsrechts?
+CRD-05,Consumer_Rights,L02,art_16,Which contracts or circumstances are excluded from the right of withdrawal?,Für welche Verträge oder Umstände gilt das Widerrufsrecht nicht?
+SOGD-01,Sale_of_Goods,L03,art_10,How long is a seller liable for a lack of conformity of goods?,Wie lange haftet ein Verkäufer für eine Vertragswidrigkeit der Ware?
+SOGD-02,Sale_of_Goods,L03,art_13,What remedies are available to consumers when goods do not conform to the contract?,"Welche Rechte stehen Verbrauchern zur Verfügung, wenn Waren nicht vertragsgemäß sind?"
+SOGD-03,Sale_of_Goods,L03,art_14,What conditions govern repair or replacement of non-conforming goods?,Welche Voraussetzungen gelten für die Reparatur oder Ersatzlieferung nicht vertragsgemäßer Waren?
+SOGD-04,Sale_of_Goods,L03,art_15,Under what circumstances may a consumer request a reduction in the purchase price?,Unter welchen Voraussetzungen kann ein Verbraucher eine Minderung des Kaufpreises verlangen?
+SOGD-05,Sale_of_Goods,L03,art_16,Under what circumstances may a consumer terminate a sales contract?,Unter welchen Voraussetzungen kann ein Verbraucher den Kaufvertrag beenden?
+GDPR-01,GDPR,L04,art_5,What principles must be followed when processing personal data?,Welche Grundsätze müssen bei der Verarbeitung personenbezogener Daten eingehalten werden?
+GDPR-02,GDPR,L04,art_6,What legal bases can justify the processing of personal data?,Welche Rechtsgrundlagen können die Verarbeitung personenbezogener Daten rechtfertigen?
+GDPR-03,GDPR,L04,art_13,What information must a controller provide when collecting personal data directly from a data subject?,"Welche Informationen muss ein Verantwortlicher bereitstellen, wenn personenbezogene Daten direkt bei der betroffenen Person erhoben werden?"
+GDPR-04,GDPR,L04,art_28,What obligations apply to a processor handling personal data on behalf of a controller?,"Welche Pflichten gelten für einen Auftragsverarbeiter, der personenbezogene Daten im Auftrag eines Verantwortlichen verarbeitet?"
+GDPR-05,GDPR,L04,art_44;art_45;art_46,"What general conditions govern transfers of personal data to third countries, including adequacy decisions and appropriate safeguards?","Welche allgemeinen Voraussetzungen gelten für die Übermittlung personenbezogener Daten in Drittländer, einschließlich Angemessenheitsbeschlüssen und geeigneter Garantien?"

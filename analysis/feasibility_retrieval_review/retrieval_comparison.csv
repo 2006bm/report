@@ -1,0 +1,13 @@
+﻿label_version,language,queries,method,Recall@5,HitRate@5,MRR@5
+original_labels,EN,20,Chunk Retrieval,1.0,1,0.7833333333333333
+original_labels,EN,20,Article-level Deduplication,1.0,1,0.7833333333333333
+original_labels,DE,20,Chunk Retrieval,0.9333333333333333,0.95,0.7916666666666666
+original_labels,DE,20,Article-level Deduplication,1.0,1,0.8041666666666667
+original_labels,ALL,40,Chunk Retrieval,0.9666666666666667,0.975,0.7875
+original_labels,ALL,40,Article-level Deduplication,1.0,1,0.79375
+ai_revised_labels_provisional,EN,20,Chunk Retrieval,0.975,1,0.7833333333333333
+ai_revised_labels_provisional,EN,20,Article-level Deduplication,0.975,1,0.7833333333333333
+ai_revised_labels_provisional,DE,20,Chunk Retrieval,0.9333333333333333,0.95,0.8166666666666667
+ai_revised_labels_provisional,DE,20,Article-level Deduplication,1.0,1,0.8291666666666667
+ai_revised_labels_provisional,ALL,40,Chunk Retrieval,0.9541666666666667,0.975,0.8
+ai_revised_labels_provisional,ALL,40,Article-level Deduplication,0.9875,1,0.80625

@@ -1,0 +1,37 @@
+[
+  {
+    "title": "Qwen3-8B model card",
+    "url": "https://huggingface.co/Qwen/Qwen3-8B",
+    "checked_date": "2026-12-03",
+    "support": "官方模型卡列示8.2B参数、100+语言及方言、原生32768上下文、Apache-2.0；这些规格不证明德语法律准确性。本实验实际上下文配置4096。",
+    "evidence_type": "external_primary_source"
+  },
+  {
+    "title": "Qwen3-Embedding-0.6B model card",
+    "url": "https://huggingface.co/Qwen/Qwen3-Embedding-0.6B",
+    "checked_date": "2026-12-03",
+    "support": "官方列示0.6B参数、32k上下文、32—1024可配置输出维度；本实验实际采用1024维、CPU推理。",
+    "evidence_type": "external_primary_source"
+  },
+  {
+    "title": "FAISS official repository",
+    "url": "https://github.com/facebookresearch/faiss",
+    "checked_date": "2026-12-03",
+    "support": "官方说明FAISS用于稠密向量相似搜索及聚类；本实验实际索引类型以云端faiss_index_manifest.json为准。",
+    "evidence_type": "external_primary_source"
+  },
+  {
+    "title": "vLLM Online Serving",
+    "url": "https://docs.vllm.ai/en/stable/serving/online_serving/",
+    "checked_date": "2026-12-03",
+    "support": "官方提供在线服务及兼容接口说明；当前stable页面不能代替历史安装版本，历史版本以runtime_receipt.json为准。",
+    "evidence_type": "external_primary_source"
+  },
+  {
+    "title": "Verbraucherreport 2025",
+    "url": "https://www.verbraucherzentrale.de/wissen/vertraege-reklamation/kundenrechte/verbraucherreport-2025-besserer-schutz-beim-onlineshopping-notwendig-112098",
+    "checked_date": "2026-12-03",
+    "support": "德国消费者组织报告反映配送、客服与质量问题；是外部需求依据，不是本系统客户满意度或真实企业收益。",
+    "evidence_type": "external_primary_source"
+  }
+]

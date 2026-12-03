@@ -1,0 +1,120 @@
+{
+  "original_labels": true,
+  "all_6_rows_match_saved_dedup_summary": true,
+  "raw_same_language_matches_80_run_subset": true,
+  "recomputed_versions": [
+    {
+      "label_version": "original_labels",
+      "language": "EN",
+      "queries": 20,
+      "method": "Chunk Retrieval",
+      "Recall@5": 1.0,
+      "HitRate@5": 1,
+      "MRR@5": 0.7833333333333333
+    },
+    {
+      "label_version": "original_labels",
+      "language": "EN",
+      "queries": 20,
+      "method": "Article-level Deduplication",
+      "Recall@5": 1.0,
+      "HitRate@5": 1,
+      "MRR@5": 0.7833333333333333
+    },
+    {
+      "label_version": "original_labels",
+      "language": "DE",
+      "queries": 20,
+      "method": "Chunk Retrieval",
+      "Recall@5": 0.9333333333333333,
+      "HitRate@5": 0.95,
+      "MRR@5": 0.7916666666666666
+    },
+    {
+      "label_version": "original_labels",
+      "language": "DE",
+      "queries": 20,
+      "method": "Article-level Deduplication",
+      "Recall@5": 1.0,
+      "HitRate@5": 1,
+      "MRR@5": 0.8041666666666667
+    },
+    {
+      "label_version": "original_labels",
+      "language": "ALL",
+      "queries": 40,
+      "method": "Chunk Retrieval",
+      "Recall@5": 0.9666666666666667,
+      "HitRate@5": 0.975,
+      "MRR@5": 0.7875
+    },
+    {
+      "label_version": "original_labels",
+      "language": "ALL",
+      "queries": 40,
+      "method": "Article-level Deduplication",
+      "Recall@5": 1.0,
+      "HitRate@5": 1,
+      "MRR@5": 0.79375
+    },
+    {
+      "label_version": "ai_revised_labels_provisional",
+      "language": "EN",
+      "queries": 20,
+      "method": "Chunk Retrieval",
+      "Recall@5": 0.975,
+      "HitRate@5": 1,
+      "MRR@5": 0.7833333333333333
+    },
+    {
+      "label_version": "ai_revised_labels_provisional",
+      "language": "EN",
+      "queries": 20,
+      "method": "Article-level Deduplication",
+      "Recall@5": 0.975,
+      "HitRate@5": 1,
+      "MRR@5": 0.7833333333333333
+    },
+    {
+      "label_version": "ai_revised_labels_provisional",
+      "language": "DE",
+      "queries": 20,
+      "method": "Chunk Retrieval",
+      "Recall@5": 0.9333333333333333,
+      "HitRate@5": 0.95,
+      "MRR@5": 0.8166666666666667
+    },
+    {
+      "label_version": "ai_revised_labels_provisional",
+      "language": "DE",
+      "queries": 20,
+      "method": "Article-level Deduplication",
+      "Recall@5": 1.0,
+      "HitRate@5": 1,
+      "MRR@5": 0.8291666666666667
+    },
+    {
+      "label_version": "ai_revised_labels_provisional",
+      "language": "ALL",
+      "queries": 40,
+      "method": "Chunk Retrieval",
+      "Recall@5": 0.9541666666666667,
+      "HitRate@5": 0.975,
+      "MRR@5": 0.8
+    },
+    {
+      "label_version": "ai_revised_labels_provisional",
+      "language": "ALL",
+      "queries": 40,
+      "method": "Article-level Deduplication",
+      "Recall@5": 0.9875,
+      "HitRate@5": 1,
+      "MRR@5": 0.80625
+    }
+  ],
+  "changed_label_records": 4,
+  "original_labels_semantic_status": "PENDING",
+  "fresh_retrieval_run": false,
+  "model_calls": 0,
+  "scope": "existing 40 queries, Top20 saved chunk candidates, only Chunk vs Article dedup"
+}

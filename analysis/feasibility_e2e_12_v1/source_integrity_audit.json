@@ -1,0 +1,603 @@
+{
+  "snapshot": [
+    {
+      "path": "data/processed/regulations_EN.jsonl",
+      "sha256": "0a8f5951474f56b56053d5c168fb7720daa8665176165bc125b50221c910dd6a",
+      "matches_remote": true
+    },
+    {
+      "path": "data/processed/regulations_DE.jsonl",
+      "sha256": "b1ed11e2655a4f96b0b23094fc9bf56c51c5a859e6f60343ca25fbabd693ec8f",
+      "matches_remote": true
+    },
+    {
+      "path": "data/embeddings/embedding_metadata_EN.jsonl",
+      "sha256": "03e72cab704ac6ddf346de539792016b3bc6e88913e9084668bf3c308c076bb3",
+      "matches_remote": true
+    },
+    {
+      "path": "data/embeddings/embedding_metadata_DE.jsonl",
+      "sha256": "6fb4f2af98aaec6329745b1220bd0a6967376fea9611e682d0bbec5201e3bc55",
+      "matches_remote": true
+    }
+  ],
+  "evidence": [
+    {
+      "case_id": "GPSR_OFFER_DE",
+      "source_id": "S1",
+      "document_id": "L01",
+      "article_id": "art_19",
+      "evidence_text_sha256": "1aca982e53cdc2b8cfff11a126b66e717c3deb6b2b1c33f993c558e87dc7d69a",
+      "checks": {
+        "text_equals_frozen_chunks": true,
+        "chunk_membership": true,
+        "metadata_matches": true
+      }
+    },
+    {
+      "case_id": "GPSR_OFFER_DE",
+      "source_id": "S2",
+      "document_id": "L01",
+      "article_id": "art_22",
+      "evidence_text_sha256": "7a3eee088e4119f002497cdc071ae7756f13f7e6c3dd271e6be789f98542cc7f",
+      "checks": {
+        "text_equals_frozen_chunks": true,
+        "chunk_membership": true,
+        "metadata_matches": true
+      }
+    },
+    {
+      "case_id": "GPSR_OFFER_DE",
+      "source_id": "S3",
+      "document_id": "L02",
+      "article_id": "art_6a",
+      "evidence_text_sha256": "0980e9fbb9b73822f67c2dc24ebbd371140c939bd843b6aa130de72ebc2c0437",
+      "checks": {
+        "text_equals_frozen_chunks": true,
+        "chunk_membership": true,
+        "metadata_matches": true
+      }
+    },
+    {
+      "case_id": "GPSR_OFFER_DE",
+      "source_id": "S4",
+      "document_id": "L01",
+      "article_id": "art_16",
+      "evidence_text_sha256": "602aa0db2ce0bef49056b316bbd946cf6f73b63d38a4d5f26d688b51cd48030b",
+      "checks": {
+        "text_equals_frozen_chunks": true,
+        "chunk_membership": true,
+        "metadata_matches": true
+      }
+    },
+    {
+      "case_id": "GPSR_OFFER_DE",
+      "source_id": "S5",
+      "document_id": "L01",
+      "article_id": "art_21",
+      "evidence_text_sha256": "a26884ab78f8794f1626483f9ca052f3f780d47834e63dad8d5d5b16f80b9f7e",
+      "checks": {
+        "text_equals_frozen_chunks": true,
+        "chunk_membership": true,
+        "metadata_matches": true
+      }
+    },
+    {
+      "case_id": "GPSR_OFFER_EN",
+      "source_id": "S1",
+      "document_id": "L01",
+      "article_id": "art_19",
+      "evidence_text_sha256": "642081e787656db8a2fc13b597da305e7ec58842326906871e2d79970696174c",
+      "checks": {
+        "text_equals_frozen_chunks": true,
+        "chunk_membership": true,
+        "metadata_matches": true
+      }
+    },
+    {
+      "case_id": "GPSR_OFFER_EN",
+      "source_id": "S2",
+      "document_id": "L01",
+      "article_id": "art_21",
+      "evidence_text_sha256": "6bfa5aa0c3930c200d7a17375340b79fe12290d52bff71b6de73b4450cf3a9b3",
+      "checks": {
+        "text_equals_frozen_chunks": true,
+        "chunk_membership": true,
+        "metadata_matches": true
+      }
+    },
+    {
+      "case_id": "GPSR_OFFER_EN",
+      "source_id": "S3",
+      "document_id": "L01",
+      "article_id": "art_17",
+      "evidence_text_sha256": "212376f9b4bc82765dc66d2d9aca8f738940ba4b325e9b1ea078daa126f45849",
+      "checks": {
+        "text_equals_frozen_chunks": true,
+        "chunk_membership": true,
+        "metadata_matches": true
+      }
+    },
+    {
+      "case_id": "GPSR_OFFER_EN",
+      "source_id": "S4",
+      "document_id": "L01",
+      "article_id": "art_16",
+      "evidence_text_sha256": "912ea7a929895ae753243cbaee167b67855d2544a94a4eb95561418ebd43489a",
+      "checks": {
+        "text_equals_frozen_chunks": true,
+        "chunk_membership": true,
+        "metadata_matches": true
+      }
+    },
+    {
+      "case_id": "GPSR_OFFER_EN",
+      "source_id": "S5",
+      "document_id": "L01",
+      "article_id": "art_22",
+      "evidence_text_sha256": "f30e7d1e182a6f236af115cbf79275e314289443849172515c8b937b7a60d635",
+      "checks": {
+        "text_equals_frozen_chunks": true,
+        "chunk_membership": true,
+        "metadata_matches": true
+      }
+    },
+    {
+      "case_id": "GPSR_RISK_DE",
+      "source_id": "S1",
+      "document_id": "L01",
+      "article_id": "art_9",
+      "evidence_text_sha256": "cf0f7bc2601cf014e10fd38a7e1171d32e41309838f5a59657ae6bb9813f18ef",
+      "checks": {
+        "text_equals_frozen_chunks": true,
+        "chunk_membership": true,
+        "metadata_matches": true
+      }
+    },
+    {
+      "case_id": "GPSR_RISK_DE",
+      "source_id": "S2",
+      "document_id": "L01",
+      "article_id": "art_16",
+      "evidence_text_sha256": "602aa0db2ce0bef49056b316bbd946cf6f73b63d38a4d5f26d688b51cd48030b",
+      "checks": {
+        "text_equals_frozen_chunks": true,
+        "chunk_membership": true,
+        "metadata_matches": true
+      }
+    },
+    {
+      "case_id": "GPSR_RISK_EN",
+      "source_id": "S1",
+      "document_id": "L01",
+      "article_id": "art_9",
+      "evidence_text_sha256": "63e1598c014f5530482ac2b9f3429ff05e7af12ac2514af2c2f435062e31fdb5",
+      "checks": {
+        "text_equals_frozen_chunks": true,
+        "chunk_membership": true,
+        "metadata_matches": true
+      }
+    },
+    {
+      "case_id": "GPSR_RISK_EN",
+      "source_id": "S2",
+      "document_id": "L01",
+      "article_id": "art_8",
+      "evidence_text_sha256": "887c6f685edb63b08292c0ab8ce48b7d680d0a32022dc1a6ce142fed48467f2f",
+      "checks": {
+        "text_equals_frozen_chunks": true,
+        "chunk_membership": true,
+        "metadata_matches": true
+      }
+    },
+    {
+      "case_id": "GPSR_RISK_EN",
+      "source_id": "S3",
+      "document_id": "L01",
+      "article_id": "art_16",
+      "evidence_text_sha256": "912ea7a929895ae753243cbaee167b67855d2544a94a4eb95561418ebd43489a",
+      "checks": {
+        "text_equals_frozen_chunks": true,
+        "chunk_membership": true,
+        "metadata_matches": true
+      }
+    },
+    {
+      "case_id": "GPSR_RISK_EN",
+      "source_id": "S4",
+      "document_id": "L01",
+      "article_id": "art_7",
+      "evidence_text_sha256": "8c3f6e9b6b25fe3ec7699f17932a919902d0ac710b23fccb39bbd72fdc5b5326",
+      "checks": {
+        "text_equals_frozen_chunks": true,
+        "chunk_membership": true,
+        "metadata_matches": true
+      }
+    },
+    {
+      "case_id": "WITHDRAWAL_DE",
+      "source_id": "S1",
+      "document_id": "L02",
+      "article_id": "art_9",
+      "evidence_text_sha256": "79eb3be263388e8f4350d9286ef7a15dd9ab48dc8275ae560fc0e5c1653877f6",
+      "checks": {
+        "text_equals_frozen_chunks": true,
+        "chunk_membership": true,
+        "metadata_matches": true
+      }
+    },
+    {
+      "case_id": "WITHDRAWAL_DE",
+      "source_id": "S2",
+      "document_id": "L02",
+      "article_id": "art_16b",
+      "evidence_text_sha256": "4f9c374988c04987d3e9fc604d1fb0f3e7ac8dddce5edb7f149537953738c9c2",
+      "checks": {
+        "text_equals_frozen_chunks": true,
+        "chunk_membership": true,
+        "metadata_matches": true
+      }
+    },
+    {
+      "case_id": "WITHDRAWAL_DE",
+      "source_id": "S3",
+      "document_id": "L02",
+      "article_id": "art_10",
+      "evidence_text_sha256": "fdcf5de3356df21274701424f15887c803b7cff8d406cb6ca74eedea7aba725e",
+      "checks": {
+        "text_equals_frozen_chunks": true,
+        "chunk_membership": true,
+        "metadata_matches": true
+      }
+    },
+    {
+      "case_id": "WITHDRAWAL_EN",
+      "source_id": "S1",
+      "document_id": "L02",
+      "article_id": "art_9",
+      "evidence_text_sha256": "23e02088c5a87b9cad022a88194ec594b56e9cf28452d7891c96d7be0676af43",
+      "checks": {
+        "text_equals_frozen_chunks": true,
+        "chunk_membership": true,
+        "metadata_matches": true
+      }
+    },
+    {
+      "case_id": "WITHDRAWAL_EN",
+      "source_id": "S2",
+      "document_id": "L02",
+      "article_id": "art_10",
+      "evidence_text_sha256": "24de8902b4360c0dd5197773edf8cbfccc22f1737fc2042edf7fb0681d7cf303",
+      "checks": {
+        "text_equals_frozen_chunks": true,
+        "chunk_membership": true,
+        "metadata_matches": true
+      }
+    },
+    {
+      "case_id": "WITHDRAWAL_EN",
+      "source_id": "S3",
+      "document_id": "L02",
+      "article_id": "art_16b",
+      "evidence_text_sha256": "ed5ee2fbc602fa5aebdaf43a280e517076049d8112542e2913c733152d59c77c",
+      "checks": {
+        "text_equals_frozen_chunks": true,
+        "chunk_membership": true,
+        "metadata_matches": true
+      }
+    },
+    {
+      "case_id": "WITHDRAWAL_EN",
+      "source_id": "S4",
+      "document_id": "L02",
+      "article_id": "art_14",
+      "evidence_text_sha256": "708f7b3739395d94ee40801d761030dcac101009b44236ae72c9f8e273c2fa1d",
+      "checks": {
+        "text_equals_frozen_chunks": true,
+        "chunk_membership": true,
+        "metadata_matches": true
+      }
+    },
+    {
+      "case_id": "CONFORMITY_DE",
+      "source_id": "S1",
+      "document_id": "L02",
+      "article_id": "art_14",
+      "evidence_text_sha256": "035c93f80b594159a2a358974592f2ab26657b8d2321bec4a76f26c270fac73b",
+      "checks": {
+        "text_equals_frozen_chunks": true,
+        "chunk_membership": true,
+        "metadata_matches": true
+      }
+    },
+    {
+      "case_id": "CONFORMITY_DE",
+      "source_id": "S2",
+      "document_id": "L02",
+      "article_id": "art_9",
+      "evidence_text_sha256": "79eb3be263388e8f4350d9286ef7a15dd9ab48dc8275ae560fc0e5c1653877f6",
+      "checks": {
+        "text_equals_frozen_chunks": true,
+        "chunk_membership": true,
+        "metadata_matches": true
+      }
+    },
+    {
+      "case_id": "CONFORMITY_DE",
+      "source_id": "S3",
+      "document_id": "L02",
+      "article_id": "art_10",
+      "evidence_text_sha256": "fdcf5de3356df21274701424f15887c803b7cff8d406cb6ca74eedea7aba725e",
+      "checks": {
+        "text_equals_frozen_chunks": true,
+        "chunk_membership": true,
+        "metadata_matches": true
+      }
+    },
+    {
+      "case_id": "CONFORMITY_EN",
+      "source_id": "S1",
+      "document_id": "L03",
+      "article_id": "art_13",
+      "evidence_text_sha256": "3aceb2c646bde1e98e3dd5f0e8d88a650cc651cc3f2c628f102c7f8421b11da6",
+      "checks": {
+        "text_equals_frozen_chunks": true,
+        "chunk_membership": true,
+        "metadata_matches": true
+      }
+    },
+    {
+      "case_id": "CONFORMITY_EN",
+      "source_id": "S2",
+      "document_id": "L03",
+      "article_id": "art_14",
+      "evidence_text_sha256": "2fef8aaa7078355bb32039515d65bd729d90052eb433adc7aae91e17a78e7782",
+      "checks": {
+        "text_equals_frozen_chunks": true,
+        "chunk_membership": true,
+        "metadata_matches": true
+      }
+    },
+    {
+      "case_id": "CONFORMITY_EN",
+      "source_id": "S3",
+      "document_id": "L03",
+      "article_id": "art_10",
+      "evidence_text_sha256": "9e1f67a4596868a1872be0d8f663c1ba3eed362fcb9066337a5072b6a465ac48",
+      "checks": {
+        "text_equals_frozen_chunks": true,
+        "chunk_membership": true,
+        "metadata_matches": true
+      }
+    },
+    {
+      "case_id": "CONFORMITY_EN",
+      "source_id": "S4",
+      "document_id": "L03",
+      "article_id": "art_9",
+      "evidence_text_sha256": "bfb678bbf7292ef137600c9e772537b6568cf057ae5f525d4368fe81ea7a1910",
+      "checks": {
+        "text_equals_frozen_chunks": true,
+        "chunk_membership": true,
+        "metadata_matches": true
+      }
+    },
+    {
+      "case_id": "CONFORMITY_EN",
+      "source_id": "S5",
+      "document_id": "L03",
+      "article_id": "art_16",
+      "evidence_text_sha256": "73502226fc00f065c45014febd305bd0dff7c9b298058cf28418fac4edecce3c",
+      "checks": {
+        "text_equals_frozen_chunks": true,
+        "chunk_membership": true,
+        "metadata_matches": true
+      }
+    },
+    {
+      "case_id": "DATA_MINIMISATION_DE",
+      "source_id": "S1",
+      "document_id": "L04",
+      "article_id": "art_5",
+      "evidence_text_sha256": "f7efc659d630e823609db942d7b79d11634519c5f343f4688e8a36219dadd86d",
+      "checks": {
+        "text_equals_frozen_chunks": true,
+        "chunk_membership": true,
+        "metadata_matches": true
+      }
+    },
+    {
+      "case_id": "DATA_MINIMISATION_DE",
+      "source_id": "S2",
+      "document_id": "L02",
+      "article_id": "art_16a",
+      "evidence_text_sha256": "e766d728678f81675e4b3f289919dbc3af3f19cd880b9fd8e15c39964507a5d9",
+      "checks": {
+        "text_equals_frozen_chunks": true,
+        "chunk_membership": true,
+        "metadata_matches": true
+      }
+    },
+    {
+      "case_id": "DATA_MINIMISATION_DE",
+      "source_id": "S3",
+      "document_id": "L02",
+      "article_id": "art_8",
+      "evidence_text_sha256": "e0406eecd051c8ee903339b8d3d1a6835f3e7ff25ccf77d781f707b710774500",
+      "checks": {
+        "text_equals_frozen_chunks": true,
+        "chunk_membership": true,
+        "metadata_matches": true
+      }
+    },
+    {
+      "case_id": "DATA_MINIMISATION_DE",
+      "source_id": "S4",
+      "document_id": "L04",
+      "article_id": "art_11",
+      "evidence_text_sha256": "589ebad72908abf2fd32fabf3476b68c032f49d2ced3b90fec211720e83c50c1",
+      "checks": {
+        "text_equals_frozen_chunks": true,
+        "chunk_membership": true,
+        "metadata_matches": true
+      }
+    },
+    {
+      "case_id": "DATA_MINIMISATION_DE",
+      "source_id": "S5",
+      "document_id": "L04",
+      "article_id": "art_18",
+      "evidence_text_sha256": "9bea6b1fa8f5adbb98a3e5b05006e6e5fc63e3e38604448d17134b47e9ee6a85",
+      "checks": {
+        "text_equals_frozen_chunks": true,
+        "chunk_membership": true,
+        "metadata_matches": true
+      }
+    },
+    {
+      "case_id": "DATA_MINIMISATION_EN",
+      "source_id": "S1",
+      "document_id": "L04",
+      "article_id": "art_5",
+      "evidence_text_sha256": "f41902556dfd19818d390b0ae630d82a19bac1fc34e0b917e5a105aeb6d67ce2",
+      "checks": {
+        "text_equals_frozen_chunks": true,
+        "chunk_membership": true,
+        "metadata_matches": true
+      }
+    },
+    {
+      "case_id": "DATA_MINIMISATION_EN",
+      "source_id": "S2",
+      "document_id": "L04",
+      "article_id": "art_25",
+      "evidence_text_sha256": "58e8933ea71ffb9d288b62ab969c362cf2d9321699fbad0266a100bbef312470",
+      "checks": {
+        "text_equals_frozen_chunks": true,
+        "chunk_membership": true,
+        "metadata_matches": true
+      }
+    },
+    {
+      "case_id": "DATA_MINIMISATION_EN",
+      "source_id": "S3",
+      "document_id": "L04",
+      "article_id": "art_49",
+      "evidence_text_sha256": "b86c2125f122054a0efeb53061042df7c986c7d66ce401c7313176b5eda2cebf",
+      "checks": {
+        "text_equals_frozen_chunks": true,
+        "chunk_membership": true,
+        "metadata_matches": true
+      }
+    },
+    {
+      "case_id": "DATA_MINIMISATION_EN",
+      "source_id": "S4",
+      "document_id": "L04",
+      "article_id": "art_29",
+      "evidence_text_sha256": "a63649f161161fd13f5cf1a4cfaa2f1f34eb2550694ff55606595e8ec9f08413",
+      "checks": {
+        "text_equals_frozen_chunks": true,
+        "chunk_membership": true,
+        "metadata_matches": true
+      }
+    },
+    {
+      "case_id": "DATA_MINIMISATION_EN",
+      "source_id": "S5",
+      "document_id": "L04",
+      "article_id": "art_14",
+      "evidence_text_sha256": "575a67cdfeebf3c298c51454ecf8893cf01481180440e88410779ab10bdb5aa5",
+      "checks": {
+        "text_equals_frozen_chunks": true,
+        "chunk_membership": true,
+        "metadata_matches": true
+      }
+    },
+    {
+      "case_id": "ORDER_UNKNOWN_DE",
+      "source_id": "S1",
+      "document_id": "L01",
+      "article_id": "art_12",
+      "evidence_text_sha256": "95af616663386b2b7c713405a091baf52bea4eddfaa416e23a10394ef03785e3",
+      "checks": {
+        "text_equals_frozen_chunks": true,
+        "chunk_membership": true,
+        "metadata_matches": true
+      }
+    },
+    {
+      "case_id": "ORDER_UNKNOWN_DE",
+      "source_id": "S2",
+      "document_id": "L01",
+      "article_id": "art_9",
+      "evidence_text_sha256": "cf0f7bc2601cf014e10fd38a7e1171d32e41309838f5a59657ae6bb9813f18ef",
+      "checks": {
+        "text_equals_frozen_chunks": true,
+        "chunk_membership": true,
+        "metadata_matches": true
+      }
+    },
+    {
+      "case_id": "ORDER_UNKNOWN_EN",
+      "source_id": "S1",
+      "document_id": "L03",
+      "article_id": "art_12",
+      "evidence_text_sha256": "53566255c84cb5507c8eb56bf1fcb2d631b17342fc4dd236116675933198be56",
+      "checks": {
+        "text_equals_frozen_chunks": true,
+        "chunk_membership": true,
+        "metadata_matches": true
+      }
+    },
+    {
+      "case_id": "ORDER_UNKNOWN_EN",
+      "source_id": "S2",
+      "document_id": "L03",
+      "article_id": "art_11",
+      "evidence_text_sha256": "26773d7cc5e8f7ea7b7e6d46fc709fdc8eb27c2e177e2787ea3eb53429fec54e",
+      "checks": {
+        "text_equals_frozen_chunks": true,
+        "chunk_membership": true,
+        "metadata_matches": true
+      }
+    },
+    {
+      "case_id": "ORDER_UNKNOWN_EN",
+      "source_id": "S3",
+      "document_id": "L03",
+      "article_id": "art_9",
+      "evidence_text_sha256": "bfb678bbf7292ef137600c9e772537b6568cf057ae5f525d4368fe81ea7a1910",
+      "checks": {
+        "text_equals_frozen_chunks": true,
+        "chunk_membership": true,
+        "metadata_matches": true
+      }
+    },
+    {
+      "case_id": "ORDER_UNKNOWN_EN",
+      "source_id": "S4",
+      "document_id": "L02",
+      "article_id": "art_5",
+      "evidence_text_sha256": "9bf636a2c48e6077d9e20aa1ea3b75ca5e9ddefb1c0826f7d01371a9fdc1c07f",
+      "checks": {
+        "text_equals_frozen_chunks": true,
+        "chunk_membership": true,
+        "metadata_matches": true
+      }
+    },
+    {
+      "case_id": "ORDER_UNKNOWN_EN",
+      "source_id": "S5",
+      "document_id": "L01",
+      "article_id": "art_9",
+      "evidence_text_sha256": "c251340d78125413945a9a7a6d45a6887168c672c4b5d0a34a6a4137f4ab49be",
+      "checks": {
+        "text_equals_frozen_chunks": true,
+        "chunk_membership": true,
+        "metadata_matches": true
+      }
+    }
+  ],
+  "scope": "Evidence identity and metadata only; does not prove claim-level legal correctness."
+}

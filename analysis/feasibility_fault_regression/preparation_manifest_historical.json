@@ -1,0 +1,10 @@
+{
+  "execution_status.json": "81a21ff68911125a8fa456a393aa91addc4d1207151736d7959a38e1c5fff986",
+  "feasibility_diag_api.py": "55c427d92e17e5b9fa1d9782a05ca74329d53a83e1c32844c21179d649da2dfb",
+  "gpu_unavailable_cleanup.log": "89966f906ec67e6f8eb68f1e7e2641e5694a50e98f412c183823802dcead87d3",
+  "observability_only.diff": "179407213a619a8c234a36a6368bafeb688463258c003bb59d3d85c0004f5734",
+  "offline_checks.json": "2b3e0825529a396e206326935525473d23f24ffd5cb8a07b784584f623aa69cf",
+  "pre_diagnostic_manifest.json": "7786a94d079d181089bc9d82f78542edfe6e3c5bbf792e4d1aecc10fdebfe4eb",
+  "run_diagnostic.py": "847c3a9c4e26ac4982aaa26d6c5eaad54eb430eb9ae197da15fdcebb8cad6825",
+  "诊断准备与环境阻塞记录.html": "0b33ef732f33f299889197871f79b8230b3d7c6812501f3ec51a02649bd1e130"
+}

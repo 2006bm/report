@@ -1,0 +1,20 @@
+{
+  "stage": "DIAGNOSTIC_AND_SINGLE_V2_REGRESSION_COMPLETED",
+  "date": "2026-12-02",
+  "diagnostic_cases": 12,
+  "regression_cases": 12,
+  "new_llm_calls": 22,
+  "v1_preserved": true,
+  "original_service_files_unchanged": true,
+  "production_deployment": false,
+  "v2_accepted": false,
+  "services_stopped": true,
+  "ports_closed": [
+    8000,
+    8001,
+    8002
+  ],
+  "gpu_memory_after": "1 MiB",
+  "offline_checks": 17,
+  "instance_shutdown": false
+}

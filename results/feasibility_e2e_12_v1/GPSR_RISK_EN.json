@@ -1,0 +1,172 @@
+{
+  "case_id": "GPSR_RISK_EN",
+  "request": {
+    "question": "We manufacture ordinary non-electronic phone cases for sale in Germany. Before placing them on the EU market, must we carry out a risk analysis and prepare technical documentation under the GPSR? Explain the core duties.",
+    "language": "EN",
+    "candidate_k": 20,
+    "article_k": 5
+  },
+  "started_utc": "2026-12-01T15:03:07.918299+00:00",
+  "http_status": 200,
+  "response": {
+    "status": "citation_validation_failed",
+    "language": "EN",
+    "answer": "A reliable answer with verifiable source citations could not be produced. Please consult the listed legal provisions directly.\n\nRetrieved provisions (not citation-validated):\n[S1] General Product Safety Regulation, Article 9 (consolidated version 2026-05-29) — https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02023R0988-20260529\n[S2] General Product Safety Regulation, Article 8 (consolidated version 2026-05-29) — https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02023R0988-20260529\n[S3] General Product Safety Regulation, Article 16 (consolidated version 2026-05-29) — https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02023R0988-20260529\n[S4] General Product Safety Regulation, Article 7 (consolidated version 2026-05-29) — https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02023R0988-20260529",
+    "sources": [],
+    "retrieved_sources": [
+      {
+        "source_id": "S1",
+        "document_id": "L01",
+        "article_id": "art_9",
+        "article_number": "9",
+        "law_title": "General Product Safety Regulation",
+        "article_heading": "Article 9",
+        "score": 0.6613630652427673,
+        "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02023R0988-20260529",
+        "celex": "02023R0988-20260529",
+        "consolidated_version_date": "2026-05-29",
+        "coverage": "full_retrieved_article",
+        "included_chunk_ids": [
+          "EN_L01_art_9_001",
+          "EN_L01_art_9_002",
+          "EN_L01_art_9_003"
+        ],
+        "text": "1. When placing their products on the market, manufacturers shall ensure that those products have been designed and manufactured in accordance with the general safety requirement laid down in Article 5.\n\n2. Before placing their products on the market, manufacturers shall carry out an internal risk analysis and draw up technical documentation containing at least a general description of the product and its essential characteristics relevant for assessing its safety.\n\nWhere appropriate with regard to possible risks related to the product, the technical documentation referred to in the first subparagraph shall also contain, as applicable:\n\nan analysis of the possible risks related to the product and the solutions adopted to eliminate or mitigate such risks, including the outcome of any reports related to tests conducted by the manufacturer or by another party on their behalf; and\n\nthe list of any relevant European standards as referred to in Article 7(1), point (a), or the other elements referred to in Article 7(1), point (b) or Article 8, applied to meet the general safety requirement laid down in Article 5.\n\nWhere any of the European standards, health and safety requirements or elements as referred to in Article 7(1) or Article 8 have been only partly applied, the manufacturers shall identify the parts which have been applied.\n\n3. Manufacturers shall ensure that the technical documentation referred to in paragraph 2 is up to date. They shall keep that documentation at the disposal of the market surveillance authorities for a period of 10 years after the product has been placed on the market and make that documentation available to those authorities upon request.\n\n4. Manufacturers shall ensure that procedures are in place for products produced in series to remain in conformity with the general safety requirement laid down in Article 5.\n\n5. Manufacturers shall ensure that their products bear a type, batch or serial number or other element enabling the identification of the product and which is easily visible and legible for consumers, or, where the size or nature of the product does not allow it, that the required information is provided on the packaging or in a document accompanying the product.\n\n6. Manufacturers shall indicate their name, their registered trade name or registered trade mark, their postal and electronic address and, where different, the postal or electronic address of the single contact point at which they can be contacted. That information shall be placed on the product or, where that is not possible, on its packaging or in a document accompanying the product.\n\n7. Manufacturers shall ensure that their product is accompanied by clear instructions and safety information in a language which can be easily understood by consumers, as determined by the Member State in which the product is made available on the market. That requirement shall not apply where the product can be used safely and as intended by the manufacturer without such instructions and safety information.\n\n8. Where a manufacturer considers or has reason to believe, on the basis of the information in that manufacturer’s possession, that a product which it has placed on the market is a dangerous product, the manufacturer shall immediately: (a) take the corrective measures necessary to bring in an effective manner the product into conformity, including a withdrawal or recall, as appropriate; (b) inform consumers thereof, in accordance with Article 35 or 36, or both; and (c) inform, through the Safety Business Gateway, the market surveillance authorities of the Member States in which the product has been made available on the market thereof.\n\nFor the purposes of points (b) and (c) of the first subparagraph, the manufacturer shall give details, in particular, of the risk to the health and safety of consumers and of any corrective measure already taken, and, if available, of the quantity, by Member State, of products still circulating on the market.\n\n9. The Commission shall ensure that the information meant to alert consumers can be provided by manufacturers through the Safety Business Gateway and is made available to consumers on the Safety Gate Portal without undue delay.\n\n10. Manufacturers shall ensure that other economic operators, responsible persons, and providers of online marketplaces in the supply chain concerned are kept informed in a timely manner of any safety issue that they have identified.\n\n11. Manufacturers shall make publicly available communication channels such as a telephone number, electronic address or dedicated section of their website, taking into account accessibility needs for persons with disabilities, enabling consumers to submit complaints and to inform manufacturers of any accident or safety issue they have experienced with a product.\n\n12. Manufacturers shall investigate complaints submitted, and information received on accidents, that concern the safety of products they made available on the market and which have been alleged to be dangerous by the complainant, and shall keep an internal register of those complaints as well as of product recalls and any corrective measures taken to bring the product into conformity.\n\n13. The internal register of complaints shall only store those personal data that are necessary for the manufacturer to investigate the complaint about an alleged dangerous product. Such data shall only be kept as long as is necessary for the purposes of the investigation and in any event no longer than five years after the data have been entered."
+      },
+      {
+        "source_id": "S2",
+        "document_id": "L01",
+        "article_id": "art_8",
+        "article_number": "8",
+        "law_title": "General Product Safety Regulation",
+        "article_heading": "Article 8",
+        "score": 0.5355702042579651,
+        "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02023R0988-20260529",
+        "celex": "02023R0988-20260529",
+        "consolidated_version_date": "2026-05-29",
+        "coverage": "full_retrieved_article",
+        "included_chunk_ids": [
+          "EN_L01_art_8_001"
+        ],
+        "text": "1. For the purpose of Article 6 and where the presumption of safety under Article 7 does not apply, when assessing whether a product is safe, the following elements in particular shall be taken into account, when available: (a) European standards other than those the references of which have been published in the Official Journal of the European Union in accordance with Article 10(7) of Regulation (EU) No 1025/2012; (b) international standards; (c) international agreements; (d) voluntary certification schemes or similar third-party conformity assessment frameworks, in particular those conceived to support Union law; (e) Commission recommendations or guidelines on product safety assessment; (f) national standards drawn up in the Member State in which the product is made available; (g) the state of the art and technology, including the opinion of recognised scientific bodies and expert committees; (h) product safety codes of good practice in force in the sector concerned; (i) reasonable consumer expectations concerning safety; (j) safety requirements adopted in accordance with Article 7(2)."
+      },
+      {
+        "source_id": "S3",
+        "document_id": "L01",
+        "article_id": "art_16",
+        "article_number": "16",
+        "law_title": "General Product Safety Regulation",
+        "article_heading": "Article 16",
+        "score": 0.5326395034790039,
+        "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02023R0988-20260529",
+        "celex": "02023R0988-20260529",
+        "consolidated_version_date": "2026-05-29",
+        "coverage": "full_retrieved_article",
+        "included_chunk_ids": [
+          "EN_L01_art_16_001"
+        ],
+        "text": "1. A product covered by this Regulation shall not be placed on the market unless there is an economic operator established in the Union who is responsible for the tasks set out in Article 4(3) of Regulation (EU) 2019/1020 in respect to that product. Article 4(2) and (3) of that Regulation shall apply to products covered by this Regulation. For the purposes of this Regulation, references to ‘Union harmonisation legislation’ and ‘applicable Union harmonisation legislation’ in Article 4(3) of that Regulation shall be read as ‘this Regulation’.\n\n2. Without prejudice to any obligations of economic operators under this Regulation, in addition to the tasks referred to in Article 4(3) of Regulation (EU) 2019/1020, and to ensure the safety of the product it is responsible for, where appropriate with regard to the possible risks related to a product, the economic operator referred to in paragraph 1 of this Article shall regularly check: (a) that the product complies with the technical documentation referred to in Article 9(2) of this Regulation; (b) that the product complies with the requirements provided for in Article 9(5), (6) and (7) of this Regulation.\n\nThe economic operator referred to in paragraph 1 of this Article shall, upon request by the market surveillance authorities, provide documented evidence of the checks performed.\n\n3. The name, registered trade name or registered trade mark, and contact details, including the postal and electronic address, of the economic operator referred to in paragraph 1 shall be indicated on the product or on its packaging, the parcel or an accompanying document."
+      },
+      {
+        "source_id": "S4",
+        "document_id": "L01",
+        "article_id": "art_7",
+        "article_number": "7",
+        "law_title": "General Product Safety Regulation",
+        "article_heading": "Article 7",
+        "score": 0.5216227769851685,
+        "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02023R0988-20260529",
+        "celex": "02023R0988-20260529",
+        "consolidated_version_date": "2026-05-29",
+        "coverage": "full_retrieved_article",
+        "included_chunk_ids": [
+          "EN_L01_art_7_001"
+        ],
+        "text": "1. For the purpose of this Regulation, a product shall be presumed to be in conformity with the general safety requirement laid down in Article 5 of this Regulation in the following cases: (a) it conforms to relevant European standards or parts thereof as far as the risks and risk categories covered by those standards are concerned, the references of which have been published in the Official Journal of the European Union in accordance with Article 10(7) of Regulation (EU) No 1025/2012; or (b) in the absence of any relevant European standards as referred to in point (a) of this paragraph, the product conforms to national requirements, as regards the risks and risk categories covered by health and safety requirements laid down in the national law of the Member State in which it is made available on the market, provided that such law is in compliance with Union law.\n\n2. The Commission shall adopt implementing acts determining the specific safety requirements to be covered by European standards in order to ensure that products which conform to those European standards satisfy the general safety requirement laid down in Article 5. Those implementing acts shall be adopted in accordance with the examination procedure referred to in Article 46(3).\n\n3. However, the presumption of conformity with the general safety requirement under paragraph 1 shall not prevent market surveillance authorities from taking all appropriate measures under this Regulation where there is evidence that, despite such presumption, the product is dangerous."
+      }
+    ],
+    "citation_validation": {
+      "valid": false,
+      "errors": [
+        {
+          "type": "article_number_mismatch",
+          "source_id": "S1",
+          "mentioned_article_number": "5",
+          "source_article_number": "9",
+          "document_id": "L01",
+          "article_id": "art_9",
+          "matched_text": "Article 5 [S1]"
+        }
+      ],
+      "checked_pairs": [
+        {
+          "source_id": "S1",
+          "article_number": "9",
+          "document_id": "L01",
+          "article_id": "art_9"
+        }
+      ],
+      "cross_reference_checks": [],
+      "unknown_source_ids": [],
+      "has_citations": true,
+      "accepted": false
+    },
+    "retrieval": {
+      "candidate_chunks": 20,
+      "retrieved_articles": 5,
+      "evidence_articles": 4,
+      "context_tokens": 2110,
+      "context_token_budget": 2400,
+      "article_coverage": [
+        {
+          "source_id": "S1",
+          "article_id": "art_9",
+          "coverage": "full_retrieved_article",
+          "chunk_ids": [
+            "EN_L01_art_9_001",
+            "EN_L01_art_9_002",
+            "EN_L01_art_9_003"
+          ]
+        },
+        {
+          "source_id": "S2",
+          "article_id": "art_8",
+          "coverage": "full_retrieved_article",
+          "chunk_ids": [
+            "EN_L01_art_8_001"
+          ]
+        },
+        {
+          "source_id": "S3",
+          "article_id": "art_16",
+          "coverage": "full_retrieved_article",
+          "chunk_ids": [
+            "EN_L01_art_16_001"
+          ]
+        },
+        {
+          "source_id": "S4",
+          "article_id": "art_7",
+          "coverage": "full_retrieved_article",
+          "chunk_ids": [
+            "EN_L01_art_7_001"
+          ]
+        }
+      ]
+    },
+    "generation": {
+      "model": "qwen3-8b",
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 2760,
+        "total_tokens": 2950,
+        "completion_tokens": 190,
+        "completion_tokens_details": null
+      },
+      "thinking_disabled": true,
+      "output_truncated": false
+    }
+  },
+  "latency_seconds": 5.0376496920362115,
+  "finished_utc": "2026-12-01T15:03:12.955976+00:00"
+}

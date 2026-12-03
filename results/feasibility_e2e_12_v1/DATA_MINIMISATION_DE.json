@@ -1,0 +1,191 @@
+{
+  "case_id": "DATA_MINIMISATION_DE",
+  "request": {
+    "question": "Unser Support-Chatbot soll lediglich eine Frage zum Bestellstatus beantworten. Sollten wir standardmäßig die vollständige Zahlungskartennummer und die Wohnadresse des Kunden an das Sprachmodell senden? Erläutern Sie die Datenminimierung nach der DSGVO, ohne Zugriff auf ein Bestellsystem vorauszusetzen.",
+    "language": "DE",
+    "candidate_k": 20,
+    "article_k": 5
+  },
+  "started_utc": "2026-12-01T15:03:44.600430+00:00",
+  "http_status": 200,
+  "response": {
+    "status": "citation_validation_failed",
+    "language": "DE",
+    "answer": "Die Antwort konnte nicht mit überprüfbaren Quellenangaben ausgegeben werden. Bitte prüfen Sie die unten aufgeführten Rechtsvorschriften direkt.\n\nAbgerufene Rechtsvorschriften (Zitate nicht validiert):\n[S1] General Data Protection Regulation, Article 5 (consolidated version 2016-05-04) — https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX%3A02016R0679-20160504\n[S2] Consumer Rights Directive, Article 16a (consolidated version 2026-09-27) — https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX%3A02011L0083-20260927\n[S3] Consumer Rights Directive, Article 8 (consolidated version 2026-09-27) — https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX%3A02011L0083-20260927\n[S4] General Data Protection Regulation, Article 11 (consolidated version 2016-05-04) — https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX%3A02016R0679-20160504\n[S5] General Data Protection Regulation, Article 18 (consolidated version 2016-05-04) — https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX%3A02016R0679-20160504",
+    "sources": [],
+    "retrieved_sources": [
+      {
+        "source_id": "S1",
+        "document_id": "L04",
+        "article_id": "art_5",
+        "article_number": "5",
+        "law_title": "General Data Protection Regulation",
+        "article_heading": "Artikel 5",
+        "score": 0.5155911445617676,
+        "source_url": "https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX%3A02016R0679-20160504",
+        "celex": "02016R0679-20160504",
+        "consolidated_version_date": "2016-05-04",
+        "coverage": "full_retrieved_article",
+        "included_chunk_ids": [
+          "DE_L04_art_5_001",
+          "DE_L04_art_5_002"
+        ],
+        "text": "(1) Personenbezogene Daten müssen a) auf rechtmäßige Weise, nach Treu und Glauben und in einer für die betroffene Person nachvollziehbaren Weise verarbeitet werden („Rechtmäßigkeit, Verarbeitung nach Treu und Glauben, Transparenz“); b) für festgelegte, eindeutige und legitime Zwecke erhoben werden und dürfen nicht in einer mit diesen Zwecken nicht zu vereinbarenden Weise weiterverarbeitet werden; eine Weiterverarbeitung für im öffentlichen Interesse liegende Archivzwecke, für wissenschaftliche oder historische Forschungszwecke oder für statistische Zwecke gilt gemäß Artikel 89 Absatz 1 nicht als unvereinbar mit den ursprünglichen Zwecken („Zweckbindung“); c) dem Zweck angemessen und erheblich sowie auf das für die Zwecke der Verarbeitung notwendige Maß beschränkt sein („Datenminimierung“); d) sachlich richtig und erforderlichenfalls auf dem neuesten Stand sein; es sind alle angemessenen Maßnahmen zu treffen, damit personenbezogene Daten, die im Hinblick auf die Zwecke ihrer Verarbeitung unrichtig sind, unverzüglich gelöscht oder berichtigt werden („Richtigkeit“); e) in einer Form gespeichert werden, die die Identifizierung der betroffenen Personen nur so lange ermöglicht, wie es für die Zwecke, für die sie verarbeitet werden, erforderlich ist; personenbezogene Daten dürfen länger gespeichert werden, soweit die personenbezogenen Daten vorbehaltlich der Durchführung geeigneter technischer und organisatorischer Maßnahmen, die von dieser Verordnung zum Schutz der Rechte und Freiheiten der betroffenen Person gefordert werden, ausschließlich für im öffentlichen Interesse liegende Archivzwecke oder für wissenschaftliche und historische Forschungszwecke oder für statistische Zwecke gemäß Artikel 89 Absatz 1 verarbeitet werden („Speicherbegrenzung“); f) in einer Weise verarbeitet werden, die eine angemessene Sicherheit der personenbezogenen Daten gewährleistet, einschließlich Schutz vor unbefugter oder unrechtmäßiger Verarbeitung und vor unbeabsichtigtem Verlust, unbeabsichtigter Zerstörung oder unbeabsichtigter Schädigung durch geeignete technische und organisatorische Maßnahmen („Integrität und Vertraulichkeit“);\n\n(2) Der Verantwortliche ist für die Einhaltung des Absatzes 1 verantwortlich und muss dessen Einhaltung nachweisen können („Rechenschaftspflicht“)."
+      },
+      {
+        "source_id": "S2",
+        "document_id": "L02",
+        "article_id": "art_16a",
+        "article_number": "16a",
+        "law_title": "Consumer Rights Directive",
+        "article_heading": "Artikel 16a",
+        "score": 0.5124619603157043,
+        "source_url": "https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX%3A02011L0083-20260927",
+        "celex": "02011L0083-20260927",
+        "consolidated_version_date": "2026-09-27",
+        "coverage": "best_matching_chunk_excerpt",
+        "included_chunk_ids": [
+          "DE_L02_art_16a_005"
+        ],
+        "text": "(2) Die Mitgliedstaaten können Anforderungen hinsichtlich der zu verwendenden Sprache in Bezug auf die Informationen gemäß Absatz 1 in ihrem nationalen Recht beibehalten oder einführen, um sicherzustellen, dass diese Informationen vom Verbraucher ohne Weiteres verstanden werden.\n\n(3) Bei der fernmündlichen Kommunikation werden die Identität des Unternehmers und der geschäftliche Zweck des vom Unternehmer initiierten Anrufs zu Beginn eines jeden Anrufs mit dem Verbraucher ausdrücklich klargestellt. Wenn ein Anruf aufgezeichnet wird oder aufgezeichnet werden könnte, wird der Verbraucher vom Unternehmer entsprechend in Kenntnis gesetzt.\n\n(4) Abweichend von Absatz 1 gilt im Falle der fernmündlichen Kommunikation gemäß Absatz 3, dass der Unternehmer, sofern der Verbraucher ausdrücklich zustimmt, nur die in Absatz 1 Buchstaben a, f, g, k und p genannten Informationen bereitstellen kann, bevor der Verbraucher durch den Fernabsatzvertrag gebunden ist. In diesem Fall unterrichtet der Unternehmer den Verbraucher über Art und Verfügbarkeit der übrigen in Absatz 1 genannten Informationen. Der Unternehmer stellt diese übrigen gemäß Absatz 1 geforderten Informationen nach Abschluss des Fernabsatzvertrags unverzüglich auf einem dauerhaften Datenträger bereit."
+      },
+      {
+        "source_id": "S3",
+        "document_id": "L02",
+        "article_id": "art_8",
+        "article_number": "8",
+        "law_title": "Consumer Rights Directive",
+        "article_heading": "Artikel 8",
+        "score": 0.5102318525314331,
+        "source_url": "https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX%3A02011L0083-20260927",
+        "celex": "02011L0083-20260927",
+        "consolidated_version_date": "2026-09-27",
+        "coverage": "best_matching_chunk_excerpt",
+        "included_chunk_ids": [
+          "DE_L02_art_8_001"
+        ],
+        "text": "(1) Bei Fernabsatzverträgen erteilt der Unternehmer die in Artikel 6 Absatz 1 vorgeschriebenen Informationen dem Verbraucher in klarer und verständlicher Sprache in einer den benutzten Fernkommunikationsmitteln angepassten Weise bzw. stellt diese Informationen entsprechend zur Verfügung. Soweit diese Informationen auf einem dauerhaften Datenträger bereitgestellt werden, müssen sie lesbar sein.\n\n(2) ►M4 Wenn ein auf elektronischem Wege geschlossener Fernabsatzvertrag den Verbraucher zur Zahlung verpflichtet, weist der Unternehmer den Verbraucher klar und in hervorgehobener Weise, und unmittelbar bevor dieser seine Bestellung tätigt, auf die in Artikel 6 Absatz 1 Buchstaben a, e, la, o und p genannten Informationen hin. ◄\n\nDer Unternehmer sorgt dafür, dass der Verbraucher bei der Bestellung ausdrücklich bestätigt, dass die Bestellung mit einer Zahlungsverpflichtung verbunden ist. Wenn der Bestellvorgang die Aktivierung einer Schaltfläche oder eine ähnliche Funktion umfasst, ist diese Schaltfläche oder entsprechende Funktion gut lesbar ausschließlich mit den Worten „zahlungspflichtig bestellen“ oder einer entsprechenden eindeutigen Formulierung zu kennzeichnen, die den Verbraucher darauf hinweist, dass die Bestellung mit einer Zahlungsverpflichtung gegenüber dem Unternehmer verbunden ist. Wenn der Unternehmer diesen Unterabsatz nicht einhält, ist der Verbraucher durch den Vertrag oder die Bestellung nicht gebunden.\n\n(3) Auf Webseiten für den elektronischen Geschäftsverkehr wird spätestens bei Beginn des Bestellvorgangs klar und deutlich angegeben, ob Lieferbeschränkungen bestehen und welche Zahlungsmittel akzeptiert werden."
+      },
+      {
+        "source_id": "S4",
+        "document_id": "L04",
+        "article_id": "art_11",
+        "article_number": "11",
+        "law_title": "General Data Protection Regulation",
+        "article_heading": "Artikel 11",
+        "score": 0.5021218061447144,
+        "source_url": "https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX%3A02016R0679-20160504",
+        "celex": "02016R0679-20160504",
+        "consolidated_version_date": "2016-05-04",
+        "coverage": "full_retrieved_article",
+        "included_chunk_ids": [
+          "DE_L04_art_11_001"
+        ],
+        "text": "(1) Ist für die Zwecke, für die ein Verantwortlicher personenbezogene Daten verarbeitet, die Identifizierung der betroffenen Person durch den Verantwortlichen nicht oder nicht mehr erforderlich, so ist dieser nicht verpflichtet, zur bloßen Einhaltung dieser Verordnung zusätzliche Informationen aufzubewahren, einzuholen oder zu verarbeiten, um die betroffene Person zu identifizieren.\n\n(2) Kann der Verantwortliche in Fällen gemäß Absatz 1 des vorliegenden Artikels nachweisen, dass er nicht in der Lage ist, die betroffene Person zu identifizieren, so unterrichtet er die betroffene Person hierüber, sofern möglich. In diesen Fällen finden die Artikel 15 bis 20 keine Anwendung, es sei denn, die betroffene Person stellt zur Ausübung ihrer in diesen Artikeln niedergelegten Rechte zusätzliche Informationen bereit, die ihre Identifizierung ermöglichen."
+      },
+      {
+        "source_id": "S5",
+        "document_id": "L04",
+        "article_id": "art_18",
+        "article_number": "18",
+        "law_title": "General Data Protection Regulation",
+        "article_heading": "Artikel 18",
+        "score": 0.4936750829219818,
+        "source_url": "https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX%3A02016R0679-20160504",
+        "celex": "02016R0679-20160504",
+        "consolidated_version_date": "2016-05-04",
+        "coverage": "full_retrieved_article",
+        "included_chunk_ids": [
+          "DE_L04_art_18_001",
+          "DE_L04_art_18_002"
+        ],
+        "text": "(1) Die betroffene Person hat das Recht, von dem Verantwortlichen die Einschränkung der Verarbeitung zu verlangen, wenn eine der folgenden Voraussetzungen gegeben ist: a) die Richtigkeit der personenbezogenen Daten von der betroffenen Person bestritten wird, und zwar für eine Dauer, die es dem Verantwortlichen ermöglicht, die Richtigkeit der personenbezogenen Daten zu überprüfen, b) die Verarbeitung unrechtmäßig ist und die betroffene Person die Löschung der personenbezogenen Daten ablehnt und stattdessen die Einschränkung der Nutzung der personenbezogenen Daten verlangt; c) der Verantwortliche die personenbezogenen Daten für die Zwecke der Verarbeitung nicht länger benötigt, die betroffene Person sie jedoch zur Geltendmachung, Ausübung oder Verteidigung von Rechtsansprüchen benötigt, oder d) die betroffene Person Widerspruch gegen die Verarbeitung gemäß Artikel 21 Absatz 1 eingelegt hat, solange noch nicht feststeht, ob die berechtigten Gründe des Verantwortlichen gegenüber denen der betroffenen Person überwiegen.\n\n(2) Wurde die Verarbeitung gemäß Absatz 1 eingeschränkt, so dürfen diese personenbezogenen Daten — von ihrer Speicherung abgesehen — nur mit Einwilligung der betroffenen Person oder zur Geltendmachung, Ausübung oder Verteidigung von Rechtsansprüchen oder zum Schutz der Rechte einer anderen natürlichen oder juristischen Person oder aus Gründen eines wichtigen öffentlichen Interesses der Union oder eines Mitgliedstaats verarbeitet werden.\n\n(3) Eine betroffene Person, die eine Einschränkung der Verarbeitung gemäß Absatz 1 erwirkt hat, wird von dem Verantwortlichen unterrichtet, bevor die Einschränkung aufgehoben wird."
+      }
+    ],
+    "citation_validation": {
+      "valid": false,
+      "errors": [
+        {
+          "type": "unanchored_article_reference",
+          "mentioned_article_number": "5",
+          "matched_text": "Artikel 5"
+        },
+        {
+          "type": "unanchored_article_reference",
+          "mentioned_article_number": "11",
+          "matched_text": "Artikel 11"
+        }
+      ],
+      "checked_pairs": [],
+      "cross_reference_checks": [],
+      "unknown_source_ids": [],
+      "has_citations": true,
+      "accepted": false
+    },
+    "retrieval": {
+      "candidate_chunks": 20,
+      "retrieved_articles": 5,
+      "evidence_articles": 5,
+      "context_tokens": 2396,
+      "context_token_budget": 2400,
+      "article_coverage": [
+        {
+          "source_id": "S1",
+          "article_id": "art_5",
+          "coverage": "full_retrieved_article",
+          "chunk_ids": [
+            "DE_L04_art_5_001",
+            "DE_L04_art_5_002"
+          ]
+        },
+        {
+          "source_id": "S2",
+          "article_id": "art_16a",
+          "coverage": "best_matching_chunk_excerpt",
+          "chunk_ids": [
+            "DE_L02_art_16a_005"
+          ]
+        },
+        {
+          "source_id": "S3",
+          "article_id": "art_8",
+          "coverage": "best_matching_chunk_excerpt",
+          "chunk_ids": [
+            "DE_L02_art_8_001"
+          ]
+        },
+        {
+          "source_id": "S4",
+          "article_id": "art_11",
+          "coverage": "full_retrieved_article",
+          "chunk_ids": [
+            "DE_L04_art_11_001"
+          ]
+        },
+        {
+          "source_id": "S5",
+          "article_id": "art_18",
+          "coverage": "full_retrieved_article",
+          "chunk_ids": [
+            "DE_L04_art_18_001",
+            "DE_L04_art_18_002"
+          ]
+        }
+      ]
+    },
+    "generation": {
+      "model": "qwen3-8b",
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 3086,
+        "total_tokens": 3409,
+        "completion_tokens": 323,
+        "completion_tokens_details": null
+      },
+      "thinking_disabled": true,
+      "output_truncated": false
+    }
+  },
+  "latency_seconds": 8.361485120141879,
+  "finished_utc": "2026-12-01T15:03:52.961958+00:00"
+}

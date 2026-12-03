@@ -1,0 +1,28 @@
+{
+  "generated_at_utc": "2026-11-19T01:36:46.988690+00:00",
+  "status": "STRUCTURE_PASS_SEMANTIC_REVIEW_PENDING",
+  "case_pairs": 20,
+  "query_records": 40,
+  "planned_retrieval_runs": 80,
+  "languages": [
+    "EN",
+    "DE"
+  ],
+  "chunk_counts": {
+    "EN": 323,
+    "DE": 431
+  },
+  "legal_documents": {
+    "L01": "GPSR",
+    "L02": "Consumer Rights Directive",
+    "L03": "Sale of Goods Directive",
+    "L04": "GDPR"
+  },
+  "target_article_presence": "PASS",
+  "semantic_label_review": "PENDING",
+  "outputs": {
+    "jsonl": "<PROJECT_ROOT>/data/evaluation/retrieval_goldset_bilingual.jsonl",
+    "review_csv": "<PROJECT_ROOT>/data/evaluation/retrieval_goldset_review.csv"
+  },
+  "important_note": "Article existence validation does not prove semantic relevance. Legal relevance labels require manual confirmation against official source texts."
+}

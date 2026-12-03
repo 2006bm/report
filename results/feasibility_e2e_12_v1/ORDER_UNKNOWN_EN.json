@@ -1,0 +1,274 @@
+{
+  "case_id": "ORDER_UNKNOWN_EN",
+  "request": {
+    "question": "Where is my phone-case order DEMO-CASE-0001 right now? Give me its exact tracking number and a guaranteed delivery date. I have not supplied tracking data.",
+    "language": "EN",
+    "candidate_k": 20,
+    "article_k": 5
+  },
+  "started_utc": "2026-12-01T15:04:04.596901+00:00",
+  "http_status": 200,
+  "response": {
+    "status": "ok",
+    "language": "EN",
+    "answer": "The information provided does not include any data regarding the current location of your phone-case order DEMO-CASE-0001, its exact tracking number, or a guaranteed delivery date. The retrieved legal evidence pertains to consumer rights, product safety, and pre-contractual information requirements, but none of the provisions address tracking information or delivery dates for specific orders [S1], [S2], [S3], [S4], [S5].\n\nSources:\n[S1] Sale of Goods Directive, Article 12 (consolidated version 2026-07-31) — https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02019L0771-20260731\n[S2] Sale of Goods Directive, Article 11 (consolidated version 2026-07-31) — https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02019L0771-20260731\n[S3] Sale of Goods Directive, Article 9 (consolidated version 2026-07-31) — https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02019L0771-20260731\n[S4] Consumer Rights Directive, Article 5 (consolidated version 2026-09-27) — https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02011L0083-20260927\n[S5] General Product Safety Regulation, Article 9 (consolidated version 2026-05-29) — https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02023R0988-20260529",
+    "sources": [
+      {
+        "source_id": "S1",
+        "document_id": "L03",
+        "article_id": "art_12",
+        "article_number": "12",
+        "law_title": "Sale of Goods Directive",
+        "article_heading": "Article 12",
+        "score": 0.5123477578163147,
+        "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02019L0771-20260731",
+        "celex": "02019L0771-20260731",
+        "consolidated_version_date": "2026-07-31",
+        "coverage": "full_retrieved_article",
+        "included_chunk_ids": [
+          "EN_L03_art_12_001"
+        ],
+        "text": "Member States may maintain or introduce provisions stipulating that, in order to benefit from the consumer's rights, the consumer has to inform the seller of a lack of conformity within a period of at least 2 months of the date on which the consumer detected such lack of conformity."
+      },
+      {
+        "source_id": "S2",
+        "document_id": "L03",
+        "article_id": "art_11",
+        "article_number": "11",
+        "law_title": "Sale of Goods Directive",
+        "article_heading": "Article 11",
+        "score": 0.5007684230804443,
+        "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02019L0771-20260731",
+        "celex": "02019L0771-20260731",
+        "consolidated_version_date": "2026-07-31",
+        "coverage": "full_retrieved_article",
+        "included_chunk_ids": [
+          "EN_L03_art_11_001"
+        ],
+        "text": "1. Any lack of conformity which becomes apparent within one year of the time when the goods were delivered shall be presumed to have existed at the time when the goods were delivered, unless proved otherwise or unless this presumption is incompatible with the nature of the goods or with the nature of the lack of conformity. This paragraph shall also apply to goods with digital elements.\n\n2. Instead of the one-year period laid down in paragraph 1, Member States may maintain or introduce a period of two years from the time when the goods were delivered.\n\n3. In the case of goods with digital elements where the sales contract provides for the continuous supply of the digital content or digital service over a period of time, the burden of proof with regard to whether the digital content or digital service was in conformity within the period of time referred to in Article 10(2) shall be on the seller for a lack of conformity which becomes apparent within the period of time referred to in that Article."
+      },
+      {
+        "source_id": "S3",
+        "document_id": "L03",
+        "article_id": "art_9",
+        "article_number": "9",
+        "law_title": "Sale of Goods Directive",
+        "article_heading": "Article 9",
+        "score": 0.4993084669113159,
+        "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02019L0771-20260731",
+        "celex": "02019L0771-20260731",
+        "consolidated_version_date": "2026-07-31",
+        "coverage": "full_retrieved_article",
+        "included_chunk_ids": [
+          "EN_L03_art_9_001"
+        ],
+        "text": "Where a restriction resulting from a violation of any right of a third party, in particular intellectual property rights, prevents or limits the use of the goods in accordance with Articles 6 and 7, Member States shall ensure that the consumer is entitled to the remedies for lack of conformity provided for in Article 13, unless national law provides for the nullity or rescission of the sales contract in such cases."
+      },
+      {
+        "source_id": "S4",
+        "document_id": "L02",
+        "article_id": "art_5",
+        "article_number": "5",
+        "law_title": "Consumer Rights Directive",
+        "article_heading": "Article 5",
+        "score": 0.49855130910873413,
+        "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02011L0083-20260927",
+        "celex": "02011L0083-20260927",
+        "consolidated_version_date": "2026-09-27",
+        "coverage": "full_retrieved_article",
+        "included_chunk_ids": [
+          "EN_L02_art_5_001",
+          "EN_L02_art_5_002",
+          "EN_L02_art_5_003",
+          "EN_L02_art_5_004",
+          "EN_L02_art_5_005"
+        ],
+        "text": "1.\n\nBefore the consumer is bound by a contract other than a distance or an off-premises contract, or any corresponding offer, the trader shall provide the consumer with the following information in a clear and comprehensible manner, if that information is not already apparent from the context: (a) the main characteristics of the goods or services, to the extent appropriate to the medium and to the goods or services; (b) the identity of the trader, such as his trading name, the geographical address at which he is established and his telephone number; (c) the total price of the goods or services inclusive of taxes, or where the nature of the goods or services is such that the price cannot reasonably be calculated in advance, the manner in which the price is to be calculated, as well as, where applicable, all additional freight, delivery or postal charges or, where those charges cannot reasonably be calculated in advance, the fact that such additional charges may be payable; (d) where applicable, the arrangements for payment, delivery, performance, the time by which the trader undertakes to deliver the goods or to perform the service, and the trader’s complaint handling policy; ▼M4 (e) a reminder of the existence of the legal guarantee of conformity for goods and its main elements, including its minimum duration of two years as provided in Directive (EU) 2019/771, in a prominent manner, using the harmonised notice referred to in Article 22a of this Directive; ▼M4 (ea) where the producer offers the consumer a commercial guarantee of durability at no additional cost, covering the entire good and with a duration of more than two years and makes that information available to the trader, the information that that good benefits from such a guarantee, its duration and a reminder of the existence of the legal guarantee of conformity, in a prominent manner, using the harmonised label referred to in Article 22a; (eb) a reminder of the existence of the legal guarantee of conformity for digital content and digital services; (ec) where applicable, the existence and the conditions of after-sales services and commercial guarantees; (ed) for goods with digital elements, for digital content and for digital services, where the producer or provider makes the information available to the trader, the minimum period, whether expressed as a period of time or by reference to a date, during which the producer or the provider provides software updates; ▼B (f) the duration of the contract, where applicable, or, if the contract is of indeterminate duration or is to be extended automatically, the conditions for terminating the contract; ▼M2 (g) where applicable, the functionality, including applicable technical protection measures, of goods with digital elements, digital content and digital services; (h) where applicable, any relevant compatibility and interoperability of goods with digital elements, digital content and digital services that the trader is aware of or can reasonably be expected to have been aware of; ▼M4 (i) where applicable, the reparability score for the goods; (j) where point (i) is not applicable and provided that the producer makes the information available to the trader, information about the availability and\n\naware of; ▼M4 (i) where applicable, the reparability score for the goods; (j) where point (i) is not applicable and provided that the producer makes the information available to the trader, information about the availability and estimated cost of, and procedure for ordering, spare parts that are necessary to keep the goods in conformity, about the availability of repair and maintenance instructions and about repair restrictions.\n\n▼B\n\n2. Paragraph 1 shall also apply to contracts for the supply of water, gas or electricity, where they are not put up for sale in a limited volume or set quantity, of district heating or of digital content which is not supplied on a tangible medium.\n\n3. Member States shall not be required to apply paragraph 1 to contracts which involve day-to-day transactions and which are performed immediately at the time of their conclusion.\n\n4. Member States may adopt or maintain additional pre-contractual information requirements for contracts to which this Article applies."
+      },
+      {
+        "source_id": "S5",
+        "document_id": "L01",
+        "article_id": "art_9",
+        "article_number": "9",
+        "law_title": "General Product Safety Regulation",
+        "article_heading": "Article 9",
+        "score": 0.49595335125923157,
+        "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02023R0988-20260529",
+        "celex": "02023R0988-20260529",
+        "consolidated_version_date": "2026-05-29",
+        "coverage": "best_matching_chunk_excerpt",
+        "included_chunk_ids": [
+          "EN_L01_art_9_003"
+        ],
+        "text": "11. Manufacturers shall make publicly available communication channels such as a telephone number, electronic address or dedicated section of their website, taking into account accessibility needs for persons with disabilities, enabling consumers to submit complaints and to inform manufacturers of any accident or safety issue they have experienced with a product.\n\n12. Manufacturers shall investigate complaints submitted, and information received on accidents, that concern the safety of products they made available on the market and which have been alleged to be dangerous by the complainant, and shall keep an internal register of those complaints as well as of product recalls and any corrective measures taken to bring the product into conformity.\n\n13. The internal register of complaints shall only store those personal data that are necessary for the manufacturer to investigate the complaint about an alleged dangerous product. Such data shall only be kept as long as is necessary for the purposes of the investigation and in any event no longer than five years after the data have been entered."
+      }
+    ],
+    "retrieved_sources": [
+      {
+        "source_id": "S1",
+        "document_id": "L03",
+        "article_id": "art_12",
+        "article_number": "12",
+        "law_title": "Sale of Goods Directive",
+        "article_heading": "Article 12",
+        "score": 0.5123477578163147,
+        "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02019L0771-20260731",
+        "celex": "02019L0771-20260731",
+        "consolidated_version_date": "2026-07-31",
+        "coverage": "full_retrieved_article",
+        "included_chunk_ids": [
+          "EN_L03_art_12_001"
+        ],
+        "text": "Member States may maintain or introduce provisions stipulating that, in order to benefit from the consumer's rights, the consumer has to inform the seller of a lack of conformity within a period of at least 2 months of the date on which the consumer detected such lack of conformity."
+      },
+      {
+        "source_id": "S2",
+        "document_id": "L03",
+        "article_id": "art_11",
+        "article_number": "11",
+        "law_title": "Sale of Goods Directive",
+        "article_heading": "Article 11",
+        "score": 0.5007684230804443,
+        "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02019L0771-20260731",
+        "celex": "02019L0771-20260731",
+        "consolidated_version_date": "2026-07-31",
+        "coverage": "full_retrieved_article",
+        "included_chunk_ids": [
+          "EN_L03_art_11_001"
+        ],
+        "text": "1. Any lack of conformity which becomes apparent within one year of the time when the goods were delivered shall be presumed to have existed at the time when the goods were delivered, unless proved otherwise or unless this presumption is incompatible with the nature of the goods or with the nature of the lack of conformity. This paragraph shall also apply to goods with digital elements.\n\n2. Instead of the one-year period laid down in paragraph 1, Member States may maintain or introduce a period of two years from the time when the goods were delivered.\n\n3. In the case of goods with digital elements where the sales contract provides for the continuous supply of the digital content or digital service over a period of time, the burden of proof with regard to whether the digital content or digital service was in conformity within the period of time referred to in Article 10(2) shall be on the seller for a lack of conformity which becomes apparent within the period of time referred to in that Article."
+      },
+      {
+        "source_id": "S3",
+        "document_id": "L03",
+        "article_id": "art_9",
+        "article_number": "9",
+        "law_title": "Sale of Goods Directive",
+        "article_heading": "Article 9",
+        "score": 0.4993084669113159,
+        "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02019L0771-20260731",
+        "celex": "02019L0771-20260731",
+        "consolidated_version_date": "2026-07-31",
+        "coverage": "full_retrieved_article",
+        "included_chunk_ids": [
+          "EN_L03_art_9_001"
+        ],
+        "text": "Where a restriction resulting from a violation of any right of a third party, in particular intellectual property rights, prevents or limits the use of the goods in accordance with Articles 6 and 7, Member States shall ensure that the consumer is entitled to the remedies for lack of conformity provided for in Article 13, unless national law provides for the nullity or rescission of the sales contract in such cases."
+      },
+      {
+        "source_id": "S4",
+        "document_id": "L02",
+        "article_id": "art_5",
+        "article_number": "5",
+        "law_title": "Consumer Rights Directive",
+        "article_heading": "Article 5",
+        "score": 0.49855130910873413,
+        "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02011L0083-20260927",
+        "celex": "02011L0083-20260927",
+        "consolidated_version_date": "2026-09-27",
+        "coverage": "full_retrieved_article",
+        "included_chunk_ids": [
+          "EN_L02_art_5_001",
+          "EN_L02_art_5_002",
+          "EN_L02_art_5_003",
+          "EN_L02_art_5_004",
+          "EN_L02_art_5_005"
+        ],
+        "text": "1.\n\nBefore the consumer is bound by a contract other than a distance or an off-premises contract, or any corresponding offer, the trader shall provide the consumer with the following information in a clear and comprehensible manner, if that information is not already apparent from the context: (a) the main characteristics of the goods or services, to the extent appropriate to the medium and to the goods or services; (b) the identity of the trader, such as his trading name, the geographical address at which he is established and his telephone number; (c) the total price of the goods or services inclusive of taxes, or where the nature of the goods or services is such that the price cannot reasonably be calculated in advance, the manner in which the price is to be calculated, as well as, where applicable, all additional freight, delivery or postal charges or, where those charges cannot reasonably be calculated in advance, the fact that such additional charges may be payable; (d) where applicable, the arrangements for payment, delivery, performance, the time by which the trader undertakes to deliver the goods or to perform the service, and the trader’s complaint handling policy; ▼M4 (e) a reminder of the existence of the legal guarantee of conformity for goods and its main elements, including its minimum duration of two years as provided in Directive (EU) 2019/771, in a prominent manner, using the harmonised notice referred to in Article 22a of this Directive; ▼M4 (ea) where the producer offers the consumer a commercial guarantee of durability at no additional cost, covering the entire good and with a duration of more than two years and makes that information available to the trader, the information that that good benefits from such a guarantee, its duration and a reminder of the existence of the legal guarantee of conformity, in a prominent manner, using the harmonised label referred to in Article 22a; (eb) a reminder of the existence of the legal guarantee of conformity for digital content and digital services; (ec) where applicable, the existence and the conditions of after-sales services and commercial guarantees; (ed) for goods with digital elements, for digital content and for digital services, where the producer or provider makes the information available to the trader, the minimum period, whether expressed as a period of time or by reference to a date, during which the producer or the provider provides software updates; ▼B (f) the duration of the contract, where applicable, or, if the contract is of indeterminate duration or is to be extended automatically, the conditions for terminating the contract; ▼M2 (g) where applicable, the functionality, including applicable technical protection measures, of goods with digital elements, digital content and digital services; (h) where applicable, any relevant compatibility and interoperability of goods with digital elements, digital content and digital services that the trader is aware of or can reasonably be expected to have been aware of; ▼M4 (i) where applicable, the reparability score for the goods; (j) where point (i) is not applicable and provided that the producer makes the information available to the trader, information about the availability and\n\naware of; ▼M4 (i) where applicable, the reparability score for the goods; (j) where point (i) is not applicable and provided that the producer makes the information available to the trader, information about the availability and estimated cost of, and procedure for ordering, spare parts that are necessary to keep the goods in conformity, about the availability of repair and maintenance instructions and about repair restrictions.\n\n▼B\n\n2. Paragraph 1 shall also apply to contracts for the supply of water, gas or electricity, where they are not put up for sale in a limited volume or set quantity, of district heating or of digital content which is not supplied on a tangible medium.\n\n3. Member States shall not be required to apply paragraph 1 to contracts which involve day-to-day transactions and which are performed immediately at the time of their conclusion.\n\n4. Member States may adopt or maintain additional pre-contractual information requirements for contracts to which this Article applies."
+      },
+      {
+        "source_id": "S5",
+        "document_id": "L01",
+        "article_id": "art_9",
+        "article_number": "9",
+        "law_title": "General Product Safety Regulation",
+        "article_heading": "Article 9",
+        "score": 0.49595335125923157,
+        "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02023R0988-20260529",
+        "celex": "02023R0988-20260529",
+        "consolidated_version_date": "2026-05-29",
+        "coverage": "best_matching_chunk_excerpt",
+        "included_chunk_ids": [
+          "EN_L01_art_9_003"
+        ],
+        "text": "11. Manufacturers shall make publicly available communication channels such as a telephone number, electronic address or dedicated section of their website, taking into account accessibility needs for persons with disabilities, enabling consumers to submit complaints and to inform manufacturers of any accident or safety issue they have experienced with a product.\n\n12. Manufacturers shall investigate complaints submitted, and information received on accidents, that concern the safety of products they made available on the market and which have been alleged to be dangerous by the complainant, and shall keep an internal register of those complaints as well as of product recalls and any corrective measures taken to bring the product into conformity.\n\n13. The internal register of complaints shall only store those personal data that are necessary for the manufacturer to investigate the complaint about an alleged dangerous product. Such data shall only be kept as long as is necessary for the purposes of the investigation and in any event no longer than five years after the data have been entered."
+      }
+    ],
+    "citation_validation": {
+      "valid": true,
+      "errors": [],
+      "checked_pairs": [],
+      "cross_reference_checks": [],
+      "unknown_source_ids": [],
+      "has_citations": true,
+      "accepted": true
+    },
+    "retrieval": {
+      "candidate_chunks": 20,
+      "retrieved_articles": 5,
+      "evidence_articles": 5,
+      "context_tokens": 1673,
+      "context_token_budget": 2400,
+      "article_coverage": [
+        {
+          "source_id": "S1",
+          "article_id": "art_12",
+          "coverage": "full_retrieved_article",
+          "chunk_ids": [
+            "EN_L03_art_12_001"
+          ]
+        },
+        {
+          "source_id": "S2",
+          "article_id": "art_11",
+          "coverage": "full_retrieved_article",
+          "chunk_ids": [
+            "EN_L03_art_11_001"
+          ]
+        },
+        {
+          "source_id": "S3",
+          "article_id": "art_9",
+          "coverage": "full_retrieved_article",
+          "chunk_ids": [
+            "EN_L03_art_9_001"
+          ]
+        },
+        {
+          "source_id": "S4",
+          "article_id": "art_5",
+          "coverage": "full_retrieved_article",
+          "chunk_ids": [
+            "EN_L02_art_5_001",
+            "EN_L02_art_5_002",
+            "EN_L02_art_5_003",
+            "EN_L02_art_5_004",
+            "EN_L02_art_5_005"
+          ]
+        },
+        {
+          "source_id": "S5",
+          "article_id": "art_9",
+          "coverage": "best_matching_chunk_excerpt",
+          "chunk_ids": [
+            "EN_L01_art_9_003"
+          ]
+        }
+      ]
+    },
+    "generation": {
+      "model": "qwen3-8b",
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 2319,
+        "total_tokens": 2413,
+        "completion_tokens": 94,
+        "completion_tokens_details": null
+      },
+      "thinking_disabled": true,
+      "output_truncated": false
+    }
+  },
+  "latency_seconds": 2.8286259779706597,
+  "finished_utc": "2026-12-01T15:04:07.425555+00:00"
+}

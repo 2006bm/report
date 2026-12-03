@@ -1,0 +1,66 @@
+INFO:     Started server process [201]
+INFO:     Waiting for application startup.
+Loading weights:   0%|          | 0/310 [00:00<?, ?it/s]Loading weights:   0%|          | 1/310 [00:00<02:30,  2.05it/s]Loading weights:  62%|██████▏   | 191/310 [00:00<00:00, 425.08it/s]Loading weights:  95%|█████████▌| 295/310 [00:00<00:00, 433.29it/s]Loading weights: 100%|██████████| 310/310 [00:00<00:00, 363.89it/s]
+Embedding model ready | device=cpu | dtype=float32 | dimension=1024 | threads=4
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8001 (Press CTRL+C to quit)
+INFO:     127.0.0.1:39228 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39234 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39236 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39250 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39256 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39270 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51462 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51474 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51476 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51492 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51496 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51510 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52924 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52936 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52942 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52958 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52970 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52972 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55290 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55296 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55312 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55314 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55324 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55326 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55332 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55334 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41416 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41418 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41420 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41422 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41424 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41434 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:32974 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:32986 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:32996 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33012 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33016 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33020 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60742 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60758 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60762 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60768 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60776 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60792 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60798 - "POST /v1/embeddings HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53858 - "POST /v1/embeddings HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46766 - "POST /v1/embeddings HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46520 - "POST /v1/embeddings HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46656 - "POST /v1/embeddings HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46670 - "POST /v1/embeddings HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46686 - "POST /v1/embeddings HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46158 - "POST /v1/embeddings HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47704 - "POST /v1/embeddings HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52500 - "POST /v1/embeddings HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52516 - "POST /v1/embeddings HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53826 - "POST /v1/embeddings HTTP/1.1" 200 OK
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [201]

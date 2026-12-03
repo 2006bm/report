@@ -1,0 +1,155 @@
+{
+  "technical_status": "PASS",
+  "evaluation_status": "PROVISIONAL_LABELS_PENDING_REVIEW",
+  "generated_at": "2026-11-19T02:37:29.990606+00:00",
+  "unique_queries": 40,
+  "retrieval_runs": 80,
+  "top_k": 5,
+  "index_type": "IndexFlatIP",
+  "embedding_model": "Qwen3-Embedding-0.6B",
+  "dimension": 1024,
+  "query_languages": {
+    "EN": 20,
+    "DE": 20
+  },
+  "index_languages": [
+    "EN",
+    "DE"
+  ],
+  "goldset_review_status": {
+    "pending_manual_confirmation": 40
+  },
+  "pending_review_records": 40,
+  "outputs": {
+    "detail_jsonl": "<PROJECT_ROOT>/data/evaluation/retrieval_runs_bilingual.jsonl",
+    "results_csv": "<PROJECT_ROOT>/data/evaluation/retrieval_runs_bilingual.csv",
+    "metrics_summary": "<PROJECT_ROOT>/results/retrieval_metrics_summary.json"
+  },
+  "summary": {
+    "total_runs": 80,
+    "unique_queries": 40,
+    "overall": {
+      "runs": 80,
+      "Recall@1": 0.608333,
+      "Recall@3": 0.945833,
+      "Recall@5": 0.970833,
+      "MRR@5": 0.784375,
+      "HitRate@1": 0.625,
+      "HitRate@3": 0.9625,
+      "HitRate@5": 0.975
+    },
+    "by_condition": {
+      "EN_to_EN": {
+        "runs": 20,
+        "Recall@1": 0.6,
+        "Recall@3": 0.983333,
+        "Recall@5": 1.0,
+        "MRR@5": 0.783333,
+        "HitRate@1": 0.6,
+        "HitRate@3": 1.0,
+        "HitRate@5": 1.0
+      },
+      "EN_to_DE": {
+        "runs": 20,
+        "Recall@1": 0.516667,
+        "Recall@3": 0.933333,
+        "Recall@5": 1.0,
+        "MRR@5": 0.754167,
+        "HitRate@1": 0.55,
+        "HitRate@3": 0.95,
+        "HitRate@5": 1.0
+      },
+      "DE_to_EN": {
+        "runs": 20,
+        "Recall@1": 0.7,
+        "Recall@3": 0.933333,
+        "Recall@5": 0.95,
+        "MRR@5": 0.808333,
+        "HitRate@1": 0.7,
+        "HitRate@3": 0.95,
+        "HitRate@5": 0.95
+      },
+      "DE_to_DE": {
+        "runs": 20,
+        "Recall@1": 0.616667,
+        "Recall@3": 0.933333,
+        "Recall@5": 0.933333,
+        "MRR@5": 0.791667,
+        "HitRate@1": 0.65,
+        "HitRate@3": 0.95,
+        "HitRate@5": 0.95
+      }
+    },
+    "by_retrieval_type": {
+      "same_language": {
+        "runs": 40,
+        "Recall@1": 0.608333,
+        "Recall@3": 0.958333,
+        "Recall@5": 0.966667,
+        "MRR@5": 0.7875,
+        "HitRate@1": 0.625,
+        "HitRate@3": 0.975,
+        "HitRate@5": 0.975
+      },
+      "cross_language": {
+        "runs": 40,
+        "Recall@1": 0.608333,
+        "Recall@3": 0.933333,
+        "Recall@5": 0.975,
+        "MRR@5": 0.78125,
+        "HitRate@1": 0.625,
+        "HitRate@3": 0.95,
+        "HitRate@5": 0.975
+      }
+    },
+    "by_query_language": {
+      "query_EN": {
+        "runs": 40,
+        "Recall@1": 0.558333,
+        "Recall@3": 0.958333,
+        "Recall@5": 1.0,
+        "MRR@5": 0.76875,
+        "HitRate@1": 0.575,
+        "HitRate@3": 0.975,
+        "HitRate@5": 1.0
+      },
+      "query_DE": {
+        "runs": 40,
+        "Recall@1": 0.658333,
+        "Recall@3": 0.933333,
+        "Recall@5": 0.941667,
+        "MRR@5": 0.8,
+        "HitRate@1": 0.675,
+        "HitRate@3": 0.95,
+        "HitRate@5": 0.95
+      }
+    },
+    "by_index_language": {
+      "index_EN": {
+        "runs": 40,
+        "Recall@1": 0.65,
+        "Recall@3": 0.958333,
+        "Recall@5": 0.975,
+        "MRR@5": 0.795833,
+        "HitRate@1": 0.65,
+        "HitRate@3": 0.975,
+        "HitRate@5": 0.975
+      },
+      "index_DE": {
+        "runs": 40,
+        "Recall@1": 0.566667,
+        "Recall@3": 0.933333,
+        "Recall@5": 0.966667,
+        "MRR@5": 0.772917,
+        "HitRate@1": 0.6,
+        "HitRate@3": 0.95,
+        "HitRate@5": 0.975
+      }
+    },
+    "metric_definition": {
+      "recall": "Unique relevant article coverage among the top K retrieved chunks.",
+      "mrr": "Reciprocal rank of the first relevant retrieved chunk within top 5.",
+      "relevance": "document_id must match and article_id must belong to relevant_article_ids."
+    }
+  }
+}

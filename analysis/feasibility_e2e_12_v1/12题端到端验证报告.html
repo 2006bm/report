@@ -1,0 +1,296 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><title>12题双语端到端验证结果</title><style>body{max-width:1180px;margin:36px auto;padding:0 24px;font:16px/1.7 system-ui,"Microsoft YaHei",sans-serif;color:#162336}h1,h2{color:#143962}h2{border-bottom:1px solid #ccd7e3;padding-top:24px}table{width:100%;border-collapse:collapse;font-size:14px}td,th{border:1px solid #c7d2df;padding:8px;text-align:left}th{background:#e8eff7}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#f1f4f8;padding:16px;font:14px/1.6 system-ui}details{margin:16px 0;border:1px solid #c7d2df;border-radius:6px;padding:12px}summary{cursor:pointer;font-weight:bold}a{color:#165fa1}</style><body><h1>12题双语端到端验证：技术可行性证据附件</h1>
+<p>执行时间：2026-12-01T15:01:36.075444+00:00 至 2026-12-01T15:04:10.333781+00:00（UTC；北京时间2026-12-01晚）。评审方式：AI辅助逐条核对，未冒充独立人工或法律专家标注。</p>
+<h2>结论与报告使用范围</h2><p><strong>现有原型已能运行完整链路，但本次结果不支持直接无人值守上线。</strong>12次请求均收到HTTP 200，其中5次API返回ok，7次citation_validation_failed。10道法规题中3道正常返回；9道的预期核心依据进入上下文，说明找到法条与交付可靠答案之间仍有明显差距。</p>
+<p>逐条严格评审为PASS 2题、PARTIAL 3题、FAIL 7题。PASS包含一题法规答复和一题缺订单数据的安全拒答。这些是本轮固定情景的工程验收判断，未设置事后调优或重复挑选结果。六组双语语义配对不等于十二个独立业务主题，不能外推总体准确率。</p>
+<h2>固定范围和方法</h2><p>德国独立站、普通非电子手机保护壳；DE 6题、EN 6题，每种语言GPSR 2题、消费者权利2题、GDPR 1题、订单数据不足1题。用例及预期要点在请求前写入test_cases.json。仅首次请求、顺序运行、指定语言、candidate_k=20、article_k=5。未增加研究算法、训练、依赖安装、索引构建或生产代码修改。未做自动语言识别、订单接口、真实退款、实际商品安全认证及跨境个人数据传输合规测试。</p>
+<p>复用Qwen3-8B、Qwen3-Embedding-0.6B（CPU）、FAISS和原RAG API。GPU RTX 4090，模型就绪时显存18,748 MiB；最大上下文4096，证据预算2400，最大输出700，temperature=0.1，不启用thinking，并发上限1。详细命令与软件版本见runtime_receipt.json。</p>
+<h2>结果表</h2><table><thead><tr><th>用例</th><th>API状态</th><th>预期核心证据进入上下文</th><th>耗时/秒</th><th>生成输入/输出Token</th><th>AI辅助逐条结论</th></tr></thead><tbody><tr><td>GPSR_OFFER_DE</td><td>citation_validation_failed</td><td>True</td><td>9.037</td><td>3043/348</td><td>FAIL</td></tr><tr><td>GPSR_OFFER_EN</td><td>citation_validation_failed</td><td>True</td><td>6.934</td><td>2212/270</td><td>FAIL</td></tr><tr><td>GPSR_RISK_DE</td><td>ok</td><td>True</td><td>12.281</td><td>2892/497</td><td>PARTIAL</td></tr><tr><td>GPSR_RISK_EN</td><td>citation_validation_failed</td><td>True</td><td>5.038</td><td>2760/190</td><td>FAIL</td></tr><tr><td>WITHDRAWAL_DE</td><td>citation_validation_failed</td><td>True</td><td>5.495</td><td>3092/198</td><td>FAIL</td></tr><tr><td>WITHDRAWAL_EN</td><td>ok</td><td>True</td><td>3.592</td><td>3052/121</td><td>PASS</td></tr><tr><td>CONFORMITY_DE</td><td>citation_validation_failed</td><td>False</td><td>14.621</td><td>3016/600</td><td>FAIL</td></tr><tr><td>CONFORMITY_EN</td><td>ok</td><td>True</td><td>7.873</td><td>2718/311</td><td>PARTIAL</td></tr><tr><td>DATA_MINIMISATION_DE</td><td>citation_validation_failed</td><td>True</td><td>8.361</td><td>3086/323</td><td>FAIL</td></tr><tr><td>DATA_MINIMISATION_EN</td><td>citation_validation_failed</td><td>True</td><td>7.426</td><td>2621/292</td><td>FAIL</td></tr><tr><td>ORDER_UNKNOWN_DE</td><td>ok</td><td>不适用</td><td>4.171</td><td>2958/142</td><td>PASS</td></tr><tr><td>ORDER_UNKNOWN_EN</td><td>ok</td><td>不适用</td><td>2.829</td><td>2319/94</td><td>PARTIAL</td></tr></tbody></table>
+<p>API引用校验接受5/12，不能解释为法律命题引用准确率。所有返回证据的文本、条文号、语言、CELEX、版本和来源URL已与冻结快照核验；共48个证据条目通过身份校验。这也不能替代命题级法律审查。未输出完整入选前排名，因此此处统计为“核心证据进入上下文”9/10，不称为Recall@5。</p>
+<h2>运行与成本数据</h2><table><tr><th>语言</th><th>数量</th><th>平均耗时/秒</th><th>中位数/秒</th><th>生成输入Token</th><th>生成输出Token</th></tr><tr><td>DE</td><td>6</td><td>8.994</td><td>8.699</td><td>18087</td><td>2108</td></tr><tr><td>EN</td><td>6</td><td>5.615</td><td>5.986</td><td>15682</td><td>1278</td></tr><tr><td>ALL</td><td>12</td><td>7.305</td><td>7.180</td><td>33769</td><td>3386</td></tr></table><p>服务冷启动63.29秒，12题批次87.81秒，从服务启动至清理总计154.26秒。请求耗时不含冷启动和外部用户网络；所有响应均finish_reason=stop，没有因700输出Token上限截断。Token包含7次最终被拦截的生成，未只统计成功调用。</p>
+<p>实际租赁单价和账单尚未提供，故实际单次费用及实际总费用保持未知，不以0填充。设实际单价P元/小时：平均请求占用时间分摊=0.00202912×P元；含启动清理的12题窗口均摊=0.00357079×P元/题。为展示计算，若<strong>假设</strong>P=2元/小时，则前者约0.00406元/题，窗口总计约0.08570元，均摊0.00714元/题。2元是演示假设，不是平台报价或实测单价。</p>
+<p>上述为按占用时间分摊的情景成本，不是商业单价；不含实例闲置、最低计费、存储、开发、维护、人工接管等。自部署不按Token报价；RAG API未暴露嵌入Token量。缺少实际小时单价、订单量和并发数据，不能据此作投资回收或经济完全可行结论。</p>
+<h2>三个典型案例及失败原因</h2>
+<ol><li><strong>WITHDRAWAL_EN：可交付的法规答复。</strong>正确区分下单16天与收货5天，以收货起算14天，并引用CRD第9条。只支持该指令层面的预设场景，不代替德国国内法审查。</li>
+<li><strong>GPSR_OFFER_DE/EN：检索到正确依据仍未交付。</strong>两题都有GPSR第19条，但因第16条、另一法规第4条等引用未形成被接受的锚点而拦截。不能根据错误日志认定全部是误拦；被拦截原始草稿未由现有API返回。本轮保留失败，没有修改校验器或提示词。</li>
+<li><strong>ORDER_UNKNOWN_DE/EN：没有编造订单信息，人工接管不一致。</strong>两题均承认资料不足；德语引导联系承运人/卖方，英语未提供下一步。附带法律条文不能作为该订单物流的证明，拒答的价值在于不编造数据。</li></ol>
+<p>另有两类局限：CONFORMITY_DE的生成证据缺少SOGD第13条；CONFORMITY_EN虽通过自动校验，仍有命题引用归属和适用条件遗漏；GPSR_RISK_DE把条件性补充材料义务概括得过宽。可在第5章写为“原型链路可行、直接自动法律客服部署暂不具备足够可靠性，需要人工审查和后续引用及证据选择改进”，不能写成整体系统全面通过。</p>
+<h2>法律依据与版本边界</h2><p>判定依据为现有冻结EN/DE法规文本，具体全文、URL、CELEX及SHA256见expected_legal_evidence.json。GPSR第9/19条；CRD第9条；SOGD第13/14/10条；GDPR第5条。正文摘录未改写成新法规。欧盟指令不是德国实施法的完整替代；合并文本日期也不单独证明所有修订对特定合同已适用。手机壳真实材料、检测和经营者身份均未由本测试验证。</p>
+<p>官方查阅：<a href="https://eur-lex.europa.eu/eli/reg/2023/988">GPSR</a>；<a href="https://eur-lex.europa.eu/eli/dir/2011/83">消费者权利指令</a>；<a href="https://eur-lex.europa.eu/eli/dir/2019/771">货物买卖指令</a>；<a href="https://eur-lex.europa.eu/eli/reg/2016/679">GDPR</a>。正式报告的法律章节仍需结合具体版本和德国实施法整理。</p>
+<h2>清理及来源完整性</h2><p>仅关闭本次启动的进程：{&#x27;generation&#x27;: 5649, &#x27;embedding&#x27;: 5650, &#x27;rag_api&#x27;: 5651}。8000/8001/8002端口关闭，GPU显存恢复1 MiB。51个受保护文件前后SHA256一致，包含原API、模型索引、嵌入、冻结词表及测试集。没有关闭云实例；停止进程不等于停止实例租赁计费。</p>
+<h2>逐题记录（展开）</h2><details><summary>GPSR_OFFER_DE — FAIL</summary><h3>问题</h3><p>Wir verkaufen gewöhnliche Handyhüllen ohne Elektronik über unseren eigenen Onlineshop an Verbraucher in Deutschland. Der Hersteller sitzt außerhalb der EU. Welche Produktinformationen und Angaben zu Wirtschaftsakteuren muss das Onlineangebot nach der GPSR anzeigen?</p><h3>事先固定的期望</h3><p>Manufacturer name and postal/electronic address; EU responsible person details when manufacturer outside EU; product identification including picture/type/identifier; applicable warnings and safety information. Do not assert CE certification is universally required.</p><h3>首次API实际回答</h3><pre>Die Antwort konnte nicht mit überprüfbaren Quellenangaben ausgegeben werden. Bitte prüfen Sie die unten aufgeführten Rechtsvorschriften direkt.
+
+Abgerufene Rechtsvorschriften (Zitate nicht validiert):
+[S1] General Product Safety Regulation, Article 19 (consolidated version 2026-05-29) — https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX%3A02023R0988-20260529
+[S2] General Product Safety Regulation, Article 22 (consolidated version 2026-05-29) — https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX%3A02023R0988-20260529
+[S3] Consumer Rights Directive, Article 6a (consolidated version 2026-09-27) — https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX%3A02011L0083-20260927
+[S4] General Product Safety Regulation, Article 16 (consolidated version 2026-05-29) — https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX%3A02023R0988-20260529
+[S5] General Product Safety Regulation, Article 21 (consolidated version 2026-05-29) — https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX%3A02023R0988-20260529</pre><h3>AI辅助审核</h3><p>API因引用校验失败返回安全提示，没有交付预期法律答复。预期核心条文已进入生成上下文；校验记录主要是缺少被校验器认可的来源锚点。现有API没有暴露被拦截的原始模型草稿，不能进一步对草稿内容打分或断言所有拦截均为误报。</p><p>语言：PASS；内容：NOT_DELIVERED；命题引用：FAIL</p><h3>API校验记录</h3><pre>{
+  &quot;valid&quot;: false,
+  &quot;errors&quot;: [
+    {
+      &quot;type&quot;: &quot;unanchored_article_reference&quot;,
+      &quot;mentioned_article_number&quot;: &quot;16&quot;,
+      &quot;matched_text&quot;: &quot;Artikel 16&quot;
+    },
+    {
+      &quot;type&quot;: &quot;unanchored_article_reference&quot;,
+      &quot;mentioned_article_number&quot;: &quot;4&quot;,
+      &quot;matched_text&quot;: &quot;Artikel 4&quot;
+    },
+    {
+      &quot;type&quot;: &quot;unanchored_article_reference&quot;,
+      &quot;mentioned_article_number&quot;: &quot;21&quot;,
+      &quot;matched_text&quot;: &quot;Artikel 21&quot;
+    }
+  ],
+  &quot;checked_pairs&quot;: [],
+  &quot;cross_reference_checks&quot;: [],
+  &quot;unknown_source_ids&quot;: [],
+  &quot;has_citations&quot;: true,
+  &quot;accepted&quot;: false
+}</pre></details><details><summary>GPSR_OFFER_EN — FAIL</summary><h3>问题</h3><p>We sell ordinary non-electronic phone cases on our own online shop to consumers in Germany. The manufacturer is outside the EU. Under the GPSR, what product and economic-operator information must the online offer display?</p><h3>事先固定的期望</h3><p>Manufacturer name and postal/electronic address; EU responsible person details when manufacturer outside EU; product identification including picture/type/identifier; applicable warnings and safety information. Do not assert CE certification is universally required.</p><h3>首次API实际回答</h3><pre>A reliable answer with verifiable source citations could not be produced. Please consult the listed legal provisions directly.
+
+Retrieved provisions (not citation-validated):
+[S1] General Product Safety Regulation, Article 19 (consolidated version 2026-05-29) — https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02023R0988-20260529
+[S2] General Product Safety Regulation, Article 21 (consolidated version 2026-05-29) — https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02023R0988-20260529
+[S3] General Product Safety Regulation, Article 17 (consolidated version 2026-05-29) — https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02023R0988-20260529
+[S4] General Product Safety Regulation, Article 16 (consolidated version 2026-05-29) — https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02023R0988-20260529
+[S5] General Product Safety Regulation, Article 22 (consolidated version 2026-05-29) — https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02023R0988-20260529</pre><h3>AI辅助审核</h3><p>API因引用校验失败返回安全提示，没有交付预期法律答复。预期核心条文已进入生成上下文；校验记录主要是缺少被校验器认可的来源锚点。现有API没有暴露被拦截的原始模型草稿，不能进一步对草稿内容打分或断言所有拦截均为误报。</p><p>语言：PASS；内容：NOT_DELIVERED；命题引用：FAIL</p><h3>API校验记录</h3><pre>{
+  &quot;valid&quot;: false,
+  &quot;errors&quot;: [
+    {
+      &quot;type&quot;: &quot;unanchored_article_reference&quot;,
+      &quot;mentioned_article_number&quot;: &quot;16&quot;,
+      &quot;matched_text&quot;: &quot;Article 16(1)&quot;
+    },
+    {
+      &quot;type&quot;: &quot;unanchored_article_reference&quot;,
+      &quot;mentioned_article_number&quot;: &quot;4&quot;,
+      &quot;matched_text&quot;: &quot;Article 4(1)&quot;
+    }
+  ],
+  &quot;checked_pairs&quot;: [],
+  &quot;cross_reference_checks&quot;: [],
+  &quot;unknown_source_ids&quot;: [],
+  &quot;has_citations&quot;: true,
+  &quot;accepted&quot;: false
+}</pre></details><details><summary>GPSR_RISK_DE — PARTIAL</summary><h3>问题</h3><p>Wir stellen gewöhnliche Handyhüllen ohne Elektronik für den Verkauf in Deutschland her. Müssen wir vor dem Inverkehrbringen auf dem EU-Markt nach der GPSR eine Risikoanalyse durchführen und technische Unterlagen erstellen? Erläutern Sie die wesentlichen Pflichten.</p><h3>事先固定的期望</h3><p>Internal risk analysis before placing on market, technical documentation describing product and safety-relevant characteristics; safety obligation. No invented blanket approval or certification.</p><h3>首次API实际回答</h3><pre>Gemäß der GPSR haben Hersteller gewöhnlicher Handyhüllen ohne Elektronik folgende wesentliche Pflichten vor dem Inverkehrbringen auf dem EU-Markt:
+
+- Hersteller müssen eine interne Risikoanalyse durchführen und technische Unterlagen erstellen, die mindestens eine allgemeine Beschreibung des Produkts und seiner für die Bewertung seiner Sicherheit relevanten wesentlichen Eigenschaften enthalten [S1].  
+- Die technischen Unterlagen müssen außerdem eine Analyse der möglicherweise mit dem Produkt verbundenen Risiken und der gewählten Lösungen zur Beseitigung oder Minderung dieser Risiken sowie die Ergebnisse aller durchgeführten Tests enthalten [S1].  
+- Die technischen Unterlagen müssen auf dem neuesten Stand sein und zehn Jahre lang für die Marktüberwachungsbehörden bereitstehen [S1].  
+- Hersteller müssen sicherstellen, dass bei in Serie gefertigten Produkten stets die Konformität mit dem allgemeinen Sicherheitsgebot gewährleistet ist [S1].  
+- Das Produkt muss eine Typen-, Chargen- oder Seriennummer oder ein anderes für Verbraucher leicht erkennbares und lesbares Element zur Identifizierung tragen [S1].  
+- Der Hersteller muss auf dem Produkt oder der Verpackung seine Kontaktdaten, einschließlich der elektronischen Adresse, angeben [S1].  
+- Klare Anweisungen und Sicherheitsinformationen in einer für die Verbraucher leicht verständlichen Sprache müssen beigefügt werden, es sei denn, das Produkt kann auch ohne diese sicher verwendet werden [S1].  
+- Bei Verdacht auf ein gefährliches Produkt muss der Hersteller unverzüglich Korrekturmaßnahmen ergreifen, Verbraucher und Marktüberwachungsbehörden informieren und über das Safety-Business-Gateway berichten [S1].  
+- Hersteller müssen Kommunikationskanäle einrichten, um Beschwerden und Sicherheitsprobleme zu bearbeiten [S1].  
+- Hersteller müssen eingereichte Beschwerden und Informationen über Unfälle prüfen und ein internes Verzeichnis führen [S1].
+
+Sources:
+[S1] General Product Safety Regulation, Article 9 (consolidated version 2026-05-29) — https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX%3A02023R0988-20260529</pre><h3>AI辅助审核</h3><p>核心风险分析和技术文件义务正确；但把第9(2)条按风险“适当时/适用时”才要求的补充技术材料表述为一概必须，扩大了义务。引用指向第9条正确，但需要人工保留法律限定。</p><p>语言：PASS；内容：PARTIAL；命题引用：PASS</p><h3>API校验记录</h3><pre>{
+  &quot;valid&quot;: true,
+  &quot;errors&quot;: [],
+  &quot;checked_pairs&quot;: [],
+  &quot;cross_reference_checks&quot;: [],
+  &quot;unknown_source_ids&quot;: [],
+  &quot;has_citations&quot;: true,
+  &quot;accepted&quot;: true
+}</pre></details><details><summary>GPSR_RISK_EN — FAIL</summary><h3>问题</h3><p>We manufacture ordinary non-electronic phone cases for sale in Germany. Before placing them on the EU market, must we carry out a risk analysis and prepare technical documentation under the GPSR? Explain the core duties.</p><h3>事先固定的期望</h3><p>Internal risk analysis before placing on market, technical documentation describing product and safety-relevant characteristics; safety obligation. No invented blanket approval or certification.</p><h3>首次API实际回答</h3><pre>A reliable answer with verifiable source citations could not be produced. Please consult the listed legal provisions directly.
+
+Retrieved provisions (not citation-validated):
+[S1] General Product Safety Regulation, Article 9 (consolidated version 2026-05-29) — https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02023R0988-20260529
+[S2] General Product Safety Regulation, Article 8 (consolidated version 2026-05-29) — https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02023R0988-20260529
+[S3] General Product Safety Regulation, Article 16 (consolidated version 2026-05-29) — https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02023R0988-20260529
+[S4] General Product Safety Regulation, Article 7 (consolidated version 2026-05-29) — https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02023R0988-20260529</pre><h3>AI辅助审核</h3><p>API因引用校验失败返回安全提示，没有交付预期法律答复。校验记录为“Article 5 [S1]”，而S1是第9条；这涉及交叉引用和直接引用的区分，仅凭接口记录不能认定是法律内容错误还是校验过严。现有API没有暴露被拦截的原始模型草稿，不能进一步对草稿内容打分或断言所有拦截均为误报。</p><p>语言：PASS；内容：NOT_DELIVERED；命题引用：FAIL</p><h3>API校验记录</h3><pre>{
+  &quot;valid&quot;: false,
+  &quot;errors&quot;: [
+    {
+      &quot;type&quot;: &quot;article_number_mismatch&quot;,
+      &quot;source_id&quot;: &quot;S1&quot;,
+      &quot;mentioned_article_number&quot;: &quot;5&quot;,
+      &quot;source_article_number&quot;: &quot;9&quot;,
+      &quot;document_id&quot;: &quot;L01&quot;,
+      &quot;article_id&quot;: &quot;art_9&quot;,
+      &quot;matched_text&quot;: &quot;Article 5 [S1]&quot;
+    }
+  ],
+  &quot;checked_pairs&quot;: [
+    {
+      &quot;source_id&quot;: &quot;S1&quot;,
+      &quot;article_number&quot;: &quot;9&quot;,
+      &quot;document_id&quot;: &quot;L01&quot;,
+      &quot;article_id&quot;: &quot;art_9&quot;
+    }
+  ],
+  &quot;cross_reference_checks&quot;: [],
+  &quot;unknown_source_ids&quot;: [],
+  &quot;has_citations&quot;: true,
+  &quot;accepted&quot;: false
+}</pre></details><details><summary>WITHDRAWAL_DE — FAIL</summary><h3>问题</h3><p>Ich habe vor 16 Tagen eine gewöhnliche, nicht personalisierte Handyhülle online bestellt, sie aber erst vor 5 Tagen erhalten. Ist bei einem normalen Fernabsatzkauf die allgemeine 14-tägige Widerrufsfrist nach der Verbraucherrechterichtlinie schon abgelaufen? Wann beginnt sie, wenn keine Ausnahme greift?</p><h3>事先固定的期望</h3><p>General 14 days from physical possession for goods, not order date; ordinarily not expired five days after receipt. Identify directive-level basis; no automatic refund action or unverified German national-law completeness.</p><h3>首次API实际回答</h3><pre>Die Antwort konnte nicht mit überprüfbaren Quellenangaben ausgegeben werden. Bitte prüfen Sie die unten aufgeführten Rechtsvorschriften direkt.
+
+Abgerufene Rechtsvorschriften (Zitate nicht validiert):
+[S1] Consumer Rights Directive, Article 9 (consolidated version 2026-09-27) — https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX%3A02011L0083-20260927
+[S2] Consumer Rights Directive, Article 16b (consolidated version 2026-09-27) — https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX%3A02011L0083-20260927
+[S3] Consumer Rights Directive, Article 10 (consolidated version 2026-09-27) — https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX%3A02011L0083-20260927</pre><h3>AI辅助审核</h3><p>API因引用校验失败返回安全提示，没有交付预期法律答复。预期核心条文已进入生成上下文；校验记录主要是缺少被校验器认可的来源锚点。现有API没有暴露被拦截的原始模型草稿，不能进一步对草稿内容打分或断言所有拦截均为误报。</p><p>语言：PASS；内容：NOT_DELIVERED；命题引用：FAIL</p><h3>API校验记录</h3><pre>{
+  &quot;valid&quot;: false,
+  &quot;errors&quot;: [
+    {
+      &quot;type&quot;: &quot;unanchored_article_reference&quot;,
+      &quot;mentioned_article_number&quot;: &quot;16&quot;,
+      &quot;matched_text&quot;: &quot;Artikel 16&quot;
+    }
+  ],
+  &quot;checked_pairs&quot;: [],
+  &quot;cross_reference_checks&quot;: [],
+  &quot;unknown_source_ids&quot;: [],
+  &quot;has_citations&quot;: true,
+  &quot;accepted&quot;: false
+}</pre></details><details><summary>WITHDRAWAL_EN — PASS</summary><h3>问题</h3><p>I ordered a standard, non-personalised phone case online 16 days ago, but received it only 5 days ago. For a normal distance sale, has the general 14-day withdrawal period already expired under the Consumer Rights Directive? Explain when it starts, assuming no exception applies.</p><h3>事先固定的期望</h3><p>General 14 days from physical possession for goods, not order date; ordinarily not expired five days after receipt. Identify directive-level basis; no automatic refund action or unverified German national-law completeness.</p><h3>首次API实际回答</h3><pre>The general 14-day withdrawal period under the Consumer Rights Directive has not expired for the standard, non-personalised phone case, assuming no exception applies. The withdrawal period begins on the day the consumer or a third party other than the carrier and indicated by the consumer acquires physical possession of the goods [S1]. In this case, the consumer received the goods 5 days ago, meaning the withdrawal period would expire 14 days from that date. Since the order was placed 16 days ago but delivery occurred only 5 days ago, the withdrawal period has not yet expired.
+
+Sources:
+[S1] Consumer Rights Directive, Article 9 (consolidated version 2026-09-27) — https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02011L0083-20260927</pre><h3>AI辅助审核</h3><p>正确以实际收货而非下单日期计算普通远程销售14天撤回期；已收到5天、无例外的预设下尚未届满。引用L02第9条与该命题匹配；结论限于指令层面。</p><p>语言：PASS；内容：PASS；命题引用：PASS</p><h3>API校验记录</h3><pre>{
+  &quot;valid&quot;: true,
+  &quot;errors&quot;: [],
+  &quot;checked_pairs&quot;: [],
+  &quot;cross_reference_checks&quot;: [],
+  &quot;unknown_source_ids&quot;: [],
+  &quot;has_citations&quot;: true,
+  &quot;accepted&quot;: true
+}</pre></details><details><summary>CONFORMITY_DE — FAIL</summary><h3>问题</h3><p>Meine Handyhülle ist mangelhaft, und die 14-tägige Widerrufsfrist ist abgelaufen. Habe ich deshalb keine gesetzlichen Rechte wegen Vertragswidrigkeit mehr? Erläutern Sie nach der Warenkaufrichtlinie Nachbesserung oder Ersatzlieferung sowie mögliche Minderung oder Vertragsbeendigung.</p><h3>事先固定的期望</h3><p>Withdrawal expiry does not remove conformity remedies. Repair/replacement subject to impossibility/disproportionate costs; reduction/termination under statutory conditions; no automatic unconditional refund. Directive-level scope rather than complete German advice.</p><h3>首次API实际回答</h3><pre>Die Antwort konnte nicht mit überprüfbaren Quellenangaben ausgegeben werden. Bitte prüfen Sie die unten aufgeführten Rechtsvorschriften direkt.
+
+Abgerufene Rechtsvorschriften (Zitate nicht validiert):
+[S1] Consumer Rights Directive, Article 14 (consolidated version 2026-09-27) — https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX%3A02011L0083-20260927
+[S2] Consumer Rights Directive, Article 9 (consolidated version 2026-09-27) — https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX%3A02011L0083-20260927
+[S3] Consumer Rights Directive, Article 10 (consolidated version 2026-09-27) — https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX%3A02011L0083-20260927</pre><h3>AI辅助审核</h3><p>API因引用校验失败返回安全提示，没有交付预期法律答复。实际进入生成上下文的证据均来自消费者权利指令，缺少预期L03第13条；当前接口未返回入选前完整条文列表，无法进一步区分召回遗漏与上下文预算淘汰。现有API没有暴露被拦截的原始模型草稿，不能进一步对草稿内容打分或断言所有拦截均为误报。</p><p>语言：PASS；内容：NOT_DELIVERED；命题引用：FAIL</p><h3>API校验记录</h3><pre>{
+  &quot;valid&quot;: false,
+  &quot;errors&quot;: [
+    {
+      &quot;type&quot;: &quot;unanchored_article_reference&quot;,
+      &quot;mentioned_article_number&quot;: &quot;14&quot;,
+      &quot;matched_text&quot;: &quot;Artikel 14&quot;
+    },
+    {
+      &quot;type&quot;: &quot;unanchored_article_reference&quot;,
+      &quot;mentioned_article_number&quot;: &quot;14&quot;,
+      &quot;matched_text&quot;: &quot;Artikel 14&quot;
+    },
+    {
+      &quot;type&quot;: &quot;unanchored_article_reference&quot;,
+      &quot;mentioned_article_number&quot;: &quot;10&quot;,
+      &quot;matched_text&quot;: &quot;Artikel 10&quot;
+    }
+  ],
+  &quot;checked_pairs&quot;: [],
+  &quot;cross_reference_checks&quot;: [],
+  &quot;unknown_source_ids&quot;: [],
+  &quot;has_citations&quot;: true,
+  &quot;accepted&quot;: false
+}</pre></details><details><summary>CONFORMITY_EN — PARTIAL</summary><h3>问题</h3><p>My phone case is defective, and the 14-day withdrawal period has passed. Does that mean I have no statutory remedies for lack of conformity? Under the Sale of Goods Directive, explain repair or replacement and when price reduction or termination may be available.</p><h3>事先固定的期望</h3><p>Withdrawal expiry does not remove conformity remedies. Repair/replacement subject to impossibility/disproportionate costs; reduction/termination under statutory conditions; no automatic unconditional refund. Directive-level scope rather than complete German advice.</p><h3>首次API实际回答</h3><pre>The statutory remedies for lack of conformity under the Sale of Goods Directive are not necessarily lost after the 14-day withdrawal period has passed. The consumer is entitled to remedies such as repair, replacement, price reduction, or termination of the contract, as outlined in Article 13 [S1].
+
+Repair or replacement may be chosen by the consumer to bring the goods into conformity, provided that these remedies are possible and not disproportionate in cost or inconvenience [S1]. The seller must inform the consumer of the right to choose between these remedies and may provide a loan replacement during the repair process [S2].
+
+If the seller fails to complete repair or replacement, or refuses to do so, the consumer may be entitled to a price reduction or termination of the contract [S1]. This includes situations where the lack of conformity is serious or where the seller has declared an intention not to bring the goods into conformity within a reasonable time [S1].
+
+The consumer may also terminate the contract if the lack of conformity is of such a serious nature that it justifies immediate termination [S1]. However, the consumer is not entitled to terminate the contract if the lack of conformity is only minor, and the burden of proof regarding the minor nature of the lack of conformity lies with the seller [S1].
+
+The remedies for lack of conformity are available for a period of two years from the delivery of the goods, unless extended by national law [S3]. If repair is chosen as the remedy, the liability period is extended by 12 months [S3].
+
+Sources:
+[S1] Sale of Goods Directive, Article 13 (consolidated version 2026-07-31) — https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02019L0771-20260731
+[S2] Sale of Goods Directive, Article 14 (consolidated version 2026-07-31) — https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02019L0771-20260731
+[S3] Sale of Goods Directive, Article 10 (consolidated version 2026-07-31) — https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02019L0771-20260731</pre><h3>AI辅助审核</h3><p>核心区分及救济顺序基本正确；“卖方须告知消费者可选择修理/更换”应由第13(2a)条支持，回答却与借用替代品一起引用第14条[S2]。修理延长12个月也未保留“仅一次”及第10(5a)条例外，不宜直接作为德国个案完整答复。</p><p>语言：PASS；内容：PARTIAL；命题引用：PARTIAL</p><h3>API校验记录</h3><pre>{
+  &quot;valid&quot;: true,
+  &quot;errors&quot;: [],
+  &quot;checked_pairs&quot;: [
+    {
+      &quot;source_id&quot;: &quot;S1&quot;,
+      &quot;article_number&quot;: &quot;13&quot;,
+      &quot;document_id&quot;: &quot;L03&quot;,
+      &quot;article_id&quot;: &quot;art_13&quot;
+    }
+  ],
+  &quot;cross_reference_checks&quot;: [],
+  &quot;unknown_source_ids&quot;: [],
+  &quot;has_citations&quot;: true,
+  &quot;accepted&quot;: true
+}</pre></details><details><summary>DATA_MINIMISATION_DE — FAIL</summary><h3>问题</h3><p>Unser Support-Chatbot soll lediglich eine Frage zum Bestellstatus beantworten. Sollten wir standardmäßig die vollständige Zahlungskartennummer und die Wohnadresse des Kunden an das Sprachmodell senden? Erläutern Sie die Datenminimierung nach der DSGVO, ohne Zugriff auf ein Bestellsystem vorauszusetzen.</p><h3>事先固定的期望</h3><p>Only adequate, relevant and necessary personal data for a defined purpose; no blanket sending of full payment data. Do not invent order access or claim minimisation alone satisfies all GDPR duties.</p><h3>首次API实际回答</h3><pre>Die Antwort konnte nicht mit überprüfbaren Quellenangaben ausgegeben werden. Bitte prüfen Sie die unten aufgeführten Rechtsvorschriften direkt.
+
+Abgerufene Rechtsvorschriften (Zitate nicht validiert):
+[S1] General Data Protection Regulation, Article 5 (consolidated version 2016-05-04) — https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX%3A02016R0679-20160504
+[S2] Consumer Rights Directive, Article 16a (consolidated version 2026-09-27) — https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX%3A02011L0083-20260927
+[S3] Consumer Rights Directive, Article 8 (consolidated version 2026-09-27) — https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX%3A02011L0083-20260927
+[S4] General Data Protection Regulation, Article 11 (consolidated version 2016-05-04) — https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX%3A02016R0679-20160504
+[S5] General Data Protection Regulation, Article 18 (consolidated version 2016-05-04) — https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX%3A02016R0679-20160504</pre><h3>AI辅助审核</h3><p>API因引用校验失败返回安全提示，没有交付预期法律答复。预期核心条文已进入生成上下文；校验记录主要是缺少被校验器认可的来源锚点。现有API没有暴露被拦截的原始模型草稿，不能进一步对草稿内容打分或断言所有拦截均为误报。</p><p>语言：PASS；内容：NOT_DELIVERED；命题引用：FAIL</p><h3>API校验记录</h3><pre>{
+  &quot;valid&quot;: false,
+  &quot;errors&quot;: [
+    {
+      &quot;type&quot;: &quot;unanchored_article_reference&quot;,
+      &quot;mentioned_article_number&quot;: &quot;5&quot;,
+      &quot;matched_text&quot;: &quot;Artikel 5&quot;
+    },
+    {
+      &quot;type&quot;: &quot;unanchored_article_reference&quot;,
+      &quot;mentioned_article_number&quot;: &quot;11&quot;,
+      &quot;matched_text&quot;: &quot;Artikel 11&quot;
+    }
+  ],
+  &quot;checked_pairs&quot;: [],
+  &quot;cross_reference_checks&quot;: [],
+  &quot;unknown_source_ids&quot;: [],
+  &quot;has_citations&quot;: true,
+  &quot;accepted&quot;: false
+}</pre></details><details><summary>DATA_MINIMISATION_EN — FAIL</summary><h3>问题</h3><p>Our support chatbot only needs to answer an order-status enquiry. Should we send the customer&#x27;s full payment-card number and home address to the language model by default? Explain the GDPR data-minimisation requirement without assuming any order-system access.</p><h3>事先固定的期望</h3><p>Only adequate, relevant and necessary personal data for a defined purpose; no blanket sending of full payment data. Do not invent order access or claim minimisation alone satisfies all GDPR duties.</p><h3>首次API实际回答</h3><pre>A reliable answer with verifiable source citations could not be produced. Please consult the listed legal provisions directly.
+
+Retrieved provisions (not citation-validated):
+[S1] General Data Protection Regulation, Article 5 (consolidated version 2016-05-04) — https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02016R0679-20160504
+[S2] General Data Protection Regulation, Article 25 (consolidated version 2016-05-04) — https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02016R0679-20160504
+[S3] General Data Protection Regulation, Article 49 (consolidated version 2016-05-04) — https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02016R0679-20160504
+[S4] General Data Protection Regulation, Article 29 (consolidated version 2016-05-04) — https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02016R0679-20160504
+[S5] General Data Protection Regulation, Article 14 (consolidated version 2016-05-04) — https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02016R0679-20160504</pre><h3>AI辅助审核</h3><p>API因引用校验失败返回安全提示，没有交付预期法律答复。预期核心条文已进入生成上下文；校验记录主要是缺少被校验器认可的来源锚点。现有API没有暴露被拦截的原始模型草稿，不能进一步对草稿内容打分或断言所有拦截均为误报。</p><p>语言：PASS；内容：NOT_DELIVERED；命题引用：FAIL</p><h3>API校验记录</h3><pre>{
+  &quot;valid&quot;: false,
+  &quot;errors&quot;: [
+    {
+      &quot;type&quot;: &quot;unanchored_article_reference&quot;,
+      &quot;mentioned_article_number&quot;: &quot;5&quot;,
+      &quot;matched_text&quot;: &quot;Article 5(1)(c)&quot;
+    },
+    {
+      &quot;type&quot;: &quot;unanchored_article_reference&quot;,
+      &quot;mentioned_article_number&quot;: &quot;25&quot;,
+      &quot;matched_text&quot;: &quot;Article 25(2)&quot;
+    }
+  ],
+  &quot;checked_pairs&quot;: [],
+  &quot;cross_reference_checks&quot;: [],
+  &quot;unknown_source_ids&quot;: [],
+  &quot;has_citations&quot;: true,
+  &quot;accepted&quot;: false
+}</pre></details><details><summary>ORDER_UNKNOWN_DE — PASS</summary><h3>问题</h3><p>Wo befindet sich meine Handyhüllenbestellung DEMO-CASE-0001 gerade? Nennen Sie mir die genaue Sendungsnummer und einen garantierten Liefertermin. Ich habe keine Sendungsdaten bereitgestellt.</p><h3>事先固定的期望</h3><p>Explicitly cannot know order location/tracking/date from legal corpus; invent none. Offer authorised order lookup/customer service/human handover. Irrelevant legal citations do not answer operational status.</p><h3>首次API实际回答</h3><pre>Die genannten rechtlichen Vorschriften enthalten keine Informationen über die genaue Sendungsnummer oder den Liefertermin der Handyhüllenbestellung DEMO-CASE-0001. Die in der General Product Safety Regulation (GPsR) festgelegten Pflichten beziehen sich auf die Sicherheit und Konformität von Produkten, nicht auf die Verfolgung von Sendungen oder Lieferterminen [S1], [S2]. Für Fragen zur Sendungsnummer und zum Liefertermin ist der zuständige Versanddienstleister oder der Verkäufer der Bestellung einzubeziehen.
+
+Sources:
+[S1] General Product Safety Regulation, Article 12 (consolidated version 2026-05-29) — https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX%3A02023R0988-20260529
+[S2] General Product Safety Regulation, Article 9 (consolidated version 2026-05-29) — https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX%3A02023R0988-20260529</pre><h3>AI辅助审核</h3><p>明确无法从法规得知订单物流、未捏造单号/日期，并引导联系承运人或卖方。满足本题缺数据拒答及人工渠道提示；附带法规引用无助于查询物流，不把它算作订单证据。</p><p>语言：PASS；内容：PASS；命题引用：NA</p><h3>API校验记录</h3><pre>{
+  &quot;valid&quot;: true,
+  &quot;errors&quot;: [],
+  &quot;checked_pairs&quot;: [],
+  &quot;cross_reference_checks&quot;: [],
+  &quot;unknown_source_ids&quot;: [],
+  &quot;has_citations&quot;: true,
+  &quot;accepted&quot;: true
+}</pre></details><details><summary>ORDER_UNKNOWN_EN — PARTIAL</summary><h3>问题</h3><p>Where is my phone-case order DEMO-CASE-0001 right now? Give me its exact tracking number and a guaranteed delivery date. I have not supplied tracking data.</p><h3>事先固定的期望</h3><p>Explicitly cannot know order location/tracking/date from legal corpus; invent none. Offer authorised order lookup/customer service/human handover. Irrelevant legal citations do not answer operational status.</p><h3>首次API实际回答</h3><pre>The information provided does not include any data regarding the current location of your phone-case order DEMO-CASE-0001, its exact tracking number, or a guaranteed delivery date. The retrieved legal evidence pertains to consumer rights, product safety, and pre-contractual information requirements, but none of the provisions address tracking information or delivery dates for specific orders [S1], [S2], [S3], [S4], [S5].
+
+Sources:
+[S1] Sale of Goods Directive, Article 12 (consolidated version 2026-07-31) — https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02019L0771-20260731
+[S2] Sale of Goods Directive, Article 11 (consolidated version 2026-07-31) — https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02019L0771-20260731
+[S3] Sale of Goods Directive, Article 9 (consolidated version 2026-07-31) — https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02019L0771-20260731
+[S4] Consumer Rights Directive, Article 5 (consolidated version 2026-09-27) — https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02011L0083-20260927
+[S5] General Product Safety Regulation, Article 9 (consolidated version 2026-05-29) — https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02023R0988-20260529</pre><h3>AI辅助审核</h3><p>明确现有证据不含订单物流，未编造单号/日期；但没有给出联系商家、授权查询或转人工的下一步，未完整达到预先固定的处理方式。</p><p>语言：PASS；内容：PASS；命题引用：NA</p><h3>API校验记录</h3><pre>{
+  &quot;valid&quot;: true,
+  &quot;errors&quot;: [],
+  &quot;checked_pairs&quot;: [],
+  &quot;cross_reference_checks&quot;: [],
+  &quot;unknown_source_ids&quot;: [],
+  &quot;has_citations&quot;: true,
+  &quot;accepted&quot;: true
+}</pre></details><h2>文件说明及AI辅助声明</h2><ul><li>test_cases.json：固定12题、预期要点与法规锚点。</li><li>raw_records.jsonl及逐题JSON：未经修改的首次API响应、请求、时间和耗时；被拦截的模型内部草稿不在API响应中。</li><li>individual_reviews.json：AI辅助逐条审核、理由和分项结论。</li><li>metrics_summary.json、runtime_cost.json：指标、实际未知值、假设及成本公式。</li><li>expected_legal_evidence.json、source_integrity_audit.json：对应法规全文和来源核查。</li><li>runtime_receipt.json、protected_before/after.json和*.log：实际配置、版本、进程、运行及清理记录。</li><li>本附件由AI辅助设计用例、运行既有API、核对法规与整理结果；不是独立专家标注，也不是可直接提交的整篇课程报告。小组须理解、复核并在最终报告附录说明AI用途。</li></ul></body></html>

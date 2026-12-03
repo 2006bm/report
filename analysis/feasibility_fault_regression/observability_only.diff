@@ -1,0 +1,32 @@
+--- V1/rag_api.py
++++ diagnostic/feasibility_diag_api.py
+@@ -480,6 +480,8 @@
+ 
+     return {
+         "content": content,
++        "raw_message_content": message.get("content"),
++        "request_payload": payload,
+         "finish_reason": choice.get("finish_reason"),
+         "usage": result.get("usage"),
+         "model": result.get("model", GENERATION_MODEL),
+@@ -632,6 +634,20 @@
+         "answer": final_answer,
+         "sources": cited_sources,
+         "retrieved_sources": evidence,
++        "diagnostics": {
++            "raw_hits": retrieval["raw_hits"],
++            "aggregated_articles": retrieval["articles"],
++            "generation_context": context,
++            "context_tokens": context_tokens,
++            "raw_generated_answer": generated["content"],
++            "raw_message_content": generated["raw_message_content"],
++            "generation_payload": generated["request_payload"],
++            "validation_error_locations": [
++                {**err, "spans": [[m.start(),m.end()] for m in re.finditer(re.escape(err.get("matched_text", "")),answer_text)]}
++                for err in citation_validation.get("errors", []) if err.get("matched_text")
++            ],
++            "handoff_text_only": True,
++        },
+         "citation_validation": {**citation_validation, "unknown_source_ids": sorted(unknown_ids), "has_citations": bool(cited_ids), "accepted": citation_accepted},
+         "retrieval": {
+             "candidate_chunks": len(retrieval["raw_hits"]),

@@ -1,0 +1,10 @@
+*.safetensors
+*.faiss
+*.npy
+.env
+.env.*
+*.pem
+*.key
+__pycache__/
+github_evidence_private/
+remote_ops.py

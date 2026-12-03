@@ -1,0 +1,49 @@
+{
+  "status": "PASS",
+  "faiss_version": "1.16.0",
+  "index_type": "IndexFlatIP",
+  "dimension": 1024,
+  "total_vectors": 754,
+  "indexes": {
+    "EN": {
+      "status": "PASS",
+      "language": "EN",
+      "index_type": "IndexFlatIP",
+      "metric": "inner_product",
+      "vector_count": 323,
+      "dimension": 1024,
+      "dtype": "float32",
+      "metadata_count": 323,
+      "unique_chunk_ids": 323,
+      "mapping_validation": "PASS",
+      "source_sha256_validation": "PASS",
+      "self_retrieval_count": 323,
+      "exact_duplicate_extra_rows": 2,
+      "self_retrieval_rate": 1.0,
+      "self_similarity_min": 0.9999996423721313,
+      "self_similarity_max": 1.0000004768371582,
+      "index_path": "<PROJECT_ROOT>/data/indexes/legal_EN_flatip.faiss",
+      "index_sha256": "9104c25d1ca320a6187d15b2c9b63b6526d2a6d0c31a8bec4fee374263a5a324"
+    },
+    "DE": {
+      "status": "PASS",
+      "language": "DE",
+      "index_type": "IndexFlatIP",
+      "metric": "inner_product",
+      "vector_count": 431,
+      "dimension": 1024,
+      "dtype": "float32",
+      "metadata_count": 431,
+      "unique_chunk_ids": 431,
+      "mapping_validation": "PASS",
+      "source_sha256_validation": "PASS",
+      "self_retrieval_count": 431,
+      "exact_duplicate_extra_rows": 1,
+      "self_retrieval_rate": 1.0,
+      "self_similarity_min": 0.9999995231628418,
+      "self_similarity_max": 1.0000005960464478,
+      "index_path": "<PROJECT_ROOT>/data/indexes/legal_DE_flatip.faiss",
+      "index_sha256": "506a1e443640d7921136642d8f175970381a1d4967b1e1c6b543c2cf51a9bfc6"
+    }
+  }
+}

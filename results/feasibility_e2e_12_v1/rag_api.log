@@ -1,0 +1,42 @@
+INFO:     Started server process [5651]
+INFO:     Waiting for application startup.
+EN index PASS | vectors=323 | metadata=323 | articles=225
+DE index PASS | vectors=431 | metadata=431 | articles=225
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8002 (Press CTRL+C to quit)
+INFO:     127.0.0.1:46912 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46918 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54752 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54758 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54772 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35210 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35212 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35226 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35236 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54250 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54260 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54264 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40856 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40870 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40886 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41432 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41434 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41444 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41452 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40834 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:40850 - "POST /ask HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33168 - "POST /ask HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33174 - "POST /ask HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56148 - "POST /ask HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56164 - "POST /ask HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60546 - "POST /ask HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60550 - "POST /ask HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55540 - "POST /ask HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55556 - "POST /ask HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47708 - "POST /ask HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36142 - "POST /ask HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36156 - "POST /ask HTTP/1.1" 200 OK
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [5651]

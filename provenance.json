@@ -1,0 +1,878 @@
+{
+  "retrieved_at_utc": "2026-12-03T11:00:07.823646+00:00",
+  "files": [
+    {
+      "path": "results/retrieval_article_dedup_40q.json",
+      "origin": "fresh_remote_read",
+      "source_path": "results/retrieval_article_dedup_40q.json",
+      "source_sha256": "51d4549f9ef53ecfa6e4f3e14d37b8a7ccd219a83d1f6766fe743ee5889ea0c6",
+      "published_sha256": "fba83519cafa276ea284f5cb4e116e377f111c02b023a299832f33791c82fae1",
+      "transformed": false
+    },
+    {
+      "path": "results/retrieval_metrics_summary.json",
+      "origin": "fresh_remote_read",
+      "source_path": "results/retrieval_metrics_summary.json",
+      "source_sha256": "acab8c266c9f97154a03c2b5cc1a65d6a756d6ad8c486c982b9133d1851210ab",
+      "published_sha256": "8d21646c85ba4122163e8665ac547a4ad9f424cac7cfbbfc5f166914c6898427",
+      "transformed": false
+    },
+    {
+      "path": "results/retrieval_experiment_manifest.json",
+      "origin": "fresh_remote_read",
+      "source_path": "results/retrieval_experiment_manifest.json",
+      "source_sha256": "00a4719e95f0f96b35050f8286d4291b60dd9061c383318856a1189ef41b61a5",
+      "published_sha256": "9dbc475c7525ce7678b57884e796734965c36f84ee23ed7943633a3793a942d6",
+      "transformed": true
+    },
+    {
+      "path": "results/embedding_build_manifest.json",
+      "origin": "fresh_remote_read",
+      "source_path": "results/embedding_build_manifest.json",
+      "source_sha256": "5b3b28c8a356dd92f4f3442d3d388cca6fbe2617098af4d98d73e1651c79243c",
+      "published_sha256": "4d754cd67d8e9f006046ff3d9ab6ad22fdb7da0e6fadda92339e9270fbb85351",
+      "transformed": true
+    },
+    {
+      "path": "results/faiss_index_manifest.json",
+      "origin": "fresh_remote_read",
+      "source_path": "results/faiss_index_manifest.json",
+      "source_sha256": "6eac2dbda6911a7c9d018e41ee8b827df5687986098e5715cfdddc10ef24ae89",
+      "published_sha256": "3f2cc9a135955325fad0bc07849e075504ae8c2ab2163f73d608348a61e153a4",
+      "transformed": true
+    },
+    {
+      "path": "data/evaluation/retrieval_article_dedup_40q.jsonl",
+      "origin": "fresh_remote_read",
+      "source_path": "data/evaluation/retrieval_article_dedup_40q.jsonl",
+      "source_sha256": "248e1575e08bca479fa7b9d40eaa1d27589a3662670e6442604d5e3c940fae7c",
+      "published_sha256": "e8f778d2bb6f5fd3bc57762ff95968954bc83a56b7b3c756652cca593d3f4306",
+      "transformed": false
+    },
+    {
+      "path": "data/evaluation/retrieval_goldset_bilingual.jsonl",
+      "origin": "fresh_remote_read",
+      "source_path": "data/evaluation/retrieval_goldset_bilingual.jsonl",
+      "source_sha256": "d7cec0cc17c8de241c6c7db020e862cb76a8f13bb0e7a45dbd619ffe65c35606",
+      "published_sha256": "56e17abfe784ce48cf24f63a8595b63c8b088f9ddf2e065246b692082d324137",
+      "transformed": false
+    },
+    {
+      "path": "data/evaluation/retrieval_goldset_manifest.json",
+      "origin": "fresh_remote_read",
+      "source_path": "data/evaluation/retrieval_goldset_manifest.json",
+      "source_sha256": "329e2eeb3b7f904b4a5abd6cb834693f7f25c0b6639e175843e226395cb5df29",
+      "published_sha256": "a884cd0bba2d0bf5481118acbf1adc73bdf95eec674ff9a829c8e05a24775f92",
+      "transformed": true
+    },
+    {
+      "path": "data/evaluation/retrieval_goldset_review.csv",
+      "origin": "fresh_remote_read",
+      "source_path": "data/evaluation/retrieval_goldset_review.csv",
+      "source_sha256": "d732c1034419e07e7279623b915f97e8aa86a4eb9856e31005eecaddfe228abd",
+      "published_sha256": "05c7c1ca437d927c630e24020b2fc13087fb2ec5eabb90d2f758cb83928c704e",
+      "transformed": false
+    },
+    {
+      "path": "project/rag_api.py",
+      "origin": "fresh_remote_read",
+      "source_path": "project/rag_api.py",
+      "source_sha256": "4b862f5cc97901d46db1e0f7a05ce69391304ede6f7ce122cd39eb3e3dcd6b72",
+      "published_sha256": "6fb39463e63472e08384ef4e046533e7607af9427d44bef423db28bb6146fb8d",
+      "transformed": false
+    },
+    {
+      "path": "project/rag_core_api.py",
+      "origin": "fresh_remote_read",
+      "source_path": "project/rag_core_api.py",
+      "source_sha256": "ab552cd989a632c6798886f0f0b2f81308838b73dec719c18aea7f7c45a5dddc",
+      "published_sha256": "6154a231ebd18b5ed251a30e060d88da98d2bf93e5456fb6d02e989f9e266f02",
+      "transformed": true
+    },
+    {
+      "path": "project/embedding_service.py",
+      "origin": "fresh_remote_read",
+      "source_path": "project/embedding_service.py",
+      "source_sha256": "1fa8daa3b8a2a3d2c18c3a26ba6931d0aab71bbdc526bd3bdc578a96eeb25d1f",
+      "published_sha256": "40a59d866b13e7a238b9b84e50659343e021ad2c26ebafc67e39948f67bffec1",
+      "transformed": false
+    },
+    {
+      "path": "project/feasibility_diag_api.py",
+      "origin": "fresh_remote_read",
+      "source_path": "project/feasibility_diag_api.py",
+      "source_sha256": "55c427d92e17e5b9fa1d9782a05ca74329d53a83e1c32844c21179d649da2dfb",
+      "published_sha256": "890d3cd8fcdba903625472f73f22242524dbd33e82f8f169886814f87b5beb3a",
+      "transformed": false
+    },
+    {
+      "path": "project/feasibility_v2_api.py",
+      "origin": "fresh_remote_read",
+      "source_path": "project/feasibility_v2_api.py",
+      "source_sha256": "0722b3b76e3cb596b927a565846be4ec26b729f6acb67af6d5b76cfeea395029",
+      "published_sha256": "fda56cc0aa33f037e2067fe5ce1759cc5ce5abd8385d684c0ac245ebbd59f1e7",
+      "transformed": false
+    },
+    {
+      "path": "results/feasibility_e2e_12_v1/CONFORMITY_DE.json",
+      "origin": "fresh_remote_read",
+      "source_path": "results/feasibility_e2e_12_v1/CONFORMITY_DE.json",
+      "source_sha256": "5d2e57915bf4c1e08eec663510111a27b89e749a597a3e755cbf30dcc11da70f",
+      "published_sha256": "4e4e809f1a48f7155feaba05aab3837aed1dc840f6af5651c84c2e52fee2b8e2",
+      "transformed": false
+    },
+    {
+      "path": "results/feasibility_e2e_12_v1/CONFORMITY_EN.json",
+      "origin": "fresh_remote_read",
+      "source_path": "results/feasibility_e2e_12_v1/CONFORMITY_EN.json",
+      "source_sha256": "69f28313af41bb1a6d4e5bedb558b3873a18d2bea7f9a6a791f7636b23560853",
+      "published_sha256": "f02f23ceabb62d2278b8c84aaf3d2a1f96896b653b9adbd4ede3b43fcb6997ba",
+      "transformed": false
+    },
+    {
+      "path": "results/feasibility_e2e_12_v1/DATA_MINIMISATION_DE.json",
+      "origin": "fresh_remote_read",
+      "source_path": "results/feasibility_e2e_12_v1/DATA_MINIMISATION_DE.json",
+      "source_sha256": "fbb8b1ba5e4eff99e2136bbc1130f6f87fd3ccf9a47f072fe1eb4eef6b3591a3",
+      "published_sha256": "8b41b71879a8b53ae13288287fbc4471c0dd701a2a5e070f7ae47c9a55d7d02a",
+      "transformed": false
+    },
+    {
+      "path": "results/feasibility_e2e_12_v1/DATA_MINIMISATION_EN.json",
+      "origin": "fresh_remote_read",
+      "source_path": "results/feasibility_e2e_12_v1/DATA_MINIMISATION_EN.json",
+      "source_sha256": "e7e119784ed5e7d15ef2a0b8adb1f9987ef151d55f965e4aba81c2ddb09f0365",
+      "published_sha256": "951bb1b322e5ff52d04369580767c2120cc64a6053a32075f6ffa0cf7e8a9b21",
+      "transformed": false
+    },
+    {
+      "path": "results/feasibility_e2e_12_v1/GPSR_OFFER_DE.json",
+      "origin": "fresh_remote_read",
+      "source_path": "results/feasibility_e2e_12_v1/GPSR_OFFER_DE.json",
+      "source_sha256": "d2b17d1dc4b257b34d97322321b1d383a7596cc6642775f52142b221a3a91e0e",
+      "published_sha256": "d5be9894ef6de0d9d45d5aae6199c39d676d73d5388d69501cbf6d9e034065e5",
+      "transformed": false
+    },
+    {
+      "path": "results/feasibility_e2e_12_v1/GPSR_OFFER_EN.json",
+      "origin": "fresh_remote_read",
+      "source_path": "results/feasibility_e2e_12_v1/GPSR_OFFER_EN.json",
+      "source_sha256": "795fe5b20ba2975c04daf54cc6c78b3a30b492bd980dc9b189d5908bd3829cca",
+      "published_sha256": "bbd30db08e1aa250ae517a89b59c79c0bf506d5360c18a89827e7920b359bc7d",
+      "transformed": false
+    },
+    {
+      "path": "results/feasibility_e2e_12_v1/GPSR_RISK_DE.json",
+      "origin": "fresh_remote_read",
+      "source_path": "results/feasibility_e2e_12_v1/GPSR_RISK_DE.json",
+      "source_sha256": "412492bee125909042e082bdf44e928197f3b9c703f8b51d7411c5afb990da66",
+      "published_sha256": "ae1633fdb3c64c26335decddce684c4c0658a408b18fcbd067ae198bec4ae1fe",
+      "transformed": false
+    },
+    {
+      "path": "results/feasibility_e2e_12_v1/GPSR_RISK_EN.json",
+      "origin": "fresh_remote_read",
+      "source_path": "results/feasibility_e2e_12_v1/GPSR_RISK_EN.json",
+      "source_sha256": "811425bed5f6114089330dfd8a413b819ea56d09862b2660c5be57fb2671ee6a",
+      "published_sha256": "fef8e1ffded0f719fd512485c5813b3339dd0261cc0c37573254ab9b9d87928e",
+      "transformed": false
+    },
+    {
+      "path": "results/feasibility_e2e_12_v1/ORDER_UNKNOWN_DE.json",
+      "origin": "fresh_remote_read",
+      "source_path": "results/feasibility_e2e_12_v1/ORDER_UNKNOWN_DE.json",
+      "source_sha256": "1ef798fe39e951d8232f53909b0fa3dfea35b46d08e5ec4ba25dab5ab0ee41c4",
+      "published_sha256": "f40e0a7fd5b3ed666e5bdf0956363694d3f969d3e0a6e4a4c4047652b1c70088",
+      "transformed": false
+    },
+    {
+      "path": "results/feasibility_e2e_12_v1/ORDER_UNKNOWN_EN.json",
+      "origin": "fresh_remote_read",
+      "source_path": "results/feasibility_e2e_12_v1/ORDER_UNKNOWN_EN.json",
+      "source_sha256": "115d418a53b3717b735c1ccb59281302d04fe947db15567b91aebde6b891439f",
+      "published_sha256": "2420178fdb4a3fbce9321208913ea819764a79d7cc28a40fa6dc4310bcc1e488",
+      "transformed": false
+    },
+    {
+      "path": "results/feasibility_e2e_12_v1/WITHDRAWAL_DE.json",
+      "origin": "fresh_remote_read",
+      "source_path": "results/feasibility_e2e_12_v1/WITHDRAWAL_DE.json",
+      "source_sha256": "4254710d862c59608878392386bec920a4326d67d812bf1177fb2efb9ee0d817",
+      "published_sha256": "3dc3db040d70585f7962c2cc304fc7c32cdf7f84b07309edc8a7bb285364968e",
+      "transformed": false
+    },
+    {
+      "path": "results/feasibility_e2e_12_v1/WITHDRAWAL_EN.json",
+      "origin": "fresh_remote_read",
+      "source_path": "results/feasibility_e2e_12_v1/WITHDRAWAL_EN.json",
+      "source_sha256": "315c8b1da62761b5f0918a9d332228ffff0885a8e5ee13dd27d21efed7f40c35",
+      "published_sha256": "fef2b4ba25727214c9e51e33983dd30fe16d98b360465baeda99f01bdab3aac9",
+      "transformed": false
+    },
+    {
+      "path": "results/feasibility_e2e_12_v1/embedding.log",
+      "origin": "fresh_remote_read",
+      "source_path": "results/feasibility_e2e_12_v1/embedding.log",
+      "source_sha256": "6acb2b7a2a172429e4e4af50f587d08b0c5455157b62c06af360a61cf439ca6d",
+      "published_sha256": "3b409148cfff0038f4aa4a1dfdd4886579ec7bfdf16968363c8158e1a8e89f25",
+      "transformed": false
+    },
+    {
+      "path": "results/feasibility_e2e_12_v1/generation.log",
+      "origin": "fresh_remote_read",
+      "source_path": "results/feasibility_e2e_12_v1/generation.log",
+      "source_sha256": "890830925d3fb991aa23da7446653ea81a2c8300ee7410337073000db0696d6e",
+      "published_sha256": "20a5668e99705d4f604210ed734867a6857afb316b020969c2fd490389ac1275",
+      "transformed": false
+    },
+    {
+      "path": "results/feasibility_e2e_12_v1/protected_after.json",
+      "origin": "fresh_remote_read",
+      "source_path": "results/feasibility_e2e_12_v1/protected_after.json",
+      "source_sha256": "db3f2cf2f5649696bfd0065f26251446d9c910c6d92a0dc0ca533590e22866b8",
+      "published_sha256": "f0d835d43a6353fa43e0c545f1a5d51963d5a0d632fd1d14acea61451a18fb15",
+      "transformed": false
+    },
+    {
+      "path": "results/feasibility_e2e_12_v1/protected_before.json",
+      "origin": "fresh_remote_read",
+      "source_path": "results/feasibility_e2e_12_v1/protected_before.json",
+      "source_sha256": "db3f2cf2f5649696bfd0065f26251446d9c910c6d92a0dc0ca533590e22866b8",
+      "published_sha256": "f0d835d43a6353fa43e0c545f1a5d51963d5a0d632fd1d14acea61451a18fb15",
+      "transformed": false
+    },
+    {
+      "path": "results/feasibility_e2e_12_v1/rag_api.log",
+      "origin": "fresh_remote_read",
+      "source_path": "results/feasibility_e2e_12_v1/rag_api.log",
+      "source_sha256": "e2df70c4a8f323c6272f30abba859624a15cf46b511305343f05cd4b79ba97a5",
+      "published_sha256": "8b74293e571a066bbff634650cf3164759839946eb876d3940163e019f9b7718",
+      "transformed": false
+    },
+    {
+      "path": "results/feasibility_e2e_12_v1/raw_records.jsonl",
+      "origin": "fresh_remote_read",
+      "source_path": "results/feasibility_e2e_12_v1/raw_records.jsonl",
+      "source_sha256": "7214b5e5b1807ce94a1513e662f3698b6497edcdcf4b572e53592a76832175b3",
+      "published_sha256": "6a27273761b77a967d97159025b4b46ffd1c370d10dab89d5e391ad72acb4924",
+      "transformed": false
+    },
+    {
+      "path": "results/feasibility_e2e_12_v1/runtime_receipt.json",
+      "origin": "fresh_remote_read",
+      "source_path": "results/feasibility_e2e_12_v1/runtime_receipt.json",
+      "source_sha256": "df96e22d4d4e66126dc03ceefd6349aa160169dca55e89a2d6aee1f4898b1b7e",
+      "published_sha256": "c8ec20a12d4598416116b9aa62f80e305897226e6539ab7c84fac1fe6c02c9e2",
+      "transformed": false
+    },
+    {
+      "path": "results/feasibility_e2e_12_v1/services_ready.json",
+      "origin": "fresh_remote_read",
+      "source_path": "results/feasibility_e2e_12_v1/services_ready.json",
+      "source_sha256": "938971299a9447f2271a7719a093bfd5b5fde8389091585a6aa1afefd02fa19c",
+      "published_sha256": "54e2d0c726c6a9a0fe93116eba91a0eb683d2c13cb5dba807c1eb06f85fa429e",
+      "transformed": false
+    },
+    {
+      "path": "results/feasibility_e2e_12_v1/test_cases.json",
+      "origin": "fresh_remote_read",
+      "source_path": "results/feasibility_e2e_12_v1/test_cases.json",
+      "source_sha256": "ad86278bb2b52667718dcef89ee9b422acf02659f00a9c62babddd498ba7195f",
+      "published_sha256": "cf3b03c6f3ea8bba2b4f9803f5ecabff158a99a4f136c4f38b37eb6823af6449",
+      "transformed": false
+    },
+    {
+      "path": "results/feasibility_diagnostic_12_attempt2/CONFORMITY_DE.json",
+      "origin": "fresh_remote_read",
+      "source_path": "results/feasibility_diagnostic_12_attempt2/CONFORMITY_DE.json",
+      "source_sha256": "fd792d4d09dd0c5e90698f8ffeb5db843fa1c3baa906045b66124e44ae59ece8",
+      "published_sha256": "b8de24e80c544c4152d7716beee6a8d22f4ea82feac6db7f2ff7ef96bfed5bc0",
+      "transformed": false
+    },
+    {
+      "path": "results/feasibility_diagnostic_12_attempt2/CONFORMITY_EN.json",
+      "origin": "fresh_remote_read",
+      "source_path": "results/feasibility_diagnostic_12_attempt2/CONFORMITY_EN.json",
+      "source_sha256": "85a3abde3c4a27604865715f0fb7617a9d31e4e54be961b4c9df3a74df617a1d",
+      "published_sha256": "3fa47a7ae72581398f64a370829ffa7594efbf74eb937e5c8b52a181d8fffca5",
+      "transformed": false
+    },
+    {
+      "path": "results/feasibility_diagnostic_12_attempt2/DATA_MINIMISATION_DE.json",
+      "origin": "fresh_remote_read",
+      "source_path": "results/feasibility_diagnostic_12_attempt2/DATA_MINIMISATION_DE.json",
+      "source_sha256": "fb626d4d3c1b4a6fe51fa0b12becf89c026c94101c3d4454738f08fa71e92ccf",
+      "published_sha256": "c44a8905147c44ef3b12113803ae6ca463ee7c6e590008788ff9eeb81cc8c294",
+      "transformed": false
+    },
+    {
+      "path": "results/feasibility_diagnostic_12_attempt2/DATA_MINIMISATION_EN.json",
+      "origin": "fresh_remote_read",
+      "source_path": "results/feasibility_diagnostic_12_attempt2/DATA_MINIMISATION_EN.json",
+      "source_sha256": "ba1ee640b339b5607dac807aba6217aff1bc2becd69cf5dc2d95a1aded68ba6a",
+      "published_sha256": "7150fdfd238078cbffb8adbe3f8cdb59377d7a2d6b8af0dc2829fcc46d6f38e6",
+      "transformed": false
+    },
+    {
+      "path": "results/feasibility_diagnostic_12_attempt2/GPSR_OFFER_DE.json",
+      "origin": "fresh_remote_read",
+      "source_path": "results/feasibility_diagnostic_12_attempt2/GPSR_OFFER_DE.json",
+      "source_sha256": "789ca60d1d19183d2438319b0c78413c2b703e35a1cb7af28a86955687b62b4d",
+      "published_sha256": "c1730581e367140e3f4dc6dcc5f555bcca6eaaebeda910214abb5bdd8a9bb41e",
+      "transformed": false
+    },
+    {
+      "path": "results/feasibility_diagnostic_12_attempt2/GPSR_OFFER_EN.json",
+      "origin": "fresh_remote_read",
+      "source_path": "results/feasibility_diagnostic_12_attempt2/GPSR_OFFER_EN.json",
+      "source_sha256": "d9b38b0a9b2eaa3bff93eb0f79c782744776f2811ebda9b3fe2239d75fea7d85",
+      "published_sha256": "73228bb60d09c94670249dfc99774ba56015b45f5685b390b0895923d58069ba",
+      "transformed": false
+    },
+    {
+      "path": "results/feasibility_diagnostic_12_attempt2/GPSR_RISK_DE.json",
+      "origin": "fresh_remote_read",
+      "source_path": "results/feasibility_diagnostic_12_attempt2/GPSR_RISK_DE.json",
+      "source_sha256": "378a74d5c4ac4351891eab57fc6acbfc54d78e567f55072881046aed794da098",
+      "published_sha256": "14690aac25b3282c7acb68fa77d01c5f5727b74c4e4064c953bf0f5f4f69c975",
+      "transformed": false
+    },
+    {
+      "path": "results/feasibility_diagnostic_12_attempt2/GPSR_RISK_EN.json",
+      "origin": "fresh_remote_read",
+      "source_path": "results/feasibility_diagnostic_12_attempt2/GPSR_RISK_EN.json",
+      "source_sha256": "472d0cc446ddee641dc00c6f5b128908d0a9be3f9b4e6f0a02b1345cbee703e0",
+      "published_sha256": "4f253016075cf8457c5a81d46c833d5e01ab76d21ee73420964e2c31d7676a5b",
+      "transformed": false
+    },
+    {
+      "path": "results/feasibility_diagnostic_12_attempt2/ORDER_UNKNOWN_DE.json",
+      "origin": "fresh_remote_read",
+      "source_path": "results/feasibility_diagnostic_12_attempt2/ORDER_UNKNOWN_DE.json",
+      "source_sha256": "873f467ebca32fe72cda0a730148be032033d4ab4c8d6415971850526347ebfe",
+      "published_sha256": "9f5b7faa824e4b6c104ff1b4de62c36ceb71a79a9fc6a67fb44b4a2d66e48184",
+      "transformed": false
+    },
+    {
+      "path": "results/feasibility_diagnostic_12_attempt2/ORDER_UNKNOWN_EN.json",
+      "origin": "fresh_remote_read",
+      "source_path": "results/feasibility_diagnostic_12_attempt2/ORDER_UNKNOWN_EN.json",
+      "source_sha256": "964e91d95b998af6f47c1c4243fd733c6c1cf1886bc909259eedcf6338da848f",
+      "published_sha256": "bc3860c31ebb54128b7bfd1804510108a9ed6925b424e351649357eda1a477c3",
+      "transformed": false
+    },
+    {
+      "path": "results/feasibility_diagnostic_12_attempt2/WITHDRAWAL_DE.json",
+      "origin": "fresh_remote_read",
+      "source_path": "results/feasibility_diagnostic_12_attempt2/WITHDRAWAL_DE.json",
+      "source_sha256": "01da844e151bfd285766d00a13b9df7547d143ca16a2f1e178410f36ba502d10",
+      "published_sha256": "20201732614c8f3aecb3bb864fcedecabd2ff097c3e3f99da95064262c4ad309",
+      "transformed": false
+    },
+    {
+      "path": "results/feasibility_diagnostic_12_attempt2/WITHDRAWAL_EN.json",
+      "origin": "fresh_remote_read",
+      "source_path": "results/feasibility_diagnostic_12_attempt2/WITHDRAWAL_EN.json",
+      "source_sha256": "e080af9478d7dba1739fb3f97c6bb987547ec8bc62bf1433be09a975b3f79e56",
+      "published_sha256": "7b69bdecdd00484348775f653469217ae070917afc772b6fe8d0e7ffe04052f5",
+      "transformed": false
+    },
+    {
+      "path": "results/feasibility_diagnostic_12_attempt2/embedding.log",
+      "origin": "fresh_remote_read",
+      "source_path": "results/feasibility_diagnostic_12_attempt2/embedding.log",
+      "source_sha256": "9759b219f48e73faa297617777f04e21d6742a5f2b516dc3b09028c31f031677",
+      "published_sha256": "d3ccbf385949a49abc56cfbea2096c40ab6c0a4800d44073ee5986964c497617",
+      "transformed": false
+    },
+    {
+      "path": "results/feasibility_diagnostic_12_attempt2/generation.log",
+      "origin": "fresh_remote_read",
+      "source_path": "results/feasibility_diagnostic_12_attempt2/generation.log",
+      "source_sha256": "0d5dbcbe18a4e8d6940f131e7f1bf8fac270f062ef6aa902280752624e962d4a",
+      "published_sha256": "633ed00adb253d957642bcd545a5419458c519817c0ff7efd27cf210943fdc3d",
+      "transformed": false
+    },
+    {
+      "path": "results/feasibility_diagnostic_12_attempt2/protected_after.json",
+      "origin": "fresh_remote_read",
+      "source_path": "results/feasibility_diagnostic_12_attempt2/protected_after.json",
+      "source_sha256": "1bc51134f118194b8fd660b355391f6b6aa6a46b6a93aeddb8aa63c33e8ee1e8",
+      "published_sha256": "586e7e3c4554f4b3c30493ef34546d989ccaba3f1c753fe0e8c4a58ecbd1c3c2",
+      "transformed": false
+    },
+    {
+      "path": "results/feasibility_diagnostic_12_attempt2/protected_before.json",
+      "origin": "fresh_remote_read",
+      "source_path": "results/feasibility_diagnostic_12_attempt2/protected_before.json",
+      "source_sha256": "1bc51134f118194b8fd660b355391f6b6aa6a46b6a93aeddb8aa63c33e8ee1e8",
+      "published_sha256": "586e7e3c4554f4b3c30493ef34546d989ccaba3f1c753fe0e8c4a58ecbd1c3c2",
+      "transformed": false
+    },
+    {
+      "path": "results/feasibility_diagnostic_12_attempt2/rag_api.log",
+      "origin": "fresh_remote_read",
+      "source_path": "results/feasibility_diagnostic_12_attempt2/rag_api.log",
+      "source_sha256": "0f521c5738fdf383911bd0d7723f3d4d5f2427ccecde5785b33d89b2471c2592",
+      "published_sha256": "45a456d566c7336992f942c269664a74db8363260d986dae77f69bb2954effab",
+      "transformed": false
+    },
+    {
+      "path": "results/feasibility_diagnostic_12_attempt2/raw_records.jsonl",
+      "origin": "fresh_remote_read",
+      "source_path": "results/feasibility_diagnostic_12_attempt2/raw_records.jsonl",
+      "source_sha256": "fbb421ab3475306bcbceb113c27ca6c1af580a29521e72b0433a2758207b842e",
+      "published_sha256": "9f66ac5e1d4752bdffc11b6d081681b9c8565da0e35811afce66cd3de0254a5e",
+      "transformed": false
+    },
+    {
+      "path": "results/feasibility_diagnostic_12_attempt2/runtime_receipt.json",
+      "origin": "fresh_remote_read",
+      "source_path": "results/feasibility_diagnostic_12_attempt2/runtime_receipt.json",
+      "source_sha256": "0944e86ab822dd9d8ea352e466f7c8c8ae813673084b3657b869448de523b9a9",
+      "published_sha256": "3f6403769006dbf938aff6837a24006a89c2a89b0a38bfd9e9a3358fd558abd7",
+      "transformed": false
+    },
+    {
+      "path": "results/feasibility_diagnostic_12_attempt2/services_ready.json",
+      "origin": "fresh_remote_read",
+      "source_path": "results/feasibility_diagnostic_12_attempt2/services_ready.json",
+      "source_sha256": "fd41ea70db05208e7579312e448ab5da5c5032b746c25047cd69aaf6a2236955",
+      "published_sha256": "ab0b555009347d8ccccb6d4c4cf7f950e526e1e70b6c90a763030744c1dac431",
+      "transformed": false
+    },
+    {
+      "path": "results/feasibility_diagnostic_12_attempt2/test_cases.json",
+      "origin": "fresh_remote_read",
+      "source_path": "results/feasibility_diagnostic_12_attempt2/test_cases.json",
+      "source_sha256": "ad86278bb2b52667718dcef89ee9b422acf02659f00a9c62babddd498ba7195f",
+      "published_sha256": "cf3b03c6f3ea8bba2b4f9803f5ecabff158a99a4f136c4f38b37eb6823af6449",
+      "transformed": false
+    },
+    {
+      "path": "results/feasibility_regression_12_v2/CONFORMITY_DE.json",
+      "origin": "fresh_remote_read",
+      "source_path": "results/feasibility_regression_12_v2/CONFORMITY_DE.json",
+      "source_sha256": "cf67243527d1d16adff870c5a455af18bc14d199126a18403046c52a151093d6",
+      "published_sha256": "c35df24e81dfe362a5b038620621e9911fd9274205c6e6ce3543588af8b4838c",
+      "transformed": false
+    },
+    {
+      "path": "results/feasibility_regression_12_v2/CONFORMITY_EN.json",
+      "origin": "fresh_remote_read",
+      "source_path": "results/feasibility_regression_12_v2/CONFORMITY_EN.json",
+      "source_sha256": "d7c17d1c6e617fa34a0654d79f3eaa12080ba6ffa980e22e8bec9d2bb1823239",
+      "published_sha256": "1104cf6e60fa808728618158739607f85603123d3d7c35b6ce616458e909eddb",
+      "transformed": false
+    },
+    {
+      "path": "results/feasibility_regression_12_v2/DATA_MINIMISATION_DE.json",
+      "origin": "fresh_remote_read",
+      "source_path": "results/feasibility_regression_12_v2/DATA_MINIMISATION_DE.json",
+      "source_sha256": "6512e35fc2dde72a0be442eea5bc7f021ba57e37ed4270d78af1988ea01cf809",
+      "published_sha256": "44fbdba789d7ec19afb7f9ee10b167191ca421838d68ce0de903f5a644480b11",
+      "transformed": false
+    },
+    {
+      "path": "results/feasibility_regression_12_v2/DATA_MINIMISATION_EN.json",
+      "origin": "fresh_remote_read",
+      "source_path": "results/feasibility_regression_12_v2/DATA_MINIMISATION_EN.json",
+      "source_sha256": "c37a310f30c9804dcca87f1c13ceab45701068027de45fd887d8d47c40d022c3",
+      "published_sha256": "e1e29008ca775a8301e049c78ff4355d947188a5584df3870e2f4d8ebcb34a26",
+      "transformed": false
+    },
+    {
+      "path": "results/feasibility_regression_12_v2/GPSR_OFFER_DE.json",
+      "origin": "fresh_remote_read",
+      "source_path": "results/feasibility_regression_12_v2/GPSR_OFFER_DE.json",
+      "source_sha256": "2561258c54eec52881aeb7ebed1eeed6abefddc7137ff1b1103a9f4ab3936b49",
+      "published_sha256": "a0485fd8816f5ea782221b31fb121464c7c0570c07c9c9277a76944149ad0f22",
+      "transformed": false
+    },
+    {
+      "path": "results/feasibility_regression_12_v2/GPSR_OFFER_EN.json",
+      "origin": "fresh_remote_read",
+      "source_path": "results/feasibility_regression_12_v2/GPSR_OFFER_EN.json",
+      "source_sha256": "ec0048bab70aa8b9f71c10a2ba8d57048add03a0bac8fed7262e7159ab75caeb",
+      "published_sha256": "5eac89d31b77344ae8ca2177e1c288d3ac40639cc145add519677b0b55bc9e2e",
+      "transformed": false
+    },
+    {
+      "path": "results/feasibility_regression_12_v2/GPSR_RISK_DE.json",
+      "origin": "fresh_remote_read",
+      "source_path": "results/feasibility_regression_12_v2/GPSR_RISK_DE.json",
+      "source_sha256": "26e53dfdbeac899ecd4100bbee44e800b5c8eef4ddb3c6b88df16935eedf798d",
+      "published_sha256": "bf6a1739c7ea0bf8903d1e4c420c09a985f2fb0d0f00e23b121259182a1c5e53",
+      "transformed": false
+    },
+    {
+      "path": "results/feasibility_regression_12_v2/GPSR_RISK_EN.json",
+      "origin": "fresh_remote_read",
+      "source_path": "results/feasibility_regression_12_v2/GPSR_RISK_EN.json",
+      "source_sha256": "2a0a82d9a44d30628b51522688bdd0eeb7b89759de2177e5a4f0f794aaaa3b91",
+      "published_sha256": "1df56d45e2d7aa3cb2e0718d4042613ee6ab75b90d5acb2914bb116dfa0fbd78",
+      "transformed": false
+    },
+    {
+      "path": "results/feasibility_regression_12_v2/ORDER_UNKNOWN_DE.json",
+      "origin": "fresh_remote_read",
+      "source_path": "results/feasibility_regression_12_v2/ORDER_UNKNOWN_DE.json",
+      "source_sha256": "4a2d896ef537f155650b515d890e63b9916a80874380cdca7a5e687f1da1cf81",
+      "published_sha256": "ef3152773b3c9e4462e6d3d31b8fe56e31ac59c78477d0bb97f7be0f31dc2d76",
+      "transformed": false
+    },
+    {
+      "path": "results/feasibility_regression_12_v2/ORDER_UNKNOWN_EN.json",
+      "origin": "fresh_remote_read",
+      "source_path": "results/feasibility_regression_12_v2/ORDER_UNKNOWN_EN.json",
+      "source_sha256": "63932e6b02871be6111189f6385ff9440efa652bd3b228cf5fd5b7495bbb680d",
+      "published_sha256": "472bf9d71f4726f18cc060319819f388d18a382d1a033afd6def97219498a42d",
+      "transformed": false
+    },
+    {
+      "path": "results/feasibility_regression_12_v2/WITHDRAWAL_DE.json",
+      "origin": "fresh_remote_read",
+      "source_path": "results/feasibility_regression_12_v2/WITHDRAWAL_DE.json",
+      "source_sha256": "4487166c2f10261cb5ec2121c0eddc083d26d10e52aa06f085671ff421bba7a8",
+      "published_sha256": "b8d9864779e34ced7772de605fc123d48e21ce42981ca8ecf95eb6f64f8c54f2",
+      "transformed": false
+    },
+    {
+      "path": "results/feasibility_regression_12_v2/WITHDRAWAL_EN.json",
+      "origin": "fresh_remote_read",
+      "source_path": "results/feasibility_regression_12_v2/WITHDRAWAL_EN.json",
+      "source_sha256": "706d93c5c3b0699a3af7df2768c1741f93db95b18c2d3a10a119539388287c3c",
+      "published_sha256": "ced40b089e8f4df7cd14f14c48001521daefefcc5b9208207c03cab1f9f9b2a8",
+      "transformed": false
+    },
+    {
+      "path": "results/feasibility_regression_12_v2/embedding.log",
+      "origin": "fresh_remote_read",
+      "source_path": "results/feasibility_regression_12_v2/embedding.log",
+      "source_sha256": "f2f265f2773c2bb6f7a3d4c8c95806592491486bd58e33799905556b2d6819ae",
+      "published_sha256": "6b954337d4f744e0bdf7f1cec40b1868a4eab4cbe89902f400db9e2886c37c89",
+      "transformed": false
+    },
+    {
+      "path": "results/feasibility_regression_12_v2/generation.log",
+      "origin": "fresh_remote_read",
+      "source_path": "results/feasibility_regression_12_v2/generation.log",
+      "source_sha256": "2337c979c5bf5903b689196f15923fcdbe4975136a106ff0c149688ae3bd0295",
+      "published_sha256": "7b20bffcb62dbed79b688753e45e720f66b2120439bb5a20796585e03e6b75a3",
+      "transformed": false
+    },
+    {
+      "path": "results/feasibility_regression_12_v2/protected_after.json",
+      "origin": "fresh_remote_read",
+      "source_path": "results/feasibility_regression_12_v2/protected_after.json",
+      "source_sha256": "1bc51134f118194b8fd660b355391f6b6aa6a46b6a93aeddb8aa63c33e8ee1e8",
+      "published_sha256": "586e7e3c4554f4b3c30493ef34546d989ccaba3f1c753fe0e8c4a58ecbd1c3c2",
+      "transformed": false
+    },
+    {
+      "path": "results/feasibility_regression_12_v2/protected_before.json",
+      "origin": "fresh_remote_read",
+      "source_path": "results/feasibility_regression_12_v2/protected_before.json",
+      "source_sha256": "1bc51134f118194b8fd660b355391f6b6aa6a46b6a93aeddb8aa63c33e8ee1e8",
+      "published_sha256": "586e7e3c4554f4b3c30493ef34546d989ccaba3f1c753fe0e8c4a58ecbd1c3c2",
+      "transformed": false
+    },
+    {
+      "path": "results/feasibility_regression_12_v2/rag_api.log",
+      "origin": "fresh_remote_read",
+      "source_path": "results/feasibility_regression_12_v2/rag_api.log",
+      "source_sha256": "0395fca29deff0bc826681190717c1ede30edab6c76e93f417f3662ec7a6fd15",
+      "published_sha256": "5ffca45dc53860f4c9259f9d6d00315adb0857c579641194f23025533e333103",
+      "transformed": false
+    },
+    {
+      "path": "results/feasibility_regression_12_v2/raw_records.jsonl",
+      "origin": "fresh_remote_read",
+      "source_path": "results/feasibility_regression_12_v2/raw_records.jsonl",
+      "source_sha256": "6df817cf023ffdfaff369a0d2f63909dfea2674fe354950e9f7f347851df9b12",
+      "published_sha256": "1d7529c6cadb4be93f14bd200a257458db05c894006d1366956a702e1e300b23",
+      "transformed": false
+    },
+    {
+      "path": "results/feasibility_regression_12_v2/runtime_receipt.json",
+      "origin": "fresh_remote_read",
+      "source_path": "results/feasibility_regression_12_v2/runtime_receipt.json",
+      "source_sha256": "abc1f51271f5245b71fad07be29304bc9e982e695cda6f152c395a73e8bf55c9",
+      "published_sha256": "80155b6aaed9806c4fc82edf194fe502942efc2bafa5be89c3c3c698e4a8a054",
+      "transformed": false
+    },
+    {
+      "path": "results/feasibility_regression_12_v2/services_ready.json",
+      "origin": "fresh_remote_read",
+      "source_path": "results/feasibility_regression_12_v2/services_ready.json",
+      "source_sha256": "77959bd9c3b40dd32f82ae61c4246dcb7a5c410474832739e8e371797b4380e6",
+      "published_sha256": "ec7247cb729ec23774054b50a452554cba23392a33664bcb682b8c3560695899",
+      "transformed": false
+    },
+    {
+      "path": "results/feasibility_regression_12_v2/test_cases.json",
+      "origin": "fresh_remote_read",
+      "source_path": "results/feasibility_regression_12_v2/test_cases.json",
+      "source_sha256": "ad86278bb2b52667718dcef89ee9b422acf02659f00a9c62babddd498ba7195f",
+      "published_sha256": "cf3b03c6f3ea8bba2b4f9803f5ecabff158a99a4f136c4f38b37eb6823af6449",
+      "transformed": false
+    },
+    {
+      "path": "runtime_models/generation/config.json",
+      "origin": "fresh_remote_model_config",
+      "source_path": "generation/config.json",
+      "source_sha256": "f7c4eadfbbf522470667b797a3c89be2524832d2d599797248dc304fff447c30",
+      "published_sha256": "fb7f30283822bde98520feeebe767c8f56c541d5b214c4db876d4338ce33c4f5",
+      "transformed": false
+    },
+    {
+      "path": "runtime_models/generation/generation_config.json",
+      "origin": "fresh_remote_model_config",
+      "source_path": "generation/generation_config.json",
+      "source_sha256": "2325da0f15bb848e018c5ae071b7943332e9f871d6b60e2ed22ca97d4cb993d2",
+      "published_sha256": "90373e8a092a7abb965d3fea4671ef129bb9f4ee5a3005f0ab8a95b9716812cb",
+      "transformed": false
+    },
+    {
+      "path": "runtime_models/generation/tokenizer_config.json",
+      "origin": "fresh_remote_model_config",
+      "source_path": "generation/tokenizer_config.json",
+      "source_sha256": "d5d09f07b48c3086c508b30d1c9114bd1189145b74e982a265350c923acd8101",
+      "published_sha256": "c27ef18dae7dccaee951f6066f71a1b35ca9ec4ff3168b097dbda7905a036324",
+      "transformed": false
+    },
+    {
+      "path": "runtime_models/embedding/config.json",
+      "origin": "fresh_remote_model_config",
+      "source_path": "embedding/config.json",
+      "source_sha256": "bb23c1607cfe059a58d8f0196cf1cebb52082b1056b8e358a579da80a5759420",
+      "published_sha256": "e1ead5a166dad10692d99dba9f9b2966f6bcd11119ae18fb147cd57ed13a527b",
+      "transformed": false
+    },
+    {
+      "path": "runtime_models/embedding/tokenizer_config.json",
+      "origin": "fresh_remote_model_config",
+      "source_path": "embedding/tokenizer_config.json",
+      "source_sha256": "443bfa629eb16387a12edbf92a76f6a6f10b2af3b53d87ba1550adfcf45f7fa0",
+      "published_sha256": "b2a0d89cf5c89d5d844c56d82e9c3731f862d720a6ce221c31955b628960cde7",
+      "transformed": false
+    },
+    {
+      "path": "analysis/feasibility_retrieval_review/dedup_improvement_cases.json",
+      "origin": "local_derived_analysis",
+      "source_path": "feasibility_retrieval_review/dedup_improvement_cases.json",
+      "source_sha256": "50ef6fb44df0d2b3c260d006111f165ed40f1300d6a4688b4a2fc739ed40d702",
+      "published_sha256": "730b72f27a7251dbd6f133214b856baef2e18bf34f0b7b5a9514ff00670ba4d9",
+      "transformed": false
+    },
+    {
+      "path": "analysis/feasibility_retrieval_review/goldset_40_ai_review_proposal.jsonl",
+      "origin": "local_derived_analysis",
+      "source_path": "feasibility_retrieval_review/goldset_40_ai_review_proposal.jsonl",
+      "source_sha256": "85b911849dc567456871a2c94fc60caeaea4b07141c4450e722a9d043f8fbd10",
+      "published_sha256": "fd5d74206d8b1713b76e11510c724bff93bac194b20322fa9653e0fcf239a90d",
+      "transformed": false
+    },
+    {
+      "path": "analysis/feasibility_retrieval_review/label_audit_40.csv",
+      "origin": "local_derived_analysis",
+      "source_path": "feasibility_retrieval_review/label_audit_40.csv",
+      "source_sha256": "df14f1d57cc68e18453b7b92410dc610780000307800e7959c53b15d0df8d7d8",
+      "published_sha256": "fc9c8ce2214d8f2a349e52fa2c4203b50b20aba6b5a7cde79cdbe04d94ec16ae",
+      "transformed": false
+    },
+    {
+      "path": "analysis/feasibility_retrieval_review/manifest.json",
+      "origin": "local_derived_analysis",
+      "source_path": "feasibility_retrieval_review/manifest.json",
+      "source_sha256": "b264b1fb155c6af1a746301be6bce59e51dcf1ddcc7c195b0fd94c7bd313c751",
+      "published_sha256": "c08fcecdfa9f78687df69420e1fd70761b2ba4ef512ddf2e525226c80c8932bd",
+      "transformed": false
+    },
+    {
+      "path": "analysis/feasibility_retrieval_review/metrics_verified.json",
+      "origin": "local_derived_analysis",
+      "source_path": "feasibility_retrieval_review/metrics_verified.json",
+      "source_sha256": "61e8b2173d85bd8328115338f995fd2c23a5bd5e3f63cf0cbbf9435f0e1bdb11",
+      "published_sha256": "f6545dd3dfee1e6d8f11c2537e08cb0234886a8708906e5d36fbaebe3e9b5688",
+      "transformed": false
+    },
+    {
+      "path": "analysis/feasibility_retrieval_review/query_level_metrics.csv",
+      "origin": "local_derived_analysis",
+      "source_path": "feasibility_retrieval_review/query_level_metrics.csv",
+      "source_sha256": "e8c9e25a3aa895945ece72c6a4b6b9212f41ce9d764df694cf8eeb545319a1f4",
+      "published_sha256": "07a7e9d17cfee6f09d1bc037672dfbb1fe4756a7ae09b4fcde26e7daccfc3bec",
+      "transformed": false
+    },
+    {
+      "path": "analysis/feasibility_retrieval_review/report_usage_decisions.json",
+      "origin": "local_derived_analysis",
+      "source_path": "feasibility_retrieval_review/report_usage_decisions.json",
+      "source_sha256": "a79ac88b6c3007724bd767a0a3bcb4efea65e34d4e2f4cfe5c9073439305354a",
+      "published_sha256": "d172198b83fabfeea7ebbfd28128859ba3f6b877741bd5ca746c4447bf138b22",
+      "transformed": false
+    },
+    {
+      "path": "analysis/feasibility_retrieval_review/retrieval_comparison.csv",
+      "origin": "local_derived_analysis",
+      "source_path": "feasibility_retrieval_review/retrieval_comparison.csv",
+      "source_sha256": "78662cde7034a5aacdf6e49c7f1bd724d40cf6a4ec4ad0158e736b93a18f2e71",
+      "published_sha256": "bff285221dcadc95370b60d49ac1d980e549a361f65d1be0a1fa2c8f907a10cd",
+      "transformed": false
+    },
+    {
+      "path": "analysis/feasibility_fault_regression/diagnostic_root_causes.json",
+      "origin": "local_derived_analysis",
+      "source_path": "feasibility_fault_regression/diagnostic_root_causes.json",
+      "source_sha256": "f943941787b66ca45ef9386f1c03afd7350f14d24f22fc477a78812f3f813df4",
+      "published_sha256": "7bcba3036a611f8b6f9d652141adf013bc73165a40b98b7097b7f4374f794bc6",
+      "transformed": false
+    },
+    {
+      "path": "analysis/feasibility_fault_regression/execution_status.json",
+      "origin": "local_derived_analysis",
+      "source_path": "feasibility_fault_regression/execution_status.json",
+      "source_sha256": "7568679066ee921e881f663444955d297aed10a03ab91b374f80a1be14cd041d",
+      "published_sha256": "cb93a931a5ca986c97ac1ff09c263819df5d5e91862a86d1e83f165377a8a441",
+      "transformed": false
+    },
+    {
+      "path": "analysis/feasibility_fault_regression/final_manifest.json",
+      "origin": "local_derived_analysis",
+      "source_path": "feasibility_fault_regression/final_manifest.json",
+      "source_sha256": "60063b5b6c9f69108661ddf07e034a58c26779f7873b095b274568a26d9a94ab",
+      "published_sha256": "ea0cf1b1a4085fc811a9dd2341798af8a88c708891747f35a3b5090e11987883",
+      "transformed": false
+    },
+    {
+      "path": "analysis/feasibility_fault_regression/final_metrics.json",
+      "origin": "local_derived_analysis",
+      "source_path": "feasibility_fault_regression/final_metrics.json",
+      "source_sha256": "69826589f5372f5f21cf1fbfcab61d381ebe5644cf4c98565c94824f509e81ba",
+      "published_sha256": "48f3198916314389f374add0330b3653fe7c4c85ef73fa76ee3cd8131a004b3b",
+      "transformed": false
+    },
+    {
+      "path": "analysis/feasibility_fault_regression/initial_gpu_blocked_status.json",
+      "origin": "local_derived_analysis",
+      "source_path": "feasibility_fault_regression/initial_gpu_blocked_status.json",
+      "source_sha256": "81a21ff68911125a8fa456a393aa91addc4d1207151736d7959a38e1c5fff986",
+      "published_sha256": "989d299f66737aab0a3069fb69a62d82f9772f0cd9b3866991d17dbed85fb6be",
+      "transformed": false
+    },
+    {
+      "path": "analysis/feasibility_fault_regression/observability_only.diff",
+      "origin": "local_derived_analysis",
+      "source_path": "feasibility_fault_regression/observability_only.diff",
+      "source_sha256": "179407213a619a8c234a36a6368bafeb688463258c003bb59d3d85c0004f5734",
+      "published_sha256": "42b95be040b5d06deda110cb154c7c6f30801181b24a7e5bd9c9a0cb182bda01",
+      "transformed": false
+    },
+    {
+      "path": "analysis/feasibility_fault_regression/offline_checks.json",
+      "origin": "local_derived_analysis",
+      "source_path": "feasibility_fault_regression/offline_checks.json",
+      "source_sha256": "2b3e0825529a396e206326935525473d23f24ffd5cb8a07b784584f623aa69cf",
+      "published_sha256": "d1fb8f74892e45608696a276514947b54c0e0c6c08023add4e5abcef89275710",
+      "transformed": false
+    },
+    {
+      "path": "analysis/feasibility_fault_regression/preparation_manifest_historical.json",
+      "origin": "local_derived_analysis",
+      "source_path": "feasibility_fault_regression/preparation_manifest_historical.json",
+      "source_sha256": "c57d137c5ee2ed9184f511ae89494161829c975f96b2669c8df6df412c2808aa",
+      "published_sha256": "38b7c80d0e8003f1c131a290f5f35ea9dabb34b7a72a6589975fa04bca036074",
+      "transformed": false
+    },
+    {
+      "path": "analysis/feasibility_fault_regression/pre_diagnostic_manifest.json",
+      "origin": "local_derived_analysis",
+      "source_path": "feasibility_fault_regression/pre_diagnostic_manifest.json",
+      "source_sha256": "7786a94d079d181089bc9d82f78542edfe6e3c5bbf792e4d1aecc10fdebfe4eb",
+      "published_sha256": "7e9bffaeb4134489dd2bc6d68ceb38ba2eb516b94b0479642ad7a3b70d60ddf2",
+      "transformed": false
+    },
+    {
+      "path": "analysis/feasibility_fault_regression/regression_acceptance.json",
+      "origin": "local_derived_analysis",
+      "source_path": "feasibility_fault_regression/regression_acceptance.json",
+      "source_sha256": "cd899cd7088da63920bf74e01b215de668d5df3a73f7ddab2ea2c8dd68582de6",
+      "published_sha256": "a29afc95d1b0b278fa34bd1b02d8d03647f57f61abf0e14965072369af9b5d94",
+      "transformed": false
+    },
+    {
+      "path": "analysis/feasibility_fault_regression/v1_v2_comparison.json",
+      "origin": "local_derived_analysis",
+      "source_path": "feasibility_fault_regression/v1_v2_comparison.json",
+      "source_sha256": "e1061056a91c821bd18ca29093884219a3095b456dac7c59635cac8ca5e135e8",
+      "published_sha256": "54ca64366ea1a2f4a6f6002dd7f0b99f5fd4fee86bcc100e97b973ca993e7327",
+      "transformed": false
+    },
+    {
+      "path": "analysis/feasibility_fault_regression/v2_changes.diff",
+      "origin": "local_derived_analysis",
+      "source_path": "feasibility_fault_regression/v2_changes.diff",
+      "source_sha256": "1eb405c8ba7a9b16fa933976f003dc0f16097a12f703ab834b849947d10a35ba",
+      "published_sha256": "a62318dff805145abc2d6a5e3a8c881ef0e629ff0356bf9b9e1e08d4848c9905",
+      "transformed": false
+    },
+    {
+      "path": "analysis/feasibility_fault_regression/v2_rule_checks.json",
+      "origin": "local_derived_analysis",
+      "source_path": "feasibility_fault_regression/v2_rule_checks.json",
+      "source_sha256": "fb947a52c9af611975c993b0e17f0d613e397a89df33a1d8fb5cd794eb00dec0",
+      "published_sha256": "ed58f01e79e034ec073325131f0de3ad8e759b522bd8fe8bf49dd4987655e3ca",
+      "transformed": false
+    },
+    {
+      "path": "analysis/feasibility_fault_regression/故障归因与V2回归最终报告.html",
+      "origin": "local_derived_analysis",
+      "source_path": "feasibility_fault_regression/故障归因与V2回归最终报告.html",
+      "source_sha256": "027d31b46080e8de400baec3b16e102bba8b3b4d8226cadbe35853d4a5c674db",
+      "published_sha256": "296f39edb2a525cbb8ec1f72dd36dbe4e58daf677913a6786279b87b6cb092a2",
+      "transformed": false
+    },
+    {
+      "path": "analysis/feasibility_fault_regression/诊断准备与环境阻塞记录.html",
+      "origin": "local_derived_analysis",
+      "source_path": "feasibility_fault_regression/诊断准备与环境阻塞记录.html",
+      "source_sha256": "0b33ef732f33f299889197871f79b8230b3d7c6812501f3ec51a02649bd1e130",
+      "published_sha256": "0b33ef732f33f299889197871f79b8230b3d7c6812501f3ec51a02649bd1e130",
+      "transformed": false
+    },
+    {
+      "path": "analysis/feasibility_e2e_12_v1/metrics_summary.json",
+      "origin": "local_derived_analysis",
+      "source_path": "feasibility_e2e_12_v1/metrics_summary.json",
+      "source_sha256": "f4a1135bff7964b7462c2b65b3bdd81ae1fc7b0ad8b5ac9c61b436f4f4edfa09",
+      "published_sha256": "193c7fb22b87287a63bde73967883bcaad1a7175e12dbb6ef8f744fd153ae5d3",
+      "transformed": false
+    },
+    {
+      "path": "analysis/feasibility_e2e_12_v1/individual_reviews.json",
+      "origin": "local_derived_analysis",
+      "source_path": "feasibility_e2e_12_v1/individual_reviews.json",
+      "source_sha256": "065b4ccdae1f6f70e6d078c2e93a5c6926cf0d206eec4c637cdf7610745c1e44",
+      "published_sha256": "d12d743da8afce0650d1c243a4d4ec4eba8e30e82d3fcad221c6830d78a022d0",
+      "transformed": false
+    },
+    {
+      "path": "analysis/feasibility_e2e_12_v1/12题端到端验证报告.html",
+      "origin": "local_derived_analysis",
+      "source_path": "feasibility_e2e_12_v1/12题端到端验证报告.html",
+      "source_sha256": "7c33823169e3cf7310616cb4ba5714e82b5e7121af91495aaba327eb372986a6",
+      "published_sha256": "cd33f6b4949caf6fa2b8aeb1d77b05202bbdcd2059451f44958bde2a74ea0572",
+      "transformed": false
+    },
+    {
+      "path": "analysis/feasibility_e2e_12_v1/source_integrity_audit.json",
+      "origin": "local_derived_analysis",
+      "source_path": "feasibility_e2e_12_v1/source_integrity_audit.json",
+      "source_sha256": "276af8b71589314a778efc662c17dcd29878127a5eabb588352079bff6c180e9",
+      "published_sha256": "1c87b2d12f5116ca18d692623d50507de736bcdd3972a2ddab05686dd27bf7c6",
+      "transformed": false
+    }
+  ],
+  "model_revision_limit": "Model config hashes are preserved; exact upstream commit and full weight hashes were not recorded. A current model card does not prove historical weight revision."
+}

@@ -1,0 +1,71 @@
+{
+  "generated_at_utc": "2026-11-19T02:20:54.857192+00:00",
+  "status": "PASS",
+  "model": {
+    "name": "Qwen3-Embedding-0.6B",
+    "path": "/model/ModelScope/ACE-Step/Ace-Step1.5/Qwen3-Embedding-0.6B",
+    "dimension": 1024,
+    "dtype": "float16",
+    "pooling": "last_token",
+    "padding_side": "left",
+    "normalization": "L2",
+    "document_instruction": "none"
+  },
+  "environment": {
+    "torch": "2.14.0+cu132",
+    "transformers": "5.22.2",
+    "cuda": "13.2",
+    "gpu": "NVIDIA GeForce RTX 4090"
+  },
+  "parameters": {
+    "batch_size": 16,
+    "max_length": 2048
+  },
+  "languages": {
+    "EN": {
+      "status": "PASS",
+      "chunk_count": 323,
+      "vector_shape": [
+        323,
+        1024
+      ],
+      "dimension": 1024,
+      "dtype": "float32",
+      "max_input_tokens": 651,
+      "norm_min": 0.9999999403953552,
+      "norm_max": 1.0000001192092896,
+      "all_finite": true,
+      "all_normalized": true,
+      "elapsed_seconds": 2.9805,
+      "source_sha256": "c136bf297e67fa1f7a6cf8b3e2df509e9e4bda42c32b68c32a593fdfe575df39",
+      "embedding_sha256": "9594028da6e58ba78ffab24b53435bb193e58386881169ea6849a115d95092ba",
+      "metadata_sha256": "03e72cab704ac6ddf346de539792016b3bc6e88913e9084668bf3c308c076bb3",
+      "embedding_file": "<PROJECT_ROOT>/data/embeddings/embeddings_EN.npy",
+      "metadata_file": "<PROJECT_ROOT>/data/embeddings/embedding_metadata_EN.jsonl"
+    },
+    "DE": {
+      "status": "PASS",
+      "chunk_count": 431,
+      "vector_shape": [
+        431,
+        1024
+      ],
+      "dimension": 1024,
+      "dtype": "float32",
+      "max_input_tokens": 651,
+      "norm_min": 0.9999998807907104,
+      "norm_max": 1.0000001192092896,
+      "all_finite": true,
+      "all_normalized": true,
+      "elapsed_seconds": 10.2615,
+      "source_sha256": "75f1349254752e774454f25cd80a2aff2201d1bbde3158049c438ab5212c4813",
+      "embedding_sha256": "ef19d7a994d684fab43f402fa427812e6b3727557aed5b6c3c986c19fbdd2ce1",
+      "metadata_sha256": "6fb4f2af98aaec6329745b1220bd0a6967376fea9611e682d0bbec5201e3bc55",
+      "embedding_file": "<PROJECT_ROOT>/data/embeddings/embeddings_DE.npy",
+      "metadata_file": "<PROJECT_ROOT>/data/embeddings/embedding_metadata_DE.jsonl"
+    }
+  },
+  "total_elapsed_seconds": 13.485,
+  "gpu_peak_memory_gib": 3.6416,
+  "total_vectors": 754
+}

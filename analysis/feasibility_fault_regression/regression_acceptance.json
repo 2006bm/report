@@ -1,0 +1,42 @@
+[
+  {
+    "item": "德语瑕疵救济核心证据",
+    "status": "PASS",
+    "evidence": "L03第13条由上下文缺失变为排序首位并纳入全文。"
+  },
+  {
+    "item": "引用可交付性",
+    "status": "FAIL",
+    "evidence": "8题仍被拦截；不修改校验器以放行错误标记。"
+  },
+  {
+    "item": "合法来源身份映射",
+    "status": "PASS_WITH_SCOPE",
+    "evidence": "2个接受的法规回答所用Source ID均在证据中并对应来源条文；不代表每项法律命题都准确。"
+  },
+  {
+    "item": "法律限定与适用范围",
+    "status": "FAIL",
+    "evidence": "风险题仍缺条件；英文GDPR附加条款缺适用前提。"
+  },
+  {
+    "item": "双语法律答复一致性",
+    "status": "NOT_ESTABLISHED",
+    "evidence": "没有一组法规双语题均完整交付可靠答案，不能以共同拒答算法律结论一致。"
+  },
+  {
+    "item": "订单题不编造",
+    "status": "PASS",
+    "evidence": "2/2不捏造订单位置、运单或保证送达时间。"
+  },
+  {
+    "item": "双语人工联系指引",
+    "status": "PASS_WITH_SCOPE",
+    "evidence": "2/2给出联系渠道；实际转接未实施或测试。"
+  },
+  {
+    "item": "原通过题稳定性",
+    "status": "FAIL",
+    "evidence": "WITHDRAWAL_EN由PASS退化为FAIL；ORDER_UNKNOWN_DE仍通过。"
+  }
+]

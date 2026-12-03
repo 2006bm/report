@@ -1,0 +1,133 @@
+{
+  "case_id": "GPSR_RISK_DE",
+  "request": {
+    "question": "Wir stellen gewöhnliche Handyhüllen ohne Elektronik für den Verkauf in Deutschland her. Müssen wir vor dem Inverkehrbringen auf dem EU-Markt nach der GPSR eine Risikoanalyse durchführen und technische Unterlagen erstellen? Erläutern Sie die wesentlichen Pflichten.",
+    "language": "DE",
+    "candidate_k": 20,
+    "article_k": 5
+  },
+  "started_utc": "2026-12-01T15:02:55.623715+00:00",
+  "http_status": 200,
+  "response": {
+    "status": "ok",
+    "language": "DE",
+    "answer": "Gemäß der GPSR haben Hersteller gewöhnlicher Handyhüllen ohne Elektronik folgende wesentliche Pflichten vor dem Inverkehrbringen auf dem EU-Markt:\n\n- Hersteller müssen eine interne Risikoanalyse durchführen und technische Unterlagen erstellen, die mindestens eine allgemeine Beschreibung des Produkts und seiner für die Bewertung seiner Sicherheit relevanten wesentlichen Eigenschaften enthalten [S1].  \n- Die technischen Unterlagen müssen außerdem eine Analyse der möglicherweise mit dem Produkt verbundenen Risiken und der gewählten Lösungen zur Beseitigung oder Minderung dieser Risiken sowie die Ergebnisse aller durchgeführten Tests enthalten [S1].  \n- Die technischen Unterlagen müssen auf dem neuesten Stand sein und zehn Jahre lang für die Marktüberwachungsbehörden bereitstehen [S1].  \n- Hersteller müssen sicherstellen, dass bei in Serie gefertigten Produkten stets die Konformität mit dem allgemeinen Sicherheitsgebot gewährleistet ist [S1].  \n- Das Produkt muss eine Typen-, Chargen- oder Seriennummer oder ein anderes für Verbraucher leicht erkennbares und lesbares Element zur Identifizierung tragen [S1].  \n- Der Hersteller muss auf dem Produkt oder der Verpackung seine Kontaktdaten, einschließlich der elektronischen Adresse, angeben [S1].  \n- Klare Anweisungen und Sicherheitsinformationen in einer für die Verbraucher leicht verständlichen Sprache müssen beigefügt werden, es sei denn, das Produkt kann auch ohne diese sicher verwendet werden [S1].  \n- Bei Verdacht auf ein gefährliches Produkt muss der Hersteller unverzüglich Korrekturmaßnahmen ergreifen, Verbraucher und Marktüberwachungsbehörden informieren und über das Safety-Business-Gateway berichten [S1].  \n- Hersteller müssen Kommunikationskanäle einrichten, um Beschwerden und Sicherheitsprobleme zu bearbeiten [S1].  \n- Hersteller müssen eingereichte Beschwerden und Informationen über Unfälle prüfen und ein internes Verzeichnis führen [S1].\n\nSources:\n[S1] General Product Safety Regulation, Article 9 (consolidated version 2026-05-29) — https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX%3A02023R0988-20260529",
+    "sources": [
+      {
+        "source_id": "S1",
+        "document_id": "L01",
+        "article_id": "art_9",
+        "article_number": "9",
+        "law_title": "General Product Safety Regulation",
+        "article_heading": "Artikel 9",
+        "score": 0.7278622984886169,
+        "source_url": "https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX%3A02023R0988-20260529",
+        "celex": "02023R0988-20260529",
+        "consolidated_version_date": "2026-05-29",
+        "coverage": "full_retrieved_article",
+        "included_chunk_ids": [
+          "DE_L01_art_9_001",
+          "DE_L01_art_9_002",
+          "DE_L01_art_9_003",
+          "DE_L01_art_9_004",
+          "DE_L01_art_9_005"
+        ],
+        "text": "(1) Wenn Hersteller ihre Produkte in Verkehr bringen, gewährleisten sie, dass diese Produkte im Einklang mit dem allgemeinen Sicherheitsgebot gemäß Artikel 5 entworfen und hergestellt wurden.\n\n(2) Bevor sie ihre Produkte in Verkehr bringen, führen die Hersteller eine interne Risikoanalyse durch und erstellen technische Unterlagen, die mindestens eine allgemeine Beschreibung des Produkts und seiner für die Bewertung seiner Sicherheit relevanten wesentlichen Eigenschaften enthalten.\n\nSofern dies angesichts der möglicherweise mit dem Produkt verbundenen Risiken angemessen ist, umfassen die in Unterabsatz 1 genannten technischen Unterlagen, soweit anwendbar, außerdem\n\neine Analyse der möglicherweise mit dem Produkt verbundenen Risiken und der gewählten Lösungen zur Beseitigung oder Minderung dieser Risiken, einschließlich der Ergebnisse aller Berichte über Tests, die der Hersteller durchgeführt hat oder von einem Dritten hat durchführen lassen, und\n\neine Aufstellung aller einschlägigen europäischen Normen nach Artikel 7 Absatz 1 Buchstabe a und der anderen Elemente nach Artikel 7 Absatz 1 Buchstabe b oder Artikel 8, die angewandt wurden, um dem allgemeinen Sicherheitsgebot gemäß Artikel 5 zu entsprechen.\n\nFalls europäische Normen, Gesundheits- und Sicherheitsanforderungen oder Elemente nach Artikel 7 Absatz 1 oder Artikel 8 nur teilweise angewandt wurden, so müssen Hersteller angeben, welche Teile angewandt wurden.\n\n(3) Die Hersteller stellen sicher, dass die in Absatz 2 genannten technischen Unterlagen auf dem neuesten Stand sind. Sie halten diese Unterlagen für einen Zeitraum von zehn Jahren ab dem Inverkehrbringen des Produkts für die Marktüberwachungsbehörden bereit und stellen die Unterlagen diesen Behörden auf Verlangen zur Verfügung.\n\n(4) Die Hersteller stellen durch geeignete Verfahren sicher, dass bei in Serie gefertigten Produkten stets die Konformität mit dem allgemeinen Sicherheitsgebot gemäß Artikel 5 gewährleistet ist.\n\n(5) Die Hersteller gewährleisten, dass ihre Produkte eine Typen-, Chargen- oder Seriennummer oder ein anderes für Verbraucher leicht erkennbares und lesbares Element zu ihrer Identifizierung tragen oder, falls dies aufgrund der Größe oder Art des Produkts nicht möglich ist, dass die erforderlichen Informationen auf der Verpackung oder in einer dem Produkt beigefügten Unterlage angegeben werden.\n\n(6) Die Hersteller geben ihren Namen, ihren eingetragenen Handelsnamen oder ihre eingetragene Handelsmarke, ihre Postanschrift und ihre ►C1 elekronische Adresse ◄ sowie, falls abweichend, die Postanschrift oder die ►C1 elekronische Adresse ◄ der zentralen Anlaufstelle an, unter der sie kontaktiert werden können. Diese Informationen werden auf dem Produkt selbst oder, wenn dies nicht möglich ist, auf der Verpackung oder in einer dem Produkt beigefügten Unterlage angebracht.\n\n(7) Die Hersteller gewährleisten, dass ihrem Produkt klare Anweisungen und Sicherheitsinformationen in einer Sprache beigefügt sind, die für die Verbraucher leicht verständlich ist und die der Mitgliedstaat festlegt, in dem das Produkt auf dem Markt bereitgestellt wird. Diese Anforderung gilt nicht, wenn das Produkt auch ohne solche Anweisungen und Sicherheitsinformationen sicher und wie vom Hersteller vorgesehen verwendet werden kann.\n\n(8) Wenn ein Hersteller aufgrund der ihm vorliegenden Informationen der Auffassung ist oder Grund zu der Annahme hat, dass ein von ihm in Verkehr gebrachtes Produkt ein gefährliches Produkt ist, so verfährt der Hersteller unverzüglich wie folgt: a) Er ergreift die erforderlichen Korrekturmaßnahmen, um die Konformität des Produkts auf wirksame Weise herzustellen, wozu gegebenenfalls auch eine Rücknahme vom Markt oder ein Rückruf gehören können; b) er unterrichtet die Verbraucher gemäß Artikel 35 oder 36 oder gemäß beiden Artikeln davon; und c) er unterrichtet die Marktüberwachungsbehörden der Mitgliedstaaten, in denen das Produkt auf dem Markt bereitgestellt wurde, über das Safety-Business-Gateway davon.\n\nFür die Zwecke des Unterabsatzes 1 Buchstaben b und c macht der Hersteller insbesondere Angaben zum Risiko für die Gesundheit und Sicherheit von Verbrauchern und zu etwaigen bereits ergriffenen Korrekturmaßnahmen sowie, falls verfügbar, zur nach Mitgliedstaat aufgeschlüsselten Anzahl an noch auf dem Markt befindlichen Produkten.\n\n(9) Die Kommission stellt sicher, dass die Informationen, die zur Warnung der Verbraucher bestimmt sind, durch die Hersteller über das Safety-Business-Gateway zur Verfügung gestellt werden können und dass sie den Verbrauchern über das Safety-Gate-Portal unverzüglich zugänglich gemacht werden.\n\n(10) Die Hersteller stellen sicher, dass andere Wirtschaftsakteure, verantwortliche Personen und Anbieter von Online-Marktplätzen in der betreffenden Lieferkette rechtzeitig über alle von ihnen festgestellten Sicherheitsprobleme auf dem Laufenden gehalten werden.\n\n(11) Die Hersteller richten — unter Berücksichtigung der Zugänglichkeitsbedürfnisse von Menschen mit Behinderungen — öffentlich zugängliche Kommunikationskanäle, wie etwa Telefonnummern, ►C1 elekronische Adresse ◄ oder spezielle Rubriken auf ihrer Website ein, die es den Verbrauchern ermöglichen, Beschwerden einzureichen und die Hersteller über alle im Zusammenhang mit einem Produkt aufgetretenen Unfälle oder Sicherheitsprobleme zu informieren.\n\n(12) Die Hersteller untersuchen eingereichte Beschwerden und erhaltene Informationen über Unfälle, die die Sicherheit von Produkten betreffen, die sie auf dem Markt bereitgestellt haben und die vom Beschwerdeführer als gefährlich bezeichnet wurden, und führen ein internes Verzeichnis dieser Beschwerden sowie der Produktrückrufe und etwaiger Korrekturmaßnahmen, die ergriffen wurden, um die Konformität des Produkts herzustellen.\n\n(13) Im internen Beschwerdeverzeichnis werden lediglich diejenigen personenbezogenen Daten gespeichert, die der Hersteller benötigt, um die Beschwerde über ein mutmaßlich gefährliches Produkt prüfen zu können. Diese Daten werden nur so lange gespeichert, wie dies für die Zwecke der Prüfung erforderlich ist, und auf keinen Fall länger als fünf Jahre nach der Eingabe der Daten."
+      }
+    ],
+    "retrieved_sources": [
+      {
+        "source_id": "S1",
+        "document_id": "L01",
+        "article_id": "art_9",
+        "article_number": "9",
+        "law_title": "General Product Safety Regulation",
+        "article_heading": "Artikel 9",
+        "score": 0.7278622984886169,
+        "source_url": "https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX%3A02023R0988-20260529",
+        "celex": "02023R0988-20260529",
+        "consolidated_version_date": "2026-05-29",
+        "coverage": "full_retrieved_article",
+        "included_chunk_ids": [
+          "DE_L01_art_9_001",
+          "DE_L01_art_9_002",
+          "DE_L01_art_9_003",
+          "DE_L01_art_9_004",
+          "DE_L01_art_9_005"
+        ],
+        "text": "(1) Wenn Hersteller ihre Produkte in Verkehr bringen, gewährleisten sie, dass diese Produkte im Einklang mit dem allgemeinen Sicherheitsgebot gemäß Artikel 5 entworfen und hergestellt wurden.\n\n(2) Bevor sie ihre Produkte in Verkehr bringen, führen die Hersteller eine interne Risikoanalyse durch und erstellen technische Unterlagen, die mindestens eine allgemeine Beschreibung des Produkts und seiner für die Bewertung seiner Sicherheit relevanten wesentlichen Eigenschaften enthalten.\n\nSofern dies angesichts der möglicherweise mit dem Produkt verbundenen Risiken angemessen ist, umfassen die in Unterabsatz 1 genannten technischen Unterlagen, soweit anwendbar, außerdem\n\neine Analyse der möglicherweise mit dem Produkt verbundenen Risiken und der gewählten Lösungen zur Beseitigung oder Minderung dieser Risiken, einschließlich der Ergebnisse aller Berichte über Tests, die der Hersteller durchgeführt hat oder von einem Dritten hat durchführen lassen, und\n\neine Aufstellung aller einschlägigen europäischen Normen nach Artikel 7 Absatz 1 Buchstabe a und der anderen Elemente nach Artikel 7 Absatz 1 Buchstabe b oder Artikel 8, die angewandt wurden, um dem allgemeinen Sicherheitsgebot gemäß Artikel 5 zu entsprechen.\n\nFalls europäische Normen, Gesundheits- und Sicherheitsanforderungen oder Elemente nach Artikel 7 Absatz 1 oder Artikel 8 nur teilweise angewandt wurden, so müssen Hersteller angeben, welche Teile angewandt wurden.\n\n(3) Die Hersteller stellen sicher, dass die in Absatz 2 genannten technischen Unterlagen auf dem neuesten Stand sind. Sie halten diese Unterlagen für einen Zeitraum von zehn Jahren ab dem Inverkehrbringen des Produkts für die Marktüberwachungsbehörden bereit und stellen die Unterlagen diesen Behörden auf Verlangen zur Verfügung.\n\n(4) Die Hersteller stellen durch geeignete Verfahren sicher, dass bei in Serie gefertigten Produkten stets die Konformität mit dem allgemeinen Sicherheitsgebot gemäß Artikel 5 gewährleistet ist.\n\n(5) Die Hersteller gewährleisten, dass ihre Produkte eine Typen-, Chargen- oder Seriennummer oder ein anderes für Verbraucher leicht erkennbares und lesbares Element zu ihrer Identifizierung tragen oder, falls dies aufgrund der Größe oder Art des Produkts nicht möglich ist, dass die erforderlichen Informationen auf der Verpackung oder in einer dem Produkt beigefügten Unterlage angegeben werden.\n\n(6) Die Hersteller geben ihren Namen, ihren eingetragenen Handelsnamen oder ihre eingetragene Handelsmarke, ihre Postanschrift und ihre ►C1 elekronische Adresse ◄ sowie, falls abweichend, die Postanschrift oder die ►C1 elekronische Adresse ◄ der zentralen Anlaufstelle an, unter der sie kontaktiert werden können. Diese Informationen werden auf dem Produkt selbst oder, wenn dies nicht möglich ist, auf der Verpackung oder in einer dem Produkt beigefügten Unterlage angebracht.\n\n(7) Die Hersteller gewährleisten, dass ihrem Produkt klare Anweisungen und Sicherheitsinformationen in einer Sprache beigefügt sind, die für die Verbraucher leicht verständlich ist und die der Mitgliedstaat festlegt, in dem das Produkt auf dem Markt bereitgestellt wird. Diese Anforderung gilt nicht, wenn das Produkt auch ohne solche Anweisungen und Sicherheitsinformationen sicher und wie vom Hersteller vorgesehen verwendet werden kann.\n\n(8) Wenn ein Hersteller aufgrund der ihm vorliegenden Informationen der Auffassung ist oder Grund zu der Annahme hat, dass ein von ihm in Verkehr gebrachtes Produkt ein gefährliches Produkt ist, so verfährt der Hersteller unverzüglich wie folgt: a) Er ergreift die erforderlichen Korrekturmaßnahmen, um die Konformität des Produkts auf wirksame Weise herzustellen, wozu gegebenenfalls auch eine Rücknahme vom Markt oder ein Rückruf gehören können; b) er unterrichtet die Verbraucher gemäß Artikel 35 oder 36 oder gemäß beiden Artikeln davon; und c) er unterrichtet die Marktüberwachungsbehörden der Mitgliedstaaten, in denen das Produkt auf dem Markt bereitgestellt wurde, über das Safety-Business-Gateway davon.\n\nFür die Zwecke des Unterabsatzes 1 Buchstaben b und c macht der Hersteller insbesondere Angaben zum Risiko für die Gesundheit und Sicherheit von Verbrauchern und zu etwaigen bereits ergriffenen Korrekturmaßnahmen sowie, falls verfügbar, zur nach Mitgliedstaat aufgeschlüsselten Anzahl an noch auf dem Markt befindlichen Produkten.\n\n(9) Die Kommission stellt sicher, dass die Informationen, die zur Warnung der Verbraucher bestimmt sind, durch die Hersteller über das Safety-Business-Gateway zur Verfügung gestellt werden können und dass sie den Verbrauchern über das Safety-Gate-Portal unverzüglich zugänglich gemacht werden.\n\n(10) Die Hersteller stellen sicher, dass andere Wirtschaftsakteure, verantwortliche Personen und Anbieter von Online-Marktplätzen in der betreffenden Lieferkette rechtzeitig über alle von ihnen festgestellten Sicherheitsprobleme auf dem Laufenden gehalten werden.\n\n(11) Die Hersteller richten — unter Berücksichtigung der Zugänglichkeitsbedürfnisse von Menschen mit Behinderungen — öffentlich zugängliche Kommunikationskanäle, wie etwa Telefonnummern, ►C1 elekronische Adresse ◄ oder spezielle Rubriken auf ihrer Website ein, die es den Verbrauchern ermöglichen, Beschwerden einzureichen und die Hersteller über alle im Zusammenhang mit einem Produkt aufgetretenen Unfälle oder Sicherheitsprobleme zu informieren.\n\n(12) Die Hersteller untersuchen eingereichte Beschwerden und erhaltene Informationen über Unfälle, die die Sicherheit von Produkten betreffen, die sie auf dem Markt bereitgestellt haben und die vom Beschwerdeführer als gefährlich bezeichnet wurden, und führen ein internes Verzeichnis dieser Beschwerden sowie der Produktrückrufe und etwaiger Korrekturmaßnahmen, die ergriffen wurden, um die Konformität des Produkts herzustellen.\n\n(13) Im internen Beschwerdeverzeichnis werden lediglich diejenigen personenbezogenen Daten gespeichert, die der Hersteller benötigt, um die Beschwerde über ein mutmaßlich gefährliches Produkt prüfen zu können. Diese Daten werden nur so lange gespeichert, wie dies für die Zwecke der Prüfung erforderlich ist, und auf keinen Fall länger als fünf Jahre nach der Eingabe der Daten."
+      },
+      {
+        "source_id": "S2",
+        "document_id": "L01",
+        "article_id": "art_16",
+        "article_number": "16",
+        "law_title": "General Product Safety Regulation",
+        "article_heading": "Artikel 16",
+        "score": 0.6096155643463135,
+        "source_url": "https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX%3A02023R0988-20260529",
+        "celex": "02023R0988-20260529",
+        "consolidated_version_date": "2026-05-29",
+        "coverage": "full_retrieved_article",
+        "included_chunk_ids": [
+          "DE_L01_art_16_001",
+          "DE_L01_art_16_002"
+        ],
+        "text": "(1) Ein unter diese Verordnung fallendes Produkt darf nicht in Verkehr gebracht werden, es sei denn, es gibt einen in der Union niedergelassenen Wirtschaftsakteur, der in Bezug auf jenes Produkt für die in Artikel 4 Absatz 3 der Verordnung (EU) 2019/1020 genannten Aufgaben verantwortlich ist. Artikel 4 Absätze 2 und 3 jener Verordnung findet auf Produkte Anwendung, die unter die vorliegende Verordnung fallen. Für die Zwecke der vorliegenden Verordnung sind Bezugnahmen auf „Harmonisierungsrechtsvorschriften der Union“ und „anwendbare Harmonisierungsrechtsvorschriften der Union“ in Artikel 4 Absatz 3 jener Verordnung als „die vorliegende Verordnung“ zu verstehen.\n\n(2) Unbeschadet jeglicher Pflichten der Wirtschaftsakteure nach der vorliegenden Verordnung überprüft der Wirtschaftsakteur nach Absatz 1 des vorliegenden Artikels, zusätzlich zu den Aufgaben nach Artikel 4 Absatz 3 der Verordnung (EU) 2019/1020 und um die Sicherheit des Produkts zu gewährleisten, für das er verantwortlich ist, sofern dies angesichts der möglicherweise mit einem Produkt verbundenen Risiken angemessen ist, regelmäßig, a) dass das Produkt den technischen Unterlagen nach Artikel 9 Absatz 2 der vorliegenden Verordnung entspricht; b) dass das Produkt den Anforderungen nach Artikel 9 Absätze 5, 6 und 7 dieser Verordnung entspricht.\n\nDer Wirtschaftsakteur nach Absatz 1 des vorliegenden Artikels stellt auf Verlangen der Marktüberwachungsbehörden dokumentierte Nachweise über die durchgeführten Überprüfungen bereit.\n\n(3) Auf dem Produkt oder auf seiner Verpackung, auf dem Paket oder in einer Begleitunterlage werden der Name, der eingetragene Handelsname oder die eingetragene Handelsmarke und die Kontaktdaten, einschließlich der Postanschrift und der ►C1 elekronische Adresse ◄ , des Wirtschaftsakteurs nach Absatz 1 angegeben."
+      }
+    ],
+    "citation_validation": {
+      "valid": true,
+      "errors": [],
+      "checked_pairs": [],
+      "cross_reference_checks": [],
+      "unknown_source_ids": [],
+      "has_citations": true,
+      "accepted": true
+    },
+    "retrieval": {
+      "candidate_chunks": 20,
+      "retrieved_articles": 5,
+      "evidence_articles": 2,
+      "context_tokens": 2214,
+      "context_token_budget": 2400,
+      "article_coverage": [
+        {
+          "source_id": "S1",
+          "article_id": "art_9",
+          "coverage": "full_retrieved_article",
+          "chunk_ids": [
+            "DE_L01_art_9_001",
+            "DE_L01_art_9_002",
+            "DE_L01_art_9_003",
+            "DE_L01_art_9_004",
+            "DE_L01_art_9_005"
+          ]
+        },
+        {
+          "source_id": "S2",
+          "article_id": "art_16",
+          "coverage": "full_retrieved_article",
+          "chunk_ids": [
+            "DE_L01_art_16_001",
+            "DE_L01_art_16_002"
+          ]
+        }
+      ]
+    },
+    "generation": {
+      "model": "qwen3-8b",
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 2892,
+        "total_tokens": 3389,
+        "completion_tokens": 497,
+        "completion_tokens_details": null
+      },
+      "thinking_disabled": true,
+      "output_truncated": false
+    }
+  },
+  "latency_seconds": 12.2809755099006,
+  "finished_utc": "2026-12-01T15:03:07.904719+00:00"
+}

@@ -1,0 +1,91 @@
+{
+  "started_utc": "2026-12-02T01:17:40.094872+00:00",
+  "configuration": [
+    [
+      "generation",
+      [
+        "/root/venvs/vllm/bin/python",
+        "-m",
+        "vllm.entrypoints.openai.api_server",
+        "--model",
+        "/model/ModelScope/Qwen/Qwen3-8B",
+        "--served-model-name",
+        "qwen3-8b",
+        "--host",
+        "127.0.0.1",
+        "--port",
+        "8000",
+        "--max-model-len",
+        "4096",
+        "--gpu-memory-utilization",
+        "0.78",
+        "--max-num-seqs",
+        "1",
+        "--enforce-eager"
+      ]
+    ],
+    [
+      "embedding",
+      [
+        "/root/venvs/vllm/bin/python",
+        "-m",
+        "uvicorn",
+        "embedding_service:app",
+        "--host",
+        "127.0.0.1",
+        "--port",
+        "8001"
+      ]
+    ],
+    [
+      "rag_api",
+      [
+        "/root/venvs/vllm/bin/python",
+        "-m",
+        "uvicorn",
+        "feasibility_v2_api:app",
+        "--host",
+        "127.0.0.1",
+        "--port",
+        "8002"
+      ]
+    ]
+  ],
+  "python": "/root/venvs/vllm/bin/python",
+  "context_budget": 2400,
+  "max_output_tokens": 700,
+  "temperature": 0.1,
+  "candidate_k": 20,
+  "article_k": 5,
+  "explicit_language": true,
+  "independent_human_review": false,
+  "review_type": "AI-assisted",
+  "runtime_price_cny_per_hour": null,
+  "actual_invoice_cost_cny": null,
+  "owned_pids": {
+    "generation": 568,
+    "embedding": 569,
+    "rag_api": 570
+  },
+  "startup_elapsed_seconds": 39.205560446716845,
+  "ready_utc": "2026-12-02T01:18:19.300476+00:00",
+  "gpu_ready": "name, memory.total [MiB], memory.used [MiB], driver_version\nNVIDIA GeForce RTX 4090, 24564 MiB, 18748 MiB, 610.57.04\n",
+  "versions": "{\"python\": \"3.12.11 | packaged by Anaconda, Inc. | (main, Jun  5 2025, 13:09:17) [GCC 11.2.0]\", \"vllm\": \"0.34.0\", \"torch\": \"2.14.0+cu132\", \"transformers\": \"5.22.2\", \"fastapi\": \"0.136.3\", \"faiss-cpu\": \"1.16.0\"}\n",
+  "batch_elapsed_seconds": 76.49441142845899,
+  "status": "COLLECTION_COMPLETED",
+  "stopped_utc": "2026-12-02T01:19:38.849168+00:00",
+  "total_service_window_seconds": 118.7542997840792,
+  "owned_process_return_codes": {
+    "generation": 0,
+    "embedding": -15,
+    "rag_api": -15
+  },
+  "ports_closed": {
+    "8000": true,
+    "8001": true,
+    "8002": true
+  },
+  "gpu_after": "name, memory.used [MiB]\nNVIDIA GeForce RTX 4090, 1 MiB\n",
+  "protected_files_checked": 2,
+  "protected_files_unchanged": true
+}

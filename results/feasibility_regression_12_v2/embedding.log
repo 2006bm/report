@@ -1,0 +1,44 @@
+INFO:     Started server process [569]
+INFO:     Waiting for application startup.
+Loading weights:   0%|          | 0/310 [00:00<?, ?it/s]Loading weights:   0%|          | 1/310 [00:00<00:44,  6.88it/s]Loading weights:  90%|█████████ | 280/310 [00:00<00:00, 1359.49it/s]Loading weights: 100%|██████████| 310/310 [00:00<00:00, 1184.11it/s]
+Embedding model ready | device=cpu | dtype=float32 | dimension=1024 | threads=4
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8001 (Press CTRL+C to quit)
+INFO:     127.0.0.1:48262 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48276 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48280 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48290 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56560 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56562 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56578 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56586 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56588 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56592 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59316 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59332 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59342 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59348 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59352 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59354 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59364 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59370 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45136 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45150 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45162 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45166 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45170 - "POST /v1/embeddings HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48928 - "POST /v1/embeddings HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48892 - "POST /v1/embeddings HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58826 - "POST /v1/embeddings HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58838 - "POST /v1/embeddings HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34926 - "POST /v1/embeddings HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55436 - "POST /v1/embeddings HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52420 - "POST /v1/embeddings HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52432 - "POST /v1/embeddings HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50256 - "POST /v1/embeddings HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49534 - "POST /v1/embeddings HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49540 - "POST /v1/embeddings HTTP/1.1" 200 OK
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [569]

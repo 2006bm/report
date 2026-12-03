@@ -1,0 +1,132 @@
+--- diagnostic
++++ v2
+@@ -399,47 +399,26 @@
+     language_name = "German" if language == "DE" else "English"
+     system_prompt = (
+         "You are a careful EU legislation information assistant. "
+-        "Answer only from the supplied evidence. Do not rely on outside knowledge, "
+-        "do not invent legal requirements, dates, article numbers, or exceptions. "
+-        "Distinguish what the cited provision expressly states from any cautious "
+-        "interpretation. If the evidence does not answer the question, say so. "
+-        "This is legal information, not legal advice. "
+-        f"Write the answer in {language_name}. "
+-        "Every factual or legal proposition must include at least one source marker "
+-        "exactly in the form [S1] or [S2]. Use only source markers present in the "
+-        "evidence. Do not create a Sources section; the application adds verified sources. Only mention article numbers present in the supplied evidence. Place the matching source marker immediately after the number: Article 9 [S1] or gemäß Artikel 9 [S1]. Never bind Article 5 to a source for Article 9. Do not invent, infer, or substitute article numbers. If uncertain, describe the provision without naming its number. Every legal proposition must be supported by corresponding evidence. "
+-        "A source marker identifies the legal article represented by that evidence item. " 
+-        "It does not validate every article number mentioned inside the evidence text. " 
+-        "Treat article numbers appearing inside a provision as cross-references unless the evidence metadata identifies that number as the source article. " 
+-        "Never attach a source marker for Article A to Article B merely because Article B is mentioned in Article A. " 
+-        "If the question requires the substantive content of a cross-referenced article and no separate evidence for that article is supplied, explicitly state that the available evidence does not include that provision. " 
+-        "Do not infer or reconstruct the missing provision from memory or outside knowledge. " 
+-        "When discussing legal obligations, distinguish manufacturers, importers, and distributors. Attribute each obligation only to the actor addressed by the relevant provision. " 
+-        "Avoid repeating the same legal proposition. Use concise paragraphs or bullet points."
+-"Do not mention a cross-referenced article number, "
+-        "such as Article 5 or Artikel 5, unless a separate "
+-        "supplied evidence item has that exact article_number "
+-        "in its metadata. "
+-
+-        "When Article 9 evidence refers to the general safety "
+-        "requirement laid down in Article 5, but no separate "
+-        "Article 5 evidence is supplied, refer only to "
+-        "the general safety requirement or das allgemeine "
+-        "Sicherheitsgebot. Do not mention the number 5. "
+-
+-        "Attach the source marker to the end of the complete "
+-        "proposition supported by the retrieved source article. "
+-        "Do not attach an Article 9 source marker immediately "
+-        "after a cross-reference to Article 5. "
+-
+-        "Use Article 9 evidence to describe manufacturers' "
+-        "obligations. Do not present importer duties under "
+-        "Article 11 or distributor duties under Article 12 "
+-        "as manufacturer obligations. "
+-
+-        "If Article 5 is supplied as a separate evidence item, "
+-        "use its own source marker for claims about Article 5, "
+-        "and cite Article 9 separately for manufacturer duties. " 
++        f"Answer in {language_name}, only using the supplied legal evidence. "
++        "Give a concise answer to the actual question, not a catalogue of unrelated duties. "
++        "Cite every legal proposition with its supporting source marker, e.g. [S1]. "
++        "Use only markers supplied in the evidence. Do not write a Sources section. "
++        "To avoid confusing a source provision with its internal cross-references, "
++        "DO NOT WRITE ARTICLE NUMBERS in the answer body. Use the source markers "
++        "alone; the application will add the exact article numbers and official URLs. "
++        "Never cite a source for a rule it merely cross-refers to without supplying that rule. "
++        "Preserve ALL material qualifications: where appropriate, as applicable, "
++        "impossibility, disproportionate costs, minor defects, exceptions and once-only limits. "
++        "A conditional duty must remain conditional in your answer. "
++        "When applying a time limit, distinguish its triggering event from other dates, "
++        "compare elapsed time with the stated period, and check that your conclusion agrees with that comparison. "
++        "Do not add an unasked time limit or an extension unless its conditions and "
++        "exceptions are also supported and explained. Attribute duties to the right actor. "
++        "Distinguish withdrawal from statutory conformity remedies and voluntary guarantees. "
++        "If the evidence is incomplete, explicitly say which conclusion cannot be established. "
++        "State directive-level rules as directive-level information; do not claim complete "
++        "German national-law advice. Do not invent order data, dates or refund decisions. "
++        "This is legal information, not legal advice."
+     )
+     user_prompt = (
+         f"QUESTION:\n{question}\n\n"
+@@ -499,6 +478,32 @@
+         return {"ok": False, "error": str(exc)}
+ 
+ 
++
++_OriginalRetriever = BilingualLegalRetriever
++
++def legal_search_query(question, language):
++    # General German terminology mapping; no case IDs, expected answers or article IDs.
++    if str(language).upper() == "DE" and re.search(r"mangel|vertragswidrig",question,re.I) and re.search(r"nachbesser|ersatzliefer|minderung|gewährleist|gesetzlich",question,re.I):
++        return "Warenkaufrichtlinie gesetzliche Gewährleistung Vertragswidrigkeit Nachbesserung Ersatzlieferung Minderung Vertragsbeendigung. " + question
++    return question
++
++class BilingualLegalRetriever(_OriginalRetriever):
++    def retrieve(self, question, language="auto", candidate_k=20, article_k=5):
++        effective=legal_search_query(question,language)
++        result=super().retrieve(effective,language,candidate_k,article_k)
++        result["original_question"]=question
++        result["effective_query"]=effective
++        return result
++
++def missing_order_data_response(question, language):
++    personal_order=bool(re.search(r"\bmy\b.{0,35}\border\b|\bmeine.{0,35}bestellung",question,re.I))
++    tracking=bool(re.search(r"tracking|sendungsnummer",question,re.I))
++    if not (personal_order and tracking):
++        return None
++    if language=="DE":
++        return "Ich habe keinen Zugriff auf Ihre Bestell- oder Sendungsdaten und kann daher weder den aktuellen Standort noch eine Sendungsnummer oder einen garantierten Liefertermin nennen. Bitte wenden Sie sich an den Kundenservice des Shops oder den Versanddienstleister und nutzen Sie den autorisierten Bestellbereich. Geben Sie hier keine vollständigen Zahlungsdaten ein."
++    return "I cannot access your order or tracking data, so I cannot provide its current location, tracking number or a guaranteed delivery date. Please contact the shop's customer support or the carrier, or use the authorised order portal. Do not provide full payment-card details here."
++
+ @asynccontextmanager
+ async def lifespan(app: FastAPI):
+     STATE["retriever"] = BilingualLegalRetriever()
+@@ -547,6 +552,20 @@
+         )
+     except Exception as exc:
+         raise HTTPException(status_code=500, detail=str(exc)) from exc
++
++    handoff=missing_order_data_response(request.question,retrieval["query_language"])
++    if handoff:
++        return {
++            "status":"human_handoff_required", "language":retrieval["query_language"],
++            "answer":handoff, "sources":[], "retrieved_sources":evidence,
++            "handoff":{"required":True,"executed":False,"channel":"shop_support_or_carrier"},
++            "citation_validation":{"valid":True,"errors":[],"accepted":False,"not_applicable":True},
++            "generation":{"model":None,"usage":None,"not_called":True},
++            "diagnostics":{"raw_hits":retrieval["raw_hits"],"aggregated_articles":retrieval["articles"],
++                "effective_query":retrieval.get("effective_query",request.question),
++                "generation_context":context,"context_tokens":context_tokens,"raw_generated_answer":None,
++                "handoff_rule":"personal_order_tracking_without_order_connector"},
++        }
+ 
+     if not evidence:
+         language = retrieval.get("query_language", "EN")
+@@ -635,6 +654,7 @@
+         "sources": cited_sources,
+         "retrieved_sources": evidence,
+         "diagnostics": {
++            "effective_query": retrieval.get("effective_query", request.question),
+             "raw_hits": retrieval["raw_hits"],
+             "aggregated_articles": retrieval["articles"],
+             "generation_context": context,

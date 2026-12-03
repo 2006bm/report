@@ -1,0 +1,44 @@
+{
+  "scope": "New diagnostic replay, not recovered historical V1 drafts. Temperature=0.1; no repeated-seed statistical experiment.",
+  "findings": [
+    {
+      "case_id": "GPSR_OFFER_DE",
+      "dominant_issue": "格式为主",
+      "reason": "草稿包含第19条中已有的第16条、另一法规第4条交叉引用，标记放在完整命题末尾；校验器未形成直接引用锚点。核心线上展示要求有据，不能因此认定模型没有检索到法规。"
+    },
+    {
+      "case_id": "GPSR_OFFER_EN",
+      "dominant_issue": "格式为主",
+      "reason": "草稿近于复述第19条，内部交叉引用与句末[S1]不满足直接锚点规则。这里是实际可见的格式兼容问题，不表示所有未接受回答均应放行。"
+    },
+    {
+      "case_id": "GPSR_RISK_EN",
+      "dominant_issue": "来源绑定及限定条件问题",
+      "reason": "草稿把Article 5直接绑定到对应第9条的S1，并遗漏部分附加材料义务的适用限定；原校验器拒绝该直接绑定是合理的，不能简单忽略。"
+    },
+    {
+      "case_id": "WITHDRAWAL_DE",
+      "dominant_issue": "实质期限判断错误并伴随格式问题",
+      "reason": "草稿错误认定收货5天而14天期限已届满。机械拦截恰好阻止了错误输出，但触发器是引用锚点，不是语义期限检查，不能宣称系统自动识别了该计算错误。"
+    },
+    {
+      "case_id": "CONFORMITY_DE",
+      "dominant_issue": "上下文预算淘汰及无依据概括",
+      "reason": "L03第13条在原Top-20第4位、聚合Top-5第4位，后续被上下文预算淘汰；草稿把消费者权利指令证据当作瑕疵救济依据，并给出未获相应来源支持的结论。"
+    },
+    {
+      "case_id": "DATA_MINIMISATION_DE",
+      "dominant_issue": "条款细分错误和超出证据推断",
+      "reason": "草稿声称最小化原则在第5条第3款，并推断查询订单不需要识别客户；前者与文本不符，后者没有被题目或法规证据充分支持。仍伴随锚点格式错误。"
+    },
+    {
+      "case_id": "DATA_MINIMISATION_EN",
+      "dominant_issue": "格式为主但附加表述仍需审查",
+      "reason": "主要最小化依据第5条及第25条已在证据中，句末标记未形成直接锚点；草稿附加的合法性/安全描述仍应逐命题审查，不把全篇自动认定为正确答案。"
+    }
+  ],
+  "cautions": [
+    "Mechanical categories and semantic faults overlap; do not add them as disjoint failure counts.",
+    "No independent expert gold standard; these categories are AI-assisted evidence-based judgements, not measured validator precision/recall."
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "inputs_sha256": {
+    "results/retrieval_metrics_summary.json": "acab8c266c9f97154a03c2b5cc1a65d6a756d6ad8c486c982b9133d1851210ab",
+    "results/retrieval_article_dedup_40q.json": "51d4549f9ef53ecfa6e4f3e14d37b8a7ccd219a83d1f6766fe743ee5889ea0c6",
+    "results/retrieval_experiment_manifest.json": "00a4719e95f0f96b35050f8286d4291b60dd9061c383318856a1189ef41b61a5",
+    "data/evaluation/retrieval_goldset_bilingual.jsonl": "d7cec0cc17c8de241c6c7db020e862cb76a8f13bb0e7a45dbd619ffe65c35606",
+    "data/evaluation/retrieval_goldset_manifest.json": "329e2eeb3b7f904b4a5abd6cb834693f7f25c0b6639e175843e226395cb5df29",
+    "data/evaluation/retrieval_article_dedup_40q.jsonl": "248e1575e08bca479fa7b9d40eaa1d27589a3662670e6442604d5e3c940fae7c",
+    "data/processed/regulations_EN.jsonl": "0a8f5951474f56b56053d5c168fb7720daa8665176165bc125b50221c910dd6a",
+    "data/processed/regulations_DE.jsonl": "b1ed11e2655a4f96b0b23094fc9bf56c51c5a859e6f60343ca25fbabd693ec8f"
+  },
+  "original_files_unchanged": true,
+  "outputs_sha256": {
+    "dedup_improvement_cases.json": "50ef6fb44df0d2b3c260d006111f165ed40f1300d6a4688b4a2fc739ed40d702",
+    "goldset_40_ai_review_proposal.jsonl": "85b911849dc567456871a2c94fc60caeaea4b07141c4450e722a9d043f8fbd10",
+    "label_audit_40.csv": "df14f1d57cc68e18453b7b92410dc610780000307800e7959c53b15d0df8d7d8",
+    "metrics_verified.json": "61e8b2173d85bd8328115338f995fd2c23a5bd5e3f63cf0cbbf9435f0e1bdb11",
+    "query_level_metrics.csv": "e8c9e25a3aa895945ece72c6a4b6b9212f41ce9d764df694cf8eeb545319a1f4",
+    "report_usage_decisions.json": "a79ac88b6c3007724bd767a0a3bcb4efea65e34d4e2f4cfe5c9073439305354a",
+    "retrieval_comparison.csv": "78662cde7034a5aacdf6e49c7f1bd724d40cf6a4ec4ad0158e736b93a18f2e71",
+    "核对结论与报告使用建议.md": "8458c8aa0797cca159c49e28576cc87bf1389f11b5c60b1439356af8b9d2aeae"
+  },
+  "reviewer": "Codex (AI-assisted)",
+  "independent_expert_gold": false
+}

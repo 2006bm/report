@@ -1,0 +1,737 @@
+{
+  "case_id": "DATA_MINIMISATION_DE",
+  "request": {
+    "question": "Unser Support-Chatbot soll lediglich eine Frage zum Bestellstatus beantworten. Sollten wir standardmäßig die vollständige Zahlungskartennummer und die Wohnadresse des Kunden an das Sprachmodell senden? Erläutern Sie die Datenminimierung nach der DSGVO, ohne Zugriff auf ein Bestellsystem vorauszusetzen.",
+    "language": "DE",
+    "candidate_k": 20,
+    "article_k": 5
+  },
+  "started_utc": "2026-12-02T01:19:22.376861+00:00",
+  "http_status": 200,
+  "response": {
+    "status": "citation_validation_failed",
+    "language": "DE",
+    "answer": "Die Antwort konnte nicht mit überprüfbaren Quellenangaben ausgegeben werden. Bitte prüfen Sie die unten aufgeführten Rechtsvorschriften direkt.\n\nAbgerufene Rechtsvorschriften (Zitate nicht validiert):\n[S1] General Data Protection Regulation, Article 5 (consolidated version 2016-05-04) — https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX%3A02016R0679-20160504\n[S2] Consumer Rights Directive, Article 16a (consolidated version 2026-09-27) — https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX%3A02011L0083-20260927\n[S3] Consumer Rights Directive, Article 8 (consolidated version 2026-09-27) — https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX%3A02011L0083-20260927\n[S4] General Data Protection Regulation, Article 11 (consolidated version 2016-05-04) — https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX%3A02016R0679-20160504\n[S5] General Data Protection Regulation, Article 18 (consolidated version 2016-05-04) — https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX%3A02016R0679-20160504",
+    "sources": [],
+    "retrieved_sources": [
+      {
+        "source_id": "S1",
+        "document_id": "L04",
+        "article_id": "art_5",
+        "article_number": "5",
+        "law_title": "General Data Protection Regulation",
+        "article_heading": "Artikel 5",
+        "score": 0.5155911445617676,
+        "source_url": "https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX%3A02016R0679-20160504",
+        "celex": "02016R0679-20160504",
+        "consolidated_version_date": "2016-05-04",
+        "coverage": "full_retrieved_article",
+        "included_chunk_ids": [
+          "DE_L04_art_5_001",
+          "DE_L04_art_5_002"
+        ],
+        "text": "(1) Personenbezogene Daten müssen a) auf rechtmäßige Weise, nach Treu und Glauben und in einer für die betroffene Person nachvollziehbaren Weise verarbeitet werden („Rechtmäßigkeit, Verarbeitung nach Treu und Glauben, Transparenz“); b) für festgelegte, eindeutige und legitime Zwecke erhoben werden und dürfen nicht in einer mit diesen Zwecken nicht zu vereinbarenden Weise weiterverarbeitet werden; eine Weiterverarbeitung für im öffentlichen Interesse liegende Archivzwecke, für wissenschaftliche oder historische Forschungszwecke oder für statistische Zwecke gilt gemäß Artikel 89 Absatz 1 nicht als unvereinbar mit den ursprünglichen Zwecken („Zweckbindung“); c) dem Zweck angemessen und erheblich sowie auf das für die Zwecke der Verarbeitung notwendige Maß beschränkt sein („Datenminimierung“); d) sachlich richtig und erforderlichenfalls auf dem neuesten Stand sein; es sind alle angemessenen Maßnahmen zu treffen, damit personenbezogene Daten, die im Hinblick auf die Zwecke ihrer Verarbeitung unrichtig sind, unverzüglich gelöscht oder berichtigt werden („Richtigkeit“); e) in einer Form gespeichert werden, die die Identifizierung der betroffenen Personen nur so lange ermöglicht, wie es für die Zwecke, für die sie verarbeitet werden, erforderlich ist; personenbezogene Daten dürfen länger gespeichert werden, soweit die personenbezogenen Daten vorbehaltlich der Durchführung geeigneter technischer und organisatorischer Maßnahmen, die von dieser Verordnung zum Schutz der Rechte und Freiheiten der betroffenen Person gefordert werden, ausschließlich für im öffentlichen Interesse liegende Archivzwecke oder für wissenschaftliche und historische Forschungszwecke oder für statistische Zwecke gemäß Artikel 89 Absatz 1 verarbeitet werden („Speicherbegrenzung“); f) in einer Weise verarbeitet werden, die eine angemessene Sicherheit der personenbezogenen Daten gewährleistet, einschließlich Schutz vor unbefugter oder unrechtmäßiger Verarbeitung und vor unbeabsichtigtem Verlust, unbeabsichtigter Zerstörung oder unbeabsichtigter Schädigung durch geeignete technische und organisatorische Maßnahmen („Integrität und Vertraulichkeit“);\n\n(2) Der Verantwortliche ist für die Einhaltung des Absatzes 1 verantwortlich und muss dessen Einhaltung nachweisen können („Rechenschaftspflicht“)."
+      },
+      {
+        "source_id": "S2",
+        "document_id": "L02",
+        "article_id": "art_16a",
+        "article_number": "16a",
+        "law_title": "Consumer Rights Directive",
+        "article_heading": "Artikel 16a",
+        "score": 0.5124619603157043,
+        "source_url": "https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX%3A02011L0083-20260927",
+        "celex": "02011L0083-20260927",
+        "consolidated_version_date": "2026-09-27",
+        "coverage": "best_matching_chunk_excerpt",
+        "included_chunk_ids": [
+          "DE_L02_art_16a_005"
+        ],
+        "text": "(2) Die Mitgliedstaaten können Anforderungen hinsichtlich der zu verwendenden Sprache in Bezug auf die Informationen gemäß Absatz 1 in ihrem nationalen Recht beibehalten oder einführen, um sicherzustellen, dass diese Informationen vom Verbraucher ohne Weiteres verstanden werden.\n\n(3) Bei der fernmündlichen Kommunikation werden die Identität des Unternehmers und der geschäftliche Zweck des vom Unternehmer initiierten Anrufs zu Beginn eines jeden Anrufs mit dem Verbraucher ausdrücklich klargestellt. Wenn ein Anruf aufgezeichnet wird oder aufgezeichnet werden könnte, wird der Verbraucher vom Unternehmer entsprechend in Kenntnis gesetzt.\n\n(4) Abweichend von Absatz 1 gilt im Falle der fernmündlichen Kommunikation gemäß Absatz 3, dass der Unternehmer, sofern der Verbraucher ausdrücklich zustimmt, nur die in Absatz 1 Buchstaben a, f, g, k und p genannten Informationen bereitstellen kann, bevor der Verbraucher durch den Fernabsatzvertrag gebunden ist. In diesem Fall unterrichtet der Unternehmer den Verbraucher über Art und Verfügbarkeit der übrigen in Absatz 1 genannten Informationen. Der Unternehmer stellt diese übrigen gemäß Absatz 1 geforderten Informationen nach Abschluss des Fernabsatzvertrags unverzüglich auf einem dauerhaften Datenträger bereit."
+      },
+      {
+        "source_id": "S3",
+        "document_id": "L02",
+        "article_id": "art_8",
+        "article_number": "8",
+        "law_title": "Consumer Rights Directive",
+        "article_heading": "Artikel 8",
+        "score": 0.5102318525314331,
+        "source_url": "https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX%3A02011L0083-20260927",
+        "celex": "02011L0083-20260927",
+        "consolidated_version_date": "2026-09-27",
+        "coverage": "best_matching_chunk_excerpt",
+        "included_chunk_ids": [
+          "DE_L02_art_8_001"
+        ],
+        "text": "(1) Bei Fernabsatzverträgen erteilt der Unternehmer die in Artikel 6 Absatz 1 vorgeschriebenen Informationen dem Verbraucher in klarer und verständlicher Sprache in einer den benutzten Fernkommunikationsmitteln angepassten Weise bzw. stellt diese Informationen entsprechend zur Verfügung. Soweit diese Informationen auf einem dauerhaften Datenträger bereitgestellt werden, müssen sie lesbar sein.\n\n(2) ►M4 Wenn ein auf elektronischem Wege geschlossener Fernabsatzvertrag den Verbraucher zur Zahlung verpflichtet, weist der Unternehmer den Verbraucher klar und in hervorgehobener Weise, und unmittelbar bevor dieser seine Bestellung tätigt, auf die in Artikel 6 Absatz 1 Buchstaben a, e, la, o und p genannten Informationen hin. ◄\n\nDer Unternehmer sorgt dafür, dass der Verbraucher bei der Bestellung ausdrücklich bestätigt, dass die Bestellung mit einer Zahlungsverpflichtung verbunden ist. Wenn der Bestellvorgang die Aktivierung einer Schaltfläche oder eine ähnliche Funktion umfasst, ist diese Schaltfläche oder entsprechende Funktion gut lesbar ausschließlich mit den Worten „zahlungspflichtig bestellen“ oder einer entsprechenden eindeutigen Formulierung zu kennzeichnen, die den Verbraucher darauf hinweist, dass die Bestellung mit einer Zahlungsverpflichtung gegenüber dem Unternehmer verbunden ist. Wenn der Unternehmer diesen Unterabsatz nicht einhält, ist der Verbraucher durch den Vertrag oder die Bestellung nicht gebunden.\n\n(3) Auf Webseiten für den elektronischen Geschäftsverkehr wird spätestens bei Beginn des Bestellvorgangs klar und deutlich angegeben, ob Lieferbeschränkungen bestehen und welche Zahlungsmittel akzeptiert werden."
+      },
+      {
+        "source_id": "S4",
+        "document_id": "L04",
+        "article_id": "art_11",
+        "article_number": "11",
+        "law_title": "General Data Protection Regulation",
+        "article_heading": "Artikel 11",
+        "score": 0.5021218061447144,
+        "source_url": "https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX%3A02016R0679-20160504",
+        "celex": "02016R0679-20160504",
+        "consolidated_version_date": "2016-05-04",
+        "coverage": "full_retrieved_article",
+        "included_chunk_ids": [
+          "DE_L04_art_11_001"
+        ],
+        "text": "(1) Ist für die Zwecke, für die ein Verantwortlicher personenbezogene Daten verarbeitet, die Identifizierung der betroffenen Person durch den Verantwortlichen nicht oder nicht mehr erforderlich, so ist dieser nicht verpflichtet, zur bloßen Einhaltung dieser Verordnung zusätzliche Informationen aufzubewahren, einzuholen oder zu verarbeiten, um die betroffene Person zu identifizieren.\n\n(2) Kann der Verantwortliche in Fällen gemäß Absatz 1 des vorliegenden Artikels nachweisen, dass er nicht in der Lage ist, die betroffene Person zu identifizieren, so unterrichtet er die betroffene Person hierüber, sofern möglich. In diesen Fällen finden die Artikel 15 bis 20 keine Anwendung, es sei denn, die betroffene Person stellt zur Ausübung ihrer in diesen Artikeln niedergelegten Rechte zusätzliche Informationen bereit, die ihre Identifizierung ermöglichen."
+      },
+      {
+        "source_id": "S5",
+        "document_id": "L04",
+        "article_id": "art_18",
+        "article_number": "18",
+        "law_title": "General Data Protection Regulation",
+        "article_heading": "Artikel 18",
+        "score": 0.4936750829219818,
+        "source_url": "https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX%3A02016R0679-20160504",
+        "celex": "02016R0679-20160504",
+        "consolidated_version_date": "2016-05-04",
+        "coverage": "full_retrieved_article",
+        "included_chunk_ids": [
+          "DE_L04_art_18_001",
+          "DE_L04_art_18_002"
+        ],
+        "text": "(1) Die betroffene Person hat das Recht, von dem Verantwortlichen die Einschränkung der Verarbeitung zu verlangen, wenn eine der folgenden Voraussetzungen gegeben ist: a) die Richtigkeit der personenbezogenen Daten von der betroffenen Person bestritten wird, und zwar für eine Dauer, die es dem Verantwortlichen ermöglicht, die Richtigkeit der personenbezogenen Daten zu überprüfen, b) die Verarbeitung unrechtmäßig ist und die betroffene Person die Löschung der personenbezogenen Daten ablehnt und stattdessen die Einschränkung der Nutzung der personenbezogenen Daten verlangt; c) der Verantwortliche die personenbezogenen Daten für die Zwecke der Verarbeitung nicht länger benötigt, die betroffene Person sie jedoch zur Geltendmachung, Ausübung oder Verteidigung von Rechtsansprüchen benötigt, oder d) die betroffene Person Widerspruch gegen die Verarbeitung gemäß Artikel 21 Absatz 1 eingelegt hat, solange noch nicht feststeht, ob die berechtigten Gründe des Verantwortlichen gegenüber denen der betroffenen Person überwiegen.\n\n(2) Wurde die Verarbeitung gemäß Absatz 1 eingeschränkt, so dürfen diese personenbezogenen Daten — von ihrer Speicherung abgesehen — nur mit Einwilligung der betroffenen Person oder zur Geltendmachung, Ausübung oder Verteidigung von Rechtsansprüchen oder zum Schutz der Rechte einer anderen natürlichen oder juristischen Person oder aus Gründen eines wichtigen öffentlichen Interesses der Union oder eines Mitgliedstaats verarbeitet werden.\n\n(3) Eine betroffene Person, die eine Einschränkung der Verarbeitung gemäß Absatz 1 erwirkt hat, wird von dem Verantwortlichen unterrichtet, bevor die Einschränkung aufgehoben wird."
+      }
+    ],
+    "diagnostics": {
+      "effective_query": "Unser Support-Chatbot soll lediglich eine Frage zum Bestellstatus beantworten. Sollten wir standardmäßig die vollständige Zahlungskartennummer und die Wohnadresse des Kunden an das Sprachmodell senden? Erläutern Sie die Datenminimierung nach der DSGVO, ohne Zugriff auf ein Bestellsystem vorauszusetzen.",
+      "raw_hits": [
+        {
+          "rank": 1,
+          "score": 0.5155911445617676,
+          "chunk_id": "DE_L04_art_5_001",
+          "document_id": "L04",
+          "article_id": "art_5",
+          "article_number": "5",
+          "chunk_index": 1,
+          "content_text": "(1) Personenbezogene Daten müssen a) auf rechtmäßige Weise, nach Treu und Glauben und in einer für die betroffene Person nachvollziehbaren Weise verarbeitet werden („Rechtmäßigkeit, Verarbeitung nach Treu und Glauben, Transparenz“); b) für festgelegte, eindeutige und legitime Zwecke erhoben werden und dürfen nicht in einer mit diesen Zwecken nicht zu vereinbarenden Weise weiterverarbeitet werden; eine Weiterverarbeitung für im öffentlichen Interesse liegende Archivzwecke, für wissenschaftliche oder historische Forschungszwecke oder für statistische Zwecke gilt gemäß Artikel 89 Absatz 1 nicht als unvereinbar mit den ursprünglichen Zwecken („Zweckbindung“); c) dem Zweck angemessen und erheblich sowie auf das für die Zwecke der Verarbeitung notwendige Maß beschränkt sein („Datenminimierung“); d) sachlich richtig und erforderlichenfalls auf dem neuesten Stand sein; es sind alle angemessenen Maßnahmen zu treffen, damit personenbezogene Daten, die im Hinblick auf die Zwecke ihrer Verarbeitung unrichtig sind, unverzüglich gelöscht oder berichtigt werden („Richtigkeit“); e) in einer Form gespeichert werden, die die Identifizierung der betroffenen Personen nur so lange ermöglicht, wie es für die Zwecke, für die sie verarbeitet werden, erforderlich ist; personenbezogene Daten dürfen länger gespeichert werden, soweit die personenbezogenen Daten vorbehaltlich der Durchführung geeigneter technischer und organisatorischer Maßnahmen, die von dieser Verordnung zum Schutz der Rechte und Freiheiten der betroffenen Person gefordert werden, ausschließlich für im öffentlichen Interesse liegende Archivzwecke oder für wissenschaftliche und historische Forschungszwecke oder für statistische Zwecke gemäß Artikel 89 Absatz 1 verarbeitet werden („Speicherbegrenzung“); f) in einer Weise verarbeitet werden, die eine angemessene Sicherheit der personenbezogenen Daten gewährleistet, einschließlich Schutz vor unbefugter oder unrechtmäßiger Verarbeitung und vor unbeabsichtigtem Verlust, unbeabsichtigter Zerstörung oder unbeabsichtigter Schädigung durch geeignete technische und organisatorische Maßnahmen („Integrität und Vertraulichkeit“);",
+          "source_metadata": {
+            "document_name": "GDPR",
+            "law_title": "General Data Protection Regulation",
+            "document_type": "regulation",
+            "celex": "02016R0679-20160504",
+            "consolidated_version_date": "2016-05-04",
+            "source_url": "https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX%3A02016R0679-20160504",
+            "article_heading": "Artikel 5"
+          }
+        },
+        {
+          "rank": 2,
+          "score": 0.5124619603157043,
+          "chunk_id": "DE_L02_art_16a_005",
+          "document_id": "L02",
+          "article_id": "art_16a",
+          "article_number": "16a",
+          "chunk_index": 5,
+          "content_text": "(2) Die Mitgliedstaaten können Anforderungen hinsichtlich der zu verwendenden Sprache in Bezug auf die Informationen gemäß Absatz 1 in ihrem nationalen Recht beibehalten oder einführen, um sicherzustellen, dass diese Informationen vom Verbraucher ohne Weiteres verstanden werden.\n\n(3) Bei der fernmündlichen Kommunikation werden die Identität des Unternehmers und der geschäftliche Zweck des vom Unternehmer initiierten Anrufs zu Beginn eines jeden Anrufs mit dem Verbraucher ausdrücklich klargestellt. Wenn ein Anruf aufgezeichnet wird oder aufgezeichnet werden könnte, wird der Verbraucher vom Unternehmer entsprechend in Kenntnis gesetzt.\n\n(4) Abweichend von Absatz 1 gilt im Falle der fernmündlichen Kommunikation gemäß Absatz 3, dass der Unternehmer, sofern der Verbraucher ausdrücklich zustimmt, nur die in Absatz 1 Buchstaben a, f, g, k und p genannten Informationen bereitstellen kann, bevor der Verbraucher durch den Fernabsatzvertrag gebunden ist. In diesem Fall unterrichtet der Unternehmer den Verbraucher über Art und Verfügbarkeit der übrigen in Absatz 1 genannten Informationen. Der Unternehmer stellt diese übrigen gemäß Absatz 1 geforderten Informationen nach Abschluss des Fernabsatzvertrags unverzüglich auf einem dauerhaften Datenträger bereit.",
+          "source_metadata": {
+            "document_name": "Consumer_Rights_Directive",
+            "law_title": "Consumer Rights Directive",
+            "document_type": "directive",
+            "celex": "02011L0083-20260927",
+            "consolidated_version_date": "2026-09-27",
+            "source_url": "https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX%3A02011L0083-20260927",
+            "article_heading": "Artikel 16a"
+          }
+        },
+        {
+          "rank": 3,
+          "score": 0.5102318525314331,
+          "chunk_id": "DE_L02_art_8_001",
+          "document_id": "L02",
+          "article_id": "art_8",
+          "article_number": "8",
+          "chunk_index": 1,
+          "content_text": "(1) Bei Fernabsatzverträgen erteilt der Unternehmer die in Artikel 6 Absatz 1 vorgeschriebenen Informationen dem Verbraucher in klarer und verständlicher Sprache in einer den benutzten Fernkommunikationsmitteln angepassten Weise bzw. stellt diese Informationen entsprechend zur Verfügung. Soweit diese Informationen auf einem dauerhaften Datenträger bereitgestellt werden, müssen sie lesbar sein.\n\n(2) ►M4 Wenn ein auf elektronischem Wege geschlossener Fernabsatzvertrag den Verbraucher zur Zahlung verpflichtet, weist der Unternehmer den Verbraucher klar und in hervorgehobener Weise, und unmittelbar bevor dieser seine Bestellung tätigt, auf die in Artikel 6 Absatz 1 Buchstaben a, e, la, o und p genannten Informationen hin. ◄\n\nDer Unternehmer sorgt dafür, dass der Verbraucher bei der Bestellung ausdrücklich bestätigt, dass die Bestellung mit einer Zahlungsverpflichtung verbunden ist. Wenn der Bestellvorgang die Aktivierung einer Schaltfläche oder eine ähnliche Funktion umfasst, ist diese Schaltfläche oder entsprechende Funktion gut lesbar ausschließlich mit den Worten „zahlungspflichtig bestellen“ oder einer entsprechenden eindeutigen Formulierung zu kennzeichnen, die den Verbraucher darauf hinweist, dass die Bestellung mit einer Zahlungsverpflichtung gegenüber dem Unternehmer verbunden ist. Wenn der Unternehmer diesen Unterabsatz nicht einhält, ist der Verbraucher durch den Vertrag oder die Bestellung nicht gebunden.\n\n(3) Auf Webseiten für den elektronischen Geschäftsverkehr wird spätestens bei Beginn des Bestellvorgangs klar und deutlich angegeben, ob Lieferbeschränkungen bestehen und welche Zahlungsmittel akzeptiert werden.",
+          "source_metadata": {
+            "document_name": "Consumer_Rights_Directive",
+            "law_title": "Consumer Rights Directive",
+            "document_type": "directive",
+            "celex": "02011L0083-20260927",
+            "consolidated_version_date": "2026-09-27",
+            "source_url": "https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX%3A02011L0083-20260927",
+            "article_heading": "Artikel 8"
+          }
+        },
+        {
+          "rank": 4,
+          "score": 0.5021218061447144,
+          "chunk_id": "DE_L04_art_11_001",
+          "document_id": "L04",
+          "article_id": "art_11",
+          "article_number": "11",
+          "chunk_index": 1,
+          "content_text": "(1) Ist für die Zwecke, für die ein Verantwortlicher personenbezogene Daten verarbeitet, die Identifizierung der betroffenen Person durch den Verantwortlichen nicht oder nicht mehr erforderlich, so ist dieser nicht verpflichtet, zur bloßen Einhaltung dieser Verordnung zusätzliche Informationen aufzubewahren, einzuholen oder zu verarbeiten, um die betroffene Person zu identifizieren.\n\n(2) Kann der Verantwortliche in Fällen gemäß Absatz 1 des vorliegenden Artikels nachweisen, dass er nicht in der Lage ist, die betroffene Person zu identifizieren, so unterrichtet er die betroffene Person hierüber, sofern möglich. In diesen Fällen finden die Artikel 15 bis 20 keine Anwendung, es sei denn, die betroffene Person stellt zur Ausübung ihrer in diesen Artikeln niedergelegten Rechte zusätzliche Informationen bereit, die ihre Identifizierung ermöglichen.",
+          "source_metadata": {
+            "document_name": "GDPR",
+            "law_title": "General Data Protection Regulation",
+            "document_type": "regulation",
+            "celex": "02016R0679-20160504",
+            "consolidated_version_date": "2016-05-04",
+            "source_url": "https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX%3A02016R0679-20160504",
+            "article_heading": "Artikel 11"
+          }
+        },
+        {
+          "rank": 5,
+          "score": 0.49588096141815186,
+          "chunk_id": "DE_L02_art_16a_002",
+          "document_id": "L02",
+          "article_id": "art_16a",
+          "article_number": "16a",
+          "chunk_index": 2,
+          "content_text": "gegebenenfalls der Unternehmer, in dessen Auftrag er handelt, anbietet; all diese Kommunikationsmittel ermöglichen es dem Verbraucher, schnell Kontakt zum Unternehmer aufzunehmen und effizient mit ihm zu kommunizieren, und stellen sicher, dass der Verbraucher etwaige schriftliche Korrespondenz mit dem Unternehmer auf einem dauerhaften Datenträger speichern kann; c) einschlägige Kontaktangaben, die es dem Verbraucher ermöglichen, Beschwerden an den Unternehmer sowie gegebenenfalls an den Unternehmer, in dessen Auftrag er handelt, zu richten; d) wenn der Unternehmer in ein Handelsregister oder ein vergleichbares öffentliches Register eingetragen ist, das Register, in das er eingetragen ist, und die Registernummer oder eine gleichwertige in diesem Register verwendete Kennung; e) soweit für die Tätigkeit des Unternehmers eine Zulassung erforderlich ist, den Namen, die Anschrift, die Website und etwaige andere Kontaktangaben der zuständigen Aufsichtsbehörde; f) eine Beschreibung der wesentlichen Merkmale der Finanzdienstleistung; g) den Gesamtpreis, den der Verbraucher dem Unternehmer für die Finanzdienstleistung schuldet, einschließlich aller damit verbundenen Provisionen, Gebühren, und Abgaben sowie aller über den Unternehmer abgeführten Steuern, oder, wenn kein genauer Preis angegeben werden kann, die Grundlage für seine Berechnung, die dem Verbraucher eine Überprüfung des Preises ermöglicht; h) gegebenenfalls Informationen zu den Konsequenzen bei Zahlungsverzug oder Zahlungsausfall; i) gegebenenfalls den Hinweis, dass der Preis auf der Grundlage einer automatisierten Entscheidungsfindung personalisiert worden ist; j) gegebenenfalls einen Hinweis, dass sich die Finanzdienstleistung auf Finanzinstrumente bezieht, die wegen ihrer spezifischen Merkmale oder der durchzuführenden Vorgänge mit speziellen Risiken behaftet sind oder deren Preis Schwankungen auf dem Finanzmarkt unterliegt, auf die der Unternehmer keinen Einfluss hat, und einen Hinweis, dass in der Vergangenheit erwirtschaftete Erträge kein Indikator für künftige Erträge sind; k) einen Hinweis auf mögliche weitere Steuern und/oder Kosten, die nicht über den Unternehmer abgeführt oder von ihm in Rechnung gestellt werden; l) etwaige Beschränkungen des Zeitraums, während dessen die gemäß diesem Absatz zur Verfügung gestellten Informationen gültig sind; m) Einzelheiten hinsichtlich der Zahlung und der Erfüllung; n) etwaige spezifische zusätzliche Kosten, die der Ver",
+          "source_metadata": {
+            "document_name": "Consumer_Rights_Directive",
+            "law_title": "Consumer Rights Directive",
+            "document_type": "directive",
+            "celex": "02011L0083-20260927",
+            "consolidated_version_date": "2026-09-27",
+            "source_url": "https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX%3A02011L0083-20260927",
+            "article_heading": "Artikel 16a"
+          }
+        },
+        {
+          "rank": 6,
+          "score": 0.4936750829219818,
+          "chunk_id": "DE_L04_art_18_001",
+          "document_id": "L04",
+          "article_id": "art_18",
+          "article_number": "18",
+          "chunk_index": 1,
+          "content_text": "(1) Die betroffene Person hat das Recht, von dem Verantwortlichen die Einschränkung der Verarbeitung zu verlangen, wenn eine der folgenden Voraussetzungen gegeben ist: a) die Richtigkeit der personenbezogenen Daten von der betroffenen Person bestritten wird, und zwar für eine Dauer, die es dem Verantwortlichen ermöglicht, die Richtigkeit der personenbezogenen Daten zu überprüfen, b) die Verarbeitung unrechtmäßig ist und die betroffene Person die Löschung der personenbezogenen Daten ablehnt und stattdessen die Einschränkung der Nutzung der personenbezogenen Daten verlangt; c) der Verantwortliche die personenbezogenen Daten für die Zwecke der Verarbeitung nicht länger benötigt, die betroffene Person sie jedoch zur Geltendmachung, Ausübung oder Verteidigung von Rechtsansprüchen benötigt, oder d) die betroffene Person Widerspruch gegen die Verarbeitung gemäß Artikel 21 Absatz 1 eingelegt hat, solange noch nicht feststeht, ob die berechtigten Gründe des Verantwortlichen gegenüber denen der betroffenen Person überwiegen.\n\n(2) Wurde die Verarbeitung gemäß Absatz 1 eingeschränkt, so dürfen diese personenbezogenen Daten — von ihrer Speicherung abgesehen — nur mit Einwilligung der betroffenen Person oder zur Geltendmachung, Ausübung oder Verteidigung von Rechtsansprüchen oder zum Schutz der Rechte einer anderen natürlichen oder juristischen Person oder aus Gründen eines wichtigen öffentlichen Interesses der Union oder eines Mitgliedstaats verarbeitet werden.",
+          "source_metadata": {
+            "document_name": "GDPR",
+            "law_title": "General Data Protection Regulation",
+            "document_type": "regulation",
+            "celex": "02016R0679-20160504",
+            "consolidated_version_date": "2016-05-04",
+            "source_url": "https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX%3A02016R0679-20160504",
+            "article_heading": "Artikel 18"
+          }
+        },
+        {
+          "rank": 7,
+          "score": 0.4923536777496338,
+          "chunk_id": "DE_L04_art_7_001",
+          "document_id": "L04",
+          "article_id": "art_7",
+          "article_number": "7",
+          "chunk_index": 1,
+          "content_text": "(1) Beruht die Verarbeitung auf einer Einwilligung, muss der Verantwortliche nachweisen können, dass die betroffene Person in die Verarbeitung ihrer personenbezogenen Daten eingewilligt hat.\n\n(2) Erfolgt die Einwilligung der betroffenen Person durch eine schriftliche Erklärung, die noch andere Sachverhalte betrifft, so muss das Ersuchen um Einwilligung in verständlicher und leicht zugänglicher Form in einer klaren und einfachen Sprache so erfolgen, dass es von den anderen Sachverhalten klar zu unterscheiden ist. Teile der Erklärung sind dann nicht verbindlich, wenn sie einen Verstoß gegen diese Verordnung darstellen.\n\n(3) Die betroffene Person hat das Recht, ihre Einwilligung jederzeit zu widerrufen. Durch den Widerruf der Einwilligung wird die Rechtmäßigkeit der aufgrund der Einwilligung bis zum Widerruf erfolgten Verarbeitung nicht berührt. Die betroffene Person wird vor Abgabe der Einwilligung hiervon in Kenntnis gesetzt. Der Widerruf der Einwilligung muss so einfach wie die Erteilung der Einwilligung sein.\n\n(4) Bei der Beurteilung, ob die Einwilligung freiwillig erteilt wurde, muss dem Umstand in größtmöglichem Umfang Rechnung getragen werden, ob unter anderem die Erfüllung eines Vertrags, einschließlich der Erbringung einer Dienstleistung, von der Einwilligung zu einer Verarbeitung von personenbezogenen Daten abhängig ist, die für die Erfüllung des Vertrags nicht erforderlich sind.",
+          "source_metadata": {
+            "document_name": "GDPR",
+            "law_title": "General Data Protection Regulation",
+            "document_type": "regulation",
+            "celex": "02016R0679-20160504",
+            "consolidated_version_date": "2016-05-04",
+            "source_url": "https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX%3A02016R0679-20160504",
+            "article_heading": "Artikel 7"
+          }
+        },
+        {
+          "rank": 8,
+          "score": 0.4913981258869171,
+          "chunk_id": "DE_L04_art_15_001",
+          "document_id": "L04",
+          "article_id": "art_15",
+          "article_number": "15",
+          "chunk_index": 1,
+          "content_text": "(1) Die betroffene Person hat das Recht, von dem Verantwortlichen eine Bestätigung darüber zu verlangen, ob sie betreffende personenbezogene Daten verarbeitet werden; ist dies der Fall, so hat sie ein Recht auf Auskunft über diese personenbezogenen Daten und auf folgende Informationen: a) die Verarbeitungszwecke; b) die Kategorien personenbezogener Daten, die verarbeitet werden; c) die Empfänger oder Kategorien von Empfängern, gegenüber denen die personenbezogenen Daten offengelegt worden sind oder noch offengelegt werden, insbesondere bei Empfängern in Drittländern oder bei internationalen Organisationen; d) falls möglich die geplante Dauer, für die die personenbezogenen Daten gespeichert werden, oder, falls dies nicht möglich ist, die Kriterien für die Festlegung dieser Dauer; e) das Bestehen eines Rechts auf Berichtigung oder Löschung der sie betreffenden personenbezogenen Daten oder auf Einschränkung der Verarbeitung durch den Verantwortlichen oder eines Widerspruchsrechts gegen diese Verarbeitung; f) das Bestehen eines Beschwerderechts bei einer Aufsichtsbehörde; g) wenn die personenbezogenen Daten nicht bei der betroffenen Person erhoben werden, alle verfügbaren Informationen über die Herkunft der Daten; h) das Bestehen einer automatisierten Entscheidungsfindung einschließlich Profiling gemäß Artikel 22 Absätze 1 und 4 und — zumindest in diesen Fällen — aussagekräftige Informationen über die involvierte Logik sowie die Tragweite und die angestrebten Auswirkungen einer derartigen Verarbeitung für die betroffene Person.",
+          "source_metadata": {
+            "document_name": "GDPR",
+            "law_title": "General Data Protection Regulation",
+            "document_type": "regulation",
+            "celex": "02016R0679-20160504",
+            "consolidated_version_date": "2016-05-04",
+            "source_url": "https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX%3A02016R0679-20160504",
+            "article_heading": "Artikel 15"
+          }
+        },
+        {
+          "rank": 9,
+          "score": 0.4885578155517578,
+          "chunk_id": "DE_L02_art_7_001",
+          "document_id": "L02",
+          "article_id": "art_7",
+          "article_number": "7",
+          "chunk_index": 1,
+          "content_text": "(1) Bei Verträgen, die außerhalb von Geschäftsräumen geschlossen werden, stellt der Unternehmer die in Artikel 6 Absatz 1 vorgeschriebenen Informationen dem Verbraucher auf Papier oder, sofern der Verbraucher dem zustimmt, auf einem anderen dauerhaften Datenträger bereit. Diese Informationen müssen lesbar und in klarer und verständlicher Sprache abgefasst sein.\n\n(2) Der Unternehmer stellt dem Verbraucher eine Kopie des unterzeichneten Vertragsdokuments oder die Bestätigung des geschlossenen Vertrags auf Papier oder, sofern der Verbraucher dem zustimmt, auf einem anderen dauerhaften Datenträger zur Verfügung, wobei diese Kopie gegebenenfalls auch die Bestätigung der vorher ausdrücklich erklärten Zustimmung und der Kenntnisnahme des Verbrauchers gemäß Artikel 16 Buchstabe m umfasst.\n\n(3) Möchte ein Verbraucher, dass die Dienstleistung oder die Lieferung von Wasser, Gas oder Strom, wenn sie nicht in einem begrenzten Volumen oder in einer bestimmten Menge zum Verkauf angeboten werden, oder von Fernwärme während der Widerrufsfrist gemäß Artikel 9 Absatz 2 beginnt, und verpflichtet der Vertrag den Verbraucher zur Zahlung, so fordert der Unternehmer den Verbraucher dazu auf, ein entsprechendes ausdrückliches Verlangen auf einem dauerhaften Datenträger zu erklären und verlangt vom Verbraucher die Bestätigung, dass dieser zur Kenntnis genommen hat, dass er das Widerrufsrecht mit vollständiger Vertragserfüllung durch den Unternehmer verliert.",
+          "source_metadata": {
+            "document_name": "Consumer_Rights_Directive",
+            "law_title": "Consumer Rights Directive",
+            "document_type": "directive",
+            "celex": "02011L0083-20260927",
+            "consolidated_version_date": "2026-09-27",
+            "source_url": "https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX%3A02011L0083-20260927",
+            "article_heading": "Artikel 7"
+          }
+        },
+        {
+          "rank": 10,
+          "score": 0.4882606863975525,
+          "chunk_id": "DE_L04_art_20_001",
+          "document_id": "L04",
+          "article_id": "art_20",
+          "article_number": "20",
+          "chunk_index": 1,
+          "content_text": "(1) Die betroffene Person hat das Recht, die sie betreffenden personenbezogenen Daten, die sie einem Verantwortlichen bereitgestellt hat, in einem strukturierten, gängigen und maschinenlesbaren Format zu erhalten, und sie hat das Recht, diese Daten einem anderen Verantwortlichen ohne Behinderung durch den Verantwortlichen, dem die personenbezogenen Daten bereitgestellt wurden, zu übermitteln, sofern a) die Verarbeitung auf einer Einwilligung gemäß Artikel 6 Absatz 1 Buchstabe a oder Artikel 9 Absatz 2 Buchstabe a oder auf einem Vertrag gemäß Artikel 6 Absatz 1 Buchstabe b beruht und b) die Verarbeitung mithilfe automatisierter Verfahren erfolgt.\n\n(2) Bei der Ausübung ihres Rechts auf Datenübertragbarkeit gemäß Absatz 1 hat die betroffene Person das Recht, zu erwirken, dass die personenbezogenen Daten direkt von einem Verantwortlichen einem anderen Verantwortlichen übermittelt werden, soweit dies technisch machbar ist.\n\n(3) Die Ausübung des Rechts nach Absatz 1 des vorliegenden Artikels lässt Artikel 17 unberührt. Dieses Recht gilt nicht für eine Verarbeitung, die für die Wahrnehmung einer Aufgabe erforderlich ist, die im öffentlichen Interesse liegt oder in Ausübung öffentlicher Gewalt erfolgt, die dem Verantwortlichen übertragen wurde.\n\n(4) ►C2 Das Recht gemäß Absatz 1 darf die Rechte und Freiheiten anderer Personen nicht beeinträchtigen. ◄",
+          "source_metadata": {
+            "document_name": "GDPR",
+            "law_title": "General Data Protection Regulation",
+            "document_type": "regulation",
+            "celex": "02016R0679-20160504",
+            "consolidated_version_date": "2016-05-04",
+            "source_url": "https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX%3A02016R0679-20160504",
+            "article_heading": "Artikel 20"
+          }
+        },
+        {
+          "rank": 11,
+          "score": 0.48439013957977295,
+          "chunk_id": "DE_L04_art_14_001",
+          "document_id": "L04",
+          "article_id": "art_14",
+          "article_number": "14",
+          "chunk_index": 1,
+          "content_text": "(1) Werden personenbezogene Daten nicht bei der betroffenen Person erhoben, so teilt der Verantwortliche der betroffenen Person Folgendes mit: a) den Namen und die Kontaktdaten des Verantwortlichen sowie gegebenenfalls seines Vertreters; b) zusätzlich die Kontaktdaten des Datenschutzbeauftragten; c) die Zwecke, für die die personenbezogenen Daten verarbeitet werden sollen, sowie die Rechtsgrundlage für die Verarbeitung; d) die Kategorien personenbezogener Daten, die verarbeitet werden; e) gegebenenfalls die Empfänger oder Kategorien von Empfängern der personenbezogenen Daten; f) gegebenenfalls die Absicht des Verantwortlichen, die personenbezogenen Daten an einen Empfänger in einem Drittland oder einer internationalen Organisation zu übermitteln, sowie das Vorhandensein oder das Fehlen eines Angemessenheitsbeschlusses der Kommission oder im Falle von Übermittlungen gemäß Artikel 46 oder Artikel 47 oder Artikel 49 Absatz 1 Unterabsatz 2 einen Verweis auf die geeigneten oder angemessenen Garantien und die Möglichkeit, eine Kopie von ihnen zu erhalten, oder wo sie verfügbar sind.",
+          "source_metadata": {
+            "document_name": "GDPR",
+            "law_title": "General Data Protection Regulation",
+            "document_type": "regulation",
+            "celex": "02016R0679-20160504",
+            "consolidated_version_date": "2016-05-04",
+            "source_url": "https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX%3A02016R0679-20160504",
+            "article_heading": "Artikel 14"
+          }
+        },
+        {
+          "rank": 12,
+          "score": 0.483975887298584,
+          "chunk_id": "DE_L04_art_14_002",
+          "document_id": "L04",
+          "article_id": "art_14",
+          "article_number": "14",
+          "chunk_index": 2,
+          "content_text": "(2) Zusätzlich zu den Informationen gemäß Absatz 1 stellt der Verantwortliche der betroffenen Person die folgenden Informationen zur Verfügung, die erforderlich sind, um der betroffenen Person gegenüber eine faire und transparente Verarbeitung zu gewährleisten: a) die Dauer, für die die personenbezogenen Daten gespeichert werden oder, falls dies nicht möglich ist, die Kriterien für die Festlegung dieser Dauer; b) wenn die Verarbeitung auf Artikel 6 Absatz 1 Buchstabe f beruht, die berechtigten Interessen, die von dem Verantwortlichen oder einem Dritten verfolgt werden; c) das Bestehen eines Rechts auf Auskunft seitens des Verantwortlichen über die betreffenden personenbezogenen Daten sowie auf Berichtigung oder Löschung oder auf Einschränkung der Verarbeitung und eines Widerspruchsrechts gegen die Verarbeitung sowie des Rechts auf Datenübertragbarkeit; d) wenn die Verarbeitung auf Artikel 6 Absatz 1 Buchstabe a oder Artikel 9 Absatz 2 Buchstabe a beruht, das Bestehen eines Rechts, die Einwilligung jederzeit zu widerrufen, ohne dass die Rechtmäßigkeit der aufgrund der Einwilligung bis zum Widerruf erfolgten Verarbeitung berührt wird; e) das Bestehen eines Beschwerderechts bei einer Aufsichtsbehörde; f) aus welcher Quelle die personenbezogenen Daten stammen und gegebenenfalls ob sie aus öffentlich zugänglichen Quellen stammen; g) das Bestehen einer automatisierten Entscheidungsfindung einschließlich Profiling gemäß Artikel 22 Absätze 1 und 4 und — zumindest in diesen Fällen — aussagekräftige Informationen über die involvierte Logik sowie die Tragweite und die angestrebten Auswirkungen einer derartigen Verarbeitung für die betroffene Person.",
+          "source_metadata": {
+            "document_name": "GDPR",
+            "law_title": "General Data Protection Regulation",
+            "document_type": "regulation",
+            "celex": "02016R0679-20160504",
+            "consolidated_version_date": "2016-05-04",
+            "source_url": "https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX%3A02016R0679-20160504",
+            "article_heading": "Artikel 14"
+          }
+        },
+        {
+          "rank": 13,
+          "score": 0.4828799366950989,
+          "chunk_id": "DE_L04_art_17_001",
+          "document_id": "L04",
+          "article_id": "art_17",
+          "article_number": "17",
+          "chunk_index": 1,
+          "content_text": "(1) Die betroffene Person hat das Recht, von dem Verantwortlichen zu verlangen, dass sie betreffende personenbezogene Daten unverzüglich gelöscht werden, und der Verantwortliche ist verpflichtet, personenbezogene Daten unverzüglich zu löschen, sofern einer der folgenden Gründe zutrifft: a) Die personenbezogenen Daten sind für die Zwecke, für die sie erhoben oder auf sonstige Weise verarbeitet wurden, nicht mehr notwendig. b) Die betroffene Person widerruft ihre Einwilligung, auf die sich die Verarbeitung gemäß Artikel 6 Absatz 1 Buchstabe a oder Artikel 9 Absatz 2 Buchstabe a stützte, und es fehlt an einer anderweitigen Rechtsgrundlage für die Verarbeitung. c) Die betroffene Person legt gemäß Artikel 21 Absatz 1 Widerspruch gegen die Verarbeitung ein und es liegen keine vorrangigen berechtigten Gründe für die Verarbeitung vor, oder die betroffene Person legt gemäß Artikel 21 Absatz 2 Widerspruch gegen die Verarbeitung ein. d) Die personenbezogenen Daten wurden unrechtmäßig verarbeitet. e) Die Löschung der personenbezogenen Daten ist zur Erfüllung einer rechtlichen Verpflichtung nach dem Unionsrecht oder dem Recht der Mitgliedstaaten erforderlich, dem der Verantwortliche unterliegt. f) Die personenbezogenen Daten wurden in Bezug auf angebotene Dienste der Informationsgesellschaft gemäß Artikel 8 Absatz 1 erhoben.",
+          "source_metadata": {
+            "document_name": "GDPR",
+            "law_title": "General Data Protection Regulation",
+            "document_type": "regulation",
+            "celex": "02016R0679-20160504",
+            "consolidated_version_date": "2016-05-04",
+            "source_url": "https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX%3A02016R0679-20160504",
+            "article_heading": "Artikel 17"
+          }
+        },
+        {
+          "rank": 14,
+          "score": 0.4815751910209656,
+          "chunk_id": "DE_L04_art_25_001",
+          "document_id": "L04",
+          "article_id": "art_25",
+          "article_number": "25",
+          "chunk_index": 1,
+          "content_text": "(1) Unter Berücksichtigung des Stands der Technik, der Implementierungskosten und der Art, des Umfangs, der Umstände und der Zwecke der Verarbeitung sowie der unterschiedlichen Eintrittswahrscheinlichkeit und Schwere der mit der Verarbeitung verbundenen Risiken für die Rechte und Freiheiten natürlicher Personen trifft der Verantwortliche sowohl zum Zeitpunkt der Festlegung der Mittel für die Verarbeitung als auch zum Zeitpunkt der eigentlichen Verarbeitung geeignete technische und ►C2 organisatorische Maßnahmen — wie z. B. Pseudonymisierung —, die dafür ausgelegt sind, ◄ die Datenschutzgrundsätze wie etwa Datenminimierung wirksam umzusetzen und die notwendigen Garantien in die Verarbeitung aufzunehmen, um den Anforderungen dieser Verordnung zu genügen und die Rechte der betroffenen Personen zu schützen.\n\n(2) Der Verantwortliche trifft geeignete technische und organisatorische Maßnahmen, ►C2 die sicherstellen, dass durch Voreinstellung nur personenbezogene Daten, deren Verarbeitung ◄ für den jeweiligen bestimmten Verarbeitungszweck erforderlich ist, verarbeitet werden. Diese Verpflichtung gilt für die Menge der erhobenen personenbezogenen Daten, den Umfang ihrer Verarbeitung, ihre Speicherfrist und ihre Zugänglichkeit. Solche Maßnahmen müssen insbesondere sicherstellen, dass personenbezogene Daten durch Voreinstellungen nicht ohne Eingreifen der Person einer unbestimmten Zahl von natürlichen Personen zugänglich gemacht werden.\n\n(3) Ein genehmigtes Zertifizierungsverfahren gemäß Artikel 42 kann als Faktor herangezogen werden, um die Erfüllung der in den Absätzen 1 und 2 des vorliegenden Artikels genannten Anforderungen nachzuweisen.",
+          "source_metadata": {
+            "document_name": "GDPR",
+            "law_title": "General Data Protection Regulation",
+            "document_type": "regulation",
+            "celex": "02016R0679-20160504",
+            "consolidated_version_date": "2016-05-04",
+            "source_url": "https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX%3A02016R0679-20160504",
+            "article_heading": "Artikel 25"
+          }
+        },
+        {
+          "rank": 15,
+          "score": 0.48030808568000793,
+          "chunk_id": "DE_L02_art_5_001",
+          "document_id": "L02",
+          "article_id": "art_5",
+          "article_number": "5",
+          "chunk_index": 1,
+          "content_text": "(1) Bevor der Verbraucher durch einen anderen als einen Fernabsatzvertrag oder einen außerhalb von Geschäftsräumen geschlossenen Vertrag oder ein entsprechendes Vertragsangebot gebunden ist, informiert der Unternehmer den Verbraucher in klarer und verständlicher Weise über Folgendes, sofern sich diese Informationen nicht bereits unmittelbar aus den Umständen ergeben: a) die wesentlichen Eigenschaften der Waren oder Dienstleistungen in dem für den Datenträger und die Waren oder Dienstleistungen angemessenen Umfang; b) die Identität des Unternehmers, beispielsweise seinen Handelsnamen und die Anschrift des Ortes, an dem er niedergelassen ist, sowie seine Telefonnummer; c) den Gesamtpreis der Waren oder Dienstleistungen einschließlich aller Steuern und Abgaben oder in den Fällen, in denen der Preis aufgrund der Beschaffenheit der Ware oder der Dienstleistung vernünftigerweise nicht im Voraus berechnet werden kann, die Art der Preisberechnung sowie gegebenenfalls alle zusätzlichen Fracht-, Liefer- oder Versandkosten oder in den Fällen, in denen diese Kosten vernünftigerweise nicht im Voraus berechnet werden können, die Tatsache, dass solche zusätzlichen Kosten anfallen können; d) gegebenenfalls die Zahlungs-, Liefer- und Leistungsbedingungen, den Termin, bis zu dem die Waren zu liefern oder die Dienstleistung zu erbringen der Unternehmer sich verpflichtet hat, sowie das Verfahren des Unternehmers zum Umgang mit Beschwerden; ▼M4 e) das Bestehen eines gesetzlichen Gewährleistungsrechts für Waren und seine wichtigsten Elemente, einschließlich seiner Mindestdauer von zwei Jahren gemäß der Richtlinie (EU) 2019/771, in hervorgehobener Weise unter Verwendung der in Artikel 22a dieser Richtlinie genannten harmonisierten Mitteilung; ▼M4 ea) wenn der Hersteller dem Verbraucher eine gewerbliche Haltbarkeitsgarantie für die gesamte Ware ohne zusätzliche Kosten und mit einer Dauer von mehr als zwei Jahren gewährt und diese Informationen dem Unternehmer zur Verfügung stellt, die Information, dass für diese Ware eine solche Garantie gilt, deren Dauer und einen Hinweis auf das Bestehen des gesetzlichen Gewährleistungsrechts, in hervorgehobener Weise unter Verwendung der in Artikel 22a genannten harmonisierten Kennzeichnung; eb) das Bestehen eines gesetzlichen Gewährleistungsrechts für digitale Inhalte und digitale Dienstleistungen; ec) gegebenenfalls das Bestehen und die Bedingungen von Kund",
+          "source_metadata": {
+            "document_name": "Consumer_Rights_Directive",
+            "law_title": "Consumer Rights Directive",
+            "document_type": "directive",
+            "celex": "02011L0083-20260927",
+            "consolidated_version_date": "2026-09-27",
+            "source_url": "https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX%3A02011L0083-20260927",
+            "article_heading": "Artikel 5"
+          }
+        },
+        {
+          "rank": 16,
+          "score": 0.47966039180755615,
+          "chunk_id": "DE_L04_art_21_001",
+          "document_id": "L04",
+          "article_id": "art_21",
+          "article_number": "21",
+          "chunk_index": 1,
+          "content_text": "(1) Die betroffene Person hat das Recht, aus Gründen, die sich aus ihrer besonderen Situation ergeben, jederzeit gegen die Verarbeitung sie betreffender personenbezogener Daten, die aufgrund von Artikel 6 Absatz 1 Buchstaben e oder f erfolgt, Widerspruch einzulegen; dies gilt auch für ein auf diese Bestimmungen gestütztes Profiling. Der Verantwortliche verarbeitet die personenbezogenen Daten nicht mehr, es sei denn, er kann zwingende schutzwürdige Gründe für die Verarbeitung nachweisen, die die Interessen, Rechte und Freiheiten der betroffenen Person überwiegen, oder die Verarbeitung dient der Geltendmachung, Ausübung oder Verteidigung von Rechtsansprüchen.\n\n(2) Werden personenbezogene Daten verarbeitet, um Direktwerbung zu betreiben, so hat die betroffene Person das Recht, jederzeit Widerspruch gegen die Verarbeitung sie betreffender personenbezogener Daten zum Zwecke derartiger Werbung einzulegen; dies gilt auch für das Profiling, soweit es mit solcher Direktwerbung in Verbindung steht.\n\n(3) Widerspricht die betroffene Person der Verarbeitung für Zwecke der Direktwerbung, so werden die personenbezogenen Daten nicht mehr für diese Zwecke verarbeitet.\n\n(4) Die betroffene Person muss spätestens zum Zeitpunkt der ersten Kommunikation mit ihr ausdrücklich auf das in den Absätzen 1 und 2 genannte Recht hingewiesen werden; dieser Hinweis hat in einer verständlichen und von anderen Informationen getrennten Form zu erfolgen.",
+          "source_metadata": {
+            "document_name": "GDPR",
+            "law_title": "General Data Protection Regulation",
+            "document_type": "regulation",
+            "celex": "02016R0679-20160504",
+            "consolidated_version_date": "2016-05-04",
+            "source_url": "https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX%3A02016R0679-20160504",
+            "article_heading": "Artikel 21"
+          }
+        },
+        {
+          "rank": 17,
+          "score": 0.472908616065979,
+          "chunk_id": "DE_L04_art_46_001",
+          "document_id": "L04",
+          "article_id": "art_46",
+          "article_number": "46",
+          "chunk_index": 1,
+          "content_text": "(1) Falls kein Beschluss nach Artikel 45 Absatz 3 vorliegt, darf ein Verantwortlicher oder ein Auftragsverarbeiter personenbezogene Daten an ein Drittland oder eine internationale Organisation nur übermitteln, sofern der Verantwortliche oder der Auftragsverarbeiter geeignete Garantien vorgesehen hat und sofern den betroffenen Personen durchsetzbare Rechte und wirksame Rechtsbehelfe zur Verfügung stehen.\n\n(2) Die in Absatz 1 genannten geeigneten Garantien können, ohne dass hierzu eine besondere Genehmigung einer Aufsichtsbehörde erforderlich wäre, bestehen in a) einem rechtlich bindenden und durchsetzbaren Dokument zwischen den Behörden oder öffentlichen Stellen, b) verbindlichen internen Datenschutzvorschriften gemäß Artikel 47, c) Standarddatenschutzklauseln, die von der Kommission gemäß dem Prüfverfahren nach Artikel 93 Absatz 2 erlassen werden, d) von einer Aufsichtsbehörde angenommenen Standarddatenschutzklauseln, die von der Kommission gemäß dem Prüfverfahren nach Artikel 93 Absatz 2 genehmigt wurden, e) genehmigten Verhaltensregeln gemäß Artikel 40 zusammen mit rechtsverbindlichen und durchsetzbaren Verpflichtungen des Verantwortlichen oder des Auftragsverarbeiters in dem Drittland zur Anwendung der geeigneten Garantien, einschließlich in Bezug auf die Rechte der betroffenen Personen, oder f) einem genehmigten Zertifizierungsmechanismus gemäß Artikel 42 zusammen mit rechtsverbindlichen und durchsetzbaren Verpflichtungen des Verantwortlichen oder des Auftragsverarbeiters in dem Drittland zur Anwendung der geeigneten Garantien, einschließlich in Bezug auf die Rechte der betroffenen Personen.",
+          "source_metadata": {
+            "document_name": "GDPR",
+            "law_title": "General Data Protection Regulation",
+            "document_type": "regulation",
+            "celex": "02016R0679-20160504",
+            "consolidated_version_date": "2016-05-04",
+            "source_url": "https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX%3A02016R0679-20160504",
+            "article_heading": "Artikel 46"
+          }
+        },
+        {
+          "rank": 18,
+          "score": 0.4723379611968994,
+          "chunk_id": "DE_L02_art_6_001",
+          "document_id": "L02",
+          "article_id": "art_6",
+          "article_number": "6",
+          "chunk_index": 1,
+          "content_text": "(1) Bevor der Verbraucher durch einen Vertrag im Fernabsatz oder einen außerhalb von Geschäftsräumen geschlossenen Vertrag oder ein entsprechendes Vertragsangebot gebunden ist, informiert der Unternehmer den Verbraucher in klarer und verständlicher Weise über Folgendes: a) die wesentlichen Eigenschaften der Waren oder Dienstleistungen, in dem für das Kommunikationsmittel und die Waren oder Dienstleistungen angemessenen Umfang; b) die Identität des Unternehmers, beispielsweise seinen Handelsnamen; ▼M2 c) die Anschrift des Ortes, an dem der Unternehmer niedergelassen ist, sowie seine Telefonnummer und E-Mail-Adresse; wenn der Unternehmer andere Online-Kommunikationsmittel bereitstellt, die gewährleisten, dass der Verbraucher etwaige schriftliche Korrespondenz mit dem Unternehmer, einschließlich des Datums und der Uhrzeit dieser Korrespondenz, auf einem dauerhaften Datenträger speichern kann, so umfassen die Informationen darüber hinaus auch Angaben zu diesen anderen Kommunikationsmitteln; sämtliche dieser vom Unternehmer bereitgestellten Kommunikationsmittel stellen sicher, dass der Verbraucher schnell Kontakt zum Unternehmer aufnehmen und effizient mit ihm kommunizieren kann; gegebenenfalls gibt der Unternehmer auch die Anschrift und die Identität des Unternehmers an, in dessen Auftrag er handelt; ▼B d) falls diese von der gemäß Buchstabe c angegebenen Anschrift abweicht, die Geschäftsanschrift des Unternehmers und gegebenenfalls die Geschäftsanschrift des Unternehmers, in dessen Auftrag er handelt, an die sich der Verbraucher mit jeder Beschwerde wenden kann; e) den Gesamtpreis der Waren oder Dienstleistungen einschließlich aller Steuern und Abgaben, oder in den Fällen, in denen der Preis aufgrund der Beschaffenheit der Waren oder Dienstleistungen vernünftigerweise nicht im Voraus berechnet werden kann, die Art der Preisberechnung sowie gegebenenfalls alle zusätzlichen Fracht-, Liefer- oder Versandkosten und alle sonstigen Kosten, oder in den Fällen, in denen diese Kosten vernünftigerweise nicht im Voraus berechnet werden können, die Tatsache, dass solche zusätzliche Kosten anfallen können.",
+          "source_metadata": {
+            "document_name": "Consumer_Rights_Directive",
+            "law_title": "Consumer Rights Directive",
+            "document_type": "directive",
+            "celex": "02011L0083-20260927",
+            "consolidated_version_date": "2026-09-27",
+            "source_url": "https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX%3A02011L0083-20260927",
+            "article_heading": "Artikel 6"
+          }
+        },
+        {
+          "rank": 19,
+          "score": 0.4690200686454773,
+          "chunk_id": "DE_L02_art_13_002",
+          "document_id": "L02",
+          "article_id": "art_13",
+          "article_number": "13",
+          "chunk_index": 2,
+          "content_text": "(5) Der Unternehmer darf Inhalte, die nicht personenbezogene Daten sind, und die vom Verbraucher bei der Nutzung der vom Unternehmer bereitgestellten digitalen Inhalte oder digitalen Dienstleistungen bereitgestellt oder erstellt wurden, nicht verwenden, es sei denn, diese Inhalte a) haben außerhalb des Kontextes der von dem Unternehmer bereitgestellten digitalen Inhalte oder digitalen Dienstleistungen keinen Nutzen; b) hängen ausschließlich mit der Nutzung der von dem Unternehmer bereitgestellten digitalen Inhalte oder digitalen Dienstleistungen durch den Verbraucher zusammen; c) wurden vom Unternehmer mit anderen Daten aggregiert und können nicht oder nur mit unverhältnismäßigem Aufwand disaggregiert werden oder d) wurden vom Verbraucher gemeinsam mit anderen erzeugt und andere Verbraucher können die Inhalte weiterhin nutzen.\n\n(6) Mit Ausnahme der in Absatz 5 Buchstabe a, b oder c genannten Fälle stellt der Unternehmer dem Verbraucher auf dessen Ersuchen alle Inhalte, die nicht personenbezogene Daten sind, bereit, welche vom Verbraucher bei der Nutzung der vom Unternehmer bereitgestellten digitalen Inhalte oder digitalen Dienstleistungen bereitgestellt oder erstellt wurden.\n\n(7) Der Verbraucher ist berechtigt, diese digitalen Inhalte kostenfrei, ohne Behinderung durch den Unternehmer, innerhalb einer angemessenen Frist und in einem allgemein gebräuchlichen und maschinenlesbaren Format wiederzuerlangen.",
+          "source_metadata": {
+            "document_name": "Consumer_Rights_Directive",
+            "law_title": "Consumer Rights Directive",
+            "document_type": "directive",
+            "celex": "02011L0083-20260927",
+            "consolidated_version_date": "2026-09-27",
+            "source_url": "https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX%3A02011L0083-20260927",
+            "article_heading": "Artikel 13"
+          }
+        },
+        {
+          "rank": 20,
+          "score": 0.46894243359565735,
+          "chunk_id": "DE_L04_art_13_001",
+          "document_id": "L04",
+          "article_id": "art_13",
+          "article_number": "13",
+          "chunk_index": 1,
+          "content_text": "(1) Werden personenbezogene Daten bei der betroffenen Person erhoben, so teilt der Verantwortliche der betroffenen Person zum Zeitpunkt der Erhebung dieser Daten Folgendes mit: a) den Namen und die Kontaktdaten des Verantwortlichen sowie gegebenenfalls seines Vertreters; b) gegebenenfalls die Kontaktdaten des Datenschutzbeauftragten; c) die Zwecke, für die die personenbezogenen Daten verarbeitet werden sollen, sowie die Rechtsgrundlage für die Verarbeitung; d) wenn die Verarbeitung auf Artikel 6 Absatz 1 Buchstabe f beruht, die berechtigten Interessen, die von dem Verantwortlichen oder einem Dritten verfolgt werden; e) gegebenenfalls die Empfänger oder Kategorien von Empfängern der personenbezogenen Daten und f) gegebenenfalls die Absicht des Verantwortlichen, die personenbezogenen Daten an ein Drittland oder eine internationale Organisation zu übermitteln, sowie das Vorhandensein oder das Fehlen eines Angemessenheitsbeschlusses der Kommission oder im Falle von Übermittlungen gemäß Artikel 46 oder Artikel 47 oder Artikel 49 Absatz 1 Unterabsatz 2 einen Verweis auf die geeigneten oder angemessenen Garantien und die Möglichkeit, wie eine Kopie von ihnen zu erhalten ist, oder wo sie verfügbar sind.",
+          "source_metadata": {
+            "document_name": "GDPR",
+            "law_title": "General Data Protection Regulation",
+            "document_type": "regulation",
+            "celex": "02016R0679-20160504",
+            "consolidated_version_date": "2016-05-04",
+            "source_url": "https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX%3A02016R0679-20160504",
+            "article_heading": "Artikel 13"
+          }
+        }
+      ],
+      "aggregated_articles": [
+        {
+          "article_rank": 1,
+          "document_id": "L04",
+          "article_id": "art_5",
+          "article_number": "5",
+          "score": 0.5155911445617676,
+          "best_chunk_id": "DE_L04_art_5_001",
+          "best_chunk_rank": 1,
+          "best_chunk_text": "(1) Personenbezogene Daten müssen a) auf rechtmäßige Weise, nach Treu und Glauben und in einer für die betroffene Person nachvollziehbaren Weise verarbeitet werden („Rechtmäßigkeit, Verarbeitung nach Treu und Glauben, Transparenz“); b) für festgelegte, eindeutige und legitime Zwecke erhoben werden und dürfen nicht in einer mit diesen Zwecken nicht zu vereinbarenden Weise weiterverarbeitet werden; eine Weiterverarbeitung für im öffentlichen Interesse liegende Archivzwecke, für wissenschaftliche oder historische Forschungszwecke oder für statistische Zwecke gilt gemäß Artikel 89 Absatz 1 nicht als unvereinbar mit den ursprünglichen Zwecken („Zweckbindung“); c) dem Zweck angemessen und erheblich sowie auf das für die Zwecke der Verarbeitung notwendige Maß beschränkt sein („Datenminimierung“); d) sachlich richtig und erforderlichenfalls auf dem neuesten Stand sein; es sind alle angemessenen Maßnahmen zu treffen, damit personenbezogene Daten, die im Hinblick auf die Zwecke ihrer Verarbeitung unrichtig sind, unverzüglich gelöscht oder berichtigt werden („Richtigkeit“); e) in einer Form gespeichert werden, die die Identifizierung der betroffenen Personen nur so lange ermöglicht, wie es für die Zwecke, für die sie verarbeitet werden, erforderlich ist; personenbezogene Daten dürfen länger gespeichert werden, soweit die personenbezogenen Daten vorbehaltlich der Durchführung geeigneter technischer und organisatorischer Maßnahmen, die von dieser Verordnung zum Schutz der Rechte und Freiheiten der betroffenen Person gefordert werden, ausschließlich für im öffentlichen Interesse liegende Archivzwecke oder für wissenschaftliche und historische Forschungszwecke oder für statistische Zwecke gemäß Artikel 89 Absatz 1 verarbeitet werden („Speicherbegrenzung“); f) in einer Weise verarbeitet werden, die eine angemessene Sicherheit der personenbezogenen Daten gewährleistet, einschließlich Schutz vor unbefugter oder unrechtmäßiger Verarbeitung und vor unbeabsichtigtem Verlust, unbeabsichtigter Zerstörung oder unbeabsichtigter Schädigung durch geeignete technische und organisatorische Maßnahmen („Integrität und Vertraulichkeit“);",
+          "chunk_count": 2,
+          "chunk_ids": [
+            "DE_L04_art_5_001",
+            "DE_L04_art_5_002"
+          ],
+          "full_text": "(1) Personenbezogene Daten müssen a) auf rechtmäßige Weise, nach Treu und Glauben und in einer für die betroffene Person nachvollziehbaren Weise verarbeitet werden („Rechtmäßigkeit, Verarbeitung nach Treu und Glauben, Transparenz“); b) für festgelegte, eindeutige und legitime Zwecke erhoben werden und dürfen nicht in einer mit diesen Zwecken nicht zu vereinbarenden Weise weiterverarbeitet werden; eine Weiterverarbeitung für im öffentlichen Interesse liegende Archivzwecke, für wissenschaftliche oder historische Forschungszwecke oder für statistische Zwecke gilt gemäß Artikel 89 Absatz 1 nicht als unvereinbar mit den ursprünglichen Zwecken („Zweckbindung“); c) dem Zweck angemessen und erheblich sowie auf das für die Zwecke der Verarbeitung notwendige Maß beschränkt sein („Datenminimierung“); d) sachlich richtig und erforderlichenfalls auf dem neuesten Stand sein; es sind alle angemessenen Maßnahmen zu treffen, damit personenbezogene Daten, die im Hinblick auf die Zwecke ihrer Verarbeitung unrichtig sind, unverzüglich gelöscht oder berichtigt werden („Richtigkeit“); e) in einer Form gespeichert werden, die die Identifizierung der betroffenen Personen nur so lange ermöglicht, wie es für die Zwecke, für die sie verarbeitet werden, erforderlich ist; personenbezogene Daten dürfen länger gespeichert werden, soweit die personenbezogenen Daten vorbehaltlich der Durchführung geeigneter technischer und organisatorischer Maßnahmen, die von dieser Verordnung zum Schutz der Rechte und Freiheiten der betroffenen Person gefordert werden, ausschließlich für im öffentlichen Interesse liegende Archivzwecke oder für wissenschaftliche und historische Forschungszwecke oder für statistische Zwecke gemäß Artikel 89 Absatz 1 verarbeitet werden („Speicherbegrenzung“); f) in einer Weise verarbeitet werden, die eine angemessene Sicherheit der personenbezogenen Daten gewährleistet, einschließlich Schutz vor unbefugter oder unrechtmäßiger Verarbeitung und vor unbeabsichtigtem Verlust, unbeabsichtigter Zerstörung oder unbeabsichtigter Schädigung durch geeignete technische und organisatorische Maßnahmen („Integrität und Vertraulichkeit“);\n\n(2) Der Verantwortliche ist für die Einhaltung des Absatzes 1 verantwortlich und muss dessen Einhaltung nachweisen können („Rechenschaftspflicht“).",
+          "law_title": "General Data Protection Regulation",
+          "article_heading": "Artikel 5",
+          "source_url": "https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX%3A02016R0679-20160504",
+          "celex": "02016R0679-20160504",
+          "consolidated_version_date": "2016-05-04"
+        },
+        {
+          "article_rank": 2,
+          "document_id": "L02",
+          "article_id": "art_16a",
+          "article_number": "16a",
+          "score": 0.5124619603157043,
+          "best_chunk_id": "DE_L02_art_16a_005",
+          "best_chunk_rank": 2,
+          "best_chunk_text": "(2) Die Mitgliedstaaten können Anforderungen hinsichtlich der zu verwendenden Sprache in Bezug auf die Informationen gemäß Absatz 1 in ihrem nationalen Recht beibehalten oder einführen, um sicherzustellen, dass diese Informationen vom Verbraucher ohne Weiteres verstanden werden.\n\n(3) Bei der fernmündlichen Kommunikation werden die Identität des Unternehmers und der geschäftliche Zweck des vom Unternehmer initiierten Anrufs zu Beginn eines jeden Anrufs mit dem Verbraucher ausdrücklich klargestellt. Wenn ein Anruf aufgezeichnet wird oder aufgezeichnet werden könnte, wird der Verbraucher vom Unternehmer entsprechend in Kenntnis gesetzt.\n\n(4) Abweichend von Absatz 1 gilt im Falle der fernmündlichen Kommunikation gemäß Absatz 3, dass der Unternehmer, sofern der Verbraucher ausdrücklich zustimmt, nur die in Absatz 1 Buchstaben a, f, g, k und p genannten Informationen bereitstellen kann, bevor der Verbraucher durch den Fernabsatzvertrag gebunden ist. In diesem Fall unterrichtet der Unternehmer den Verbraucher über Art und Verfügbarkeit der übrigen in Absatz 1 genannten Informationen. Der Unternehmer stellt diese übrigen gemäß Absatz 1 geforderten Informationen nach Abschluss des Fernabsatzvertrags unverzüglich auf einem dauerhaften Datenträger bereit.",
+          "chunk_count": 7,
+          "chunk_ids": [
+            "DE_L02_art_16a_001",
+            "DE_L02_art_16a_002",
+            "DE_L02_art_16a_003",
+            "DE_L02_art_16a_004",
+            "DE_L02_art_16a_005",
+            "DE_L02_art_16a_006",
+            "DE_L02_art_16a_007"
+          ],
+          "full_text": "(1) Rechtzeitig bevor der Verbraucher durch einen Fernabsatzvertrag oder ein entsprechendes Vertragsangebot gebunden ist, informiert der Unternehmer den Verbraucher in klarer und verständlicher Weise über Folgendes: a) die Identität und die Hauptgeschäftstätigkeit des Unternehmers und gegebenenfalls die Identität und die Hauptgeschäftstätigkeit des Unternehmers, in dessen Auftrag er handelt; b) die Anschrift des Ortes, an dem der Unternehmer niedergelassen ist, sowie seine Telefonnummer und E-Mail-Adresse oder Angaben zu anderen Kommunikationsmitteln, die der Unternehmer bzw.\n\ngegebenenfalls der Unternehmer, in dessen Auftrag er handelt, anbietet; all diese Kommunikationsmittel ermöglichen es dem Verbraucher, schnell Kontakt zum Unternehmer aufzunehmen und effizient mit ihm zu kommunizieren, und stellen sicher, dass der Verbraucher etwaige schriftliche Korrespondenz mit dem Unternehmer auf einem dauerhaften Datenträger speichern kann; c) einschlägige Kontaktangaben, die es dem Verbraucher ermöglichen, Beschwerden an den Unternehmer sowie gegebenenfalls an den Unternehmer, in dessen Auftrag er handelt, zu richten; d) wenn der Unternehmer in ein Handelsregister oder ein vergleichbares öffentliches Register eingetragen ist, das Register, in das er eingetragen ist, und die Registernummer oder eine gleichwertige in diesem Register verwendete Kennung; e) soweit für die Tätigkeit des Unternehmers eine Zulassung erforderlich ist, den Namen, die Anschrift, die Website und etwaige andere Kontaktangaben der zuständigen Aufsichtsbehörde; f) eine Beschreibung der wesentlichen Merkmale der Finanzdienstleistung; g) den Gesamtpreis, den der Verbraucher dem Unternehmer für die Finanzdienstleistung schuldet, einschließlich aller damit verbundenen Provisionen, Gebühren, und Abgaben sowie aller über den Unternehmer abgeführten Steuern, oder, wenn kein genauer Preis angegeben werden kann, die Grundlage für seine Berechnung, die dem Verbraucher eine Überprüfung des Preises ermöglicht; h) gegebenenfalls Informationen zu den Konsequenzen bei Zahlungsverzug oder Zahlungsausfall; i) gegebenenfalls den Hinweis, dass der Preis auf der Grundlage einer automatisierten Entscheidungsfindung personalisiert worden ist; j) gegebenenfalls einen Hinweis, dass sich die Finanzdienstleistung auf Finanzinstrumente bezieht, die wegen ihrer spezifischen Merkmale oder der durchzuführenden Vorgänge mit speziellen Risiken behaftet sind oder deren Preis Schwankungen auf dem Finanzmarkt unterliegt, auf die der Unternehmer keinen Einfluss hat, und einen Hinweis, dass in der Vergangenheit erwirtschaftete Erträge kein Indikator für künftige Erträge sind; k) einen Hinweis auf mögliche weitere Steuern und/oder Kosten, die nicht über den Unternehmer abgeführt oder von ihm in Rechnung gestellt werden; l) etwaige Beschränkungen des Zeitraums, während dessen die gemäß diesem Absatz zur Verfügung gestellten Informationen gültig sind; m) Einzelheiten hinsichtlich der Zahlung und der Erfüllung; n) etwaige spezifische zusätzliche Kosten, die der Ver\n\näß diesem Absatz zur Verfügung gestellten Informationen gültig sind; m) Einzelheiten hinsichtlich der Zahlung und der Erfüllung; n) etwaige spezifische zusätzliche Kosten, die der Verbraucher für die Benutzung des Fernkommunikationsmittels zu tragen hat, wenn solche zusätzlichen Kosten in Rechnung gestellt werden; o) wenn ökologische oder soziale Faktoren in die Anlagestrategie der Finanzdienstleistung eingebunden werden, Informationen über ökologische oder soziale Ziele, die mit der Finanzdienstleistung verfolgt werden; p) das Bestehen oder Nichtbestehen eines Widerrufsrechts und für den Fall, dass ein Widerrufsrecht besteht, Angaben zur Widerrufsfrist und zu den Modalitäten für die Ausübung des Widerrufsrechts, einschließlich des Betrags, den der Verbraucher gegebenenfalls zu entrichten hat, sowie die Folgen der Nichtausübung dieses Rechts; q) die Mindestlaufzeit des Fernabsatzvertrags, wenn dieser die Erbringung einer dauerhaften oder regelmäßig wiederkehrenden Finanzdienstleistung zum Inhalt hat; r) Angaben zum Recht der Parteien, den Fernabsatzvertrag vorzeitig oder einseitig aufgrund der Vertragsbedingungen zu kündigen, einschließlich aller Vertragsstrafen, die in einem solchen Fall auferlegt werden; s) praktische Hinweise und Verfahren zur Ausübung des Widerrufsrechts nach Artikel 16b Absatz 1, darunter Telefonnummer und E-Mail-Adresse des Unternehmers oder Angaben zu anderen einschlägigen Kommunikationsmitteln für die Übermittlung der Widerrufserklärung, und bei über eine Online-Benutzeroberfläche geschlossenen Finanzdienstleistungsverträgen Informationen über das Bestehen und die Platzierung der Widerrufsfunktion nach Artikel 11a; t) etwaige Vertragsklauseln, die das auf den Fernabsatzvertrag anwendbare Recht und/oder das zuständige Gericht bestimmen; u) in welcher Sprache oder in welchen Sprachen die Vertragsbedingungen und die in diesem Artikel genannten Vorabinformationen mitgeteilt werden, sowie über die Sprache oder die Sprachen, zu deren Benutzung sich der Unternehmer mit Zustimmung des Verbrauchers für die Kommunikation während der Laufzeit des Fernabsatzvertrags verpflichtet; v) gegebenenfalls die Möglichkeit des Zugangs zu einem außergerichtlichen Beschwerde- und Rechtsbehelfsverfahren, dem der Unternehmer unterworfen ist, und die Voraussetzungen für diesen Zugang; w) das Bestehen eines Garantiefonds\n\naußergerichtlichen Beschwerde- und Rechtsbehelfsverfahren, dem der Unternehmer unterworfen ist, und die Voraussetzungen für diesen Zugang; w) das Bestehen eines Garantiefonds oder anderer Entschädigungsregelungen, die nicht unter die Richtlinien 2014/49/EU ( 7 ) und 97/9/EG ( 8 ) des Europäischen Parlaments und des Rates fallen.\n\n(2) Die Mitgliedstaaten können Anforderungen hinsichtlich der zu verwendenden Sprache in Bezug auf die Informationen gemäß Absatz 1 in ihrem nationalen Recht beibehalten oder einführen, um sicherzustellen, dass diese Informationen vom Verbraucher ohne Weiteres verstanden werden.\n\n(3) Bei der fernmündlichen Kommunikation werden die Identität des Unternehmers und der geschäftliche Zweck des vom Unternehmer initiierten Anrufs zu Beginn eines jeden Anrufs mit dem Verbraucher ausdrücklich klargestellt. Wenn ein Anruf aufgezeichnet wird oder aufgezeichnet werden könnte, wird der Verbraucher vom Unternehmer entsprechend in Kenntnis gesetzt.\n\n(4) Abweichend von Absatz 1 gilt im Falle der fernmündlichen Kommunikation gemäß Absatz 3, dass der Unternehmer, sofern der Verbraucher ausdrücklich zustimmt, nur die in Absatz 1 Buchstaben a, f, g, k und p genannten Informationen bereitstellen kann, bevor der Verbraucher durch den Fernabsatzvertrag gebunden ist. In diesem Fall unterrichtet der Unternehmer den Verbraucher über Art und Verfügbarkeit der übrigen in Absatz 1 genannten Informationen. Der Unternehmer stellt diese übrigen gemäß Absatz 1 geforderten Informationen nach Abschluss des Fernabsatzvertrags unverzüglich auf einem dauerhaften Datenträger bereit.\n\n(5) Für den Fall, dass die in Absatz 1 genannten Informationen weniger als einen Tag vor dem Zeitpunkt, zu dem der Verbraucher durch den Fernabsatzvertrag gebunden ist, bereitgestellt werden, schreiben die Mitgliedstaaten vor, dass der Unternehmer den Verbraucher an die Möglichkeit des Widerrufs des Fernabsatzvertrags nach Artikel 16b sowie an das Verfahren für den Widerruf erinnert. Diese Erinnerung wird dem Verbraucher zwischen einem und sieben Tagen nach Abschluss des Fernabsatzvertrags auf einem dauerhaften Datenträger übermittelt.\n\n(6) Die in Absatz 1 genannten Informationen werden dem Verbraucher auf einem dauerhaften Datenträger zur Verfügung gestellt und sind leicht lesbar.\n\nDie in Absatz 1 genannten Informationen werden Verbrauchern mit Behinderungen, einschließlich Verbrauchern mit einer Sehbehinderung, auf Verlangen in einem geeigneten und barrierefreien Format zur Verfügung gestellt.\n\n(7) Mit Ausnahme der in Absatz 1 Buchstaben a, f, g, k und p genannten Informationen ist es dem Unternehmer erlaubt, die Informationen zu schichten, wenn sie auf elektronischem Wege bereitgestellt werden.\n\nWerden die Informationen geschichtet, so muss es möglich sein, die in Absatz 1 genannten Informationen in einem einzigen Dokument einzusehen, zu speichern und auszudrucken.\n\nIn diesem Fall stellt der Unternehmer sicher, dass dem Verbraucher vor Abschluss des Fernabsatzvertrags alle in Absatz 1 genannten vorvertraglichen Informationen zur Verfügung gestellt werden.\n\n(8) Die Beweislast für die Erfüllung der in diesem Artikel genannten Informationspflichten obliegt dem Unternehmer.\n\n(9) Die Mitgliedstaaten können strengere als die im vorliegenden Artikel genannten Bestimmungen über vorvertragliche Informationspflichten einführen oder beibehalten, sofern diese mit dem Unionsrecht vereinbar sind.\n\n(10) Enthält ein anderer Unionsrechtsakt, der spezifische Finanzdienstleistungen regelt, Vorschriften über die Informationen, die dem Verbraucher vor Abschluss des Vertrags zur Verfügung zu stellen sind, so gelten — unabhängig von ihrem Detaillierungsgrad — nur die Vorschriften des genannten Unionsrechtsakts für diese spezifischen Finanzdienstleistungen, sofern in diesem Unionsrechtsakt nichts anderes bestimmt ist.\n\nEnthält dieser andere Unionsrechtsakt keine Vorschriften über Informationen zum Widerrufsrecht, so unterrichtet der Unternehmer den Verbraucher im Einklang mit Absatz 1 Buchstabe p über das Bestehen oder Nichtbestehen eines solchen Rechts.",
+          "law_title": "Consumer Rights Directive",
+          "article_heading": "Artikel 16a",
+          "source_url": "https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX%3A02011L0083-20260927",
+          "celex": "02011L0083-20260927",
+          "consolidated_version_date": "2026-09-27"
+        },
+        {
+          "article_rank": 3,
+          "document_id": "L02",
+          "article_id": "art_8",
+          "article_number": "8",
+          "score": 0.5102318525314331,
+          "best_chunk_id": "DE_L02_art_8_001",
+          "best_chunk_rank": 3,
+          "best_chunk_text": "(1) Bei Fernabsatzverträgen erteilt der Unternehmer die in Artikel 6 Absatz 1 vorgeschriebenen Informationen dem Verbraucher in klarer und verständlicher Sprache in einer den benutzten Fernkommunikationsmitteln angepassten Weise bzw. stellt diese Informationen entsprechend zur Verfügung. Soweit diese Informationen auf einem dauerhaften Datenträger bereitgestellt werden, müssen sie lesbar sein.\n\n(2) ►M4 Wenn ein auf elektronischem Wege geschlossener Fernabsatzvertrag den Verbraucher zur Zahlung verpflichtet, weist der Unternehmer den Verbraucher klar und in hervorgehobener Weise, und unmittelbar bevor dieser seine Bestellung tätigt, auf die in Artikel 6 Absatz 1 Buchstaben a, e, la, o und p genannten Informationen hin. ◄\n\nDer Unternehmer sorgt dafür, dass der Verbraucher bei der Bestellung ausdrücklich bestätigt, dass die Bestellung mit einer Zahlungsverpflichtung verbunden ist. Wenn der Bestellvorgang die Aktivierung einer Schaltfläche oder eine ähnliche Funktion umfasst, ist diese Schaltfläche oder entsprechende Funktion gut lesbar ausschließlich mit den Worten „zahlungspflichtig bestellen“ oder einer entsprechenden eindeutigen Formulierung zu kennzeichnen, die den Verbraucher darauf hinweist, dass die Bestellung mit einer Zahlungsverpflichtung gegenüber dem Unternehmer verbunden ist. Wenn der Unternehmer diesen Unterabsatz nicht einhält, ist der Verbraucher durch den Vertrag oder die Bestellung nicht gebunden.\n\n(3) Auf Webseiten für den elektronischen Geschäftsverkehr wird spätestens bei Beginn des Bestellvorgangs klar und deutlich angegeben, ob Lieferbeschränkungen bestehen und welche Zahlungsmittel akzeptiert werden.",
+          "chunk_count": 4,
+          "chunk_ids": [
+            "DE_L02_art_8_001",
+            "DE_L02_art_8_002",
+            "DE_L02_art_8_003",
+            "DE_L02_art_8_004"
+          ],
+          "full_text": "(1) Bei Fernabsatzverträgen erteilt der Unternehmer die in Artikel 6 Absatz 1 vorgeschriebenen Informationen dem Verbraucher in klarer und verständlicher Sprache in einer den benutzten Fernkommunikationsmitteln angepassten Weise bzw. stellt diese Informationen entsprechend zur Verfügung. Soweit diese Informationen auf einem dauerhaften Datenträger bereitgestellt werden, müssen sie lesbar sein.\n\n(2) ►M4 Wenn ein auf elektronischem Wege geschlossener Fernabsatzvertrag den Verbraucher zur Zahlung verpflichtet, weist der Unternehmer den Verbraucher klar und in hervorgehobener Weise, und unmittelbar bevor dieser seine Bestellung tätigt, auf die in Artikel 6 Absatz 1 Buchstaben a, e, la, o und p genannten Informationen hin. ◄\n\nDer Unternehmer sorgt dafür, dass der Verbraucher bei der Bestellung ausdrücklich bestätigt, dass die Bestellung mit einer Zahlungsverpflichtung verbunden ist. Wenn der Bestellvorgang die Aktivierung einer Schaltfläche oder eine ähnliche Funktion umfasst, ist diese Schaltfläche oder entsprechende Funktion gut lesbar ausschließlich mit den Worten „zahlungspflichtig bestellen“ oder einer entsprechenden eindeutigen Formulierung zu kennzeichnen, die den Verbraucher darauf hinweist, dass die Bestellung mit einer Zahlungsverpflichtung gegenüber dem Unternehmer verbunden ist. Wenn der Unternehmer diesen Unterabsatz nicht einhält, ist der Verbraucher durch den Vertrag oder die Bestellung nicht gebunden.\n\n(3) Auf Webseiten für den elektronischen Geschäftsverkehr wird spätestens bei Beginn des Bestellvorgangs klar und deutlich angegeben, ob Lieferbeschränkungen bestehen und welche Zahlungsmittel akzeptiert werden.\n\n(4) Wird der Vertrag mittels eines Fernkommunikationsmittels geschlossen, bei dem für die Darstellung der Informationen nur begrenzter Raum beziehungsweise begrenzte Zeit zur Verfügung steht, so hat der Unternehmer auf dem Wege des jeweiligen Fernkommunikationsmittels vor dem Abschluss des Vertrags zumindest diejenigen vorvertraglichen Informationen zu erteilen, die die in Artikel 6 Absatz 1 Buchstaben a, b, e, h und o genannten wesentlichen Merkmale der Waren oder Dienstleistungen, die Identität des Unternehmers, den Gesamtpreis, das Widerrufsrecht, die Vertragslaufzeit und die Bedingungen der Kündigung unbefristeter Verträge betreffen; hiervon ausgenommen ist das unter Buchstabe h genannte Muster-Widerrufsformular gemäß Anhang I Teil B. Die anderen in Artikel 6 Absatz 1 genannten Informationen, einschließlich des Muster-Widerrufsformulars, hat der Unternehmer dem Verbraucher in geeigneter Weise gemäß Absatz 1 dieses Artikels zu erteilen.\n\n(5) Ruft der Unternehmer den Verbraucher im Hinblick auf den Abschluss eines Fernabsatzvertrags an, so hat er unbeschadet des Absatzes 4 zu Beginn des Gesprächs mit dem Verbraucher seine Identität und gegebenenfalls die Identität der Person, in deren Auftrag er anruft, sowie den geschäftlichen Zweck des Anrufs offenzulegen.\n\n(6) Für Fernabsatzverträge, die telefonisch geschlossen werden, können die Mitgliedstaaten vorsehen, dass der Unternehmer dem Verbraucher das Angebot bestätigen muss und der Verbraucher erst dann gebunden ist, wenn er das Angebot unterzeichnet oder sein schriftliches Einverständnis übermittelt hat. Die Mitgliedstaaten können ferner vorsehen, dass solche Bestätigungen auf einem dauerhaften Datenträger erfolgen müssen.\n\n(7) Der Unternehmer stellt dem Verbraucher die Bestätigung des geschlossenen Vertrags innerhalb einer angemessenen Frist nach dem Abschluss des Fernabsatzvertrags auf einem dauerhaften Datenträger zur Verfügung, und zwar spätestens bei der Lieferung der Waren oder bevor die Ausführung der Dienstleistung beginnt. Diese Bestätigung enthält: a) alle in Artikel 6 Absatz 1 genannten Informationen, es sei denn, der Unternehmer hat dem Verbraucher diese Informationen bereits vor dem Abschluss des Fernabsatzvertrags auf einem dauerhaften Datenträger zukommen lassen, und b) gegebenenfalls die Bestätigung der vorherigen ausdrücklichen Zustimmung und der Kenntnisnahme des Verbrauchers gemäß Artikel 16 Buchstabe m.\n\n(8) Möchte ein Verbraucher, dass die Dienstleistung oder die Lieferung von Wasser, Gas oder Strom, wenn sie nicht in einem begrenzten Volumen oder in einer bestimmten Menge zum Verkauf angeboten werden, oder von Fernwärme während der Widerrufsfrist gemäß Artikel 9 Absatz 2 beginnt, und verpflichtet der Vertrag den Verbraucher zur Zahlung, so fordert der Unternehmer den Verbraucher dazu auf, ein entsprechendes ausdrückliches Verlangen zu erklären und verlangt vom Verbraucher die Bestätigung, dass dieser zur Kenntnis genommen hat, dass er das Widerrufsrecht mit vollständiger Vertragserfüllung durch den Unternehmer verliert.\n\n(9) Dieser Artikel berührt nicht die Bestimmungen über den Abschluss von elektronischen Verträgen und Bestellungen gemäß den Artikeln 9 und 11 der Richtlinie 2000/31/EG.\n\n(10) Die Mitgliedstaaten legen hinsichtlich der Erfüllung der in dieser Richtlinie festgelegten Informationspflichten keine weiteren formellen vorvertraglichen Informationsanforderungen fest.",
+          "law_title": "Consumer Rights Directive",
+          "article_heading": "Artikel 8",
+          "source_url": "https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX%3A02011L0083-20260927",
+          "celex": "02011L0083-20260927",
+          "consolidated_version_date": "2026-09-27"
+        },
+        {
+          "article_rank": 4,
+          "document_id": "L04",
+          "article_id": "art_11",
+          "article_number": "11",
+          "score": 0.5021218061447144,
+          "best_chunk_id": "DE_L04_art_11_001",
+          "best_chunk_rank": 4,
+          "best_chunk_text": "(1) Ist für die Zwecke, für die ein Verantwortlicher personenbezogene Daten verarbeitet, die Identifizierung der betroffenen Person durch den Verantwortlichen nicht oder nicht mehr erforderlich, so ist dieser nicht verpflichtet, zur bloßen Einhaltung dieser Verordnung zusätzliche Informationen aufzubewahren, einzuholen oder zu verarbeiten, um die betroffene Person zu identifizieren.\n\n(2) Kann der Verantwortliche in Fällen gemäß Absatz 1 des vorliegenden Artikels nachweisen, dass er nicht in der Lage ist, die betroffene Person zu identifizieren, so unterrichtet er die betroffene Person hierüber, sofern möglich. In diesen Fällen finden die Artikel 15 bis 20 keine Anwendung, es sei denn, die betroffene Person stellt zur Ausübung ihrer in diesen Artikeln niedergelegten Rechte zusätzliche Informationen bereit, die ihre Identifizierung ermöglichen.",
+          "chunk_count": 1,
+          "chunk_ids": [
+            "DE_L04_art_11_001"
+          ],
+          "full_text": "(1) Ist für die Zwecke, für die ein Verantwortlicher personenbezogene Daten verarbeitet, die Identifizierung der betroffenen Person durch den Verantwortlichen nicht oder nicht mehr erforderlich, so ist dieser nicht verpflichtet, zur bloßen Einhaltung dieser Verordnung zusätzliche Informationen aufzubewahren, einzuholen oder zu verarbeiten, um die betroffene Person zu identifizieren.\n\n(2) Kann der Verantwortliche in Fällen gemäß Absatz 1 des vorliegenden Artikels nachweisen, dass er nicht in der Lage ist, die betroffene Person zu identifizieren, so unterrichtet er die betroffene Person hierüber, sofern möglich. In diesen Fällen finden die Artikel 15 bis 20 keine Anwendung, es sei denn, die betroffene Person stellt zur Ausübung ihrer in diesen Artikeln niedergelegten Rechte zusätzliche Informationen bereit, die ihre Identifizierung ermöglichen.",
+          "law_title": "General Data Protection Regulation",
+          "article_heading": "Artikel 11",
+          "source_url": "https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX%3A02016R0679-20160504",
+          "celex": "02016R0679-20160504",
+          "consolidated_version_date": "2016-05-04"
+        },
+        {
+          "article_rank": 5,
+          "document_id": "L04",
+          "article_id": "art_18",
+          "article_number": "18",
+          "score": 0.4936750829219818,
+          "best_chunk_id": "DE_L04_art_18_001",
+          "best_chunk_rank": 6,
+          "best_chunk_text": "(1) Die betroffene Person hat das Recht, von dem Verantwortlichen die Einschränkung der Verarbeitung zu verlangen, wenn eine der folgenden Voraussetzungen gegeben ist: a) die Richtigkeit der personenbezogenen Daten von der betroffenen Person bestritten wird, und zwar für eine Dauer, die es dem Verantwortlichen ermöglicht, die Richtigkeit der personenbezogenen Daten zu überprüfen, b) die Verarbeitung unrechtmäßig ist und die betroffene Person die Löschung der personenbezogenen Daten ablehnt und stattdessen die Einschränkung der Nutzung der personenbezogenen Daten verlangt; c) der Verantwortliche die personenbezogenen Daten für die Zwecke der Verarbeitung nicht länger benötigt, die betroffene Person sie jedoch zur Geltendmachung, Ausübung oder Verteidigung von Rechtsansprüchen benötigt, oder d) die betroffene Person Widerspruch gegen die Verarbeitung gemäß Artikel 21 Absatz 1 eingelegt hat, solange noch nicht feststeht, ob die berechtigten Gründe des Verantwortlichen gegenüber denen der betroffenen Person überwiegen.\n\n(2) Wurde die Verarbeitung gemäß Absatz 1 eingeschränkt, so dürfen diese personenbezogenen Daten — von ihrer Speicherung abgesehen — nur mit Einwilligung der betroffenen Person oder zur Geltendmachung, Ausübung oder Verteidigung von Rechtsansprüchen oder zum Schutz der Rechte einer anderen natürlichen oder juristischen Person oder aus Gründen eines wichtigen öffentlichen Interesses der Union oder eines Mitgliedstaats verarbeitet werden.",
+          "chunk_count": 2,
+          "chunk_ids": [
+            "DE_L04_art_18_001",
+            "DE_L04_art_18_002"
+          ],
+          "full_text": "(1) Die betroffene Person hat das Recht, von dem Verantwortlichen die Einschränkung der Verarbeitung zu verlangen, wenn eine der folgenden Voraussetzungen gegeben ist: a) die Richtigkeit der personenbezogenen Daten von der betroffenen Person bestritten wird, und zwar für eine Dauer, die es dem Verantwortlichen ermöglicht, die Richtigkeit der personenbezogenen Daten zu überprüfen, b) die Verarbeitung unrechtmäßig ist und die betroffene Person die Löschung der personenbezogenen Daten ablehnt und stattdessen die Einschränkung der Nutzung der personenbezogenen Daten verlangt; c) der Verantwortliche die personenbezogenen Daten für die Zwecke der Verarbeitung nicht länger benötigt, die betroffene Person sie jedoch zur Geltendmachung, Ausübung oder Verteidigung von Rechtsansprüchen benötigt, oder d) die betroffene Person Widerspruch gegen die Verarbeitung gemäß Artikel 21 Absatz 1 eingelegt hat, solange noch nicht feststeht, ob die berechtigten Gründe des Verantwortlichen gegenüber denen der betroffenen Person überwiegen.\n\n(2) Wurde die Verarbeitung gemäß Absatz 1 eingeschränkt, so dürfen diese personenbezogenen Daten — von ihrer Speicherung abgesehen — nur mit Einwilligung der betroffenen Person oder zur Geltendmachung, Ausübung oder Verteidigung von Rechtsansprüchen oder zum Schutz der Rechte einer anderen natürlichen oder juristischen Person oder aus Gründen eines wichtigen öffentlichen Interesses der Union oder eines Mitgliedstaats verarbeitet werden.\n\n(3) Eine betroffene Person, die eine Einschränkung der Verarbeitung gemäß Absatz 1 erwirkt hat, wird von dem Verantwortlichen unterrichtet, bevor die Einschränkung aufgehoben wird.",
+          "law_title": "General Data Protection Regulation",
+          "article_heading": "Artikel 18",
+          "source_url": "https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX%3A02016R0679-20160504",
+          "celex": "02016R0679-20160504",
+          "consolidated_version_date": "2016-05-04"
+        }
+      ],
+      "generation_context": "[S1] General Data Protection Regulation | Document L04 | Article 5 | Artikel 5 | CELEX 02016R0679-20160504 | Consolidated version 2016-05-04\n(1) Personenbezogene Daten müssen a) auf rechtmäßige Weise, nach Treu und Glauben und in einer für die betroffene Person nachvollziehbaren Weise verarbeitet werden („Rechtmäßigkeit, Verarbeitung nach Treu und Glauben, Transparenz“); b) für festgelegte, eindeutige und legitime Zwecke erhoben werden und dürfen nicht in einer mit diesen Zwecken nicht zu vereinbarenden Weise weiterverarbeitet werden; eine Weiterverarbeitung für im öffentlichen Interesse liegende Archivzwecke, für wissenschaftliche oder historische Forschungszwecke oder für statistische Zwecke gilt gemäß Artikel 89 Absatz 1 nicht als unvereinbar mit den ursprünglichen Zwecken („Zweckbindung“); c) dem Zweck angemessen und erheblich sowie auf das für die Zwecke der Verarbeitung notwendige Maß beschränkt sein („Datenminimierung“); d) sachlich richtig und erforderlichenfalls auf dem neuesten Stand sein; es sind alle angemessenen Maßnahmen zu treffen, damit personenbezogene Daten, die im Hinblick auf die Zwecke ihrer Verarbeitung unrichtig sind, unverzüglich gelöscht oder berichtigt werden („Richtigkeit“); e) in einer Form gespeichert werden, die die Identifizierung der betroffenen Personen nur so lange ermöglicht, wie es für die Zwecke, für die sie verarbeitet werden, erforderlich ist; personenbezogene Daten dürfen länger gespeichert werden, soweit die personenbezogenen Daten vorbehaltlich der Durchführung geeigneter technischer und organisatorischer Maßnahmen, die von dieser Verordnung zum Schutz der Rechte und Freiheiten der betroffenen Person gefordert werden, ausschließlich für im öffentlichen Interesse liegende Archivzwecke oder für wissenschaftliche und historische Forschungszwecke oder für statistische Zwecke gemäß Artikel 89 Absatz 1 verarbeitet werden („Speicherbegrenzung“); f) in einer Weise verarbeitet werden, die eine angemessene Sicherheit der personenbezogenen Daten gewährleistet, einschließlich Schutz vor unbefugter oder unrechtmäßiger Verarbeitung und vor unbeabsichtigtem Verlust, unbeabsichtigter Zerstörung oder unbeabsichtigter Schädigung durch geeignete technische und organisatorische Maßnahmen („Integrität und Vertraulichkeit“);\n\n(2) Der Verantwortliche ist für die Einhaltung des Absatzes 1 verantwortlich und muss dessen Einhaltung nachweisen können („Rechenschaftspflicht“).\n\n---\n\n[S2] Consumer Rights Directive | Document L02 | Article 16a | Artikel 16a | CELEX 02011L0083-20260927 | Consolidated version 2026-09-27\nRETRIEVED EXCERPT:\n(2) Die Mitgliedstaaten können Anforderungen hinsichtlich der zu verwendenden Sprache in Bezug auf die Informationen gemäß Absatz 1 in ihrem nationalen Recht beibehalten oder einführen, um sicherzustellen, dass diese Informationen vom Verbraucher ohne Weiteres verstanden werden.\n\n(3) Bei der fernmündlichen Kommunikation werden die Identität des Unternehmers und der geschäftliche Zweck des vom Unternehmer initiierten Anrufs zu Beginn eines jeden Anrufs mit dem Verbraucher ausdrücklich klargestellt. Wenn ein Anruf aufgezeichnet wird oder aufgezeichnet werden könnte, wird der Verbraucher vom Unternehmer entsprechend in Kenntnis gesetzt.\n\n(4) Abweichend von Absatz 1 gilt im Falle der fernmündlichen Kommunikation gemäß Absatz 3, dass der Unternehmer, sofern der Verbraucher ausdrücklich zustimmt, nur die in Absatz 1 Buchstaben a, f, g, k und p genannten Informationen bereitstellen kann, bevor der Verbraucher durch den Fernabsatzvertrag gebunden ist. In diesem Fall unterrichtet der Unternehmer den Verbraucher über Art und Verfügbarkeit der übrigen in Absatz 1 genannten Informationen. Der Unternehmer stellt diese übrigen gemäß Absatz 1 geforderten Informationen nach Abschluss des Fernabsatzvertrags unverzüglich auf einem dauerhaften Datenträger bereit.\n\n---\n\n[S3] Consumer Rights Directive | Document L02 | Article 8 | Artikel 8 | CELEX 02011L0083-20260927 | Consolidated version 2026-09-27\nRETRIEVED EXCERPT:\n(1) Bei Fernabsatzverträgen erteilt der Unternehmer die in Artikel 6 Absatz 1 vorgeschriebenen Informationen dem Verbraucher in klarer und verständlicher Sprache in einer den benutzten Fernkommunikationsmitteln angepassten Weise bzw. stellt diese Informationen entsprechend zur Verfügung. Soweit diese Informationen auf einem dauerhaften Datenträger bereitgestellt werden, müssen sie lesbar sein.\n\n(2) ►M4 Wenn ein auf elektronischem Wege geschlossener Fernabsatzvertrag den Verbraucher zur Zahlung verpflichtet, weist der Unternehmer den Verbraucher klar und in hervorgehobener Weise, und unmittelbar bevor dieser seine Bestellung tätigt, auf die in Artikel 6 Absatz 1 Buchstaben a, e, la, o und p genannten Informationen hin. ◄\n\nDer Unternehmer sorgt dafür, dass der Verbraucher bei der Bestellung ausdrücklich bestätigt, dass die Bestellung mit einer Zahlungsverpflichtung verbunden ist. Wenn der Bestellvorgang die Aktivierung einer Schaltfläche oder eine ähnliche Funktion umfasst, ist diese Schaltfläche oder entsprechende Funktion gut lesbar ausschließlich mit den Worten „zahlungspflichtig bestellen“ oder einer entsprechenden eindeutigen Formulierung zu kennzeichnen, die den Verbraucher darauf hinweist, dass die Bestellung mit einer Zahlungsverpflichtung gegenüber dem Unternehmer verbunden ist. Wenn der Unternehmer diesen Unterabsatz nicht einhält, ist der Verbraucher durch den Vertrag oder die Bestellung nicht gebunden.\n\n(3) Auf Webseiten für den elektronischen Geschäftsverkehr wird spätestens bei Beginn des Bestellvorgangs klar und deutlich angegeben, ob Lieferbeschränkungen bestehen und welche Zahlungsmittel akzeptiert werden.\n\n---\n\n[S4] General Data Protection Regulation | Document L04 | Article 11 | Artikel 11 | CELEX 02016R0679-20160504 | Consolidated version 2016-05-04\n(1) Ist für die Zwecke, für die ein Verantwortlicher personenbezogene Daten verarbeitet, die Identifizierung der betroffenen Person durch den Verantwortlichen nicht oder nicht mehr erforderlich, so ist dieser nicht verpflichtet, zur bloßen Einhaltung dieser Verordnung zusätzliche Informationen aufzubewahren, einzuholen oder zu verarbeiten, um die betroffene Person zu identifizieren.\n\n(2) Kann der Verantwortliche in Fällen gemäß Absatz 1 des vorliegenden Artikels nachweisen, dass er nicht in der Lage ist, die betroffene Person zu identifizieren, so unterrichtet er die betroffene Person hierüber, sofern möglich. In diesen Fällen finden die Artikel 15 bis 20 keine Anwendung, es sei denn, die betroffene Person stellt zur Ausübung ihrer in diesen Artikeln niedergelegten Rechte zusätzliche Informationen bereit, die ihre Identifizierung ermöglichen.\n\n---\n\n[S5] General Data Protection Regulation | Document L04 | Article 18 | Artikel 18 | CELEX 02016R0679-20160504 | Consolidated version 2016-05-04\n(1) Die betroffene Person hat das Recht, von dem Verantwortlichen die Einschränkung der Verarbeitung zu verlangen, wenn eine der folgenden Voraussetzungen gegeben ist: a) die Richtigkeit der personenbezogenen Daten von der betroffenen Person bestritten wird, und zwar für eine Dauer, die es dem Verantwortlichen ermöglicht, die Richtigkeit der personenbezogenen Daten zu überprüfen, b) die Verarbeitung unrechtmäßig ist und die betroffene Person die Löschung der personenbezogenen Daten ablehnt und stattdessen die Einschränkung der Nutzung der personenbezogenen Daten verlangt; c) der Verantwortliche die personenbezogenen Daten für die Zwecke der Verarbeitung nicht länger benötigt, die betroffene Person sie jedoch zur Geltendmachung, Ausübung oder Verteidigung von Rechtsansprüchen benötigt, oder d) die betroffene Person Widerspruch gegen die Verarbeitung gemäß Artikel 21 Absatz 1 eingelegt hat, solange noch nicht feststeht, ob die berechtigten Gründe des Verantwortlichen gegenüber denen der betroffenen Person überwiegen.\n\n(2) Wurde die Verarbeitung gemäß Absatz 1 eingeschränkt, so dürfen diese personenbezogenen Daten — von ihrer Speicherung abgesehen — nur mit Einwilligung der betroffenen Person oder zur Geltendmachung, Ausübung oder Verteidigung von Rechtsansprüchen oder zum Schutz der Rechte einer anderen natürlichen oder juristischen Person oder aus Gründen eines wichtigen öffentlichen Interesses der Union oder eines Mitgliedstaats verarbeitet werden.\n\n(3) Eine betroffene Person, die eine Einschränkung der Verarbeitung gemäß Absatz 1 erwirkt hat, wird von dem Verantwortlichen unterrichtet, bevor die Einschränkung aufgehoben wird.",
+      "context_tokens": 2396,
+      "raw_generated_answer": "Die vollständige Zahlungskartennummer und die Wohnadresse des Kunden an das Sprachmodell zu senden, verstößt gegen die Datenminimierungspflicht gemäß Artikel 5 Absatz 1 Buchstabe c der DSGVO [S1]. Die Verarbeitung personenbezogener Daten muss auf das für die Zwecke der Verarbeitung notwendige Maß beschränkt sein. Da der Support-Chatbot lediglich den Bestellstatus beantworten soll, ist die Übermittlung der vollständigen Zahlungskartennummer und der Wohnadresse nicht erforderlich. \n\nZudem ist gemäß Artikel 11 Absatz 1 der DSGVO [S4] der Verantwortliche nicht verpflichtet, zur bloßen Einhaltung der Verordnung zusätzliche Informationen aufzubewahren, einzuholen oder zu verarbeiten, um die betroffene Person zu identifizieren, wenn die Identifizierung für die Zwecke der Verarbeitung nicht erforderlich ist. \n\nDie Übermittlung solcher Daten wäre daher unverhältnismäßig und würde die Datenminimierung verletzen.",
+      "raw_message_content": "Die vollständige Zahlungskartennummer und die Wohnadresse des Kunden an das Sprachmodell zu senden, verstößt gegen die Datenminimierungspflicht gemäß Artikel 5 Absatz 1 Buchstabe c der DSGVO [S1]. Die Verarbeitung personenbezogener Daten muss auf das für die Zwecke der Verarbeitung notwendige Maß beschränkt sein. Da der Support-Chatbot lediglich den Bestellstatus beantworten soll, ist die Übermittlung der vollständigen Zahlungskartennummer und der Wohnadresse nicht erforderlich. \n\nZudem ist gemäß Artikel 11 Absatz 1 der DSGVO [S4] der Verantwortliche nicht verpflichtet, zur bloßen Einhaltung der Verordnung zusätzliche Informationen aufzubewahren, einzuholen oder zu verarbeiten, um die betroffene Person zu identifizieren, wenn die Identifizierung für die Zwecke der Verarbeitung nicht erforderlich ist. \n\nDie Übermittlung solcher Daten wäre daher unverhältnismäßig und würde die Datenminimierung verletzen.",
+      "generation_payload": {
+        "model": "qwen3-8b",
+        "messages": [
+          {
+            "role": "system",
+            "content": "You are a careful EU legislation information assistant. Answer in German, only using the supplied legal evidence. Give a concise answer to the actual question, not a catalogue of unrelated duties. Cite every legal proposition with its supporting source marker, e.g. [S1]. Use only markers supplied in the evidence. Do not write a Sources section. To avoid confusing a source provision with its internal cross-references, DO NOT WRITE ARTICLE NUMBERS in the answer body. Use the source markers alone; the application will add the exact article numbers and official URLs. Never cite a source for a rule it merely cross-refers to without supplying that rule. Preserve ALL material qualifications: where appropriate, as applicable, impossibility, disproportionate costs, minor defects, exceptions and once-only limits. A conditional duty must remain conditional in your answer. When applying a time limit, distinguish its triggering event from other dates, compare elapsed time with the stated period, and check that your conclusion agrees with that comparison. Do not add an unasked time limit or an extension unless its conditions and exceptions are also supported and explained. Attribute duties to the right actor. Distinguish withdrawal from statutory conformity remedies and voluntary guarantees. If the evidence is incomplete, explicitly say which conclusion cannot be established. State directive-level rules as directive-level information; do not claim complete German national-law advice. Do not invent order data, dates or refund decisions. This is legal information, not legal advice."
+          },
+          {
+            "role": "user",
+            "content": "QUESTION:\nUnser Support-Chatbot soll lediglich eine Frage zum Bestellstatus beantworten. Sollten wir standardmäßig die vollständige Zahlungskartennummer und die Wohnadresse des Kunden an das Sprachmodell senden? Erläutern Sie die Datenminimierung nach der DSGVO, ohne Zugriff auf ein Bestellsystem vorauszusetzen.\n\nRETRIEVED LEGAL EVIDENCE:\n[S1] General Data Protection Regulation | Document L04 | Article 5 | Artikel 5 | CELEX 02016R0679-20160504 | Consolidated version 2016-05-04\n(1) Personenbezogene Daten müssen a) auf rechtmäßige Weise, nach Treu und Glauben und in einer für die betroffene Person nachvollziehbaren Weise verarbeitet werden („Rechtmäßigkeit, Verarbeitung nach Treu und Glauben, Transparenz“); b) für festgelegte, eindeutige und legitime Zwecke erhoben werden und dürfen nicht in einer mit diesen Zwecken nicht zu vereinbarenden Weise weiterverarbeitet werden; eine Weiterverarbeitung für im öffentlichen Interesse liegende Archivzwecke, für wissenschaftliche oder historische Forschungszwecke oder für statistische Zwecke gilt gemäß Artikel 89 Absatz 1 nicht als unvereinbar mit den ursprünglichen Zwecken („Zweckbindung“); c) dem Zweck angemessen und erheblich sowie auf das für die Zwecke der Verarbeitung notwendige Maß beschränkt sein („Datenminimierung“); d) sachlich richtig und erforderlichenfalls auf dem neuesten Stand sein; es sind alle angemessenen Maßnahmen zu treffen, damit personenbezogene Daten, die im Hinblick auf die Zwecke ihrer Verarbeitung unrichtig sind, unverzüglich gelöscht oder berichtigt werden („Richtigkeit“); e) in einer Form gespeichert werden, die die Identifizierung der betroffenen Personen nur so lange ermöglicht, wie es für die Zwecke, für die sie verarbeitet werden, erforderlich ist; personenbezogene Daten dürfen länger gespeichert werden, soweit die personenbezogenen Daten vorbehaltlich der Durchführung geeigneter technischer und organisatorischer Maßnahmen, die von dieser Verordnung zum Schutz der Rechte und Freiheiten der betroffenen Person gefordert werden, ausschließlich für im öffentlichen Interesse liegende Archivzwecke oder für wissenschaftliche und historische Forschungszwecke oder für statistische Zwecke gemäß Artikel 89 Absatz 1 verarbeitet werden („Speicherbegrenzung“); f) in einer Weise verarbeitet werden, die eine angemessene Sicherheit der personenbezogenen Daten gewährleistet, einschließlich Schutz vor unbefugter oder unrechtmäßiger Verarbeitung und vor unbeabsichtigtem Verlust, unbeabsichtigter Zerstörung oder unbeabsichtigter Schädigung durch geeignete technische und organisatorische Maßnahmen („Integrität und Vertraulichkeit“);\n\n(2) Der Verantwortliche ist für die Einhaltung des Absatzes 1 verantwortlich und muss dessen Einhaltung nachweisen können („Rechenschaftspflicht“).\n\n---\n\n[S2] Consumer Rights Directive | Document L02 | Article 16a | Artikel 16a | CELEX 02011L0083-20260927 | Consolidated version 2026-09-27\nRETRIEVED EXCERPT:\n(2) Die Mitgliedstaaten können Anforderungen hinsichtlich der zu verwendenden Sprache in Bezug auf die Informationen gemäß Absatz 1 in ihrem nationalen Recht beibehalten oder einführen, um sicherzustellen, dass diese Informationen vom Verbraucher ohne Weiteres verstanden werden.\n\n(3) Bei der fernmündlichen Kommunikation werden die Identität des Unternehmers und der geschäftliche Zweck des vom Unternehmer initiierten Anrufs zu Beginn eines jeden Anrufs mit dem Verbraucher ausdrücklich klargestellt. Wenn ein Anruf aufgezeichnet wird oder aufgezeichnet werden könnte, wird der Verbraucher vom Unternehmer entsprechend in Kenntnis gesetzt.\n\n(4) Abweichend von Absatz 1 gilt im Falle der fernmündlichen Kommunikation gemäß Absatz 3, dass der Unternehmer, sofern der Verbraucher ausdrücklich zustimmt, nur die in Absatz 1 Buchstaben a, f, g, k und p genannten Informationen bereitstellen kann, bevor der Verbraucher durch den Fernabsatzvertrag gebunden ist. In diesem Fall unterrichtet der Unternehmer den Verbraucher über Art und Verfügbarkeit der übrigen in Absatz 1 genannten Informationen. Der Unternehmer stellt diese übrigen gemäß Absatz 1 geforderten Informationen nach Abschluss des Fernabsatzvertrags unverzüglich auf einem dauerhaften Datenträger bereit.\n\n---\n\n[S3] Consumer Rights Directive | Document L02 | Article 8 | Artikel 8 | CELEX 02011L0083-20260927 | Consolidated version 2026-09-27\nRETRIEVED EXCERPT:\n(1) Bei Fernabsatzverträgen erteilt der Unternehmer die in Artikel 6 Absatz 1 vorgeschriebenen Informationen dem Verbraucher in klarer und verständlicher Sprache in einer den benutzten Fernkommunikationsmitteln angepassten Weise bzw. stellt diese Informationen entsprechend zur Verfügung. Soweit diese Informationen auf einem dauerhaften Datenträger bereitgestellt werden, müssen sie lesbar sein.\n\n(2) ►M4 Wenn ein auf elektronischem Wege geschlossener Fernabsatzvertrag den Verbraucher zur Zahlung verpflichtet, weist der Unternehmer den Verbraucher klar und in hervorgehobener Weise, und unmittelbar bevor dieser seine Bestellung tätigt, auf die in Artikel 6 Absatz 1 Buchstaben a, e, la, o und p genannten Informationen hin. ◄\n\nDer Unternehmer sorgt dafür, dass der Verbraucher bei der Bestellung ausdrücklich bestätigt, dass die Bestellung mit einer Zahlungsverpflichtung verbunden ist. Wenn der Bestellvorgang die Aktivierung einer Schaltfläche oder eine ähnliche Funktion umfasst, ist diese Schaltfläche oder entsprechende Funktion gut lesbar ausschließlich mit den Worten „zahlungspflichtig bestellen“ oder einer entsprechenden eindeutigen Formulierung zu kennzeichnen, die den Verbraucher darauf hinweist, dass die Bestellung mit einer Zahlungsverpflichtung gegenüber dem Unternehmer verbunden ist. Wenn der Unternehmer diesen Unterabsatz nicht einhält, ist der Verbraucher durch den Vertrag oder die Bestellung nicht gebunden.\n\n(3) Auf Webseiten für den elektronischen Geschäftsverkehr wird spätestens bei Beginn des Bestellvorgangs klar und deutlich angegeben, ob Lieferbeschränkungen bestehen und welche Zahlungsmittel akzeptiert werden.\n\n---\n\n[S4] General Data Protection Regulation | Document L04 | Article 11 | Artikel 11 | CELEX 02016R0679-20160504 | Consolidated version 2016-05-04\n(1) Ist für die Zwecke, für die ein Verantwortlicher personenbezogene Daten verarbeitet, die Identifizierung der betroffenen Person durch den Verantwortlichen nicht oder nicht mehr erforderlich, so ist dieser nicht verpflichtet, zur bloßen Einhaltung dieser Verordnung zusätzliche Informationen aufzubewahren, einzuholen oder zu verarbeiten, um die betroffene Person zu identifizieren.\n\n(2) Kann der Verantwortliche in Fällen gemäß Absatz 1 des vorliegenden Artikels nachweisen, dass er nicht in der Lage ist, die betroffene Person zu identifizieren, so unterrichtet er die betroffene Person hierüber, sofern möglich. In diesen Fällen finden die Artikel 15 bis 20 keine Anwendung, es sei denn, die betroffene Person stellt zur Ausübung ihrer in diesen Artikeln niedergelegten Rechte zusätzliche Informationen bereit, die ihre Identifizierung ermöglichen.\n\n---\n\n[S5] General Data Protection Regulation | Document L04 | Article 18 | Artikel 18 | CELEX 02016R0679-20160504 | Consolidated version 2016-05-04\n(1) Die betroffene Person hat das Recht, von dem Verantwortlichen die Einschränkung der Verarbeitung zu verlangen, wenn eine der folgenden Voraussetzungen gegeben ist: a) die Richtigkeit der personenbezogenen Daten von der betroffenen Person bestritten wird, und zwar für eine Dauer, die es dem Verantwortlichen ermöglicht, die Richtigkeit der personenbezogenen Daten zu überprüfen, b) die Verarbeitung unrechtmäßig ist und die betroffene Person die Löschung der personenbezogenen Daten ablehnt und stattdessen die Einschränkung der Nutzung der personenbezogenen Daten verlangt; c) der Verantwortliche die personenbezogenen Daten für die Zwecke der Verarbeitung nicht länger benötigt, die betroffene Person sie jedoch zur Geltendmachung, Ausübung oder Verteidigung von Rechtsansprüchen benötigt, oder d) die betroffene Person Widerspruch gegen die Verarbeitung gemäß Artikel 21 Absatz 1 eingelegt hat, solange noch nicht feststeht, ob die berechtigten Gründe des Verantwortlichen gegenüber denen der betroffenen Person überwiegen.\n\n(2) Wurde die Verarbeitung gemäß Absatz 1 eingeschränkt, so dürfen diese personenbezogenen Daten — von ihrer Speicherung abgesehen — nur mit Einwilligung der betroffenen Person oder zur Geltendmachung, Ausübung oder Verteidigung von Rechtsansprüchen oder zum Schutz der Rechte einer anderen natürlichen oder juristischen Person oder aus Gründen eines wichtigen öffentlichen Interesses der Union oder eines Mitgliedstaats verarbeitet werden.\n\n(3) Eine betroffene Person, die eine Einschränkung der Verarbeitung gemäß Absatz 1 erwirkt hat, wird von dem Verantwortlichen unterrichtet, bevor die Einschränkung aufgehoben wird.\n\nAnswer the question concisely and precisely. Cite each material legal claim."
+          }
+        ],
+        "temperature": 0.1,
+        "max_tokens": 700,
+        "stream": false,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        }
+      },
+      "validation_error_locations": [
+        {
+          "type": "unanchored_article_reference",
+          "mentioned_article_number": "5",
+          "matched_text": "Artikel 5",
+          "spans": [
+            [
+              150,
+              159
+            ]
+          ]
+        },
+        {
+          "type": "unanchored_article_reference",
+          "mentioned_article_number": "11",
+          "matched_text": "Artikel 11",
+          "spans": [
+            [
+              502,
+              512
+            ]
+          ]
+        }
+      ],
+      "handoff_text_only": true
+    },
+    "citation_validation": {
+      "valid": false,
+      "errors": [
+        {
+          "type": "unanchored_article_reference",
+          "mentioned_article_number": "5",
+          "matched_text": "Artikel 5"
+        },
+        {
+          "type": "unanchored_article_reference",
+          "mentioned_article_number": "11",
+          "matched_text": "Artikel 11"
+        }
+      ],
+      "checked_pairs": [],
+      "cross_reference_checks": [],
+      "unknown_source_ids": [],
+      "has_citations": true,
+      "accepted": false
+    },
+    "retrieval": {
+      "candidate_chunks": 20,
+      "retrieved_articles": 5,
+      "evidence_articles": 5,
+      "context_tokens": 2396,
+      "context_token_budget": 2400,
+      "article_coverage": [
+        {
+          "source_id": "S1",
+          "article_id": "art_5",
+          "coverage": "full_retrieved_article",
+          "chunk_ids": [
+            "DE_L04_art_5_001",
+            "DE_L04_art_5_002"
+          ]
+        },
+        {
+          "source_id": "S2",
+          "article_id": "art_16a",
+          "coverage": "best_matching_chunk_excerpt",
+          "chunk_ids": [
+            "DE_L02_art_16a_005"
+          ]
+        },
+        {
+          "source_id": "S3",
+          "article_id": "art_8",
+          "coverage": "best_matching_chunk_excerpt",
+          "chunk_ids": [
+            "DE_L02_art_8_001"
+          ]
+        },
+        {
+          "source_id": "S4",
+          "article_id": "art_11",
+          "coverage": "full_retrieved_article",
+          "chunk_ids": [
+            "DE_L04_art_11_001"
+          ]
+        },
+        {
+          "source_id": "S5",
+          "article_id": "art_18",
+          "coverage": "full_retrieved_article",
+          "chunk_ids": [
+            "DE_L04_art_18_001",
+            "DE_L04_art_18_002"
+          ]
+        }
+      ]
+    },
+    "generation": {
+      "model": "qwen3-8b",
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 2816,
+        "total_tokens": 3072,
+        "completion_tokens": 256,
+        "completion_tokens_details": null
+      },
+      "thinking_disabled": true,
+      "output_truncated": false
+    }
+  },
+  "latency_seconds": 6.843633483164012,
+  "finished_utc": "2026-12-02T01:19:29.220543+00:00"
+}

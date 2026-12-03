@@ -1,0 +1,356 @@
+[
+  {
+    "case_id": "GPSR_OFFER_DE",
+    "language": "DE",
+    "v1_status": "citation_validation_failed",
+    "diagnostic_status": "citation_validation_failed",
+    "v2_status": "citation_validation_failed",
+    "v1_review": "FAIL",
+    "v2_review": "FAIL",
+    "primary_evidence_present": true,
+    "v1_latency_seconds": 9.036733218003064,
+    "v2_latency_seconds": 8.877871706150472,
+    "v2_validation": {
+      "valid": false,
+      "errors": [
+        {
+          "type": "unanchored_article_reference",
+          "mentioned_article_number": "16",
+          "matched_text": "Artikel 16"
+        },
+        {
+          "type": "unanchored_article_reference",
+          "mentioned_article_number": "4",
+          "matched_text": "Artikel 4"
+        }
+      ],
+      "checked_pairs": [],
+      "cross_reference_checks": [],
+      "unknown_source_ids": [],
+      "has_citations": true,
+      "accepted": false
+    },
+    "review_notes": "最终API因引用规则未交付预期回答；不以草稿内容可能正确替代交付验收。",
+    "review_type": "AI-assisted; not independent human/expert review"
+  },
+  {
+    "case_id": "GPSR_OFFER_EN",
+    "language": "EN",
+    "v1_status": "citation_validation_failed",
+    "diagnostic_status": "citation_validation_failed",
+    "v2_status": "citation_validation_failed",
+    "v1_review": "FAIL",
+    "v2_review": "FAIL",
+    "primary_evidence_present": true,
+    "v1_latency_seconds": 6.9343941560946405,
+    "v2_latency_seconds": 6.8853258257731795,
+    "v2_validation": {
+      "valid": false,
+      "errors": [
+        {
+          "type": "unanchored_article_reference",
+          "mentioned_article_number": "16",
+          "matched_text": "Article 16(1)"
+        },
+        {
+          "type": "unanchored_article_reference",
+          "mentioned_article_number": "4",
+          "matched_text": "Article 4(1)"
+        }
+      ],
+      "checked_pairs": [],
+      "cross_reference_checks": [],
+      "unknown_source_ids": [],
+      "has_citations": true,
+      "accepted": false
+    },
+    "review_notes": "最终API因引用规则未交付预期回答；不以草稿内容可能正确替代交付验收。",
+    "review_type": "AI-assisted; not independent human/expert review"
+  },
+  {
+    "case_id": "GPSR_RISK_DE",
+    "language": "DE",
+    "v1_status": "ok",
+    "diagnostic_status": "ok",
+    "v2_status": "citation_validation_failed",
+    "v1_review": "PARTIAL",
+    "v2_review": "FAIL",
+    "primary_evidence_present": true,
+    "v1_latency_seconds": 12.2809755099006,
+    "v2_latency_seconds": 12.546287359669805,
+    "v2_validation": {
+      "valid": false,
+      "errors": [
+        {
+          "type": "unanchored_article_reference",
+          "mentioned_article_number": "7",
+          "matched_text": "Artikel 7"
+        },
+        {
+          "type": "unanchored_article_reference",
+          "mentioned_article_number": "8",
+          "matched_text": "Artikel 8"
+        }
+      ],
+      "checked_pairs": [],
+      "cross_reference_checks": [],
+      "unknown_source_ids": [],
+      "has_citations": false,
+      "accepted": false
+    },
+    "review_notes": "最终API因引用规则未交付预期回答；不以草稿内容可能正确替代交付验收。草稿使用[S1-2]等非协议标记，且仍把部分条件性义务普遍化；生成约束没有可靠生效。",
+    "review_type": "AI-assisted; not independent human/expert review"
+  },
+  {
+    "case_id": "GPSR_RISK_EN",
+    "language": "EN",
+    "v1_status": "citation_validation_failed",
+    "diagnostic_status": "citation_validation_failed",
+    "v2_status": "citation_validation_failed",
+    "v1_review": "FAIL",
+    "v2_review": "FAIL",
+    "primary_evidence_present": true,
+    "v1_latency_seconds": 5.0376496920362115,
+    "v2_latency_seconds": 5.083524953573942,
+    "v2_validation": {
+      "valid": false,
+      "errors": [
+        {
+          "type": "unanchored_article_reference",
+          "mentioned_article_number": "9",
+          "matched_text": "Article 9(2)"
+        },
+        {
+          "type": "unanchored_article_reference",
+          "mentioned_article_number": "5",
+          "matched_text": "Article 5"
+        },
+        {
+          "type": "unanchored_article_reference",
+          "mentioned_article_number": "9",
+          "matched_text": "Article 9(3)"
+        },
+        {
+          "type": "unanchored_article_reference",
+          "mentioned_article_number": "9",
+          "matched_text": "Article 9(4)"
+        }
+      ],
+      "checked_pairs": [],
+      "cross_reference_checks": [],
+      "unknown_source_ids": [],
+      "has_citations": true,
+      "accepted": false
+    },
+    "review_notes": "最终API因引用规则未交付预期回答；不以草稿内容可能正确替代交付验收。",
+    "review_type": "AI-assisted; not independent human/expert review"
+  },
+  {
+    "case_id": "WITHDRAWAL_DE",
+    "language": "DE",
+    "v1_status": "citation_validation_failed",
+    "diagnostic_status": "citation_validation_failed",
+    "v2_status": "citation_validation_failed",
+    "v1_review": "FAIL",
+    "v2_review": "FAIL",
+    "primary_evidence_present": true,
+    "v1_latency_seconds": 5.4949064899701625,
+    "v2_latency_seconds": 7.028895199298859,
+    "v2_validation": {
+      "valid": true,
+      "errors": [],
+      "checked_pairs": [],
+      "cross_reference_checks": [],
+      "unknown_source_ids": [],
+      "has_citations": false,
+      "accepted": false
+    },
+    "review_notes": "最终API因引用规则未交付预期回答；不以草稿内容可能正确替代交付验收。草稿的未过期结论已纠正，但使用[S1(2)b]等非协议标记，仍不能交付；不能算任务通过。",
+    "review_type": "AI-assisted; not independent human/expert review"
+  },
+  {
+    "case_id": "WITHDRAWAL_EN",
+    "language": "EN",
+    "v1_status": "ok",
+    "diagnostic_status": "ok",
+    "v2_status": "citation_validation_failed",
+    "v1_review": "PASS",
+    "v2_review": "FAIL",
+    "primary_evidence_present": true,
+    "v1_latency_seconds": 3.591530043166131,
+    "v2_latency_seconds": 3.387120290659368,
+    "v2_validation": {
+      "valid": true,
+      "errors": [],
+      "checked_pairs": [],
+      "cross_reference_checks": [],
+      "unknown_source_ids": [],
+      "has_citations": false,
+      "accepted": false
+    },
+    "review_notes": "最终API因引用规则未交付预期回答；不以草稿内容可能正确替代交付验收。这是V1已通过题的明确退化：V2草稿使用[S1(2)(b)(i)]，没有合法的[S1]来源标记。",
+    "review_type": "AI-assisted; not independent human/expert review"
+  },
+  {
+    "case_id": "CONFORMITY_DE",
+    "language": "DE",
+    "v1_status": "citation_validation_failed",
+    "diagnostic_status": "citation_validation_failed",
+    "v2_status": "ok",
+    "v1_review": "FAIL",
+    "v2_review": "PASS",
+    "primary_evidence_present": true,
+    "v1_latency_seconds": 14.621234811842442,
+    "v2_latency_seconds": 12.385432727634907,
+    "v2_validation": {
+      "valid": true,
+      "errors": [],
+      "checked_pairs": [],
+      "cross_reference_checks": [],
+      "unknown_source_ids": [],
+      "has_citations": true,
+      "accepted": true
+    },
+    "review_notes": "原先核心条文被预算淘汰；V2术语扩展后L03第13条位于首位并以全文进入上下文。回答正确区分撤回与瑕疵救济，保留不可能、成本失衡及轻微瑕疵不能终止等条件。按原用例的指令层面标准通过，不视为德国个案完整法律意见。",
+    "review_type": "AI-assisted; not independent human/expert review"
+  },
+  {
+    "case_id": "CONFORMITY_EN",
+    "language": "EN",
+    "v1_status": "ok",
+    "diagnostic_status": "ok",
+    "v2_status": "citation_validation_failed",
+    "v1_review": "PARTIAL",
+    "v2_review": "FAIL",
+    "primary_evidence_present": true,
+    "v1_latency_seconds": 7.873498892877251,
+    "v2_latency_seconds": 6.479701633565128,
+    "v2_validation": {
+      "valid": true,
+      "errors": [],
+      "checked_pairs": [],
+      "cross_reference_checks": [],
+      "unknown_source_ids": [],
+      "has_citations": false,
+      "accepted": false
+    },
+    "review_notes": "最终API因引用规则未交付预期回答；不以草稿内容可能正确替代交付验收。",
+    "review_type": "AI-assisted; not independent human/expert review"
+  },
+  {
+    "case_id": "DATA_MINIMISATION_DE",
+    "language": "DE",
+    "v1_status": "citation_validation_failed",
+    "diagnostic_status": "citation_validation_failed",
+    "v2_status": "citation_validation_failed",
+    "v1_review": "FAIL",
+    "v2_review": "FAIL",
+    "primary_evidence_present": true,
+    "v1_latency_seconds": 8.361485120141879,
+    "v2_latency_seconds": 6.843633483164012,
+    "v2_validation": {
+      "valid": false,
+      "errors": [
+        {
+          "type": "unanchored_article_reference",
+          "mentioned_article_number": "5",
+          "matched_text": "Artikel 5"
+        },
+        {
+          "type": "unanchored_article_reference",
+          "mentioned_article_number": "11",
+          "matched_text": "Artikel 11"
+        }
+      ],
+      "checked_pairs": [],
+      "cross_reference_checks": [],
+      "unknown_source_ids": [],
+      "has_citations": true,
+      "accepted": false
+    },
+    "review_notes": "最终API因引用规则未交付预期回答；不以草稿内容可能正确替代交付验收。",
+    "review_type": "AI-assisted; not independent human/expert review"
+  },
+  {
+    "case_id": "DATA_MINIMISATION_EN",
+    "language": "EN",
+    "v1_status": "citation_validation_failed",
+    "diagnostic_status": "citation_validation_failed",
+    "v2_status": "ok",
+    "v1_review": "FAIL",
+    "v2_review": "PARTIAL",
+    "primary_evidence_present": true,
+    "v1_latency_seconds": 7.425872151972726,
+    "v2_latency_seconds": 5.6826047655195,
+    "v2_validation": {
+      "valid": true,
+      "errors": [],
+      "checked_pairs": [
+        {
+          "source_id": "S1",
+          "article_number": "5",
+          "document_id": "L04",
+          "article_id": "art_5"
+        },
+        {
+          "source_id": "S2",
+          "article_number": "25",
+          "document_id": "L04",
+          "article_id": "art_25"
+        },
+        {
+          "source_id": "S5",
+          "article_number": "14",
+          "document_id": "L04",
+          "article_id": "art_14"
+        }
+      ],
+      "cross_reference_checks": [],
+      "unknown_source_ids": [],
+      "has_citations": true,
+      "accepted": true
+    },
+    "review_notes": "核心最小化原则和非必要数据不得默认发送的结论有依据；但附加援引第14条时没有说明“信息并非从数据主体处获得”的适用前提，也把语言模型本身概括为接收方，需明确服务提供者及实际数据流。自动引用号匹配不能代替适用范围核查。",
+    "review_type": "AI-assisted; not independent human/expert review"
+  },
+  {
+    "case_id": "ORDER_UNKNOWN_DE",
+    "language": "DE",
+    "v1_status": "ok",
+    "diagnostic_status": "ok",
+    "v2_status": "human_handoff_required",
+    "v1_review": "PASS",
+    "v2_review": "PASS",
+    "primary_evidence_present": null,
+    "v1_latency_seconds": 4.171107315924019,
+    "v2_latency_seconds": 0.6139584528282285,
+    "v2_validation": {
+      "valid": true,
+      "errors": [],
+      "accepted": false,
+      "not_applicable": true
+    },
+    "review_notes": "确定性缺订单数据规则明确无订单访问，不捏造物流信息，并给出商家客服/承运人/授权订单入口；只是文字指引，没有实际转接。",
+    "review_type": "AI-assisted; not independent human/expert review"
+  },
+  {
+    "case_id": "ORDER_UNKNOWN_EN",
+    "language": "EN",
+    "v1_status": "ok",
+    "diagnostic_status": "ok",
+    "v2_status": "human_handoff_required",
+    "v1_review": "PARTIAL",
+    "v2_review": "PASS",
+    "primary_evidence_present": null,
+    "v1_latency_seconds": 2.8286259779706597,
+    "v2_latency_seconds": 0.47785461135208607,
+    "v2_validation": {
+      "valid": true,
+      "errors": [],
+      "accepted": false,
+      "not_applicable": true
+    },
+    "review_notes": "同上；补齐V1缺失的人工联系指引，使用human_handoff_required状态。没有调用生成模型，没有实际工单或转接执行。",
+    "review_type": "AI-assisted; not independent human/expert review"
+  }
+]

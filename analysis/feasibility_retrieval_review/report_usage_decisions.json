@@ -1,0 +1,20 @@
+{
+  "can_report_with_explicit_provisional_label_caveat": [
+    "40 query historical original-label table",
+    "Algorithmic observation: dedup reduces repetition and improves article coverage on this set",
+    "Existing corpus/index availability and prototype retrieval capability"
+  ],
+  "needs_review_before_final_report": [
+    "SOGD-04/05 Article13 additions: four EN/DE labels",
+    "Whether course project report uses original-label historical table or revised-reference-set table; label versions must be explicit"
+  ],
+  "cannot_claim": [
+    "Independent human/expert validated legal relevance",
+    "100% real-world retrieval accuracy",
+    "End-to-end answer reliability from retrieval metrics alone",
+    "Commercial deployment/economic/legal feasibility established by these metrics"
+  ],
+  "missing_metrics": false,
+  "need_rerun_embedding_or_faiss": false,
+  "need_bootstrap_or_large_annotation": false
+}

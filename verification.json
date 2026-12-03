@@ -1,0 +1,21 @@
+{
+  "remote_download_files": 82,
+  "publication_files": 109,
+  "dataset_checks": "40 retrieval and 12 per E2E batch confirmed",
+  "baseline_comparisons": [
+    {
+      "path": "project/rag_api.py",
+      "remote_equals_prior_snapshot": true
+    },
+    {
+      "path": "project/rag_core_api.py",
+      "remote_equals_prior_snapshot": true
+    },
+    {
+      "path": "results/retrieval_article_dedup_40q.json",
+      "remote_equals_prior_snapshot": true
+    }
+  ],
+  "credential_pattern_scan": "PASS; limited pattern scan, not an exhaustive security certification",
+  "published": false
+}

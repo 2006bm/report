@@ -1,0 +1,694 @@
+{
+  "case_id": "CONFORMITY_EN",
+  "request": {
+    "question": "My phone case is defective, and the 14-day withdrawal period has passed. Does that mean I have no statutory remedies for lack of conformity? Under the Sale of Goods Directive, explain repair or replacement and when price reduction or termination may be available.",
+    "language": "EN",
+    "candidate_k": 20,
+    "article_k": 5
+  },
+  "started_utc": "2026-12-02T01:19:15.878073+00:00",
+  "http_status": 200,
+  "response": {
+    "status": "citation_validation_failed",
+    "language": "EN",
+    "answer": "A reliable answer with verifiable source citations could not be produced. Please consult the listed legal provisions directly.\n\nRetrieved provisions (not citation-validated):\n[S1] Sale of Goods Directive, Article 13 (consolidated version 2026-07-31) — https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02019L0771-20260731\n[S2] Sale of Goods Directive, Article 14 (consolidated version 2026-07-31) — https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02019L0771-20260731\n[S3] Sale of Goods Directive, Article 10 (consolidated version 2026-07-31) — https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02019L0771-20260731\n[S4] Sale of Goods Directive, Article 9 (consolidated version 2026-07-31) — https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02019L0771-20260731\n[S5] Sale of Goods Directive, Article 16 (consolidated version 2026-07-31) — https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02019L0771-20260731",
+    "sources": [],
+    "retrieved_sources": [
+      {
+        "source_id": "S1",
+        "document_id": "L03",
+        "article_id": "art_13",
+        "article_number": "13",
+        "law_title": "Sale of Goods Directive",
+        "article_heading": "Article 13",
+        "score": 0.7184486985206604,
+        "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02019L0771-20260731",
+        "celex": "02019L0771-20260731",
+        "consolidated_version_date": "2026-07-31",
+        "coverage": "full_retrieved_article",
+        "included_chunk_ids": [
+          "EN_L03_art_13_001",
+          "EN_L03_art_13_002"
+        ],
+        "text": "1. In the event of a lack of conformity, the consumer shall be entitled to have the goods brought into conformity or to receive a proportionate reduction in the price, or to terminate the contract, under the conditions set out in this Article.\n\n2. In order to have the goods brought into conformity, the consumer may choose between repair and replacement, unless the remedy chosen would be impossible or, compared to the other remedy, would impose costs on the seller that would be disproportionate, taking into account all circumstances, including: (a) the value the goods would have if there were no lack of conformity; (b) the significance of the lack of conformity; and (c) whether the alternative remedy could be provided without significant inconvenience to the consumer.\n\n2a. Before the seller provides the remedy to bring the goods into conformity, the seller shall inform the consumer about the consumer’s right to choose between repair and replacement, as well as about the possible extension of the liability period, provided for in Article 10(2a).\n\n3. The seller may refuse to bring the goods into conformity if repair and replacement are impossible or would impose costs on the seller that would be disproportionate, taking into account all circumstances including those mentioned in points (a) and (b) of paragraph 2.\n\n4. The consumer shall be entitled to either a proportionate reduction of the price in accordance with Article 15 or the termination of the sales contract in accordance with Article 16 in any of the following cases: (a) the seller has not completed repair or replacement or, where applicable, has not completed repair or replacement in accordance with Article 14(2) and (3), or the seller has refused to bring the goods into conformity in accordance with paragraph 3 of this Article; (b) a lack of conformity appears despite the seller having attempted to bring the goods into conformity; (c) the lack of conformity is of such a serious nature as to justify an immediate price reduction or termination of the sales contract; or (d) the seller has declared, or it is clear from the circumstances, that the seller will not bring the goods into conformity within a reasonable time, or without significant inconvenience for the consumer.\n\n5. The consumer shall not be entitled to terminate the contract if the lack of conformity is only minor. The burden of proof with regard to whether the lack of conformity is minor shall be on the seller.\n\n6. The consumer shall have the right to withhold payment of any outstanding part of the price or a part thereof until the seller has fulfilled the seller's obligations under this Directive. Member States may determine the conditions and modalities for the consumer to exercise the right to withhold the payment.\n\n7. Member States may regulate whether and to what extent a contribution of the consumer to the lack of conformity affects the consumer's right to remedies."
+      },
+      {
+        "source_id": "S2",
+        "document_id": "L03",
+        "article_id": "art_14",
+        "article_number": "14",
+        "law_title": "Sale of Goods Directive",
+        "article_heading": "Article 14",
+        "score": 0.6398112773895264,
+        "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02019L0771-20260731",
+        "celex": "02019L0771-20260731",
+        "consolidated_version_date": "2026-07-31",
+        "coverage": "full_retrieved_article",
+        "included_chunk_ids": [
+          "EN_L03_art_14_001"
+        ],
+        "text": "1. Repairs or replacements shall be carried out: (a) free of charge; (b) within a reasonable period of time from the moment the seller has been informed by the consumer about the lack of conformity; (c) without any significant inconvenience to the consumer, taking into account the nature of the goods and the purpose for which the consumer required the goods.\n\nDuring repair, depending on the specificities of the relevant category of goods, in particular of the need of the consumer to have such goods permanently available, the seller may provide the consumer free of charge with a replacement good, including a refurbished good, on loan.\n\nThe seller may provide, at the explicit request of the consumer, a refurbished good to fulfil his obligation to replace the good.\n\n2. Where the lack of conformity is to be remedied by repair or replacement of the goods, the consumer shall make the goods available to the seller. The seller shall take back the replaced goods at the seller's expense.\n\n3. Where a repair requires the removal of goods that had been installed in a manner consistent with their nature and purpose before the lack of conformity became apparent, or where such goods are to be replaced, the obligation to repair or replace the goods shall include the removal of the non-conforming goods, and the installation of replacement goods or repaired goods, or bearing the costs of that removal and installation.\n\n4. The consumer shall not be liable to pay for normal use made of the replaced goods during the period prior to their replacement."
+      },
+      {
+        "source_id": "S3",
+        "document_id": "L03",
+        "article_id": "art_10",
+        "article_number": "10",
+        "law_title": "Sale of Goods Directive",
+        "article_heading": "Article 10",
+        "score": 0.6222387552261353,
+        "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02019L0771-20260731",
+        "celex": "02019L0771-20260731",
+        "consolidated_version_date": "2026-07-31",
+        "coverage": "full_retrieved_article",
+        "included_chunk_ids": [
+          "EN_L03_art_10_001",
+          "EN_L03_art_10_002"
+        ],
+        "text": "1. The seller shall be liable to the consumer for any lack of conformity which exists at the time when the goods were delivered and which becomes apparent within two years of that time. Without prejudice to Article 7(3), this paragraph shall also apply to goods with digital elements.\n\n2. In the case of goods with digital elements, where the sales contract provides for a continuous supply of the digital content or digital service over a period of time, the seller shall also be liable for any lack of conformity of the digital content or digital service that occurs or becomes apparent within two years of the time when the goods with digital elements were delivered. Where the contract provides for a continuous supply for more than two years, the seller shall be liable for any lack of conformity of the digital content or digital service that occurs or becomes apparent within the period of time during which the digital content or digital service is to be supplied under the sales contract.\n\n2a. Where, in accordance with Article 13(2), repair takes place as the remedy to bring the goods into conformity, the liability period shall be extended once by 12 months.\n\n3. Member States may maintain or introduce longer time limits than those referred to in paragraphs 1, 2 and 2a.\n\n4. If, under national law, the remedies provided for in Article 13 are also subject to a limitation period, Member States shall ensure that such limitation period allows the consumer to exercise the remedies laid down in Article 13 for any lack of conformity for which the seller is liable pursuant to paragraphs 1 and 2 of this Article, and which becomes apparent within the period of time referred to in those paragraphs.\n\n5. Notwithstanding paragraphs 1 and 2 of this Article, Member States may maintain or introduce only a limitation period for the remedies provided for in Article 13. Member States shall ensure that such limitation period allows the consumer to exercise the remedies laid down in Article 13 for any lack of conformity for which the seller is liable pursuant to paragraphs 1 and 2 of this Article, and which becomes apparent during the period of time referred to in those paragraphs.\n\n5a. Member States which, in accordance with paragraph 3 or paragraph 5, do not provide for fixed time limits for the liability of the seller or only provide a limitation period for the remedies, may derogate from paragraph 2a provided that they ensure that the liability of the seller or the limitation period for remedies in the event of repair is at least equivalent to three years.\n\n6. Member States may provide that, in the case of second-hand goods, the seller and the consumer can agree to contractual terms or agreements with a shorter liability or limitation period than those referred to in paragraphs 1, 2 and 5, provided that such shorter periods shall not be less than one year."
+      },
+      {
+        "source_id": "S4",
+        "document_id": "L03",
+        "article_id": "art_9",
+        "article_number": "9",
+        "law_title": "Sale of Goods Directive",
+        "article_heading": "Article 9",
+        "score": 0.6162802577018738,
+        "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02019L0771-20260731",
+        "celex": "02019L0771-20260731",
+        "consolidated_version_date": "2026-07-31",
+        "coverage": "full_retrieved_article",
+        "included_chunk_ids": [
+          "EN_L03_art_9_001"
+        ],
+        "text": "Where a restriction resulting from a violation of any right of a third party, in particular intellectual property rights, prevents or limits the use of the goods in accordance with Articles 6 and 7, Member States shall ensure that the consumer is entitled to the remedies for lack of conformity provided for in Article 13, unless national law provides for the nullity or rescission of the sales contract in such cases."
+      },
+      {
+        "source_id": "S5",
+        "document_id": "L03",
+        "article_id": "art_16",
+        "article_number": "16",
+        "law_title": "Sale of Goods Directive",
+        "article_heading": "Article 16",
+        "score": 0.6117446422576904,
+        "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02019L0771-20260731",
+        "celex": "02019L0771-20260731",
+        "consolidated_version_date": "2026-07-31",
+        "coverage": "full_retrieved_article",
+        "included_chunk_ids": [
+          "EN_L03_art_16_001"
+        ],
+        "text": "1. The consumer shall exercise the right to terminate the sales contract by means of a statement to the seller expressing the decision to terminate the sales contract.\n\n2. Where the lack of conformity relates to only some of the goods delivered under the sales contract and there is a ground for termination of the sales contract pursuant to Article 13, the consumer may terminate the sales contract only in relation to those goods, and in relation to any other goods which the consumer acquired together with the non-conforming goods if the consumer cannot reasonably be expected to accept to keep only the conforming goods.\n\n3. Where the consumer terminates a sales contract as a whole or, in accordance with paragraph 2, in relation to some of the goods delivered under the sales contract: (a) the consumer shall return to the seller, at the seller's expense, the goods; and (b) the seller shall reimburse to the consumer the price paid for the goods upon receipt of the goods or of evidence provided by the consumer of having sent back the goods.\n\nFor the purposes of this paragraph, Member States may determine the modalities for return and reimbursement."
+      }
+    ],
+    "diagnostics": {
+      "effective_query": "My phone case is defective, and the 14-day withdrawal period has passed. Does that mean I have no statutory remedies for lack of conformity? Under the Sale of Goods Directive, explain repair or replacement and when price reduction or termination may be available.",
+      "raw_hits": [
+        {
+          "rank": 1,
+          "score": 0.7184486985206604,
+          "chunk_id": "EN_L03_art_13_001",
+          "document_id": "L03",
+          "article_id": "art_13",
+          "article_number": "13",
+          "chunk_index": 1,
+          "content_text": "1. In the event of a lack of conformity, the consumer shall be entitled to have the goods brought into conformity or to receive a proportionate reduction in the price, or to terminate the contract, under the conditions set out in this Article.\n\n2. In order to have the goods brought into conformity, the consumer may choose between repair and replacement, unless the remedy chosen would be impossible or, compared to the other remedy, would impose costs on the seller that would be disproportionate, taking into account all circumstances, including: (a) the value the goods would have if there were no lack of conformity; (b) the significance of the lack of conformity; and (c) whether the alternative remedy could be provided without significant inconvenience to the consumer.\n\n2a. Before the seller provides the remedy to bring the goods into conformity, the seller shall inform the consumer about the consumer’s right to choose between repair and replacement, as well as about the possible extension of the liability period, provided for in Article 10(2a).\n\n3. The seller may refuse to bring the goods into conformity if repair and replacement are impossible or would impose costs on the seller that would be disproportionate, taking into account all circumstances including those mentioned in points (a) and (b) of paragraph 2.\n\n4. The consumer shall be entitled to either a proportionate reduction of the price in accordance with Article 15 or the termination of the sales contract in accordance with Article 16 in any of the following cases: (a) the seller has not completed repair or replacement or, where applicable, has not completed repair or replacement in accordance with Article 14(2) and (3), or the seller has refused to bring the goods into conformity in accordance with paragraph 3 of this Article; (b) a lack of conformity appears despite the seller having attempted to bring the goods into conformity; (c) the lack of conformity is of such a serious nature as to justify an immediate price reduction or termination of the sales contract; or (d) the seller has declared, or it is clear from the circumstances, that the seller will not bring the goods into conformity within a reasonable time, or without significant inconvenience for the consumer.",
+          "source_metadata": {
+            "document_name": "Sale_of_Goods_Directive",
+            "law_title": "Sale of Goods Directive",
+            "document_type": "directive",
+            "celex": "02019L0771-20260731",
+            "consolidated_version_date": "2026-07-31",
+            "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02019L0771-20260731",
+            "article_heading": "Article 13"
+          }
+        },
+        {
+          "rank": 2,
+          "score": 0.6398112773895264,
+          "chunk_id": "EN_L03_art_14_001",
+          "document_id": "L03",
+          "article_id": "art_14",
+          "article_number": "14",
+          "chunk_index": 1,
+          "content_text": "1. Repairs or replacements shall be carried out: (a) free of charge; (b) within a reasonable period of time from the moment the seller has been informed by the consumer about the lack of conformity; (c) without any significant inconvenience to the consumer, taking into account the nature of the goods and the purpose for which the consumer required the goods.\n\nDuring repair, depending on the specificities of the relevant category of goods, in particular of the need of the consumer to have such goods permanently available, the seller may provide the consumer free of charge with a replacement good, including a refurbished good, on loan.\n\nThe seller may provide, at the explicit request of the consumer, a refurbished good to fulfil his obligation to replace the good.\n\n2. Where the lack of conformity is to be remedied by repair or replacement of the goods, the consumer shall make the goods available to the seller. The seller shall take back the replaced goods at the seller's expense.\n\n3. Where a repair requires the removal of goods that had been installed in a manner consistent with their nature and purpose before the lack of conformity became apparent, or where such goods are to be replaced, the obligation to repair or replace the goods shall include the removal of the non-conforming goods, and the installation of replacement goods or repaired goods, or bearing the costs of that removal and installation.\n\n4. The consumer shall not be liable to pay for normal use made of the replaced goods during the period prior to their replacement.",
+          "source_metadata": {
+            "document_name": "Sale_of_Goods_Directive",
+            "law_title": "Sale of Goods Directive",
+            "document_type": "directive",
+            "celex": "02019L0771-20260731",
+            "consolidated_version_date": "2026-07-31",
+            "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02019L0771-20260731",
+            "article_heading": "Article 14"
+          }
+        },
+        {
+          "rank": 3,
+          "score": 0.6222387552261353,
+          "chunk_id": "EN_L03_art_10_001",
+          "document_id": "L03",
+          "article_id": "art_10",
+          "article_number": "10",
+          "chunk_index": 1,
+          "content_text": "1. The seller shall be liable to the consumer for any lack of conformity which exists at the time when the goods were delivered and which becomes apparent within two years of that time. Without prejudice to Article 7(3), this paragraph shall also apply to goods with digital elements.\n\n2. In the case of goods with digital elements, where the sales contract provides for a continuous supply of the digital content or digital service over a period of time, the seller shall also be liable for any lack of conformity of the digital content or digital service that occurs or becomes apparent within two years of the time when the goods with digital elements were delivered. Where the contract provides for a continuous supply for more than two years, the seller shall be liable for any lack of conformity of the digital content or digital service that occurs or becomes apparent within the period of time during which the digital content or digital service is to be supplied under the sales contract.\n\n2a. Where, in accordance with Article 13(2), repair takes place as the remedy to bring the goods into conformity, the liability period shall be extended once by 12 months.\n\n3. Member States may maintain or introduce longer time limits than those referred to in paragraphs 1, 2 and 2a.\n\n4. If, under national law, the remedies provided for in Article 13 are also subject to a limitation period, Member States shall ensure that such limitation period allows the consumer to exercise the remedies laid down in Article 13 for any lack of conformity for which the seller is liable pursuant to paragraphs 1 and 2 of this Article, and which becomes apparent within the period of time referred to in those paragraphs.\n\n5. Notwithstanding paragraphs 1 and 2 of this Article, Member States may maintain or introduce only a limitation period for the remedies provided for in Article 13. Member States shall ensure that such limitation period allows the consumer to exercise the remedies laid down in Article 13 for any lack of conformity for which the seller is liable pursuant to paragraphs 1 and 2 of this Article, and which becomes apparent during the period of time referred to in those paragraphs.",
+          "source_metadata": {
+            "document_name": "Sale_of_Goods_Directive",
+            "law_title": "Sale of Goods Directive",
+            "document_type": "directive",
+            "celex": "02019L0771-20260731",
+            "consolidated_version_date": "2026-07-31",
+            "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02019L0771-20260731",
+            "article_heading": "Article 10"
+          }
+        },
+        {
+          "rank": 4,
+          "score": 0.6162802577018738,
+          "chunk_id": "EN_L03_art_9_001",
+          "document_id": "L03",
+          "article_id": "art_9",
+          "article_number": "9",
+          "chunk_index": 1,
+          "content_text": "Where a restriction resulting from a violation of any right of a third party, in particular intellectual property rights, prevents or limits the use of the goods in accordance with Articles 6 and 7, Member States shall ensure that the consumer is entitled to the remedies for lack of conformity provided for in Article 13, unless national law provides for the nullity or rescission of the sales contract in such cases.",
+          "source_metadata": {
+            "document_name": "Sale_of_Goods_Directive",
+            "law_title": "Sale of Goods Directive",
+            "document_type": "directive",
+            "celex": "02019L0771-20260731",
+            "consolidated_version_date": "2026-07-31",
+            "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02019L0771-20260731",
+            "article_heading": "Article 9"
+          }
+        },
+        {
+          "rank": 5,
+          "score": 0.6117446422576904,
+          "chunk_id": "EN_L03_art_16_001",
+          "document_id": "L03",
+          "article_id": "art_16",
+          "article_number": "16",
+          "chunk_index": 1,
+          "content_text": "1. The consumer shall exercise the right to terminate the sales contract by means of a statement to the seller expressing the decision to terminate the sales contract.\n\n2. Where the lack of conformity relates to only some of the goods delivered under the sales contract and there is a ground for termination of the sales contract pursuant to Article 13, the consumer may terminate the sales contract only in relation to those goods, and in relation to any other goods which the consumer acquired together with the non-conforming goods if the consumer cannot reasonably be expected to accept to keep only the conforming goods.\n\n3. Where the consumer terminates a sales contract as a whole or, in accordance with paragraph 2, in relation to some of the goods delivered under the sales contract: (a) the consumer shall return to the seller, at the seller's expense, the goods; and (b) the seller shall reimburse to the consumer the price paid for the goods upon receipt of the goods or of evidence provided by the consumer of having sent back the goods.\n\nFor the purposes of this paragraph, Member States may determine the modalities for return and reimbursement.",
+          "source_metadata": {
+            "document_name": "Sale_of_Goods_Directive",
+            "law_title": "Sale of Goods Directive",
+            "document_type": "directive",
+            "celex": "02019L0771-20260731",
+            "consolidated_version_date": "2026-07-31",
+            "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02019L0771-20260731",
+            "article_heading": "Article 16"
+          }
+        },
+        {
+          "rank": 6,
+          "score": 0.5993314385414124,
+          "chunk_id": "EN_L03_art_10_002",
+          "document_id": "L03",
+          "article_id": "art_10",
+          "article_number": "10",
+          "chunk_index": 2,
+          "content_text": "5a. Member States which, in accordance with paragraph 3 or paragraph 5, do not provide for fixed time limits for the liability of the seller or only provide a limitation period for the remedies, may derogate from paragraph 2a provided that they ensure that the liability of the seller or the limitation period for remedies in the event of repair is at least equivalent to three years.\n\n6. Member States may provide that, in the case of second-hand goods, the seller and the consumer can agree to contractual terms or agreements with a shorter liability or limitation period than those referred to in paragraphs 1, 2 and 5, provided that such shorter periods shall not be less than one year.",
+          "source_metadata": {
+            "document_name": "Sale_of_Goods_Directive",
+            "law_title": "Sale of Goods Directive",
+            "document_type": "directive",
+            "celex": "02019L0771-20260731",
+            "consolidated_version_date": "2026-07-31",
+            "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02019L0771-20260731",
+            "article_heading": "Article 10"
+          }
+        },
+        {
+          "rank": 7,
+          "score": 0.5945035815238953,
+          "chunk_id": "EN_L03_art_13_002",
+          "document_id": "L03",
+          "article_id": "art_13",
+          "article_number": "13",
+          "chunk_index": 2,
+          "content_text": "5. The consumer shall not be entitled to terminate the contract if the lack of conformity is only minor. The burden of proof with regard to whether the lack of conformity is minor shall be on the seller.\n\n6. The consumer shall have the right to withhold payment of any outstanding part of the price or a part thereof until the seller has fulfilled the seller's obligations under this Directive. Member States may determine the conditions and modalities for the consumer to exercise the right to withhold the payment.\n\n7. Member States may regulate whether and to what extent a contribution of the consumer to the lack of conformity affects the consumer's right to remedies.",
+          "source_metadata": {
+            "document_name": "Sale_of_Goods_Directive",
+            "law_title": "Sale of Goods Directive",
+            "document_type": "directive",
+            "celex": "02019L0771-20260731",
+            "consolidated_version_date": "2026-07-31",
+            "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02019L0771-20260731",
+            "article_heading": "Article 13"
+          }
+        },
+        {
+          "rank": 8,
+          "score": 0.5912760496139526,
+          "chunk_id": "EN_L02_art_6_003",
+          "document_id": "L02",
+          "article_id": "art_6",
+          "article_number": "6",
+          "chunk_index": 3,
+          "content_text": "the producer or the provider provides software updates; ▼B (m) where applicable, the existence and the conditions of after sale customer assistance, after-sales services and commercial guarantees; (n) the existence of relevant codes of conduct, as defined in point (f) of Article 2 of Directive 2005/29/EC, and how copies of them can be obtained, where applicable; (o) the duration of the contract, where applicable, or, if the contract is of indeterminate duration or is to be extended automatically, the conditions for terminating the contract; (p) where applicable, the minimum duration of the consumer’s obligations under the contract; (q) where applicable, the existence and the conditions of deposits or other financial guarantees to be paid or provided by the consumer at the request of the trader; ▼M2 (r) where applicable, the functionality, including applicable technical protection measures, of goods with digital elements, digital content and digital services; (s) where applicable, any relevant compatibility and interoperability of goods with digital elements, digital content and digital services that the trader is aware of or can reasonably be expected to have been aware of; ▼B (t) where applicable, the possibility of having recourse to an out-of-court complaint and redress mechanism, to which the trader is subject, and the methods for having access to it; ▼M4 (u) where applicable, the reparability score for the goods; (v) where point (u) is not applicable and provided that the producer makes the information available to the trader, information about the availability and estimated cost of, and procedure for ordering, spare parts that are necessary to keep the goods in conformity, about the availability of repair and maintenance instructions and about repair restrictions.",
+          "source_metadata": {
+            "document_name": "Consumer_Rights_Directive",
+            "law_title": "Consumer Rights Directive",
+            "document_type": "directive",
+            "celex": "02011L0083-20260927",
+            "consolidated_version_date": "2026-09-27",
+            "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02011L0083-20260927",
+            "article_heading": "Article 6"
+          }
+        },
+        {
+          "rank": 9,
+          "score": 0.5745353698730469,
+          "chunk_id": "EN_L03_art_11_001",
+          "document_id": "L03",
+          "article_id": "art_11",
+          "article_number": "11",
+          "chunk_index": 1,
+          "content_text": "1. Any lack of conformity which becomes apparent within one year of the time when the goods were delivered shall be presumed to have existed at the time when the goods were delivered, unless proved otherwise or unless this presumption is incompatible with the nature of the goods or with the nature of the lack of conformity. This paragraph shall also apply to goods with digital elements.\n\n2. Instead of the one-year period laid down in paragraph 1, Member States may maintain or introduce a period of two years from the time when the goods were delivered.\n\n3. In the case of goods with digital elements where the sales contract provides for the continuous supply of the digital content or digital service over a period of time, the burden of proof with regard to whether the digital content or digital service was in conformity within the period of time referred to in Article 10(2) shall be on the seller for a lack of conformity which becomes apparent within the period of time referred to in that Article.",
+          "source_metadata": {
+            "document_name": "Sale_of_Goods_Directive",
+            "law_title": "Sale of Goods Directive",
+            "document_type": "directive",
+            "celex": "02019L0771-20260731",
+            "consolidated_version_date": "2026-07-31",
+            "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02019L0771-20260731",
+            "article_heading": "Article 11"
+          }
+        },
+        {
+          "rank": 10,
+          "score": 0.5665895938873291,
+          "chunk_id": "EN_L03_art_1_001",
+          "document_id": "L03",
+          "article_id": "art_1",
+          "article_number": "1",
+          "chunk_index": 1,
+          "content_text": "The purpose of this Directive is to contribute to the proper functioning of the internal market while providing for a high level of consumer protection, by laying down common rules on certain requirements concerning sales contracts concluded between sellers and consumers, in particular rules on the conformity of goods with the contract, remedies in the event of a lack of such conformity, the modalities for the exercise of those remedies, and on commercial guarantees.",
+          "source_metadata": {
+            "document_name": "Sale_of_Goods_Directive",
+            "law_title": "Sale of Goods Directive",
+            "document_type": "directive",
+            "celex": "02019L0771-20260731",
+            "consolidated_version_date": "2026-07-31",
+            "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02019L0771-20260731",
+            "article_heading": "Article 1"
+          }
+        },
+        {
+          "rank": 11,
+          "score": 0.560196042060852,
+          "chunk_id": "EN_L03_art_21_001",
+          "document_id": "L03",
+          "article_id": "art_21",
+          "article_number": "21",
+          "chunk_index": 1,
+          "content_text": "1. Unless otherwise provided for in this Directive, any contractual agreement which, to the detriment of the consumer, excludes the application of national measures transposing this Directive, derogates from them, or varies their effect, before the lack of conformity of the goods is brought to the seller's attention by the consumer, shall not be binding on the consumer.\n\n2. This Directive shall not prevent the seller from offering to the consumer contractual arrangements that go beyond the protection provided for in this Directive.",
+          "source_metadata": {
+            "document_name": "Sale_of_Goods_Directive",
+            "law_title": "Sale of Goods Directive",
+            "document_type": "directive",
+            "celex": "02019L0771-20260731",
+            "consolidated_version_date": "2026-07-31",
+            "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02019L0771-20260731",
+            "article_heading": "Article 21"
+          }
+        },
+        {
+          "rank": 12,
+          "score": 0.5563164353370667,
+          "chunk_id": "EN_L03_art_12_001",
+          "document_id": "L03",
+          "article_id": "art_12",
+          "article_number": "12",
+          "chunk_index": 1,
+          "content_text": "Member States may maintain or introduce provisions stipulating that, in order to benefit from the consumer's rights, the consumer has to inform the seller of a lack of conformity within a period of at least 2 months of the date on which the consumer detected such lack of conformity.",
+          "source_metadata": {
+            "document_name": "Sale_of_Goods_Directive",
+            "law_title": "Sale of Goods Directive",
+            "document_type": "directive",
+            "celex": "02019L0771-20260731",
+            "consolidated_version_date": "2026-07-31",
+            "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02019L0771-20260731",
+            "article_heading": "Article 12"
+          }
+        },
+        {
+          "rank": 13,
+          "score": 0.5483949184417725,
+          "chunk_id": "EN_L03_art_18_001",
+          "document_id": "L03",
+          "article_id": "art_18",
+          "article_number": "18",
+          "chunk_index": 1,
+          "content_text": "Where the seller is liable to the consumer because of a lack of conformity resulting from an act or omission, including omitting to provide updates to goods with digital elements in accordance with Article 7(3), by a person in previous links of the chain of transactions, the seller shall be entitled to pursue remedies against the person or persons liable in the chain of transactions. The person against whom the seller may pursue remedies and the relevant actions and conditions of exercise, shall be determined by national law.",
+          "source_metadata": {
+            "document_name": "Sale_of_Goods_Directive",
+            "law_title": "Sale of Goods Directive",
+            "document_type": "directive",
+            "celex": "02019L0771-20260731",
+            "consolidated_version_date": "2026-07-31",
+            "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02019L0771-20260731",
+            "article_heading": "Article 18"
+          }
+        },
+        {
+          "rank": 14,
+          "score": 0.5462374687194824,
+          "chunk_id": "EN_L01_art_37_001",
+          "document_id": "L01",
+          "article_id": "art_37",
+          "article_number": "37",
+          "chunk_index": 1,
+          "content_text": "1. Without prejudice to Directives (EU) 2019/770 and (EU) 2019/771, in the case of a product safety recall initiated by an economic operator or ordered by a national competent authority, the economic operator responsible for the product safety recall shall offer the consumer an effective, cost-free and timely remedy.\n\n2. Without prejudice to any other remedies that the economic operator responsible for the recall may offer the consumer, the economic operator shall offer the consumer the choice between at least two of the following remedies: (a) the repair of the recalled product; (b) a replacement of the recalled product with a safe one of the same type and at least the same value and quality; or (c) an adequate refund of the value of the recalled product, provided that the amount of the refund shall be at least equal to the price paid by the consumer.\n\nBy way of exception to the first subparagraph, the economic operator may offer the consumer only one remedy where other remedies would be impossible or, compared to the proposed remedy, would impose costs on the economic operator responsible for the product safety recall that would be disproportionate, taking into account all circumstances, including whether the alternative remedy could be provided without significant inconvenience to the consumer.\n\nThe consumer shall always be entitled to a refund of the product when the economic operator responsible for the product safety recall has not completed the repair or replacement within a reasonable time and without significant inconvenience to the consumer.\n\n3. Repair by a consumer shall only be considered an effective remedy where it can be carried out easily and safely by the consumer and where envisaged in the recall notice. In such cases, the economic operator responsible for the product safety recall shall provide consumers with the necessary instructions, free replacement parts or software updates. Repair by a consumer shall not deprive the consumer of the rights provided for in Directives (EU) 2019/770 and (EU) 2019/771.",
+          "source_metadata": {
+            "document_name": "GPSR",
+            "law_title": "General Product Safety Regulation",
+            "document_type": "regulation",
+            "celex": "02023R0988-20260529",
+            "consolidated_version_date": "2026-05-29",
+            "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02023R0988-20260529",
+            "article_heading": "Article 37"
+          }
+        },
+        {
+          "rank": 15,
+          "score": 0.5429580211639404,
+          "chunk_id": "EN_L03_art_7_002",
+          "document_id": "L03",
+          "article_id": "art_7",
+          "article_number": "7",
+          "chunk_index": 2,
+          "content_text": "3. In the case of goods with digital elements, the seller shall ensure that the consumer is informed of and supplied with updates, including security updates, that are necessary to keep those goods in conformity, for the period of time: (a) that the consumer may reasonably expect given the type and purpose of the goods and the digital elements, and taking into account the circumstances and nature of the contract, where the sales contract provides for a single act of supply of the digital content or digital service; or (b) indicated in Article 10(2) or (5), as applicable, where the sales contract provides for a continuous supply of the digital content or digital service over a period of time.\n\n4. Where the consumer fails to install within a reasonable time updates supplied in accordance with paragraph 3, the seller shall not be liable for any lack of conformity resulting solely from the lack of the relevant update, provided that: (a) the seller informed the consumer about the availability of the update and the consequences of the failure of the consumer to install it; and (b) the failure of the consumer to install or the incorrect installation by the consumer of the update was not due to shortcomings in the installation instructions provided to the consumer.\n\n5. There shall be no lack of conformity within the meaning of paragraph 1 or 3 if, at the time of the conclusion of the sales contract, the consumer was specifically informed that a particular characteristic of the goods was deviating from the objective requirements for conformity laid down in paragraph 1 or 3 and the consumer expressly and separately accepted that deviation when concluding the sales contract.",
+          "source_metadata": {
+            "document_name": "Sale_of_Goods_Directive",
+            "law_title": "Sale of Goods Directive",
+            "document_type": "directive",
+            "celex": "02019L0771-20260731",
+            "consolidated_version_date": "2026-07-31",
+            "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02019L0771-20260731",
+            "article_heading": "Article 7"
+          }
+        },
+        {
+          "rank": 16,
+          "score": 0.5379334688186646,
+          "chunk_id": "EN_L03_art_7_001",
+          "document_id": "L03",
+          "article_id": "art_7",
+          "article_number": "7",
+          "chunk_index": 1,
+          "content_text": "1. In addition to complying with any subjective requirement for conformity, the goods shall: (a) be fit for the purposes for which goods of the same type would normally be used, taking into account, where applicable, any existing Union and national law, technical standards or, in the absence of such technical standards, applicable sector-specific industry codes of conduct; (b) where applicable, be of the quality and correspond to the description of a sample or model that the seller made available to the consumer before the conclusion of the contract; (c) where applicable, be delivered along with such accessories, including packaging, installation instructions or other instructions, as the consumer may reasonably expect to receive; and ▼M1 (d) be of the quantity and possess the qualities and other features, including in relation to durability, repairability, functionality, compatibility and security normal for goods of the same type and which the consumer may reasonably expect given the nature of the goods and taking into account any public statement made by or on behalf of the seller, or other persons in previous links of the chain of transactions, including the producer, particularly in advertising or on labelling. ▼B\n\n2. The seller shall not be bound by public statements, as referred to in point (d) of paragraph 1 if the seller shows that: (a) the seller was not, and could not reasonably have been, aware of the public statement in question; (b) by the time of conclusion of the contract, the public statement had been corrected in the same way as, or in a way comparable to how, it had been made; or (c) the decision to buy the goods could not have been influenced by the public statement.",
+          "source_metadata": {
+            "document_name": "Sale_of_Goods_Directive",
+            "law_title": "Sale of Goods Directive",
+            "document_type": "directive",
+            "celex": "02019L0771-20260731",
+            "consolidated_version_date": "2026-07-31",
+            "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02019L0771-20260731",
+            "article_heading": "Article 7"
+          }
+        },
+        {
+          "rank": 17,
+          "score": 0.5368021726608276,
+          "chunk_id": "EN_L02_art_6_002",
+          "document_id": "L02",
+          "article_id": "art_6",
+          "article_number": "6",
+          "chunk_index": 2,
+          "content_text": "Where the total costs cannot be reasonably calculated in advance, the manner in which the price is to be calculated shall be provided; ▼M2 (ea) where applicable, that the price was personalised on the basis of automated decision-making; ▼B (f) the cost of using the means of distance communication for the conclusion of the contract where that cost is calculated other than at the basic rate; ▼M4 (g) the arrangements for payment, delivery, including environmentally friendly delivery options where available, performance, the time by which the trader undertakes to deliver the goods or to perform the services and, where applicable, the trader’s complaint handling policy; ▼M3 (h) where a right of withdrawal exists, the conditions, time limit and procedures for exercising that right in accordance with Article 11(1), as well as the model withdrawal form set out in Annex I(B), and, where applicable, information about the existence and placement of the withdrawal function referred to in Article 11a; ▼B (i) where applicable, that the consumer will have to bear the cost of returning the goods in case of withdrawal and, for distance contracts, if the goods, by their nature, cannot normally be returned by post, the cost of returning the goods; (j) that, if the consumer exercises the right of withdrawal after having made a request in accordance with Article 7(3) or Article 8(8), the consumer shall be liable to pay the trader reasonable costs in accordance with Article 14(3); (k) where a right of withdrawal is not provided for in accordance with Article 16, the information that the consumer will not benefit from a right of withdrawal or, where applicable, the circumstances under which the consumer loses his right of withdrawal; ▼M4 (l) a reminder of the existence of the legal guarantee of conformity for goods and its main elements, including its minimum duration of two years as provided in Directive (EU) 2019/771, in a prominent manner, using the harmonised notice referred to in Article 22a of this Directive; ▼M4 (la) where the producer offers the consumer a commercial guarantee of durability at no additional cost, covering the entire good and with a duration of more than two years, and makes that information available to the trader, the information that that good benefits from such a guarantee, its duration and a reminder of the existence of the legal guarantee of conformity, in a prominent manner, using the harmonised label referred to in Article 22a; (lb) a reminder of the existence of the legal guarantee of conformity for digital content and digital services; (lc) for goods with digital elements, for digital content and for digital services, where the producer or the provider makes the information available to the trader, the minimum period, whether expressed as a period of time or by reference to a date, during which the producer or the provider provides software updates; ▼B (m) where applicable, the existence and the conditions of after sale customer assistance, after-sales services and commercial guarantees; (n) the existence of relevant codes of conduct, as defined in",
+          "source_metadata": {
+            "document_name": "Consumer_Rights_Directive",
+            "law_title": "Consumer Rights Directive",
+            "document_type": "directive",
+            "celex": "02011L0083-20260927",
+            "consolidated_version_date": "2026-09-27",
+            "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02011L0083-20260927",
+            "article_heading": "Article 6"
+          }
+        },
+        {
+          "rank": 18,
+          "score": 0.5359313488006592,
+          "chunk_id": "EN_L03_art_25_001",
+          "document_id": "L03",
+          "article_id": "art_25",
+          "article_number": "25",
+          "chunk_index": 1,
+          "content_text": "The Commission shall, not later than 12 June 2024, review the application of this Directive, including its provisions on remedies and burden of proof — also with respect to second-hand goods as well as goods sold at public auctions — and the producer's commercial guarantee of durability, and submit a report to the European Parliament, to the Council and to the European Economic and Social Committee. The report shall assess in particular whether the application of this Directive and Directive (EU) 2019/770 ensures a consistent and coherent framework for the proper functioning of the internal market with regard to the supply of digital content, digital services and goods with digital elements in line with principles governing Union policies. The report shall be accompanied, where appropriate, by legislative proposals.",
+          "source_metadata": {
+            "document_name": "Sale_of_Goods_Directive",
+            "law_title": "Sale of Goods Directive",
+            "document_type": "directive",
+            "celex": "02019L0771-20260731",
+            "consolidated_version_date": "2026-07-31",
+            "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02019L0771-20260731",
+            "article_heading": "Article 25"
+          }
+        },
+        {
+          "rank": 19,
+          "score": 0.5169352889060974,
+          "chunk_id": "EN_L02_art_14_001",
+          "document_id": "L02",
+          "article_id": "art_14",
+          "article_number": "14",
+          "chunk_index": 1,
+          "content_text": "1. Unless the trader has offered to collect the goods himself, the consumer shall send back the goods or hand them over to the trader or to a person authorised by the trader to receive the goods, without undue delay and in any event not later than 14 days from the day on which he has communicated his decision to withdraw from the contract to the trader in accordance with Article 11. The deadline shall be met if the consumer sends back the goods before the period of 14 days has expired.\n\nThe consumer shall only bear the direct cost of returning the goods unless the trader has agreed to bear them or the trader failed to inform the consumer that the consumer has to bear them.\n\nIn the case of off-premises contracts where the goods have been delivered to the consumer’s home at the time of the conclusion of the contract, the trader shall at his own expense collect the goods if, by their nature, those goods cannot normally be returned by post.\n\n2. The consumer shall only be liable for any diminished value of the goods resulting from the handling of the goods other than what is necessary to establish the nature, characteristics and functioning of the goods. The consumer shall in any event not be liable for diminished value of the goods where the trader has failed to provide notice of the right of withdrawal in accordance with point (h) of Article 6(1).\n\n2a. In the event of withdrawal from the contract, the consumer shall refrain from using the digital content or digital service and from making it available to third parties.\n\n3. Where a consumer exercises the right of withdrawal after having made a request in accordance with Article 7(3) or Article 8(8), the consumer shall pay to the trader an amount which is in proportion to what has been provided until the time the consumer has informed the trader of the exercise of the right of withdrawal, in comparison with the full coverage of the contract. The proportionate amount to be paid by the consumer to the trader shall be calculated on the basis of the total price agreed in the contract. If the total price is excessive, the proportionate amount shall be calculated on the basis of the market value of what has been provided.",
+          "source_metadata": {
+            "document_name": "Consumer_Rights_Directive",
+            "law_title": "Consumer Rights Directive",
+            "document_type": "directive",
+            "celex": "02011L0083-20260927",
+            "consolidated_version_date": "2026-09-27",
+            "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02011L0083-20260927",
+            "article_heading": "Article 14"
+          }
+        },
+        {
+          "rank": 20,
+          "score": 0.5110467076301575,
+          "chunk_id": "EN_L03_art_6_001",
+          "document_id": "L03",
+          "article_id": "art_6",
+          "article_number": "6",
+          "chunk_index": 1,
+          "content_text": "In order to conform with the sales contract, the goods shall, in particular, where applicable:\n\nbe of the description, type, quantity and quality, and possess the functionality, compatibility, interoperability and other features, as required by the sales contract;\n\nbe fit for any particular purpose for which the consumer requires them and which the consumer made known to the seller at the latest at the time of the conclusion of the sales contract, and in respect of which the seller has given acceptance;\n\nbe delivered with all accessories and instructions, including on installation, as stipulated by the sales contract; and\n\nbe supplied with updates as stipulated by the sales contract.",
+          "source_metadata": {
+            "document_name": "Sale_of_Goods_Directive",
+            "law_title": "Sale of Goods Directive",
+            "document_type": "directive",
+            "celex": "02019L0771-20260731",
+            "consolidated_version_date": "2026-07-31",
+            "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02019L0771-20260731",
+            "article_heading": "Article 6"
+          }
+        }
+      ],
+      "aggregated_articles": [
+        {
+          "article_rank": 1,
+          "document_id": "L03",
+          "article_id": "art_13",
+          "article_number": "13",
+          "score": 0.7184486985206604,
+          "best_chunk_id": "EN_L03_art_13_001",
+          "best_chunk_rank": 1,
+          "best_chunk_text": "1. In the event of a lack of conformity, the consumer shall be entitled to have the goods brought into conformity or to receive a proportionate reduction in the price, or to terminate the contract, under the conditions set out in this Article.\n\n2. In order to have the goods brought into conformity, the consumer may choose between repair and replacement, unless the remedy chosen would be impossible or, compared to the other remedy, would impose costs on the seller that would be disproportionate, taking into account all circumstances, including: (a) the value the goods would have if there were no lack of conformity; (b) the significance of the lack of conformity; and (c) whether the alternative remedy could be provided without significant inconvenience to the consumer.\n\n2a. Before the seller provides the remedy to bring the goods into conformity, the seller shall inform the consumer about the consumer’s right to choose between repair and replacement, as well as about the possible extension of the liability period, provided for in Article 10(2a).\n\n3. The seller may refuse to bring the goods into conformity if repair and replacement are impossible or would impose costs on the seller that would be disproportionate, taking into account all circumstances including those mentioned in points (a) and (b) of paragraph 2.\n\n4. The consumer shall be entitled to either a proportionate reduction of the price in accordance with Article 15 or the termination of the sales contract in accordance with Article 16 in any of the following cases: (a) the seller has not completed repair or replacement or, where applicable, has not completed repair or replacement in accordance with Article 14(2) and (3), or the seller has refused to bring the goods into conformity in accordance with paragraph 3 of this Article; (b) a lack of conformity appears despite the seller having attempted to bring the goods into conformity; (c) the lack of conformity is of such a serious nature as to justify an immediate price reduction or termination of the sales contract; or (d) the seller has declared, or it is clear from the circumstances, that the seller will not bring the goods into conformity within a reasonable time, or without significant inconvenience for the consumer.",
+          "chunk_count": 2,
+          "chunk_ids": [
+            "EN_L03_art_13_001",
+            "EN_L03_art_13_002"
+          ],
+          "full_text": "1. In the event of a lack of conformity, the consumer shall be entitled to have the goods brought into conformity or to receive a proportionate reduction in the price, or to terminate the contract, under the conditions set out in this Article.\n\n2. In order to have the goods brought into conformity, the consumer may choose between repair and replacement, unless the remedy chosen would be impossible or, compared to the other remedy, would impose costs on the seller that would be disproportionate, taking into account all circumstances, including: (a) the value the goods would have if there were no lack of conformity; (b) the significance of the lack of conformity; and (c) whether the alternative remedy could be provided without significant inconvenience to the consumer.\n\n2a. Before the seller provides the remedy to bring the goods into conformity, the seller shall inform the consumer about the consumer’s right to choose between repair and replacement, as well as about the possible extension of the liability period, provided for in Article 10(2a).\n\n3. The seller may refuse to bring the goods into conformity if repair and replacement are impossible or would impose costs on the seller that would be disproportionate, taking into account all circumstances including those mentioned in points (a) and (b) of paragraph 2.\n\n4. The consumer shall be entitled to either a proportionate reduction of the price in accordance with Article 15 or the termination of the sales contract in accordance with Article 16 in any of the following cases: (a) the seller has not completed repair or replacement or, where applicable, has not completed repair or replacement in accordance with Article 14(2) and (3), or the seller has refused to bring the goods into conformity in accordance with paragraph 3 of this Article; (b) a lack of conformity appears despite the seller having attempted to bring the goods into conformity; (c) the lack of conformity is of such a serious nature as to justify an immediate price reduction or termination of the sales contract; or (d) the seller has declared, or it is clear from the circumstances, that the seller will not bring the goods into conformity within a reasonable time, or without significant inconvenience for the consumer.\n\n5. The consumer shall not be entitled to terminate the contract if the lack of conformity is only minor. The burden of proof with regard to whether the lack of conformity is minor shall be on the seller.\n\n6. The consumer shall have the right to withhold payment of any outstanding part of the price or a part thereof until the seller has fulfilled the seller's obligations under this Directive. Member States may determine the conditions and modalities for the consumer to exercise the right to withhold the payment.\n\n7. Member States may regulate whether and to what extent a contribution of the consumer to the lack of conformity affects the consumer's right to remedies.",
+          "law_title": "Sale of Goods Directive",
+          "article_heading": "Article 13",
+          "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02019L0771-20260731",
+          "celex": "02019L0771-20260731",
+          "consolidated_version_date": "2026-07-31"
+        },
+        {
+          "article_rank": 2,
+          "document_id": "L03",
+          "article_id": "art_14",
+          "article_number": "14",
+          "score": 0.6398112773895264,
+          "best_chunk_id": "EN_L03_art_14_001",
+          "best_chunk_rank": 2,
+          "best_chunk_text": "1. Repairs or replacements shall be carried out: (a) free of charge; (b) within a reasonable period of time from the moment the seller has been informed by the consumer about the lack of conformity; (c) without any significant inconvenience to the consumer, taking into account the nature of the goods and the purpose for which the consumer required the goods.\n\nDuring repair, depending on the specificities of the relevant category of goods, in particular of the need of the consumer to have such goods permanently available, the seller may provide the consumer free of charge with a replacement good, including a refurbished good, on loan.\n\nThe seller may provide, at the explicit request of the consumer, a refurbished good to fulfil his obligation to replace the good.\n\n2. Where the lack of conformity is to be remedied by repair or replacement of the goods, the consumer shall make the goods available to the seller. The seller shall take back the replaced goods at the seller's expense.\n\n3. Where a repair requires the removal of goods that had been installed in a manner consistent with their nature and purpose before the lack of conformity became apparent, or where such goods are to be replaced, the obligation to repair or replace the goods shall include the removal of the non-conforming goods, and the installation of replacement goods or repaired goods, or bearing the costs of that removal and installation.\n\n4. The consumer shall not be liable to pay for normal use made of the replaced goods during the period prior to their replacement.",
+          "chunk_count": 1,
+          "chunk_ids": [
+            "EN_L03_art_14_001"
+          ],
+          "full_text": "1. Repairs or replacements shall be carried out: (a) free of charge; (b) within a reasonable period of time from the moment the seller has been informed by the consumer about the lack of conformity; (c) without any significant inconvenience to the consumer, taking into account the nature of the goods and the purpose for which the consumer required the goods.\n\nDuring repair, depending on the specificities of the relevant category of goods, in particular of the need of the consumer to have such goods permanently available, the seller may provide the consumer free of charge with a replacement good, including a refurbished good, on loan.\n\nThe seller may provide, at the explicit request of the consumer, a refurbished good to fulfil his obligation to replace the good.\n\n2. Where the lack of conformity is to be remedied by repair or replacement of the goods, the consumer shall make the goods available to the seller. The seller shall take back the replaced goods at the seller's expense.\n\n3. Where a repair requires the removal of goods that had been installed in a manner consistent with their nature and purpose before the lack of conformity became apparent, or where such goods are to be replaced, the obligation to repair or replace the goods shall include the removal of the non-conforming goods, and the installation of replacement goods or repaired goods, or bearing the costs of that removal and installation.\n\n4. The consumer shall not be liable to pay for normal use made of the replaced goods during the period prior to their replacement.",
+          "law_title": "Sale of Goods Directive",
+          "article_heading": "Article 14",
+          "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02019L0771-20260731",
+          "celex": "02019L0771-20260731",
+          "consolidated_version_date": "2026-07-31"
+        },
+        {
+          "article_rank": 3,
+          "document_id": "L03",
+          "article_id": "art_10",
+          "article_number": "10",
+          "score": 0.6222387552261353,
+          "best_chunk_id": "EN_L03_art_10_001",
+          "best_chunk_rank": 3,
+          "best_chunk_text": "1. The seller shall be liable to the consumer for any lack of conformity which exists at the time when the goods were delivered and which becomes apparent within two years of that time. Without prejudice to Article 7(3), this paragraph shall also apply to goods with digital elements.\n\n2. In the case of goods with digital elements, where the sales contract provides for a continuous supply of the digital content or digital service over a period of time, the seller shall also be liable for any lack of conformity of the digital content or digital service that occurs or becomes apparent within two years of the time when the goods with digital elements were delivered. Where the contract provides for a continuous supply for more than two years, the seller shall be liable for any lack of conformity of the digital content or digital service that occurs or becomes apparent within the period of time during which the digital content or digital service is to be supplied under the sales contract.\n\n2a. Where, in accordance with Article 13(2), repair takes place as the remedy to bring the goods into conformity, the liability period shall be extended once by 12 months.\n\n3. Member States may maintain or introduce longer time limits than those referred to in paragraphs 1, 2 and 2a.\n\n4. If, under national law, the remedies provided for in Article 13 are also subject to a limitation period, Member States shall ensure that such limitation period allows the consumer to exercise the remedies laid down in Article 13 for any lack of conformity for which the seller is liable pursuant to paragraphs 1 and 2 of this Article, and which becomes apparent within the period of time referred to in those paragraphs.\n\n5. Notwithstanding paragraphs 1 and 2 of this Article, Member States may maintain or introduce only a limitation period for the remedies provided for in Article 13. Member States shall ensure that such limitation period allows the consumer to exercise the remedies laid down in Article 13 for any lack of conformity for which the seller is liable pursuant to paragraphs 1 and 2 of this Article, and which becomes apparent during the period of time referred to in those paragraphs.",
+          "chunk_count": 2,
+          "chunk_ids": [
+            "EN_L03_art_10_001",
+            "EN_L03_art_10_002"
+          ],
+          "full_text": "1. The seller shall be liable to the consumer for any lack of conformity which exists at the time when the goods were delivered and which becomes apparent within two years of that time. Without prejudice to Article 7(3), this paragraph shall also apply to goods with digital elements.\n\n2. In the case of goods with digital elements, where the sales contract provides for a continuous supply of the digital content or digital service over a period of time, the seller shall also be liable for any lack of conformity of the digital content or digital service that occurs or becomes apparent within two years of the time when the goods with digital elements were delivered. Where the contract provides for a continuous supply for more than two years, the seller shall be liable for any lack of conformity of the digital content or digital service that occurs or becomes apparent within the period of time during which the digital content or digital service is to be supplied under the sales contract.\n\n2a. Where, in accordance with Article 13(2), repair takes place as the remedy to bring the goods into conformity, the liability period shall be extended once by 12 months.\n\n3. Member States may maintain or introduce longer time limits than those referred to in paragraphs 1, 2 and 2a.\n\n4. If, under national law, the remedies provided for in Article 13 are also subject to a limitation period, Member States shall ensure that such limitation period allows the consumer to exercise the remedies laid down in Article 13 for any lack of conformity for which the seller is liable pursuant to paragraphs 1 and 2 of this Article, and which becomes apparent within the period of time referred to in those paragraphs.\n\n5. Notwithstanding paragraphs 1 and 2 of this Article, Member States may maintain or introduce only a limitation period for the remedies provided for in Article 13. Member States shall ensure that such limitation period allows the consumer to exercise the remedies laid down in Article 13 for any lack of conformity for which the seller is liable pursuant to paragraphs 1 and 2 of this Article, and which becomes apparent during the period of time referred to in those paragraphs.\n\n5a. Member States which, in accordance with paragraph 3 or paragraph 5, do not provide for fixed time limits for the liability of the seller or only provide a limitation period for the remedies, may derogate from paragraph 2a provided that they ensure that the liability of the seller or the limitation period for remedies in the event of repair is at least equivalent to three years.\n\n6. Member States may provide that, in the case of second-hand goods, the seller and the consumer can agree to contractual terms or agreements with a shorter liability or limitation period than those referred to in paragraphs 1, 2 and 5, provided that such shorter periods shall not be less than one year.",
+          "law_title": "Sale of Goods Directive",
+          "article_heading": "Article 10",
+          "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02019L0771-20260731",
+          "celex": "02019L0771-20260731",
+          "consolidated_version_date": "2026-07-31"
+        },
+        {
+          "article_rank": 4,
+          "document_id": "L03",
+          "article_id": "art_9",
+          "article_number": "9",
+          "score": 0.6162802577018738,
+          "best_chunk_id": "EN_L03_art_9_001",
+          "best_chunk_rank": 4,
+          "best_chunk_text": "Where a restriction resulting from a violation of any right of a third party, in particular intellectual property rights, prevents or limits the use of the goods in accordance with Articles 6 and 7, Member States shall ensure that the consumer is entitled to the remedies for lack of conformity provided for in Article 13, unless national law provides for the nullity or rescission of the sales contract in such cases.",
+          "chunk_count": 1,
+          "chunk_ids": [
+            "EN_L03_art_9_001"
+          ],
+          "full_text": "Where a restriction resulting from a violation of any right of a third party, in particular intellectual property rights, prevents or limits the use of the goods in accordance with Articles 6 and 7, Member States shall ensure that the consumer is entitled to the remedies for lack of conformity provided for in Article 13, unless national law provides for the nullity or rescission of the sales contract in such cases.",
+          "law_title": "Sale of Goods Directive",
+          "article_heading": "Article 9",
+          "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02019L0771-20260731",
+          "celex": "02019L0771-20260731",
+          "consolidated_version_date": "2026-07-31"
+        },
+        {
+          "article_rank": 5,
+          "document_id": "L03",
+          "article_id": "art_16",
+          "article_number": "16",
+          "score": 0.6117446422576904,
+          "best_chunk_id": "EN_L03_art_16_001",
+          "best_chunk_rank": 5,
+          "best_chunk_text": "1. The consumer shall exercise the right to terminate the sales contract by means of a statement to the seller expressing the decision to terminate the sales contract.\n\n2. Where the lack of conformity relates to only some of the goods delivered under the sales contract and there is a ground for termination of the sales contract pursuant to Article 13, the consumer may terminate the sales contract only in relation to those goods, and in relation to any other goods which the consumer acquired together with the non-conforming goods if the consumer cannot reasonably be expected to accept to keep only the conforming goods.\n\n3. Where the consumer terminates a sales contract as a whole or, in accordance with paragraph 2, in relation to some of the goods delivered under the sales contract: (a) the consumer shall return to the seller, at the seller's expense, the goods; and (b) the seller shall reimburse to the consumer the price paid for the goods upon receipt of the goods or of evidence provided by the consumer of having sent back the goods.\n\nFor the purposes of this paragraph, Member States may determine the modalities for return and reimbursement.",
+          "chunk_count": 1,
+          "chunk_ids": [
+            "EN_L03_art_16_001"
+          ],
+          "full_text": "1. The consumer shall exercise the right to terminate the sales contract by means of a statement to the seller expressing the decision to terminate the sales contract.\n\n2. Where the lack of conformity relates to only some of the goods delivered under the sales contract and there is a ground for termination of the sales contract pursuant to Article 13, the consumer may terminate the sales contract only in relation to those goods, and in relation to any other goods which the consumer acquired together with the non-conforming goods if the consumer cannot reasonably be expected to accept to keep only the conforming goods.\n\n3. Where the consumer terminates a sales contract as a whole or, in accordance with paragraph 2, in relation to some of the goods delivered under the sales contract: (a) the consumer shall return to the seller, at the seller's expense, the goods; and (b) the seller shall reimburse to the consumer the price paid for the goods upon receipt of the goods or of evidence provided by the consumer of having sent back the goods.\n\nFor the purposes of this paragraph, Member States may determine the modalities for return and reimbursement.",
+          "law_title": "Sale of Goods Directive",
+          "article_heading": "Article 16",
+          "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02019L0771-20260731",
+          "celex": "02019L0771-20260731",
+          "consolidated_version_date": "2026-07-31"
+        }
+      ],
+      "generation_context": "[S1] Sale of Goods Directive | Document L03 | Article 13 | Article 13 | CELEX 02019L0771-20260731 | Consolidated version 2026-07-31\n1. In the event of a lack of conformity, the consumer shall be entitled to have the goods brought into conformity or to receive a proportionate reduction in the price, or to terminate the contract, under the conditions set out in this Article.\n\n2. In order to have the goods brought into conformity, the consumer may choose between repair and replacement, unless the remedy chosen would be impossible or, compared to the other remedy, would impose costs on the seller that would be disproportionate, taking into account all circumstances, including: (a) the value the goods would have if there were no lack of conformity; (b) the significance of the lack of conformity; and (c) whether the alternative remedy could be provided without significant inconvenience to the consumer.\n\n2a. Before the seller provides the remedy to bring the goods into conformity, the seller shall inform the consumer about the consumer’s right to choose between repair and replacement, as well as about the possible extension of the liability period, provided for in Article 10(2a).\n\n3. The seller may refuse to bring the goods into conformity if repair and replacement are impossible or would impose costs on the seller that would be disproportionate, taking into account all circumstances including those mentioned in points (a) and (b) of paragraph 2.\n\n4. The consumer shall be entitled to either a proportionate reduction of the price in accordance with Article 15 or the termination of the sales contract in accordance with Article 16 in any of the following cases: (a) the seller has not completed repair or replacement or, where applicable, has not completed repair or replacement in accordance with Article 14(2) and (3), or the seller has refused to bring the goods into conformity in accordance with paragraph 3 of this Article; (b) a lack of conformity appears despite the seller having attempted to bring the goods into conformity; (c) the lack of conformity is of such a serious nature as to justify an immediate price reduction or termination of the sales contract; or (d) the seller has declared, or it is clear from the circumstances, that the seller will not bring the goods into conformity within a reasonable time, or without significant inconvenience for the consumer.\n\n5. The consumer shall not be entitled to terminate the contract if the lack of conformity is only minor. The burden of proof with regard to whether the lack of conformity is minor shall be on the seller.\n\n6. The consumer shall have the right to withhold payment of any outstanding part of the price or a part thereof until the seller has fulfilled the seller's obligations under this Directive. Member States may determine the conditions and modalities for the consumer to exercise the right to withhold the payment.\n\n7. Member States may regulate whether and to what extent a contribution of the consumer to the lack of conformity affects the consumer's right to remedies.\n\n---\n\n[S2] Sale of Goods Directive | Document L03 | Article 14 | Article 14 | CELEX 02019L0771-20260731 | Consolidated version 2026-07-31\n1. Repairs or replacements shall be carried out: (a) free of charge; (b) within a reasonable period of time from the moment the seller has been informed by the consumer about the lack of conformity; (c) without any significant inconvenience to the consumer, taking into account the nature of the goods and the purpose for which the consumer required the goods.\n\nDuring repair, depending on the specificities of the relevant category of goods, in particular of the need of the consumer to have such goods permanently available, the seller may provide the consumer free of charge with a replacement good, including a refurbished good, on loan.\n\nThe seller may provide, at the explicit request of the consumer, a refurbished good to fulfil his obligation to replace the good.\n\n2. Where the lack of conformity is to be remedied by repair or replacement of the goods, the consumer shall make the goods available to the seller. The seller shall take back the replaced goods at the seller's expense.\n\n3. Where a repair requires the removal of goods that had been installed in a manner consistent with their nature and purpose before the lack of conformity became apparent, or where such goods are to be replaced, the obligation to repair or replace the goods shall include the removal of the non-conforming goods, and the installation of replacement goods or repaired goods, or bearing the costs of that removal and installation.\n\n4. The consumer shall not be liable to pay for normal use made of the replaced goods during the period prior to their replacement.\n\n---\n\n[S3] Sale of Goods Directive | Document L03 | Article 10 | Article 10 | CELEX 02019L0771-20260731 | Consolidated version 2026-07-31\n1. The seller shall be liable to the consumer for any lack of conformity which exists at the time when the goods were delivered and which becomes apparent within two years of that time. Without prejudice to Article 7(3), this paragraph shall also apply to goods with digital elements.\n\n2. In the case of goods with digital elements, where the sales contract provides for a continuous supply of the digital content or digital service over a period of time, the seller shall also be liable for any lack of conformity of the digital content or digital service that occurs or becomes apparent within two years of the time when the goods with digital elements were delivered. Where the contract provides for a continuous supply for more than two years, the seller shall be liable for any lack of conformity of the digital content or digital service that occurs or becomes apparent within the period of time during which the digital content or digital service is to be supplied under the sales contract.\n\n2a. Where, in accordance with Article 13(2), repair takes place as the remedy to bring the goods into conformity, the liability period shall be extended once by 12 months.\n\n3. Member States may maintain or introduce longer time limits than those referred to in paragraphs 1, 2 and 2a.\n\n4. If, under national law, the remedies provided for in Article 13 are also subject to a limitation period, Member States shall ensure that such limitation period allows the consumer to exercise the remedies laid down in Article 13 for any lack of conformity for which the seller is liable pursuant to paragraphs 1 and 2 of this Article, and which becomes apparent within the period of time referred to in those paragraphs.\n\n5. Notwithstanding paragraphs 1 and 2 of this Article, Member States may maintain or introduce only a limitation period for the remedies provided for in Article 13. Member States shall ensure that such limitation period allows the consumer to exercise the remedies laid down in Article 13 for any lack of conformity for which the seller is liable pursuant to paragraphs 1 and 2 of this Article, and which becomes apparent during the period of time referred to in those paragraphs.\n\n5a. Member States which, in accordance with paragraph 3 or paragraph 5, do not provide for fixed time limits for the liability of the seller or only provide a limitation period for the remedies, may derogate from paragraph 2a provided that they ensure that the liability of the seller or the limitation period for remedies in the event of repair is at least equivalent to three years.\n\n6. Member States may provide that, in the case of second-hand goods, the seller and the consumer can agree to contractual terms or agreements with a shorter liability or limitation period than those referred to in paragraphs 1, 2 and 5, provided that such shorter periods shall not be less than one year.\n\n---\n\n[S4] Sale of Goods Directive | Document L03 | Article 9 | Article 9 | CELEX 02019L0771-20260731 | Consolidated version 2026-07-31\nWhere a restriction resulting from a violation of any right of a third party, in particular intellectual property rights, prevents or limits the use of the goods in accordance with Articles 6 and 7, Member States shall ensure that the consumer is entitled to the remedies for lack of conformity provided for in Article 13, unless national law provides for the nullity or rescission of the sales contract in such cases.\n\n---\n\n[S5] Sale of Goods Directive | Document L03 | Article 16 | Article 16 | CELEX 02019L0771-20260731 | Consolidated version 2026-07-31\n1. The consumer shall exercise the right to terminate the sales contract by means of a statement to the seller expressing the decision to terminate the sales contract.\n\n2. Where the lack of conformity relates to only some of the goods delivered under the sales contract and there is a ground for termination of the sales contract pursuant to Article 13, the consumer may terminate the sales contract only in relation to those goods, and in relation to any other goods which the consumer acquired together with the non-conforming goods if the consumer cannot reasonably be expected to accept to keep only the conforming goods.\n\n3. Where the consumer terminates a sales contract as a whole or, in accordance with paragraph 2, in relation to some of the goods delivered under the sales contract: (a) the consumer shall return to the seller, at the seller's expense, the goods; and (b) the seller shall reimburse to the consumer the price paid for the goods upon receipt of the goods or of evidence provided by the consumer of having sent back the goods.\n\nFor the purposes of this paragraph, Member States may determine the modalities for return and reimbursement.",
+      "context_tokens": 2058,
+      "raw_generated_answer": "If the 14-day withdrawal period has passed, the consumer is not precluded from statutory remedies under the Sale of Goods Directive for lack of conformity, provided the lack of conformity exists at the time of delivery and becomes apparent within the applicable liability period [S3(1)]. \n\nThe consumer is entitled to have the goods brought into conformity through repair or replacement, unless repair is impossible or would impose disproportionate costs on the seller, taking into account all relevant circumstances [S1(2)]. The consumer may also request a proportionate price reduction or termination of the contract if the seller fails to bring the goods into conformity, or if the lack of conformity is of such a serious nature that it justifies immediate action [S1(4)(a), (c)]. \n\nTermination is not available if the lack of conformity is only minor, and the burden of proof regarding the minor nature of the lack of conformity lies with the seller [S1(5)]. \n\nThe consumer may also withhold payment of any outstanding part of the price until the seller fulfills their obligations under the Directive [S1(6)]. \n\nIf repair is chosen as the remedy, the liability period is extended by 12 months [S3(2a)].",
+      "raw_message_content": "If the 14-day withdrawal period has passed, the consumer is not precluded from statutory remedies under the Sale of Goods Directive for lack of conformity, provided the lack of conformity exists at the time of delivery and becomes apparent within the applicable liability period [S3(1)]. \n\nThe consumer is entitled to have the goods brought into conformity through repair or replacement, unless repair is impossible or would impose disproportionate costs on the seller, taking into account all relevant circumstances [S1(2)]. The consumer may also request a proportionate price reduction or termination of the contract if the seller fails to bring the goods into conformity, or if the lack of conformity is of such a serious nature that it justifies immediate action [S1(4)(a), (c)]. \n\nTermination is not available if the lack of conformity is only minor, and the burden of proof regarding the minor nature of the lack of conformity lies with the seller [S1(5)]. \n\nThe consumer may also withhold payment of any outstanding part of the price until the seller fulfills their obligations under the Directive [S1(6)]. \n\nIf repair is chosen as the remedy, the liability period is extended by 12 months [S3(2a)].",
+      "generation_payload": {
+        "model": "qwen3-8b",
+        "messages": [
+          {
+            "role": "system",
+            "content": "You are a careful EU legislation information assistant. Answer in English, only using the supplied legal evidence. Give a concise answer to the actual question, not a catalogue of unrelated duties. Cite every legal proposition with its supporting source marker, e.g. [S1]. Use only markers supplied in the evidence. Do not write a Sources section. To avoid confusing a source provision with its internal cross-references, DO NOT WRITE ARTICLE NUMBERS in the answer body. Use the source markers alone; the application will add the exact article numbers and official URLs. Never cite a source for a rule it merely cross-refers to without supplying that rule. Preserve ALL material qualifications: where appropriate, as applicable, impossibility, disproportionate costs, minor defects, exceptions and once-only limits. A conditional duty must remain conditional in your answer. When applying a time limit, distinguish its triggering event from other dates, compare elapsed time with the stated period, and check that your conclusion agrees with that comparison. Do not add an unasked time limit or an extension unless its conditions and exceptions are also supported and explained. Attribute duties to the right actor. Distinguish withdrawal from statutory conformity remedies and voluntary guarantees. If the evidence is incomplete, explicitly say which conclusion cannot be established. State directive-level rules as directive-level information; do not claim complete German national-law advice. Do not invent order data, dates or refund decisions. This is legal information, not legal advice."
+          },
+          {
+            "role": "user",
+            "content": "QUESTION:\nMy phone case is defective, and the 14-day withdrawal period has passed. Does that mean I have no statutory remedies for lack of conformity? Under the Sale of Goods Directive, explain repair or replacement and when price reduction or termination may be available.\n\nRETRIEVED LEGAL EVIDENCE:\n[S1] Sale of Goods Directive | Document L03 | Article 13 | Article 13 | CELEX 02019L0771-20260731 | Consolidated version 2026-07-31\n1. In the event of a lack of conformity, the consumer shall be entitled to have the goods brought into conformity or to receive a proportionate reduction in the price, or to terminate the contract, under the conditions set out in this Article.\n\n2. In order to have the goods brought into conformity, the consumer may choose between repair and replacement, unless the remedy chosen would be impossible or, compared to the other remedy, would impose costs on the seller that would be disproportionate, taking into account all circumstances, including: (a) the value the goods would have if there were no lack of conformity; (b) the significance of the lack of conformity; and (c) whether the alternative remedy could be provided without significant inconvenience to the consumer.\n\n2a. Before the seller provides the remedy to bring the goods into conformity, the seller shall inform the consumer about the consumer’s right to choose between repair and replacement, as well as about the possible extension of the liability period, provided for in Article 10(2a).\n\n3. The seller may refuse to bring the goods into conformity if repair and replacement are impossible or would impose costs on the seller that would be disproportionate, taking into account all circumstances including those mentioned in points (a) and (b) of paragraph 2.\n\n4. The consumer shall be entitled to either a proportionate reduction of the price in accordance with Article 15 or the termination of the sales contract in accordance with Article 16 in any of the following cases: (a) the seller has not completed repair or replacement or, where applicable, has not completed repair or replacement in accordance with Article 14(2) and (3), or the seller has refused to bring the goods into conformity in accordance with paragraph 3 of this Article; (b) a lack of conformity appears despite the seller having attempted to bring the goods into conformity; (c) the lack of conformity is of such a serious nature as to justify an immediate price reduction or termination of the sales contract; or (d) the seller has declared, or it is clear from the circumstances, that the seller will not bring the goods into conformity within a reasonable time, or without significant inconvenience for the consumer.\n\n5. The consumer shall not be entitled to terminate the contract if the lack of conformity is only minor. The burden of proof with regard to whether the lack of conformity is minor shall be on the seller.\n\n6. The consumer shall have the right to withhold payment of any outstanding part of the price or a part thereof until the seller has fulfilled the seller's obligations under this Directive. Member States may determine the conditions and modalities for the consumer to exercise the right to withhold the payment.\n\n7. Member States may regulate whether and to what extent a contribution of the consumer to the lack of conformity affects the consumer's right to remedies.\n\n---\n\n[S2] Sale of Goods Directive | Document L03 | Article 14 | Article 14 | CELEX 02019L0771-20260731 | Consolidated version 2026-07-31\n1. Repairs or replacements shall be carried out: (a) free of charge; (b) within a reasonable period of time from the moment the seller has been informed by the consumer about the lack of conformity; (c) without any significant inconvenience to the consumer, taking into account the nature of the goods and the purpose for which the consumer required the goods.\n\nDuring repair, depending on the specificities of the relevant category of goods, in particular of the need of the consumer to have such goods permanently available, the seller may provide the consumer free of charge with a replacement good, including a refurbished good, on loan.\n\nThe seller may provide, at the explicit request of the consumer, a refurbished good to fulfil his obligation to replace the good.\n\n2. Where the lack of conformity is to be remedied by repair or replacement of the goods, the consumer shall make the goods available to the seller. The seller shall take back the replaced goods at the seller's expense.\n\n3. Where a repair requires the removal of goods that had been installed in a manner consistent with their nature and purpose before the lack of conformity became apparent, or where such goods are to be replaced, the obligation to repair or replace the goods shall include the removal of the non-conforming goods, and the installation of replacement goods or repaired goods, or bearing the costs of that removal and installation.\n\n4. The consumer shall not be liable to pay for normal use made of the replaced goods during the period prior to their replacement.\n\n---\n\n[S3] Sale of Goods Directive | Document L03 | Article 10 | Article 10 | CELEX 02019L0771-20260731 | Consolidated version 2026-07-31\n1. The seller shall be liable to the consumer for any lack of conformity which exists at the time when the goods were delivered and which becomes apparent within two years of that time. Without prejudice to Article 7(3), this paragraph shall also apply to goods with digital elements.\n\n2. In the case of goods with digital elements, where the sales contract provides for a continuous supply of the digital content or digital service over a period of time, the seller shall also be liable for any lack of conformity of the digital content or digital service that occurs or becomes apparent within two years of the time when the goods with digital elements were delivered. Where the contract provides for a continuous supply for more than two years, the seller shall be liable for any lack of conformity of the digital content or digital service that occurs or becomes apparent within the period of time during which the digital content or digital service is to be supplied under the sales contract.\n\n2a. Where, in accordance with Article 13(2), repair takes place as the remedy to bring the goods into conformity, the liability period shall be extended once by 12 months.\n\n3. Member States may maintain or introduce longer time limits than those referred to in paragraphs 1, 2 and 2a.\n\n4. If, under national law, the remedies provided for in Article 13 are also subject to a limitation period, Member States shall ensure that such limitation period allows the consumer to exercise the remedies laid down in Article 13 for any lack of conformity for which the seller is liable pursuant to paragraphs 1 and 2 of this Article, and which becomes apparent within the period of time referred to in those paragraphs.\n\n5. Notwithstanding paragraphs 1 and 2 of this Article, Member States may maintain or introduce only a limitation period for the remedies provided for in Article 13. Member States shall ensure that such limitation period allows the consumer to exercise the remedies laid down in Article 13 for any lack of conformity for which the seller is liable pursuant to paragraphs 1 and 2 of this Article, and which becomes apparent during the period of time referred to in those paragraphs.\n\n5a. Member States which, in accordance with paragraph 3 or paragraph 5, do not provide for fixed time limits for the liability of the seller or only provide a limitation period for the remedies, may derogate from paragraph 2a provided that they ensure that the liability of the seller or the limitation period for remedies in the event of repair is at least equivalent to three years.\n\n6. Member States may provide that, in the case of second-hand goods, the seller and the consumer can agree to contractual terms or agreements with a shorter liability or limitation period than those referred to in paragraphs 1, 2 and 5, provided that such shorter periods shall not be less than one year.\n\n---\n\n[S4] Sale of Goods Directive | Document L03 | Article 9 | Article 9 | CELEX 02019L0771-20260731 | Consolidated version 2026-07-31\nWhere a restriction resulting from a violation of any right of a third party, in particular intellectual property rights, prevents or limits the use of the goods in accordance with Articles 6 and 7, Member States shall ensure that the consumer is entitled to the remedies for lack of conformity provided for in Article 13, unless national law provides for the nullity or rescission of the sales contract in such cases.\n\n---\n\n[S5] Sale of Goods Directive | Document L03 | Article 16 | Article 16 | CELEX 02019L0771-20260731 | Consolidated version 2026-07-31\n1. The consumer shall exercise the right to terminate the sales contract by means of a statement to the seller expressing the decision to terminate the sales contract.\n\n2. Where the lack of conformity relates to only some of the goods delivered under the sales contract and there is a ground for termination of the sales contract pursuant to Article 13, the consumer may terminate the sales contract only in relation to those goods, and in relation to any other goods which the consumer acquired together with the non-conforming goods if the consumer cannot reasonably be expected to accept to keep only the conforming goods.\n\n3. Where the consumer terminates a sales contract as a whole or, in accordance with paragraph 2, in relation to some of the goods delivered under the sales contract: (a) the consumer shall return to the seller, at the seller's expense, the goods; and (b) the seller shall reimburse to the consumer the price paid for the goods upon receipt of the goods or of evidence provided by the consumer of having sent back the goods.\n\nFor the purposes of this paragraph, Member States may determine the modalities for return and reimbursement.\n\nAnswer the question concisely and precisely. Cite each material legal claim."
+          }
+        ],
+        "temperature": 0.1,
+        "max_tokens": 700,
+        "stream": false,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        }
+      },
+      "validation_error_locations": [],
+      "handoff_text_only": true
+    },
+    "citation_validation": {
+      "valid": true,
+      "errors": [],
+      "checked_pairs": [],
+      "cross_reference_checks": [],
+      "unknown_source_ids": [],
+      "has_citations": false,
+      "accepted": false
+    },
+    "retrieval": {
+      "candidate_chunks": 20,
+      "retrieved_articles": 5,
+      "evidence_articles": 5,
+      "context_tokens": 2058,
+      "context_token_budget": 2400,
+      "article_coverage": [
+        {
+          "source_id": "S1",
+          "article_id": "art_13",
+          "coverage": "full_retrieved_article",
+          "chunk_ids": [
+            "EN_L03_art_13_001",
+            "EN_L03_art_13_002"
+          ]
+        },
+        {
+          "source_id": "S2",
+          "article_id": "art_14",
+          "coverage": "full_retrieved_article",
+          "chunk_ids": [
+            "EN_L03_art_14_001"
+          ]
+        },
+        {
+          "source_id": "S3",
+          "article_id": "art_10",
+          "coverage": "full_retrieved_article",
+          "chunk_ids": [
+            "EN_L03_art_10_001",
+            "EN_L03_art_10_002"
+          ]
+        },
+        {
+          "source_id": "S4",
+          "article_id": "art_9",
+          "coverage": "full_retrieved_article",
+          "chunk_ids": [
+            "EN_L03_art_9_001"
+          ]
+        },
+        {
+          "source_id": "S5",
+          "article_id": "art_16",
+          "coverage": "full_retrieved_article",
+          "chunk_ids": [
+            "EN_L03_art_16_001"
+          ]
+        }
+      ]
+    },
+    "generation": {
+      "model": "qwen3-8b",
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 2448,
+        "total_tokens": 2697,
+        "completion_tokens": 249,
+        "completion_tokens_details": null
+      },
+      "thinking_disabled": true,
+      "output_truncated": false
+    }
+  },
+  "latency_seconds": 6.479701633565128,
+  "finished_utc": "2026-12-02T01:19:22.357820+00:00"
+}

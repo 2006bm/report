@@ -1,0 +1,735 @@
+{
+  "case_id": "GPSR_OFFER_DE",
+  "request": {
+    "question": "Wir verkaufen gewöhnliche Handyhüllen ohne Elektronik über unseren eigenen Onlineshop an Verbraucher in Deutschland. Der Hersteller sitzt außerhalb der EU. Welche Produktinformationen und Angaben zu Wirtschaftsakteuren muss das Onlineangebot nach der GPSR anzeigen?",
+    "language": "DE",
+    "candidate_k": 20,
+    "article_k": 5
+  },
+  "started_utc": "2026-12-02T01:18:19.561162+00:00",
+  "http_status": 200,
+  "response": {
+    "status": "citation_validation_failed",
+    "language": "DE",
+    "answer": "Die Antwort konnte nicht mit überprüfbaren Quellenangaben ausgegeben werden. Bitte prüfen Sie die unten aufgeführten Rechtsvorschriften direkt.\n\nAbgerufene Rechtsvorschriften (Zitate nicht validiert):\n[S1] General Product Safety Regulation, Article 19 (consolidated version 2026-05-29) — https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX%3A02023R0988-20260529\n[S2] General Product Safety Regulation, Article 22 (consolidated version 2026-05-29) — https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX%3A02023R0988-20260529\n[S3] Consumer Rights Directive, Article 6a (consolidated version 2026-09-27) — https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX%3A02011L0083-20260927\n[S4] General Product Safety Regulation, Article 16 (consolidated version 2026-05-29) — https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX%3A02023R0988-20260529\n[S5] General Product Safety Regulation, Article 21 (consolidated version 2026-05-29) — https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX%3A02023R0988-20260529",
+    "sources": [],
+    "retrieved_sources": [
+      {
+        "source_id": "S1",
+        "document_id": "L01",
+        "article_id": "art_19",
+        "article_number": "19",
+        "law_title": "General Product Safety Regulation",
+        "article_heading": "Artikel 19",
+        "score": 0.6717574596405029,
+        "source_url": "https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX%3A02023R0988-20260529",
+        "celex": "02023R0988-20260529",
+        "consolidated_version_date": "2026-05-29",
+        "coverage": "full_retrieved_article",
+        "included_chunk_ids": [
+          "DE_L01_art_19_001"
+        ],
+        "text": "Stellt ein Wirtschaftsakteur Produkte online oder über eine andere Form des Fernabsatzes auf dem Markt bereit, so muss das Angebot dieser Produkte mindestens die folgenden eindeutigen und gut sichtbaren Angaben enthalten:\n\nden Namen, den eingetragenen Handelsnamen oder die eingetragene Handelsmarke des Herstellers sowie die Postanschrift und die ►C1 elekronische Adresse ◄ , unter denen er kontaktiert werden kann,\n\nfalls der Hersteller nicht in der Union niedergelassen ist: den Namen, die Postanschrift und die ►C1 elekronische Adresse ◄ der verantwortlichen Person im Sinne des Artikels 16 Absatz 1 dieser Verordnung oder des Artikels 4 Absatz 1 der Verordnung (EU) 2019/1020,\n\nAngaben, die die Identifizierung des Produkts ermöglichen, einschließlich einer Abbildung des Produkts, seiner Art und sonstiger Produktidentifikatoren, und\n\netwaige Warnhinweise oder Sicherheitsinformationen, die gemäß dieser Verordnung oder den anwendbaren Harmonisierungsrechtsvorschriften der Union in einer Sprache, die für die Verbraucher leicht verständlich ist und die der Mitgliedstaat festlegt, in dem das Produkt auf dem Markt bereitgestellt wird, auf dem Produkt oder auf der Verpackung anzubringen oder in einer Begleitunterlage beizufügen sind."
+      },
+      {
+        "source_id": "S2",
+        "document_id": "L01",
+        "article_id": "art_22",
+        "article_number": "22",
+        "law_title": "General Product Safety Regulation",
+        "article_heading": "Artikel 22",
+        "score": 0.663832426071167,
+        "source_url": "https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX%3A02023R0988-20260529",
+        "celex": "02023R0988-20260529",
+        "consolidated_version_date": "2026-05-29",
+        "coverage": "best_matching_chunk_excerpt",
+        "included_chunk_ids": [
+          "DE_L01_art_22_005"
+        ],
+        "text": "(9) Um den Anforderungen des Artikels 31 Absätze 1 und 2 der Verordnung (EU) 2022/2065 hinsichtlich Informationen über die Produktsicherheit nachzukommen, gestalten und strukturieren die Anbieter von Online-Marktplätzen ihre Online-Schnittstelle so, dass Unternehmer, die das Produkt anbieten, für jedes angebotene Produkt mindestens die folgenden Informationen bereitstellen können und dass sichergestellt ist, dass die Informationen den Verbrauchern in der Produktliste angezeigt werden oder auf andere Weise leicht zugänglich sind: a) den Namen, den eingetragenen Handelsnamen oder die eingetragene Handelsmarke des Herstellers sowie die Postanschrift und die ►C1 elekronische Adresse ◄ , unter denen der Hersteller kontaktiert werden kann, b) falls der Hersteller nicht in der Union niedergelassen ist: den Namen, die Postanschrift und die ►C1 elekronische Adresse ◄ der verantwortlichen Person im Sinne des Artikels 16 Absatz 1 dieser Verordnung oder des Artikels 4 Absatz 1 der Verordnung (EU) 2019/1020, c) Angaben, die die Identifizierung des Produkts ermöglichen, einschließlich einer Abbildung des Produkts, seiner Art und sonstiger Produktidentifikatoren, und d) etwaige Warnhinweise oder Sicherheitsinformationen, die gemäß dieser Verordnung oder den anwendbaren Harmonisierungsrechtsvorschriften der Union in einer Sprache, die für die Verbraucher leicht verständlich ist und die der Mitgliedstaat festlegt, in dem das Produkt auf dem Markt bereitgestellt wird, auf dem Produkt anzubringen oder ihm beizufügen sind."
+      },
+      {
+        "source_id": "S3",
+        "document_id": "L02",
+        "article_id": "art_6a",
+        "article_number": "6a",
+        "law_title": "Consumer Rights Directive",
+        "article_heading": "Artikel 6a",
+        "score": 0.5686172842979431,
+        "source_url": "https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX%3A02011L0083-20260927",
+        "celex": "02011L0083-20260927",
+        "consolidated_version_date": "2026-09-27",
+        "coverage": "full_retrieved_article",
+        "included_chunk_ids": [
+          "DE_L02_art_6a_001",
+          "DE_L02_art_6a_002"
+        ],
+        "text": "(1) Bevor ein Verbraucher durch einen Fernabsatzvertrag oder ein entsprechendes Vertragsangebot auf einem Online-Marktplatz gebunden ist, informiert der Anbieter des Online-Marktplatzes den Verbraucher, unbeschadet der Richtlinie 2005/29/EG, in klarer, verständlicher und in einer den benutzten Fernkommunikationsmitteln angepassten Weise über Folgendes: a) allgemeine Informationen, die die Hauptparameter zur Festlegung des Rankings der Angebote gemäß der Definition in Artikel 2 Absatz 1 Buchstabe m der Richtlinie 2005/29/EG, die dem Verbraucher als Ergebnis seiner Suchanfrage auf dem Online-Marktplatz präsentiert werden, sowie die relative Gewichtung dieser Parameter im Vergleich zu anderen Parametern betreffen und die in einem bestimmten Bereich der Online-Benutzeroberfläche zur Verfügung gestellt werden, der von der Seite, auf der die Angebote angezeigt werden, unmittelbar und leicht zugänglich ist; b) ob es sich bei dem Dritten, der die Waren, Dienstleistungen oder digitalen Inhalte anbietet, um einen Unternehmer handelt oder nicht, auf der Grundlage der Erklärung dieses Dritten gegenüber dem Anbieter des Online-Marktplatzes; c) sofern der Dritte, der die Waren, Dienstleistungen oder digitalen Inhalte anbietet, kein Unternehmer ist, dass die im Verbraucherschutzrecht der Union verankerten Verbraucherrechte auf den Vertrag keine Anwendung finden; d) gegebenenfalls wie die sich aus dem Vertrag ergebenden Verpflichtungen zwischen dem Dritten, der die Waren, Dienstleistungen oder digitalen Inhalte anbietet, und dem Anbieter des Online-Marktplatzes aufgeteilt werden, wobei diese Information die Verantwortung, die der Anbieter des Online-Marktplatzes oder der dritte Unternehmer in Bezug auf den Vertrag im Rahmen anderer Vorschriften des Unionsrechts oder des nationalen Rechts hat, nicht berührt.\n\n(2) Unbeschadet der Richtlinie 2000/31/EG hindert dieser Artikel die Mitgliedstaaten nicht daran, zusätzliche Informationspflichten für Anbieter von Online-Marktplätzen vorzusehen. Diese Bestimmungen müssen verhältnismäßig, nicht diskriminierend und aus Gründen des Verbraucherschutzes gerechtfertigt sein."
+      },
+      {
+        "source_id": "S4",
+        "document_id": "L01",
+        "article_id": "art_16",
+        "article_number": "16",
+        "law_title": "General Product Safety Regulation",
+        "article_heading": "Artikel 16",
+        "score": 0.5677595734596252,
+        "source_url": "https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX%3A02023R0988-20260529",
+        "celex": "02023R0988-20260529",
+        "consolidated_version_date": "2026-05-29",
+        "coverage": "full_retrieved_article",
+        "included_chunk_ids": [
+          "DE_L01_art_16_001",
+          "DE_L01_art_16_002"
+        ],
+        "text": "(1) Ein unter diese Verordnung fallendes Produkt darf nicht in Verkehr gebracht werden, es sei denn, es gibt einen in der Union niedergelassenen Wirtschaftsakteur, der in Bezug auf jenes Produkt für die in Artikel 4 Absatz 3 der Verordnung (EU) 2019/1020 genannten Aufgaben verantwortlich ist. Artikel 4 Absätze 2 und 3 jener Verordnung findet auf Produkte Anwendung, die unter die vorliegende Verordnung fallen. Für die Zwecke der vorliegenden Verordnung sind Bezugnahmen auf „Harmonisierungsrechtsvorschriften der Union“ und „anwendbare Harmonisierungsrechtsvorschriften der Union“ in Artikel 4 Absatz 3 jener Verordnung als „die vorliegende Verordnung“ zu verstehen.\n\n(2) Unbeschadet jeglicher Pflichten der Wirtschaftsakteure nach der vorliegenden Verordnung überprüft der Wirtschaftsakteur nach Absatz 1 des vorliegenden Artikels, zusätzlich zu den Aufgaben nach Artikel 4 Absatz 3 der Verordnung (EU) 2019/1020 und um die Sicherheit des Produkts zu gewährleisten, für das er verantwortlich ist, sofern dies angesichts der möglicherweise mit einem Produkt verbundenen Risiken angemessen ist, regelmäßig, a) dass das Produkt den technischen Unterlagen nach Artikel 9 Absatz 2 der vorliegenden Verordnung entspricht; b) dass das Produkt den Anforderungen nach Artikel 9 Absätze 5, 6 und 7 dieser Verordnung entspricht.\n\nDer Wirtschaftsakteur nach Absatz 1 des vorliegenden Artikels stellt auf Verlangen der Marktüberwachungsbehörden dokumentierte Nachweise über die durchgeführten Überprüfungen bereit.\n\n(3) Auf dem Produkt oder auf seiner Verpackung, auf dem Paket oder in einer Begleitunterlage werden der Name, der eingetragene Handelsname oder die eingetragene Handelsmarke und die Kontaktdaten, einschließlich der Postanschrift und der ►C1 elekronische Adresse ◄ , des Wirtschaftsakteurs nach Absatz 1 angegeben."
+      },
+      {
+        "source_id": "S5",
+        "document_id": "L01",
+        "article_id": "art_21",
+        "article_number": "21",
+        "law_title": "General Product Safety Regulation",
+        "article_heading": "Artikel 21",
+        "score": 0.5675792694091797,
+        "source_url": "https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX%3A02023R0988-20260529",
+        "celex": "02023R0988-20260529",
+        "consolidated_version_date": "2026-05-29",
+        "coverage": "full_retrieved_article",
+        "included_chunk_ids": [
+          "DE_L01_art_21_001"
+        ],
+        "text": "Unbeschadet des Artikels 9 Absätze 5, 6 und 7, des Artikels 11 Absatz 3 und des Artikels 16 Absatz 3 sowie der einschlägigen Bestimmungen der Harmonisierungsrechtsvorschriften der Union können die Wirtschaftsakteure die in jenen Bestimmungen genannten Informationen zusätzlich in digitaler Form mittels elektronischer technischer Lösungen bereitstellen, die auf dem Produkt oder, wenn dies nicht möglich ist, auf seiner Verpackung oder in einer dem Produkt beigefügten Unterlage deutlich sichtbar sind. Diese Informationen werden in einer Sprache, die für Verbraucher leicht verständlich ist und die der Mitgliedstaat festlegt, in dem das Produkt auf dem Markt bereitgestellt wird, verfasst, auch in für Menschen mit Behinderungen zugänglichen Formaten."
+      }
+    ],
+    "diagnostics": {
+      "effective_query": "Wir verkaufen gewöhnliche Handyhüllen ohne Elektronik über unseren eigenen Onlineshop an Verbraucher in Deutschland. Der Hersteller sitzt außerhalb der EU. Welche Produktinformationen und Angaben zu Wirtschaftsakteuren muss das Onlineangebot nach der GPSR anzeigen?",
+      "raw_hits": [
+        {
+          "rank": 1,
+          "score": 0.6717574596405029,
+          "chunk_id": "DE_L01_art_19_001",
+          "document_id": "L01",
+          "article_id": "art_19",
+          "article_number": "19",
+          "chunk_index": 1,
+          "content_text": "Stellt ein Wirtschaftsakteur Produkte online oder über eine andere Form des Fernabsatzes auf dem Markt bereit, so muss das Angebot dieser Produkte mindestens die folgenden eindeutigen und gut sichtbaren Angaben enthalten:\n\nden Namen, den eingetragenen Handelsnamen oder die eingetragene Handelsmarke des Herstellers sowie die Postanschrift und die ►C1 elekronische Adresse ◄ , unter denen er kontaktiert werden kann,\n\nfalls der Hersteller nicht in der Union niedergelassen ist: den Namen, die Postanschrift und die ►C1 elekronische Adresse ◄ der verantwortlichen Person im Sinne des Artikels 16 Absatz 1 dieser Verordnung oder des Artikels 4 Absatz 1 der Verordnung (EU) 2019/1020,\n\nAngaben, die die Identifizierung des Produkts ermöglichen, einschließlich einer Abbildung des Produkts, seiner Art und sonstiger Produktidentifikatoren, und\n\netwaige Warnhinweise oder Sicherheitsinformationen, die gemäß dieser Verordnung oder den anwendbaren Harmonisierungsrechtsvorschriften der Union in einer Sprache, die für die Verbraucher leicht verständlich ist und die der Mitgliedstaat festlegt, in dem das Produkt auf dem Markt bereitgestellt wird, auf dem Produkt oder auf der Verpackung anzubringen oder in einer Begleitunterlage beizufügen sind.",
+          "source_metadata": {
+            "document_name": "GPSR",
+            "law_title": "General Product Safety Regulation",
+            "document_type": "regulation",
+            "celex": "02023R0988-20260529",
+            "consolidated_version_date": "2026-05-29",
+            "source_url": "https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX%3A02023R0988-20260529",
+            "article_heading": "Artikel 19"
+          }
+        },
+        {
+          "rank": 2,
+          "score": 0.663832426071167,
+          "chunk_id": "DE_L01_art_22_005",
+          "document_id": "L01",
+          "article_id": "art_22",
+          "article_number": "22",
+          "chunk_index": 5,
+          "content_text": "(9) Um den Anforderungen des Artikels 31 Absätze 1 und 2 der Verordnung (EU) 2022/2065 hinsichtlich Informationen über die Produktsicherheit nachzukommen, gestalten und strukturieren die Anbieter von Online-Marktplätzen ihre Online-Schnittstelle so, dass Unternehmer, die das Produkt anbieten, für jedes angebotene Produkt mindestens die folgenden Informationen bereitstellen können und dass sichergestellt ist, dass die Informationen den Verbrauchern in der Produktliste angezeigt werden oder auf andere Weise leicht zugänglich sind: a) den Namen, den eingetragenen Handelsnamen oder die eingetragene Handelsmarke des Herstellers sowie die Postanschrift und die ►C1 elekronische Adresse ◄ , unter denen der Hersteller kontaktiert werden kann, b) falls der Hersteller nicht in der Union niedergelassen ist: den Namen, die Postanschrift und die ►C1 elekronische Adresse ◄ der verantwortlichen Person im Sinne des Artikels 16 Absatz 1 dieser Verordnung oder des Artikels 4 Absatz 1 der Verordnung (EU) 2019/1020, c) Angaben, die die Identifizierung des Produkts ermöglichen, einschließlich einer Abbildung des Produkts, seiner Art und sonstiger Produktidentifikatoren, und d) etwaige Warnhinweise oder Sicherheitsinformationen, die gemäß dieser Verordnung oder den anwendbaren Harmonisierungsrechtsvorschriften der Union in einer Sprache, die für die Verbraucher leicht verständlich ist und die der Mitgliedstaat festlegt, in dem das Produkt auf dem Markt bereitgestellt wird, auf dem Produkt anzubringen oder ihm beizufügen sind.",
+          "source_metadata": {
+            "document_name": "GPSR",
+            "law_title": "General Product Safety Regulation",
+            "document_type": "regulation",
+            "celex": "02023R0988-20260529",
+            "consolidated_version_date": "2026-05-29",
+            "source_url": "https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX%3A02023R0988-20260529",
+            "article_heading": "Artikel 22"
+          }
+        },
+        {
+          "rank": 3,
+          "score": 0.5778071880340576,
+          "chunk_id": "DE_L01_art_22_001",
+          "document_id": "L01",
+          "article_id": "art_22",
+          "article_number": "22",
+          "chunk_index": 1,
+          "content_text": "(1) Unbeschadet der allgemeinen Pflichten nach Artikel 11 der Verordnung (EU) 2022/2065 benennen Anbieter von Online-Marktplätzen eine zentrale Kontaktstelle, über die sie mit den Marktüberwachungsbehörden der Mitgliedstaaten in Bezug auf Fragen der Produktsicherheit und insbesondere zum Zweck der Meldung von gemäß Absatz 4 des vorliegenden Artikels erteilten Anordnungen auf elektronischem Wege direkt kommunizieren können.\n\nAnbieter von Online-Marktplätzen registrieren sich beim Safety-Gate-Portal und hinterlegen auf dem Safety-Gate-Portal die Angaben zu ihrer zentralen Anlaufstelle.\n\n(2) Unbeschadet der allgemeinen Pflichten nach Artikel 12 der Verordnung (EU) 2022/2065 benennen Anbieter von Online-Marktplätzen eine zentrale Kontaktstelle, über welche die Verbraucher in Bezug auf Fragen der Produktsicherheit direkt und schnell mit ihnen kommunizieren können.\n\n(3) Anbieter von Online-Marktplätzen stellen sicher, dass sie über interne Verfahren zur Gewährleistung der Produktsicherheit verfügen, die es ihnen ermöglichen, die einschlägigen Anforderungen der vorliegenden Verordnung unverzüglich zu erfüllen.",
+          "source_metadata": {
+            "document_name": "GPSR",
+            "law_title": "General Product Safety Regulation",
+            "document_type": "regulation",
+            "celex": "02023R0988-20260529",
+            "consolidated_version_date": "2026-05-29",
+            "source_url": "https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX%3A02023R0988-20260529",
+            "article_heading": "Artikel 22"
+          }
+        },
+        {
+          "rank": 4,
+          "score": 0.5686172842979431,
+          "chunk_id": "DE_L02_art_6a_001",
+          "document_id": "L02",
+          "article_id": "art_6a",
+          "article_number": "6a",
+          "chunk_index": 1,
+          "content_text": "(1) Bevor ein Verbraucher durch einen Fernabsatzvertrag oder ein entsprechendes Vertragsangebot auf einem Online-Marktplatz gebunden ist, informiert der Anbieter des Online-Marktplatzes den Verbraucher, unbeschadet der Richtlinie 2005/29/EG, in klarer, verständlicher und in einer den benutzten Fernkommunikationsmitteln angepassten Weise über Folgendes: a) allgemeine Informationen, die die Hauptparameter zur Festlegung des Rankings der Angebote gemäß der Definition in Artikel 2 Absatz 1 Buchstabe m der Richtlinie 2005/29/EG, die dem Verbraucher als Ergebnis seiner Suchanfrage auf dem Online-Marktplatz präsentiert werden, sowie die relative Gewichtung dieser Parameter im Vergleich zu anderen Parametern betreffen und die in einem bestimmten Bereich der Online-Benutzeroberfläche zur Verfügung gestellt werden, der von der Seite, auf der die Angebote angezeigt werden, unmittelbar und leicht zugänglich ist; b) ob es sich bei dem Dritten, der die Waren, Dienstleistungen oder digitalen Inhalte anbietet, um einen Unternehmer handelt oder nicht, auf der Grundlage der Erklärung dieses Dritten gegenüber dem Anbieter des Online-Marktplatzes; c) sofern der Dritte, der die Waren, Dienstleistungen oder digitalen Inhalte anbietet, kein Unternehmer ist, dass die im Verbraucherschutzrecht der Union verankerten Verbraucherrechte auf den Vertrag keine Anwendung finden; d) gegebenenfalls wie die sich aus dem Vertrag ergebenden Verpflichtungen zwischen dem Dritten, der die Waren, Dienstleistungen oder digitalen Inhalte anbietet, und dem Anbieter des Online-Marktplatzes aufgeteilt werden, wobei diese Information die Verantwortung, die der Anbieter des Online-Marktplatzes oder der dritte Unternehmer in Bezug auf den Vertrag im Rahmen anderer Vorschriften des Unionsrechts oder des nationalen Rechts hat, nicht berührt.",
+          "source_metadata": {
+            "document_name": "Consumer_Rights_Directive",
+            "law_title": "Consumer Rights Directive",
+            "document_type": "directive",
+            "celex": "02011L0083-20260927",
+            "consolidated_version_date": "2026-09-27",
+            "source_url": "https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX%3A02011L0083-20260927",
+            "article_heading": "Artikel 6a"
+          }
+        },
+        {
+          "rank": 5,
+          "score": 0.5677595734596252,
+          "chunk_id": "DE_L01_art_16_001",
+          "document_id": "L01",
+          "article_id": "art_16",
+          "article_number": "16",
+          "chunk_index": 1,
+          "content_text": "(1) Ein unter diese Verordnung fallendes Produkt darf nicht in Verkehr gebracht werden, es sei denn, es gibt einen in der Union niedergelassenen Wirtschaftsakteur, der in Bezug auf jenes Produkt für die in Artikel 4 Absatz 3 der Verordnung (EU) 2019/1020 genannten Aufgaben verantwortlich ist. Artikel 4 Absätze 2 und 3 jener Verordnung findet auf Produkte Anwendung, die unter die vorliegende Verordnung fallen. Für die Zwecke der vorliegenden Verordnung sind Bezugnahmen auf „Harmonisierungsrechtsvorschriften der Union“ und „anwendbare Harmonisierungsrechtsvorschriften der Union“ in Artikel 4 Absatz 3 jener Verordnung als „die vorliegende Verordnung“ zu verstehen.\n\n(2) Unbeschadet jeglicher Pflichten der Wirtschaftsakteure nach der vorliegenden Verordnung überprüft der Wirtschaftsakteur nach Absatz 1 des vorliegenden Artikels, zusätzlich zu den Aufgaben nach Artikel 4 Absatz 3 der Verordnung (EU) 2019/1020 und um die Sicherheit des Produkts zu gewährleisten, für das er verantwortlich ist, sofern dies angesichts der möglicherweise mit einem Produkt verbundenen Risiken angemessen ist, regelmäßig, a) dass das Produkt den technischen Unterlagen nach Artikel 9 Absatz 2 der vorliegenden Verordnung entspricht; b) dass das Produkt den Anforderungen nach Artikel 9 Absätze 5, 6 und 7 dieser Verordnung entspricht.\n\nDer Wirtschaftsakteur nach Absatz 1 des vorliegenden Artikels stellt auf Verlangen der Marktüberwachungsbehörden dokumentierte Nachweise über die durchgeführten Überprüfungen bereit.",
+          "source_metadata": {
+            "document_name": "GPSR",
+            "law_title": "General Product Safety Regulation",
+            "document_type": "regulation",
+            "celex": "02023R0988-20260529",
+            "consolidated_version_date": "2026-05-29",
+            "source_url": "https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX%3A02023R0988-20260529",
+            "article_heading": "Artikel 16"
+          }
+        },
+        {
+          "rank": 6,
+          "score": 0.5675792694091797,
+          "chunk_id": "DE_L01_art_21_001",
+          "document_id": "L01",
+          "article_id": "art_21",
+          "article_number": "21",
+          "chunk_index": 1,
+          "content_text": "Unbeschadet des Artikels 9 Absätze 5, 6 und 7, des Artikels 11 Absatz 3 und des Artikels 16 Absatz 3 sowie der einschlägigen Bestimmungen der Harmonisierungsrechtsvorschriften der Union können die Wirtschaftsakteure die in jenen Bestimmungen genannten Informationen zusätzlich in digitaler Form mittels elektronischer technischer Lösungen bereitstellen, die auf dem Produkt oder, wenn dies nicht möglich ist, auf seiner Verpackung oder in einer dem Produkt beigefügten Unterlage deutlich sichtbar sind. Diese Informationen werden in einer Sprache, die für Verbraucher leicht verständlich ist und die der Mitgliedstaat festlegt, in dem das Produkt auf dem Markt bereitgestellt wird, verfasst, auch in für Menschen mit Behinderungen zugänglichen Formaten.",
+          "source_metadata": {
+            "document_name": "GPSR",
+            "law_title": "General Product Safety Regulation",
+            "document_type": "regulation",
+            "celex": "02023R0988-20260529",
+            "consolidated_version_date": "2026-05-29",
+            "source_url": "https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX%3A02023R0988-20260529",
+            "article_heading": "Artikel 21"
+          }
+        },
+        {
+          "rank": 7,
+          "score": 0.5671068429946899,
+          "chunk_id": "DE_L01_art_35_002",
+          "document_id": "L01",
+          "article_id": "art_35",
+          "article_number": "35",
+          "chunk_index": 2,
+          "content_text": "(3) Die Kommission kann im Wege von Durchführungsrechtsakten Anforderungen für bestimmte Produkte oder Produktkategorien festlegen, die von Wirtschaftsakteuren und Anbietern von Online-Marktplätzen zu erfüllen sind, damit Verbraucher die Möglichkeit erhalten, ein Produkt, das sie gekauft haben, zu registrieren, um im Falle eines Produktsicherheitsrückrufs oder einer Sicherheitswarnung in Bezug auf dieses Produkt gemäß Absatz 1 dieses Artikels direkt benachrichtigt zu werden. Diese Durchführungsrechtsakte werden gemäß dem in Artikel 46 Absatz 3 genannten Prüfverfahren erlassen.\n\n(4) Können nicht alle betroffenen Verbraucher gemäß Absatz 1 kontaktiert werden, so verbreiten Wirtschaftsakteure und Anbieter von Online-Marktplätzen im Einklang mit ihren jeweiligen Pflichten über andere geeignete Kanäle eine klare und sichtbare Rückrufanzeige oder Sicherheitswarnung, um die größtmögliche Reichweite zu gewährleisten, einschließlich, falls verfügbar, über die Website des Unternehmens, Kanäle auf sozialen Medien, Newsletter und Verkaufsstellen sowie gegebenenfalls Ankündigungen in Massenmedien und anderen Kommunikationskanälen. Diese Informationen müssen für Menschen mit Behinderungen zugänglich sein.",
+          "source_metadata": {
+            "document_name": "GPSR",
+            "law_title": "General Product Safety Regulation",
+            "document_type": "regulation",
+            "celex": "02023R0988-20260529",
+            "consolidated_version_date": "2026-05-29",
+            "source_url": "https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX%3A02023R0988-20260529",
+            "article_heading": "Artikel 35"
+          }
+        },
+        {
+          "rank": 8,
+          "score": 0.564886748790741,
+          "chunk_id": "DE_L02_art_5_001",
+          "document_id": "L02",
+          "article_id": "art_5",
+          "article_number": "5",
+          "chunk_index": 1,
+          "content_text": "(1) Bevor der Verbraucher durch einen anderen als einen Fernabsatzvertrag oder einen außerhalb von Geschäftsräumen geschlossenen Vertrag oder ein entsprechendes Vertragsangebot gebunden ist, informiert der Unternehmer den Verbraucher in klarer und verständlicher Weise über Folgendes, sofern sich diese Informationen nicht bereits unmittelbar aus den Umständen ergeben: a) die wesentlichen Eigenschaften der Waren oder Dienstleistungen in dem für den Datenträger und die Waren oder Dienstleistungen angemessenen Umfang; b) die Identität des Unternehmers, beispielsweise seinen Handelsnamen und die Anschrift des Ortes, an dem er niedergelassen ist, sowie seine Telefonnummer; c) den Gesamtpreis der Waren oder Dienstleistungen einschließlich aller Steuern und Abgaben oder in den Fällen, in denen der Preis aufgrund der Beschaffenheit der Ware oder der Dienstleistung vernünftigerweise nicht im Voraus berechnet werden kann, die Art der Preisberechnung sowie gegebenenfalls alle zusätzlichen Fracht-, Liefer- oder Versandkosten oder in den Fällen, in denen diese Kosten vernünftigerweise nicht im Voraus berechnet werden können, die Tatsache, dass solche zusätzlichen Kosten anfallen können; d) gegebenenfalls die Zahlungs-, Liefer- und Leistungsbedingungen, den Termin, bis zu dem die Waren zu liefern oder die Dienstleistung zu erbringen der Unternehmer sich verpflichtet hat, sowie das Verfahren des Unternehmers zum Umgang mit Beschwerden; ▼M4 e) das Bestehen eines gesetzlichen Gewährleistungsrechts für Waren und seine wichtigsten Elemente, einschließlich seiner Mindestdauer von zwei Jahren gemäß der Richtlinie (EU) 2019/771, in hervorgehobener Weise unter Verwendung der in Artikel 22a dieser Richtlinie genannten harmonisierten Mitteilung; ▼M4 ea) wenn der Hersteller dem Verbraucher eine gewerbliche Haltbarkeitsgarantie für die gesamte Ware ohne zusätzliche Kosten und mit einer Dauer von mehr als zwei Jahren gewährt und diese Informationen dem Unternehmer zur Verfügung stellt, die Information, dass für diese Ware eine solche Garantie gilt, deren Dauer und einen Hinweis auf das Bestehen des gesetzlichen Gewährleistungsrechts, in hervorgehobener Weise unter Verwendung der in Artikel 22a genannten harmonisierten Kennzeichnung; eb) das Bestehen eines gesetzlichen Gewährleistungsrechts für digitale Inhalte und digitale Dienstleistungen; ec) gegebenenfalls das Bestehen und die Bedingungen von Kund",
+          "source_metadata": {
+            "document_name": "Consumer_Rights_Directive",
+            "law_title": "Consumer Rights Directive",
+            "document_type": "directive",
+            "celex": "02011L0083-20260927",
+            "consolidated_version_date": "2026-09-27",
+            "source_url": "https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX%3A02011L0083-20260927",
+            "article_heading": "Artikel 5"
+          }
+        },
+        {
+          "rank": 9,
+          "score": 0.564861536026001,
+          "chunk_id": "DE_L02_art_6a_002",
+          "document_id": "L02",
+          "article_id": "art_6a",
+          "article_number": "6a",
+          "chunk_index": 2,
+          "content_text": "(2) Unbeschadet der Richtlinie 2000/31/EG hindert dieser Artikel die Mitgliedstaaten nicht daran, zusätzliche Informationspflichten für Anbieter von Online-Marktplätzen vorzusehen. Diese Bestimmungen müssen verhältnismäßig, nicht diskriminierend und aus Gründen des Verbraucherschutzes gerechtfertigt sein.",
+          "source_metadata": {
+            "document_name": "Consumer_Rights_Directive",
+            "law_title": "Consumer Rights Directive",
+            "document_type": "directive",
+            "celex": "02011L0083-20260927",
+            "consolidated_version_date": "2026-09-27",
+            "source_url": "https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX%3A02011L0083-20260927",
+            "article_heading": "Artikel 6a"
+          }
+        },
+        {
+          "rank": 10,
+          "score": 0.5618828535079956,
+          "chunk_id": "DE_L01_art_9_003",
+          "document_id": "L01",
+          "article_id": "art_9",
+          "article_number": "9",
+          "chunk_index": 3,
+          "content_text": "(7) Die Hersteller gewährleisten, dass ihrem Produkt klare Anweisungen und Sicherheitsinformationen in einer Sprache beigefügt sind, die für die Verbraucher leicht verständlich ist und die der Mitgliedstaat festlegt, in dem das Produkt auf dem Markt bereitgestellt wird. Diese Anforderung gilt nicht, wenn das Produkt auch ohne solche Anweisungen und Sicherheitsinformationen sicher und wie vom Hersteller vorgesehen verwendet werden kann.\n\n(8) Wenn ein Hersteller aufgrund der ihm vorliegenden Informationen der Auffassung ist oder Grund zu der Annahme hat, dass ein von ihm in Verkehr gebrachtes Produkt ein gefährliches Produkt ist, so verfährt der Hersteller unverzüglich wie folgt: a) Er ergreift die erforderlichen Korrekturmaßnahmen, um die Konformität des Produkts auf wirksame Weise herzustellen, wozu gegebenenfalls auch eine Rücknahme vom Markt oder ein Rückruf gehören können; b) er unterrichtet die Verbraucher gemäß Artikel 35 oder 36 oder gemäß beiden Artikeln davon; und c) er unterrichtet die Marktüberwachungsbehörden der Mitgliedstaaten, in denen das Produkt auf dem Markt bereitgestellt wurde, über das Safety-Business-Gateway davon.\n\nFür die Zwecke des Unterabsatzes 1 Buchstaben b und c macht der Hersteller insbesondere Angaben zum Risiko für die Gesundheit und Sicherheit von Verbrauchern und zu etwaigen bereits ergriffenen Korrekturmaßnahmen sowie, falls verfügbar, zur nach Mitgliedstaat aufgeschlüsselten Anzahl an noch auf dem Markt befindlichen Produkten.",
+          "source_metadata": {
+            "document_name": "GPSR",
+            "law_title": "General Product Safety Regulation",
+            "document_type": "regulation",
+            "celex": "02023R0988-20260529",
+            "consolidated_version_date": "2026-05-29",
+            "source_url": "https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX%3A02023R0988-20260529",
+            "article_heading": "Artikel 9"
+          }
+        },
+        {
+          "rank": 11,
+          "score": 0.5594144463539124,
+          "chunk_id": "DE_L01_art_35_001",
+          "document_id": "L01",
+          "article_id": "art_35",
+          "article_number": "35",
+          "chunk_index": 1,
+          "content_text": "(1) Im Falle eines Produktsicherheitsrückrufs oder wenn Verbrauchern Informationen zur Kenntnis gebracht werden müssen, um die sichere Verwendung eines Produkts zu gewährleisten (im Folgenden „Sicherheitswarnung“), stellen Wirtschaftsakteure im Einklang mit ihren jeweiligen Pflichten nach den Artikeln 9, 10, 11 und 12 und Anbieter von Online-Marktplätzen im Einklang mit ihren Pflichten nach Artikel 22 Absatz 12 sicher, dass alle betroffenen Verbraucher, die sie ermitteln können, direkt und unverzüglich unterrichtet werden. Wirtschaftsakteure und gegebenenfalls Anbieter von Online-Marktplätzen, die personenbezogene Daten ihrer Kunden erheben, nutzen diese Informationen für Rückrufe und Sicherheitswarnungen.\n\n(2) Wirtschaftsakteure und Anbieter von Online-Marktplätzen mit Produktregistrierungssystemen oder Kundenbindungsprogrammen, die die Identifizierung von von Kunden gekauften Produkten zu anderen Zwecken als der Übermittlung von Sicherheitsinformationen an ihre Kunden ermöglichen, geben ihren Kunden die Möglichkeit, gesonderte Kontaktdaten ausschließlich zu Sicherheitszwecken zu hinterlegen. Die zu diesem Zweck erhobenen personenbezogenen Daten beschränken sich auf das erforderliche Mindestmaß und werden nur verwendet, um Verbraucher im Falle eines Rückrufs oder einer Sicherheitswarnung zu kontaktieren.",
+          "source_metadata": {
+            "document_name": "GPSR",
+            "law_title": "General Product Safety Regulation",
+            "document_type": "regulation",
+            "celex": "02023R0988-20260529",
+            "consolidated_version_date": "2026-05-29",
+            "source_url": "https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX%3A02023R0988-20260529",
+            "article_heading": "Artikel 35"
+          }
+        },
+        {
+          "rank": 12,
+          "score": 0.5576117038726807,
+          "chunk_id": "DE_L01_art_22_004",
+          "document_id": "L01",
+          "article_id": "art_22",
+          "article_number": "22",
+          "chunk_index": 4,
+          "content_text": "(7) Um hinsichtlich der Produktsicherheit Artikel 31 Absatz 3 der Verordnung (EU) 2022/2065 nachzukommen, verwenden Anbieter von Online-Marktplätzen mindestens das Safety-Gate-Portal.\n\n(8) Anbieter von Online-Marktplätzen bearbeiten die Meldungen zu Fragen der Produktsicherheit gemäß Artikel 16 der Verordnung (EU) 2022/2065 in Bezug auf das über ihre Dienste online zum Verkauf angebotene Produkt unverzüglich, in jedem Fall aber innerhalb von drei Arbeitstagen nach Eingang der Meldung.",
+          "source_metadata": {
+            "document_name": "GPSR",
+            "law_title": "General Product Safety Regulation",
+            "document_type": "regulation",
+            "celex": "02023R0988-20260529",
+            "consolidated_version_date": "2026-05-29",
+            "source_url": "https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX%3A02023R0988-20260529",
+            "article_heading": "Artikel 22"
+          }
+        },
+        {
+          "rank": 13,
+          "score": 0.5523139238357544,
+          "chunk_id": "DE_L01_art_22_002",
+          "document_id": "L01",
+          "article_id": "art_22",
+          "article_number": "22",
+          "chunk_index": 2,
+          "content_text": "(4) Was die von den Mitgliedstaaten gemäß Artikel 14 der Verordnung (EU) 2019/1020 übertragenen Befugnisse betrifft, so übertragen die Mitgliedstaaten ihren Marktüberwachungsbehörden die notwendige Befugnis, in Bezug auf bestimmte Inhalte, die sich auf ein Angebot eines gefährlichen Produkts beziehen, den Anbietern von Online-Marktplätzen eine Anordnung zu erteilen, solche Inhalte von ihren Online-Schnittstellen zu entfernen, den Zugang dazu zu sperren oder einen ausdrücklichen Warnhinweis anzuzeigen. Anordnungen dieser Art werden im Einklang mit den in Artikel 9 Absatz 2 der Verordnung (EU) 2022/2065 festgelegten Mindestanforderungen erteilt.\n\nAnbieter von Online-Marktplätzen ergreifen die erforderlichen Maßnahmen, um die gemäß dem vorliegenden Absatz erteilten Anordnungen entgegenzunehmen und diesen nachzukommen, und sie werden unverzüglich, in jedem Fall aber innerhalb von zwei Arbeitstagen nach Eingang der Anordnung, tätig. Sie unterrichten die Marktüberwachungsbehörde auf elektronischem Wege über die Befolgung der Anordnung unter Nutzung der im Safety-Gate-Portal veröffentlichten Kontaktdaten der Marktüberwachungsbehörde.",
+          "source_metadata": {
+            "document_name": "GPSR",
+            "law_title": "General Product Safety Regulation",
+            "document_type": "regulation",
+            "celex": "02023R0988-20260529",
+            "consolidated_version_date": "2026-05-29",
+            "source_url": "https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX%3A02023R0988-20260529",
+            "article_heading": "Artikel 22"
+          }
+        },
+        {
+          "rank": 14,
+          "score": 0.5421082973480225,
+          "chunk_id": "DE_L01_art_22_008",
+          "document_id": "L01",
+          "article_id": "art_22",
+          "article_number": "22",
+          "chunk_index": 8,
+          "content_text": "den betreffenden Unternehmern und Wirtschaftsakteuren unverzüglich die Informationen mitteilen, die sie über Unfälle oder Sicherheitsprobleme erhalten haben, wenn sie Kenntnis davon haben, dass das fragliche Produkt von jenen Unternehmern über ihre Schnittstellen angeboten wurde;\n\nüber das Safety-Business-Gateway unverzüglich jeden Unfall melden, von dem sie unterrichtet worden sind und der zu einem ernsten Risiko für oder einer tatsächlichen Schädigung der Gesundheit oder Sicherheit eines Verbrauchers führt, die durch ein auf ihrem Online-Marktplatz bereitgestelltes Produkt verursacht werden, und den Hersteller darüber informieren;\n\nsie arbeiten mit Strafverfolgungsbehörden auf Unions- und nationaler Ebene, einschließlich des Europäischen Amtes für Betrugsbekämpfung (OLAF), durch einen regelmäßigen und strukturierten Informationsaustausch über Angebote, die von Anbietern von Online-Marktplätzen auf der Grundlage dieses Artikels entfernt wurden, zusammen;\n\nsie gestatten den Zugang zu ihren Schnittstellen für die von Marktüberwachungsbehörden zur Identifizierung gefährlicher Produkte eingesetzten Online-Tools;\n\nsie arbeiten bei der Ermittlung der Lieferkette gefährlicher Produkte, soweit möglich, durch Beantwortung von Datenanfragen zusammen, falls die einschlägigen Informationen nicht öffentlich zugänglich sind;\n\nfalls Anbieter von Online-Marktplätzen oder Online-Verkäufer technische Hindernisse für die Extraktion von Daten aus ihren Online-Schnittstellen (data scraping) eingerichtet haben, ermöglichen sie den Marktüberwachungsbehörden auf deren begründetes Ersuchen die Extraktion solcher Daten nur zu Zwecken der Produktsicherheit auf der Grundlage der von den ersuchenden Marktüberwachungsbehörden bereitgestellten Identifizierungsparameter.",
+          "source_metadata": {
+            "document_name": "GPSR",
+            "law_title": "General Product Safety Regulation",
+            "document_type": "regulation",
+            "celex": "02023R0988-20260529",
+            "consolidated_version_date": "2026-05-29",
+            "source_url": "https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX%3A02023R0988-20260529",
+            "article_heading": "Artikel 22"
+          }
+        },
+        {
+          "rank": 15,
+          "score": 0.5406287908554077,
+          "chunk_id": "DE_L01_art_12_002",
+          "document_id": "L01",
+          "article_id": "art_12",
+          "article_number": "12",
+          "chunk_index": 2,
+          "content_text": "(4) Wenn ein Händler aufgrund der ihm vorliegenden Informationen der Auffassung ist oder Grund zu der Annahme hat, dass ein von ihm auf dem Markt bereitgestelltes Produkt ein gefährliches Produkt ist oder nicht mit Artikel 9 Absätze 5, 6 und 7 sowie Artikel 11 Absätze 3 und 4, soweit anwendbar, konform ist, verfährt der Händler wie folgt: a) er unterrichtet unverzüglich den Hersteller bzw. den Einführer davon; b) er stellt sicher, dass die erforderlichen Korrekturmaßnahmen ergriffen werden, um die Konformität des Produkts auf wirksame Weise herzustellen, wozu gegebenenfalls auch eine Rücknahme vom Markt oder ein Rückruf gehören können; und c) er stellt sicher, dass die Marktüberwachungsbehörden der Mitgliedstaaten, in denen das Produkt auf dem Markt bereitgestellt wurde, unverzüglich über das Safety-Business-Gateway davon unterrichtet werden.\n\nFür die Zwecke des Unterabsatzes 1 Buchstaben b und c gibt der Händler die ihm vorliegenden sachdienlichen Informationen über das Risiko für die Gesundheit und Sicherheit von Verbrauchern, die Zahl der betroffenen Produkte und etwaige bereits ergriffene Korrekturmaßnahmen an.",
+          "source_metadata": {
+            "document_name": "GPSR",
+            "law_title": "General Product Safety Regulation",
+            "document_type": "regulation",
+            "celex": "02023R0988-20260529",
+            "consolidated_version_date": "2026-05-29",
+            "source_url": "https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX%3A02023R0988-20260529",
+            "article_heading": "Artikel 12"
+          }
+        },
+        {
+          "rank": 16,
+          "score": 0.5405585169792175,
+          "chunk_id": "DE_L01_art_22_003",
+          "document_id": "L01",
+          "article_id": "art_22",
+          "article_number": "22",
+          "chunk_index": 3,
+          "content_text": "(5) In Anordnungen gemäß Absatz 4 kann vom Anbieter eines Online-Marktplatzes verlangt werden, für den vorgeschriebenen Zeitraum alle identischen Inhalte, die sich auf ein Angebot des fraglichen gefährlichen Produkts beziehen, von seiner Online-Schnittstelle zu entfernen, den Zugang dazu zu sperren oder einen ausdrücklichen Warnhinweis anzuzeigen, sofern die Suche nach den betreffenden Inhalten auf die in der Anordnung angegebenen Informationen beschränkt ist und der Anbieter eines Online-Marktplatzes nicht verpflichtet wird, eine unabhängige Bewertung dieser Inhalte vorzunehmen, und sofern die Suche und die Entfernung auf verhältnismäßige Weise mit zuverlässigen automatisierten Instrumenten durchgeführt werden kann.\n\n(6) Die Anbieter von Online-Marktplätzen berücksichtigen von den Marktüberwachungsbehörden gemäß Artikel 26 gemeldete regelmäßige Informationen über gefährliche Produkte, die sie über das Safety-Gate-Portal erhalten, um gegebenenfalls freiwillige Maßnahmen zur Erkennung von, Identifizierung von, Entfernung von oder Sperrung des Zugangs zu Inhalten, die Angebote gefährlicher Produkte auf ihrem Online-Marktplatz betreffen, zu ergreifen, auch unter Verwendung der interoperablen Schnittstelle zum Safety-Gate-Portal gemäß Artikel 34. Sie unterrichten die Behörde, die die Meldung an das Schnellwarnsystem Safety Gate vorgenommen hat, über alle ergriffenen Maßnahmen unter Nutzung der im Safety-Gate-Portal veröffentlichten Kontaktdaten der Marktüberwachungsbehörde.",
+          "source_metadata": {
+            "document_name": "GPSR",
+            "law_title": "General Product Safety Regulation",
+            "document_type": "regulation",
+            "celex": "02023R0988-20260529",
+            "consolidated_version_date": "2026-05-29",
+            "source_url": "https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX%3A02023R0988-20260529",
+            "article_heading": "Artikel 22"
+          }
+        },
+        {
+          "rank": 17,
+          "score": 0.5362045168876648,
+          "chunk_id": "DE_L01_art_17_001",
+          "document_id": "L01",
+          "article_id": "art_17",
+          "article_number": "17",
+          "chunk_index": 1,
+          "content_text": "(1) Die Kommission stellt den Wirtschaftsakteuren unentgeltlich allgemeine Informationen über diese Verordnung zur Verfügung.\n\n(2) Die Mitgliedstaaten stellen den Wirtschaftsakteuren auf Anfrage unentgeltlich konkrete Informationen über die Durchführung dieser Verordnung auf nationaler Ebene und nationale Produktsicherheitsvorschriften für die unter diese Verordnung fallenden Produkte zur Verfügung. Zu diesem Zweck findet Artikel 9 Absätze 1 und 4 der Verordnung (EU) 2019/515 des Europäischen Parlaments und des Rates ( 4 ) Anwendung.\n\nDie Kommission erlässt spezifische Leitlinien für Wirtschaftsakteure, mit besonderem Bezug auf die Bedürfnisse derjenigen, die als KMU gelten, einschließlich Kleinstunternehmen, über die Erfüllung der in der vorliegenden Verordnung festgelegten Pflichten.",
+          "source_metadata": {
+            "document_name": "GPSR",
+            "law_title": "General Product Safety Regulation",
+            "document_type": "regulation",
+            "celex": "02023R0988-20260529",
+            "consolidated_version_date": "2026-05-29",
+            "source_url": "https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX%3A02023R0988-20260529",
+            "article_heading": "Artikel 17"
+          }
+        },
+        {
+          "rank": 18,
+          "score": 0.5349394679069519,
+          "chunk_id": "DE_L01_art_15_001",
+          "document_id": "L01",
+          "article_id": "art_15",
+          "article_number": "15",
+          "chunk_index": 1,
+          "content_text": "(1) Die Wirtschaftsakteure arbeiten mit den Marktüberwachungsbehörden bei Maßnahmen zusammen, durch die Risiken, welche mit den von diesen Akteuren auf dem Markt bereitgestellten Produkten verbunden sind, beseitigt oder gemindert werden könnten.\n\n(2) Der Wirtschaftsakteur übermittelt einer Marktüberwachungsbehörde auf deren Verlangen alle erforderlichen Informationen, insbesondere a) eine vollständige Beschreibung des mit dem Produkt verbundenen Risikos, der damit in Zusammenhang stehenden Beschwerden und der bekannten Unfälle und b) eine Beschreibung etwaiger bezüglich des Risikos ergriffener Korrekturmaßnahmen.\n\n(3) Die Wirtschaftsakteure ermitteln und nennen auf Verlangen auch die folgenden für die Rückverfolgbarkeit des Produkts relevanten Informationen: a) alle Wirtschaftsakteure, von denen sie das Produkt oder ein Teil, eine Komponente oder eine Software, das oder die in das Produkt eingebettet ist, bezogen haben, und b) alle Wirtschaftsakteure, an die sie das Produkt geliefert haben.\n\n(4) Die Wirtschaftsakteure müssen die in Absatz 2 genannten Informationen für einen Zeitraum von zehn Jahren ab dem Bezug des Produkts bzw. ab der Lieferung des Produkts vorlegen können.\n\n(5) Die Wirtschaftsakteure müssen die in Absatz 3 genannten Informationen für einen Zeitraum von sechs Jahren ab dem Bezug des Produkts oder eines Teils, einer Komponente oder einer Software, das oder die in das Produkt eingebettet ist, bzw. ab der Lieferung des Produkts vorlegen können.",
+          "source_metadata": {
+            "document_name": "GPSR",
+            "law_title": "General Product Safety Regulation",
+            "document_type": "regulation",
+            "celex": "02023R0988-20260529",
+            "consolidated_version_date": "2026-05-29",
+            "source_url": "https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX%3A02023R0988-20260529",
+            "article_heading": "Artikel 15"
+          }
+        },
+        {
+          "rank": 19,
+          "score": 0.5344240665435791,
+          "chunk_id": "DE_L01_art_11_001",
+          "document_id": "L01",
+          "article_id": "art_11",
+          "article_number": "11",
+          "chunk_index": 1,
+          "content_text": "(1) Bevor Einführer ein Produkt in Verkehr bringen, gewährleisten sie, dass es dem allgemeinen Sicherheitsgebot gemäß Artikel 5 entspricht und dass der Hersteller die Anforderungen gemäß Artikel 9 Absätze 2, 5 und 6 befolgt hat.\n\n(2) Ist ein Einführer aufgrund der ihm vorliegenden Informationen der Auffassung oder hat er Grund zu der Annahme, dass ein Produkt nicht mit den Anforderungen nach Artikel 5 und Artikel 9 Absätze 2, 5 und 6 konform ist, so darf der Einführer dieses Produkt nicht in Verkehr bringen, bevor die Konformität des Produkts hergestellt ist. Handelt es sich bei dem Produkt um ein gefährliches Produkt, so unterrichtet der Einführer außerdem unverzüglich den Hersteller davon und stellt sicher, dass die Marktüberwachungsbehörden über das Safety-Business-Gateway davon unterrichtet werden.\n\n(3) Die Einführer geben ihren Namen, ihren eingetragenen Handelsnamen oder ihre eingetragene Handelsmarke, ihre Postanschrift und ihre ►C1 elekronische Adresse ◄ sowie, falls abweichend, die Postanschrift oder die ►C1 elekronische Adresse ◄ der zentralen Anlaufstelle an, unter der sie kontaktiert werden können. Diese Informationen werden auf dem Produkt selbst oder, wenn dies nicht möglich ist, auf der Verpackung oder in einer dem Produkt beigefügten Unterlage angebracht. Die Einführer sorgen dafür, dass jegliche zusätzliche Kennzeichnung die nach dem Unionsrecht erforderlichen Informationen auf der vom Hersteller angebrachten Kennzeichnung nicht verdeckt.",
+          "source_metadata": {
+            "document_name": "GPSR",
+            "law_title": "General Product Safety Regulation",
+            "document_type": "regulation",
+            "celex": "02023R0988-20260529",
+            "consolidated_version_date": "2026-05-29",
+            "source_url": "https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX%3A02023R0988-20260529",
+            "article_heading": "Artikel 11"
+          }
+        },
+        {
+          "rank": 20,
+          "score": 0.5317152142524719,
+          "chunk_id": "DE_L01_art_11_002",
+          "document_id": "L01",
+          "article_id": "art_11",
+          "article_number": "11",
+          "chunk_index": 2,
+          "content_text": "(4) Die Einführer gewährleisten, dass dem eingeführten Produkt klare Anweisungen und Sicherheitsinformationen in einer Sprache beigefügt sind, die für die Verbraucher leicht verständlich ist und die der Mitgliedstaat festlegt, in dem das Produkt auf dem Markt bereitgestellt wird, es sei denn, das Produkt kann ohne solche Anweisungen und Sicherheitsinformationen sicher und wie vom Hersteller vorgesehen verwendet werden.\n\n(5) Solange sich ein Produkt in ihrer Verantwortung befindet, gewährleisten die Einführer, dass die Lagerungs- oder Transportbedingungen die Konformität des Produkts mit dem allgemeinen Sicherheitsgebot gemäß Artikel 5 und mit Artikel 9 Absätze 5 und 6 nicht beeinträchtigen.\n\n(6) Die Einführer halten die Kopie der in Artikel 9 Absatz 2 genannten technischen Unterlagen für einen Zeitraum von zehn Jahren ab dem Inverkehrbringen des Produkts für die Marktüberwachungsbehörden bereit und stellen sicher, dass sie diesen Behörden die in Artikel 9 Absatz 2 genannten Unterlagen, soweit anwendbar, auf Verlangen vorlegen können.\n\n(7) Um die Sicherheit der Produkte zu gewährleisten, arbeiten die Einführer mit den Marktüberwachungsbehörden und dem Hersteller zusammen.",
+          "source_metadata": {
+            "document_name": "GPSR",
+            "law_title": "General Product Safety Regulation",
+            "document_type": "regulation",
+            "celex": "02023R0988-20260529",
+            "consolidated_version_date": "2026-05-29",
+            "source_url": "https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX%3A02023R0988-20260529",
+            "article_heading": "Artikel 11"
+          }
+        }
+      ],
+      "aggregated_articles": [
+        {
+          "article_rank": 1,
+          "document_id": "L01",
+          "article_id": "art_19",
+          "article_number": "19",
+          "score": 0.6717574596405029,
+          "best_chunk_id": "DE_L01_art_19_001",
+          "best_chunk_rank": 1,
+          "best_chunk_text": "Stellt ein Wirtschaftsakteur Produkte online oder über eine andere Form des Fernabsatzes auf dem Markt bereit, so muss das Angebot dieser Produkte mindestens die folgenden eindeutigen und gut sichtbaren Angaben enthalten:\n\nden Namen, den eingetragenen Handelsnamen oder die eingetragene Handelsmarke des Herstellers sowie die Postanschrift und die ►C1 elekronische Adresse ◄ , unter denen er kontaktiert werden kann,\n\nfalls der Hersteller nicht in der Union niedergelassen ist: den Namen, die Postanschrift und die ►C1 elekronische Adresse ◄ der verantwortlichen Person im Sinne des Artikels 16 Absatz 1 dieser Verordnung oder des Artikels 4 Absatz 1 der Verordnung (EU) 2019/1020,\n\nAngaben, die die Identifizierung des Produkts ermöglichen, einschließlich einer Abbildung des Produkts, seiner Art und sonstiger Produktidentifikatoren, und\n\netwaige Warnhinweise oder Sicherheitsinformationen, die gemäß dieser Verordnung oder den anwendbaren Harmonisierungsrechtsvorschriften der Union in einer Sprache, die für die Verbraucher leicht verständlich ist und die der Mitgliedstaat festlegt, in dem das Produkt auf dem Markt bereitgestellt wird, auf dem Produkt oder auf der Verpackung anzubringen oder in einer Begleitunterlage beizufügen sind.",
+          "chunk_count": 1,
+          "chunk_ids": [
+            "DE_L01_art_19_001"
+          ],
+          "full_text": "Stellt ein Wirtschaftsakteur Produkte online oder über eine andere Form des Fernabsatzes auf dem Markt bereit, so muss das Angebot dieser Produkte mindestens die folgenden eindeutigen und gut sichtbaren Angaben enthalten:\n\nden Namen, den eingetragenen Handelsnamen oder die eingetragene Handelsmarke des Herstellers sowie die Postanschrift und die ►C1 elekronische Adresse ◄ , unter denen er kontaktiert werden kann,\n\nfalls der Hersteller nicht in der Union niedergelassen ist: den Namen, die Postanschrift und die ►C1 elekronische Adresse ◄ der verantwortlichen Person im Sinne des Artikels 16 Absatz 1 dieser Verordnung oder des Artikels 4 Absatz 1 der Verordnung (EU) 2019/1020,\n\nAngaben, die die Identifizierung des Produkts ermöglichen, einschließlich einer Abbildung des Produkts, seiner Art und sonstiger Produktidentifikatoren, und\n\netwaige Warnhinweise oder Sicherheitsinformationen, die gemäß dieser Verordnung oder den anwendbaren Harmonisierungsrechtsvorschriften der Union in einer Sprache, die für die Verbraucher leicht verständlich ist und die der Mitgliedstaat festlegt, in dem das Produkt auf dem Markt bereitgestellt wird, auf dem Produkt oder auf der Verpackung anzubringen oder in einer Begleitunterlage beizufügen sind.",
+          "law_title": "General Product Safety Regulation",
+          "article_heading": "Artikel 19",
+          "source_url": "https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX%3A02023R0988-20260529",
+          "celex": "02023R0988-20260529",
+          "consolidated_version_date": "2026-05-29"
+        },
+        {
+          "article_rank": 2,
+          "document_id": "L01",
+          "article_id": "art_22",
+          "article_number": "22",
+          "score": 0.663832426071167,
+          "best_chunk_id": "DE_L01_art_22_005",
+          "best_chunk_rank": 2,
+          "best_chunk_text": "(9) Um den Anforderungen des Artikels 31 Absätze 1 und 2 der Verordnung (EU) 2022/2065 hinsichtlich Informationen über die Produktsicherheit nachzukommen, gestalten und strukturieren die Anbieter von Online-Marktplätzen ihre Online-Schnittstelle so, dass Unternehmer, die das Produkt anbieten, für jedes angebotene Produkt mindestens die folgenden Informationen bereitstellen können und dass sichergestellt ist, dass die Informationen den Verbrauchern in der Produktliste angezeigt werden oder auf andere Weise leicht zugänglich sind: a) den Namen, den eingetragenen Handelsnamen oder die eingetragene Handelsmarke des Herstellers sowie die Postanschrift und die ►C1 elekronische Adresse ◄ , unter denen der Hersteller kontaktiert werden kann, b) falls der Hersteller nicht in der Union niedergelassen ist: den Namen, die Postanschrift und die ►C1 elekronische Adresse ◄ der verantwortlichen Person im Sinne des Artikels 16 Absatz 1 dieser Verordnung oder des Artikels 4 Absatz 1 der Verordnung (EU) 2019/1020, c) Angaben, die die Identifizierung des Produkts ermöglichen, einschließlich einer Abbildung des Produkts, seiner Art und sonstiger Produktidentifikatoren, und d) etwaige Warnhinweise oder Sicherheitsinformationen, die gemäß dieser Verordnung oder den anwendbaren Harmonisierungsrechtsvorschriften der Union in einer Sprache, die für die Verbraucher leicht verständlich ist und die der Mitgliedstaat festlegt, in dem das Produkt auf dem Markt bereitgestellt wird, auf dem Produkt anzubringen oder ihm beizufügen sind.",
+          "chunk_count": 8,
+          "chunk_ids": [
+            "DE_L01_art_22_001",
+            "DE_L01_art_22_002",
+            "DE_L01_art_22_003",
+            "DE_L01_art_22_004",
+            "DE_L01_art_22_005",
+            "DE_L01_art_22_006",
+            "DE_L01_art_22_007",
+            "DE_L01_art_22_008"
+          ],
+          "full_text": "(1) Unbeschadet der allgemeinen Pflichten nach Artikel 11 der Verordnung (EU) 2022/2065 benennen Anbieter von Online-Marktplätzen eine zentrale Kontaktstelle, über die sie mit den Marktüberwachungsbehörden der Mitgliedstaaten in Bezug auf Fragen der Produktsicherheit und insbesondere zum Zweck der Meldung von gemäß Absatz 4 des vorliegenden Artikels erteilten Anordnungen auf elektronischem Wege direkt kommunizieren können.\n\nAnbieter von Online-Marktplätzen registrieren sich beim Safety-Gate-Portal und hinterlegen auf dem Safety-Gate-Portal die Angaben zu ihrer zentralen Anlaufstelle.\n\n(2) Unbeschadet der allgemeinen Pflichten nach Artikel 12 der Verordnung (EU) 2022/2065 benennen Anbieter von Online-Marktplätzen eine zentrale Kontaktstelle, über welche die Verbraucher in Bezug auf Fragen der Produktsicherheit direkt und schnell mit ihnen kommunizieren können.\n\n(3) Anbieter von Online-Marktplätzen stellen sicher, dass sie über interne Verfahren zur Gewährleistung der Produktsicherheit verfügen, die es ihnen ermöglichen, die einschlägigen Anforderungen der vorliegenden Verordnung unverzüglich zu erfüllen.\n\n(4) Was die von den Mitgliedstaaten gemäß Artikel 14 der Verordnung (EU) 2019/1020 übertragenen Befugnisse betrifft, so übertragen die Mitgliedstaaten ihren Marktüberwachungsbehörden die notwendige Befugnis, in Bezug auf bestimmte Inhalte, die sich auf ein Angebot eines gefährlichen Produkts beziehen, den Anbietern von Online-Marktplätzen eine Anordnung zu erteilen, solche Inhalte von ihren Online-Schnittstellen zu entfernen, den Zugang dazu zu sperren oder einen ausdrücklichen Warnhinweis anzuzeigen. Anordnungen dieser Art werden im Einklang mit den in Artikel 9 Absatz 2 der Verordnung (EU) 2022/2065 festgelegten Mindestanforderungen erteilt.\n\nAnbieter von Online-Marktplätzen ergreifen die erforderlichen Maßnahmen, um die gemäß dem vorliegenden Absatz erteilten Anordnungen entgegenzunehmen und diesen nachzukommen, und sie werden unverzüglich, in jedem Fall aber innerhalb von zwei Arbeitstagen nach Eingang der Anordnung, tätig. Sie unterrichten die Marktüberwachungsbehörde auf elektronischem Wege über die Befolgung der Anordnung unter Nutzung der im Safety-Gate-Portal veröffentlichten Kontaktdaten der Marktüberwachungsbehörde.\n\n(5) In Anordnungen gemäß Absatz 4 kann vom Anbieter eines Online-Marktplatzes verlangt werden, für den vorgeschriebenen Zeitraum alle identischen Inhalte, die sich auf ein Angebot des fraglichen gefährlichen Produkts beziehen, von seiner Online-Schnittstelle zu entfernen, den Zugang dazu zu sperren oder einen ausdrücklichen Warnhinweis anzuzeigen, sofern die Suche nach den betreffenden Inhalten auf die in der Anordnung angegebenen Informationen beschränkt ist und der Anbieter eines Online-Marktplatzes nicht verpflichtet wird, eine unabhängige Bewertung dieser Inhalte vorzunehmen, und sofern die Suche und die Entfernung auf verhältnismäßige Weise mit zuverlässigen automatisierten Instrumenten durchgeführt werden kann.\n\n(6) Die Anbieter von Online-Marktplätzen berücksichtigen von den Marktüberwachungsbehörden gemäß Artikel 26 gemeldete regelmäßige Informationen über gefährliche Produkte, die sie über das Safety-Gate-Portal erhalten, um gegebenenfalls freiwillige Maßnahmen zur Erkennung von, Identifizierung von, Entfernung von oder Sperrung des Zugangs zu Inhalten, die Angebote gefährlicher Produkte auf ihrem Online-Marktplatz betreffen, zu ergreifen, auch unter Verwendung der interoperablen Schnittstelle zum Safety-Gate-Portal gemäß Artikel 34. Sie unterrichten die Behörde, die die Meldung an das Schnellwarnsystem Safety Gate vorgenommen hat, über alle ergriffenen Maßnahmen unter Nutzung der im Safety-Gate-Portal veröffentlichten Kontaktdaten der Marktüberwachungsbehörde.\n\n(7) Um hinsichtlich der Produktsicherheit Artikel 31 Absatz 3 der Verordnung (EU) 2022/2065 nachzukommen, verwenden Anbieter von Online-Marktplätzen mindestens das Safety-Gate-Portal.\n\n(8) Anbieter von Online-Marktplätzen bearbeiten die Meldungen zu Fragen der Produktsicherheit gemäß Artikel 16 der Verordnung (EU) 2022/2065 in Bezug auf das über ihre Dienste online zum Verkauf angebotene Produkt unverzüglich, in jedem Fall aber innerhalb von drei Arbeitstagen nach Eingang der Meldung.\n\n(9) Um den Anforderungen des Artikels 31 Absätze 1 und 2 der Verordnung (EU) 2022/2065 hinsichtlich Informationen über die Produktsicherheit nachzukommen, gestalten und strukturieren die Anbieter von Online-Marktplätzen ihre Online-Schnittstelle so, dass Unternehmer, die das Produkt anbieten, für jedes angebotene Produkt mindestens die folgenden Informationen bereitstellen können und dass sichergestellt ist, dass die Informationen den Verbrauchern in der Produktliste angezeigt werden oder auf andere Weise leicht zugänglich sind: a) den Namen, den eingetragenen Handelsnamen oder die eingetragene Handelsmarke des Herstellers sowie die Postanschrift und die ►C1 elekronische Adresse ◄ , unter denen der Hersteller kontaktiert werden kann, b) falls der Hersteller nicht in der Union niedergelassen ist: den Namen, die Postanschrift und die ►C1 elekronische Adresse ◄ der verantwortlichen Person im Sinne des Artikels 16 Absatz 1 dieser Verordnung oder des Artikels 4 Absatz 1 der Verordnung (EU) 2019/1020, c) Angaben, die die Identifizierung des Produkts ermöglichen, einschließlich einer Abbildung des Produkts, seiner Art und sonstiger Produktidentifikatoren, und d) etwaige Warnhinweise oder Sicherheitsinformationen, die gemäß dieser Verordnung oder den anwendbaren Harmonisierungsrechtsvorschriften der Union in einer Sprache, die für die Verbraucher leicht verständlich ist und die der Mitgliedstaat festlegt, in dem das Produkt auf dem Markt bereitgestellt wird, auf dem Produkt anzubringen oder ihm beizufügen sind.\n\n(10) Zu den in Absatz 3 genannten internen Verfahren gehören Mechanismen, die es Unternehmern ermöglichen, Folgendes bereitzustellen: a) Informationen gemäß Absatz 9 dieses Artikels, einschließlich Informationen über den in der Union niedergelassenen Hersteller oder gegebenenfalls die verantwortliche Person im Sinne des Artikels 16 Absatz 1 dieser Verordnung oder des Artikels 4 Absatz 1 der Verordnung (EU) 2019/1020, und b) gegebenenfalls ihre Selbstbescheinigung, in der sie sich gemäß Artikel 30 Absatz 1 der Verordnung (EU) 2022/2065 verpflichten, nur Produkte anzubieten, die der vorliegenden Verordnung und zusätzlichen Identifizierungsinformationen entsprechen.\n\n(11) Um hinsichtlich der Produktsicherheit Artikel 23 der Verordnung (EU) 2022/2065 nachzukommen, setzen Anbieter von Online-Marktplätzen für Unternehmer, die häufig gegen die vorliegende Verordnung verstoßende Produkte anbieten, für einen angemessenen Zeitraum und nach vorheriger Warnung die Erbringung ihrer Dienste aus.\n\n(12) Die Anbieter von Online-Marktplätzen arbeiten mit den Marktüberwachungsbehörden, mit Unternehmern und mit den betreffenden Wirtschaftsakteuren zur Unterstützung etwaiger Maßnahmen zusammen, die ergriffen werden, um die Risiken zu beseitigen oder — falls das nicht möglich ist — zu mindern, die von einem Produkt ausgehen, das über ihre Dienste online angeboten wird oder wurde.\n\nInsbesondere verfahren Anbieter von Online-Marktplätzen wie folgt:\n\nSie sorgen dafür, dass sie Verbrauchern geeignete und rechtzeitige Informationen bereitstellen, unter anderem indem sie\n\nim Falle eines Produktsicherheitsrückrufs, von dem sie tatsächlich Kenntnis haben, oder wenn bestimmte Informationen Verbrauchern zur Kenntnis gebracht werden müssen, um die sichere Verwendung eines Produkts zu gewährleisten (im Folgenden „Sicherheitswarnung“), gemäß Artikel 35 oder 36 oder gemäß beiden Artikeln direkt alle betroffenen Verbraucher unterrichten, die über ihre Schnittstellen das betreffende Produkt erworben haben;\n\nInformationen über Produktsicherheitsrückrufe auf ihren Online-Schnittstellen veröffentlichen;\n\nsie unterrichten den betreffenden Wirtschaftsakteur von der Entscheidung, den Inhalt, der sich auf ein Angebot eines gefährlichen Produkts bezieht, zu entfernen oder den Zugang dazu zu sperren;\n\nsie arbeiten mit den Marktüberwachungsbehörden und mit den betreffenden Wirtschaftsakteuren zusammen, um für wirksame Produktrückrufe zu sorgen, auch indem sie Produktrückrufe nicht behindern;\n\nsie unterrichten über das Safety-Business-Gateway die Marktüberwachungsbehörden der Mitgliedstaaten, in denen das jeweilige Produkt auf dem Markt bereitgestellt worden ist, unverzüglich von auf ihren Online-Schnittstellen angebotenen gefährlichen Produkten, von denen sie tatsächlich Kenntnis haben, indem sie die ihnen vorliegenden sachdienlichen Informationen über das Risiko für die Gesundheit und Sicherheit von Verbrauchern, über die nach Mitgliedstaat aufgeschlüsselte Anzahl an noch auf dem Markt befindlichen Produkten, sofern verfügbar, und über etwaige Korrekturmaßnahmen, die nach ihrem Wissen bereits ergriffen worden sind, angeben;\n\nsie arbeiten in Bezug auf ihnen gemeldete Unfälle zusammen, unter anderem indem sie\n\nden betreffenden Unternehmern und Wirtschaftsakteuren unverzüglich die Informationen mitteilen, die sie über Unfälle oder Sicherheitsprobleme erhalten haben, wenn sie Kenntnis davon haben, dass das fragliche Produkt von jenen Unternehmern über ihre Schnittstellen angeboten wurde;\n\nüber das Safety-Business-Gateway unverzüglich jeden Unfall melden, von dem sie unterrichtet worden sind und der zu einem ernsten Risiko für oder einer tatsächlichen Schädigung der Gesundheit oder Sicherheit eines Verbrauchers führt, die durch ein auf ihrem Online-Marktplatz bereitgestelltes Produkt verursacht werden, und den Hersteller darüber informieren;\n\nsie arbeiten mit Strafverfolgungsbehörden auf Unions- und nationaler Ebene, einschließlich des Europäischen Amtes für Betrugsbekämpfung (OLAF), durch einen regelmäßigen und strukturierten Informationsaustausch über Angebote, die von Anbietern von Online-Marktplätzen auf der Grundlage dieses Artikels entfernt wurden, zusammen;\n\nsie gestatten den Zugang zu ihren Schnittstellen für die von Marktüberwachungsbehörden zur Identifizierung gefährlicher Produkte eingesetzten Online-Tools;\n\nsie arbeiten bei der Ermittlung der Lieferkette gefährlicher Produkte, soweit möglich, durch Beantwortung von Datenanfragen zusammen, falls die einschlägigen Informationen nicht öffentlich zugänglich sind;\n\nfalls Anbieter von Online-Marktplätzen oder Online-Verkäufer technische Hindernisse für die Extraktion von Daten aus ihren Online-Schnittstellen (data scraping) eingerichtet haben, ermöglichen sie den Marktüberwachungsbehörden auf deren begründetes Ersuchen die Extraktion solcher Daten nur zu Zwecken der Produktsicherheit auf der Grundlage der von den ersuchenden Marktüberwachungsbehörden bereitgestellten Identifizierungsparameter.",
+          "law_title": "General Product Safety Regulation",
+          "article_heading": "Artikel 22",
+          "source_url": "https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX%3A02023R0988-20260529",
+          "celex": "02023R0988-20260529",
+          "consolidated_version_date": "2026-05-29"
+        },
+        {
+          "article_rank": 3,
+          "document_id": "L02",
+          "article_id": "art_6a",
+          "article_number": "6a",
+          "score": 0.5686172842979431,
+          "best_chunk_id": "DE_L02_art_6a_001",
+          "best_chunk_rank": 4,
+          "best_chunk_text": "(1) Bevor ein Verbraucher durch einen Fernabsatzvertrag oder ein entsprechendes Vertragsangebot auf einem Online-Marktplatz gebunden ist, informiert der Anbieter des Online-Marktplatzes den Verbraucher, unbeschadet der Richtlinie 2005/29/EG, in klarer, verständlicher und in einer den benutzten Fernkommunikationsmitteln angepassten Weise über Folgendes: a) allgemeine Informationen, die die Hauptparameter zur Festlegung des Rankings der Angebote gemäß der Definition in Artikel 2 Absatz 1 Buchstabe m der Richtlinie 2005/29/EG, die dem Verbraucher als Ergebnis seiner Suchanfrage auf dem Online-Marktplatz präsentiert werden, sowie die relative Gewichtung dieser Parameter im Vergleich zu anderen Parametern betreffen und die in einem bestimmten Bereich der Online-Benutzeroberfläche zur Verfügung gestellt werden, der von der Seite, auf der die Angebote angezeigt werden, unmittelbar und leicht zugänglich ist; b) ob es sich bei dem Dritten, der die Waren, Dienstleistungen oder digitalen Inhalte anbietet, um einen Unternehmer handelt oder nicht, auf der Grundlage der Erklärung dieses Dritten gegenüber dem Anbieter des Online-Marktplatzes; c) sofern der Dritte, der die Waren, Dienstleistungen oder digitalen Inhalte anbietet, kein Unternehmer ist, dass die im Verbraucherschutzrecht der Union verankerten Verbraucherrechte auf den Vertrag keine Anwendung finden; d) gegebenenfalls wie die sich aus dem Vertrag ergebenden Verpflichtungen zwischen dem Dritten, der die Waren, Dienstleistungen oder digitalen Inhalte anbietet, und dem Anbieter des Online-Marktplatzes aufgeteilt werden, wobei diese Information die Verantwortung, die der Anbieter des Online-Marktplatzes oder der dritte Unternehmer in Bezug auf den Vertrag im Rahmen anderer Vorschriften des Unionsrechts oder des nationalen Rechts hat, nicht berührt.",
+          "chunk_count": 2,
+          "chunk_ids": [
+            "DE_L02_art_6a_001",
+            "DE_L02_art_6a_002"
+          ],
+          "full_text": "(1) Bevor ein Verbraucher durch einen Fernabsatzvertrag oder ein entsprechendes Vertragsangebot auf einem Online-Marktplatz gebunden ist, informiert der Anbieter des Online-Marktplatzes den Verbraucher, unbeschadet der Richtlinie 2005/29/EG, in klarer, verständlicher und in einer den benutzten Fernkommunikationsmitteln angepassten Weise über Folgendes: a) allgemeine Informationen, die die Hauptparameter zur Festlegung des Rankings der Angebote gemäß der Definition in Artikel 2 Absatz 1 Buchstabe m der Richtlinie 2005/29/EG, die dem Verbraucher als Ergebnis seiner Suchanfrage auf dem Online-Marktplatz präsentiert werden, sowie die relative Gewichtung dieser Parameter im Vergleich zu anderen Parametern betreffen und die in einem bestimmten Bereich der Online-Benutzeroberfläche zur Verfügung gestellt werden, der von der Seite, auf der die Angebote angezeigt werden, unmittelbar und leicht zugänglich ist; b) ob es sich bei dem Dritten, der die Waren, Dienstleistungen oder digitalen Inhalte anbietet, um einen Unternehmer handelt oder nicht, auf der Grundlage der Erklärung dieses Dritten gegenüber dem Anbieter des Online-Marktplatzes; c) sofern der Dritte, der die Waren, Dienstleistungen oder digitalen Inhalte anbietet, kein Unternehmer ist, dass die im Verbraucherschutzrecht der Union verankerten Verbraucherrechte auf den Vertrag keine Anwendung finden; d) gegebenenfalls wie die sich aus dem Vertrag ergebenden Verpflichtungen zwischen dem Dritten, der die Waren, Dienstleistungen oder digitalen Inhalte anbietet, und dem Anbieter des Online-Marktplatzes aufgeteilt werden, wobei diese Information die Verantwortung, die der Anbieter des Online-Marktplatzes oder der dritte Unternehmer in Bezug auf den Vertrag im Rahmen anderer Vorschriften des Unionsrechts oder des nationalen Rechts hat, nicht berührt.\n\n(2) Unbeschadet der Richtlinie 2000/31/EG hindert dieser Artikel die Mitgliedstaaten nicht daran, zusätzliche Informationspflichten für Anbieter von Online-Marktplätzen vorzusehen. Diese Bestimmungen müssen verhältnismäßig, nicht diskriminierend und aus Gründen des Verbraucherschutzes gerechtfertigt sein.",
+          "law_title": "Consumer Rights Directive",
+          "article_heading": "Artikel 6a",
+          "source_url": "https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX%3A02011L0083-20260927",
+          "celex": "02011L0083-20260927",
+          "consolidated_version_date": "2026-09-27"
+        },
+        {
+          "article_rank": 4,
+          "document_id": "L01",
+          "article_id": "art_16",
+          "article_number": "16",
+          "score": 0.5677595734596252,
+          "best_chunk_id": "DE_L01_art_16_001",
+          "best_chunk_rank": 5,
+          "best_chunk_text": "(1) Ein unter diese Verordnung fallendes Produkt darf nicht in Verkehr gebracht werden, es sei denn, es gibt einen in der Union niedergelassenen Wirtschaftsakteur, der in Bezug auf jenes Produkt für die in Artikel 4 Absatz 3 der Verordnung (EU) 2019/1020 genannten Aufgaben verantwortlich ist. Artikel 4 Absätze 2 und 3 jener Verordnung findet auf Produkte Anwendung, die unter die vorliegende Verordnung fallen. Für die Zwecke der vorliegenden Verordnung sind Bezugnahmen auf „Harmonisierungsrechtsvorschriften der Union“ und „anwendbare Harmonisierungsrechtsvorschriften der Union“ in Artikel 4 Absatz 3 jener Verordnung als „die vorliegende Verordnung“ zu verstehen.\n\n(2) Unbeschadet jeglicher Pflichten der Wirtschaftsakteure nach der vorliegenden Verordnung überprüft der Wirtschaftsakteur nach Absatz 1 des vorliegenden Artikels, zusätzlich zu den Aufgaben nach Artikel 4 Absatz 3 der Verordnung (EU) 2019/1020 und um die Sicherheit des Produkts zu gewährleisten, für das er verantwortlich ist, sofern dies angesichts der möglicherweise mit einem Produkt verbundenen Risiken angemessen ist, regelmäßig, a) dass das Produkt den technischen Unterlagen nach Artikel 9 Absatz 2 der vorliegenden Verordnung entspricht; b) dass das Produkt den Anforderungen nach Artikel 9 Absätze 5, 6 und 7 dieser Verordnung entspricht.\n\nDer Wirtschaftsakteur nach Absatz 1 des vorliegenden Artikels stellt auf Verlangen der Marktüberwachungsbehörden dokumentierte Nachweise über die durchgeführten Überprüfungen bereit.",
+          "chunk_count": 2,
+          "chunk_ids": [
+            "DE_L01_art_16_001",
+            "DE_L01_art_16_002"
+          ],
+          "full_text": "(1) Ein unter diese Verordnung fallendes Produkt darf nicht in Verkehr gebracht werden, es sei denn, es gibt einen in der Union niedergelassenen Wirtschaftsakteur, der in Bezug auf jenes Produkt für die in Artikel 4 Absatz 3 der Verordnung (EU) 2019/1020 genannten Aufgaben verantwortlich ist. Artikel 4 Absätze 2 und 3 jener Verordnung findet auf Produkte Anwendung, die unter die vorliegende Verordnung fallen. Für die Zwecke der vorliegenden Verordnung sind Bezugnahmen auf „Harmonisierungsrechtsvorschriften der Union“ und „anwendbare Harmonisierungsrechtsvorschriften der Union“ in Artikel 4 Absatz 3 jener Verordnung als „die vorliegende Verordnung“ zu verstehen.\n\n(2) Unbeschadet jeglicher Pflichten der Wirtschaftsakteure nach der vorliegenden Verordnung überprüft der Wirtschaftsakteur nach Absatz 1 des vorliegenden Artikels, zusätzlich zu den Aufgaben nach Artikel 4 Absatz 3 der Verordnung (EU) 2019/1020 und um die Sicherheit des Produkts zu gewährleisten, für das er verantwortlich ist, sofern dies angesichts der möglicherweise mit einem Produkt verbundenen Risiken angemessen ist, regelmäßig, a) dass das Produkt den technischen Unterlagen nach Artikel 9 Absatz 2 der vorliegenden Verordnung entspricht; b) dass das Produkt den Anforderungen nach Artikel 9 Absätze 5, 6 und 7 dieser Verordnung entspricht.\n\nDer Wirtschaftsakteur nach Absatz 1 des vorliegenden Artikels stellt auf Verlangen der Marktüberwachungsbehörden dokumentierte Nachweise über die durchgeführten Überprüfungen bereit.\n\n(3) Auf dem Produkt oder auf seiner Verpackung, auf dem Paket oder in einer Begleitunterlage werden der Name, der eingetragene Handelsname oder die eingetragene Handelsmarke und die Kontaktdaten, einschließlich der Postanschrift und der ►C1 elekronische Adresse ◄ , des Wirtschaftsakteurs nach Absatz 1 angegeben.",
+          "law_title": "General Product Safety Regulation",
+          "article_heading": "Artikel 16",
+          "source_url": "https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX%3A02023R0988-20260529",
+          "celex": "02023R0988-20260529",
+          "consolidated_version_date": "2026-05-29"
+        },
+        {
+          "article_rank": 5,
+          "document_id": "L01",
+          "article_id": "art_21",
+          "article_number": "21",
+          "score": 0.5675792694091797,
+          "best_chunk_id": "DE_L01_art_21_001",
+          "best_chunk_rank": 6,
+          "best_chunk_text": "Unbeschadet des Artikels 9 Absätze 5, 6 und 7, des Artikels 11 Absatz 3 und des Artikels 16 Absatz 3 sowie der einschlägigen Bestimmungen der Harmonisierungsrechtsvorschriften der Union können die Wirtschaftsakteure die in jenen Bestimmungen genannten Informationen zusätzlich in digitaler Form mittels elektronischer technischer Lösungen bereitstellen, die auf dem Produkt oder, wenn dies nicht möglich ist, auf seiner Verpackung oder in einer dem Produkt beigefügten Unterlage deutlich sichtbar sind. Diese Informationen werden in einer Sprache, die für Verbraucher leicht verständlich ist und die der Mitgliedstaat festlegt, in dem das Produkt auf dem Markt bereitgestellt wird, verfasst, auch in für Menschen mit Behinderungen zugänglichen Formaten.",
+          "chunk_count": 1,
+          "chunk_ids": [
+            "DE_L01_art_21_001"
+          ],
+          "full_text": "Unbeschadet des Artikels 9 Absätze 5, 6 und 7, des Artikels 11 Absatz 3 und des Artikels 16 Absatz 3 sowie der einschlägigen Bestimmungen der Harmonisierungsrechtsvorschriften der Union können die Wirtschaftsakteure die in jenen Bestimmungen genannten Informationen zusätzlich in digitaler Form mittels elektronischer technischer Lösungen bereitstellen, die auf dem Produkt oder, wenn dies nicht möglich ist, auf seiner Verpackung oder in einer dem Produkt beigefügten Unterlage deutlich sichtbar sind. Diese Informationen werden in einer Sprache, die für Verbraucher leicht verständlich ist und die der Mitgliedstaat festlegt, in dem das Produkt auf dem Markt bereitgestellt wird, verfasst, auch in für Menschen mit Behinderungen zugänglichen Formaten.",
+          "law_title": "General Product Safety Regulation",
+          "article_heading": "Artikel 21",
+          "source_url": "https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX%3A02023R0988-20260529",
+          "celex": "02023R0988-20260529",
+          "consolidated_version_date": "2026-05-29"
+        }
+      ],
+      "generation_context": "[S1] General Product Safety Regulation | Document L01 | Article 19 | Artikel 19 | CELEX 02023R0988-20260529 | Consolidated version 2026-05-29\nStellt ein Wirtschaftsakteur Produkte online oder über eine andere Form des Fernabsatzes auf dem Markt bereit, so muss das Angebot dieser Produkte mindestens die folgenden eindeutigen und gut sichtbaren Angaben enthalten:\n\nden Namen, den eingetragenen Handelsnamen oder die eingetragene Handelsmarke des Herstellers sowie die Postanschrift und die ►C1 elekronische Adresse ◄ , unter denen er kontaktiert werden kann,\n\nfalls der Hersteller nicht in der Union niedergelassen ist: den Namen, die Postanschrift und die ►C1 elekronische Adresse ◄ der verantwortlichen Person im Sinne des Artikels 16 Absatz 1 dieser Verordnung oder des Artikels 4 Absatz 1 der Verordnung (EU) 2019/1020,\n\nAngaben, die die Identifizierung des Produkts ermöglichen, einschließlich einer Abbildung des Produkts, seiner Art und sonstiger Produktidentifikatoren, und\n\netwaige Warnhinweise oder Sicherheitsinformationen, die gemäß dieser Verordnung oder den anwendbaren Harmonisierungsrechtsvorschriften der Union in einer Sprache, die für die Verbraucher leicht verständlich ist und die der Mitgliedstaat festlegt, in dem das Produkt auf dem Markt bereitgestellt wird, auf dem Produkt oder auf der Verpackung anzubringen oder in einer Begleitunterlage beizufügen sind.\n\n---\n\n[S2] General Product Safety Regulation | Document L01 | Article 22 | Artikel 22 | CELEX 02023R0988-20260529 | Consolidated version 2026-05-29\nRETRIEVED EXCERPT:\n(9) Um den Anforderungen des Artikels 31 Absätze 1 und 2 der Verordnung (EU) 2022/2065 hinsichtlich Informationen über die Produktsicherheit nachzukommen, gestalten und strukturieren die Anbieter von Online-Marktplätzen ihre Online-Schnittstelle so, dass Unternehmer, die das Produkt anbieten, für jedes angebotene Produkt mindestens die folgenden Informationen bereitstellen können und dass sichergestellt ist, dass die Informationen den Verbrauchern in der Produktliste angezeigt werden oder auf andere Weise leicht zugänglich sind: a) den Namen, den eingetragenen Handelsnamen oder die eingetragene Handelsmarke des Herstellers sowie die Postanschrift und die ►C1 elekronische Adresse ◄ , unter denen der Hersteller kontaktiert werden kann, b) falls der Hersteller nicht in der Union niedergelassen ist: den Namen, die Postanschrift und die ►C1 elekronische Adresse ◄ der verantwortlichen Person im Sinne des Artikels 16 Absatz 1 dieser Verordnung oder des Artikels 4 Absatz 1 der Verordnung (EU) 2019/1020, c) Angaben, die die Identifizierung des Produkts ermöglichen, einschließlich einer Abbildung des Produkts, seiner Art und sonstiger Produktidentifikatoren, und d) etwaige Warnhinweise oder Sicherheitsinformationen, die gemäß dieser Verordnung oder den anwendbaren Harmonisierungsrechtsvorschriften der Union in einer Sprache, die für die Verbraucher leicht verständlich ist und die der Mitgliedstaat festlegt, in dem das Produkt auf dem Markt bereitgestellt wird, auf dem Produkt anzubringen oder ihm beizufügen sind.\n\n---\n\n[S3] Consumer Rights Directive | Document L02 | Article 6a | Artikel 6a | CELEX 02011L0083-20260927 | Consolidated version 2026-09-27\n(1) Bevor ein Verbraucher durch einen Fernabsatzvertrag oder ein entsprechendes Vertragsangebot auf einem Online-Marktplatz gebunden ist, informiert der Anbieter des Online-Marktplatzes den Verbraucher, unbeschadet der Richtlinie 2005/29/EG, in klarer, verständlicher und in einer den benutzten Fernkommunikationsmitteln angepassten Weise über Folgendes: a) allgemeine Informationen, die die Hauptparameter zur Festlegung des Rankings der Angebote gemäß der Definition in Artikel 2 Absatz 1 Buchstabe m der Richtlinie 2005/29/EG, die dem Verbraucher als Ergebnis seiner Suchanfrage auf dem Online-Marktplatz präsentiert werden, sowie die relative Gewichtung dieser Parameter im Vergleich zu anderen Parametern betreffen und die in einem bestimmten Bereich der Online-Benutzeroberfläche zur Verfügung gestellt werden, der von der Seite, auf der die Angebote angezeigt werden, unmittelbar und leicht zugänglich ist; b) ob es sich bei dem Dritten, der die Waren, Dienstleistungen oder digitalen Inhalte anbietet, um einen Unternehmer handelt oder nicht, auf der Grundlage der Erklärung dieses Dritten gegenüber dem Anbieter des Online-Marktplatzes; c) sofern der Dritte, der die Waren, Dienstleistungen oder digitalen Inhalte anbietet, kein Unternehmer ist, dass die im Verbraucherschutzrecht der Union verankerten Verbraucherrechte auf den Vertrag keine Anwendung finden; d) gegebenenfalls wie die sich aus dem Vertrag ergebenden Verpflichtungen zwischen dem Dritten, der die Waren, Dienstleistungen oder digitalen Inhalte anbietet, und dem Anbieter des Online-Marktplatzes aufgeteilt werden, wobei diese Information die Verantwortung, die der Anbieter des Online-Marktplatzes oder der dritte Unternehmer in Bezug auf den Vertrag im Rahmen anderer Vorschriften des Unionsrechts oder des nationalen Rechts hat, nicht berührt.\n\n(2) Unbeschadet der Richtlinie 2000/31/EG hindert dieser Artikel die Mitgliedstaaten nicht daran, zusätzliche Informationspflichten für Anbieter von Online-Marktplätzen vorzusehen. Diese Bestimmungen müssen verhältnismäßig, nicht diskriminierend und aus Gründen des Verbraucherschutzes gerechtfertigt sein.\n\n---\n\n[S4] General Product Safety Regulation | Document L01 | Article 16 | Artikel 16 | CELEX 02023R0988-20260529 | Consolidated version 2026-05-29\n(1) Ein unter diese Verordnung fallendes Produkt darf nicht in Verkehr gebracht werden, es sei denn, es gibt einen in der Union niedergelassenen Wirtschaftsakteur, der in Bezug auf jenes Produkt für die in Artikel 4 Absatz 3 der Verordnung (EU) 2019/1020 genannten Aufgaben verantwortlich ist. Artikel 4 Absätze 2 und 3 jener Verordnung findet auf Produkte Anwendung, die unter die vorliegende Verordnung fallen. Für die Zwecke der vorliegenden Verordnung sind Bezugnahmen auf „Harmonisierungsrechtsvorschriften der Union“ und „anwendbare Harmonisierungsrechtsvorschriften der Union“ in Artikel 4 Absatz 3 jener Verordnung als „die vorliegende Verordnung“ zu verstehen.\n\n(2) Unbeschadet jeglicher Pflichten der Wirtschaftsakteure nach der vorliegenden Verordnung überprüft der Wirtschaftsakteur nach Absatz 1 des vorliegenden Artikels, zusätzlich zu den Aufgaben nach Artikel 4 Absatz 3 der Verordnung (EU) 2019/1020 und um die Sicherheit des Produkts zu gewährleisten, für das er verantwortlich ist, sofern dies angesichts der möglicherweise mit einem Produkt verbundenen Risiken angemessen ist, regelmäßig, a) dass das Produkt den technischen Unterlagen nach Artikel 9 Absatz 2 der vorliegenden Verordnung entspricht; b) dass das Produkt den Anforderungen nach Artikel 9 Absätze 5, 6 und 7 dieser Verordnung entspricht.\n\nDer Wirtschaftsakteur nach Absatz 1 des vorliegenden Artikels stellt auf Verlangen der Marktüberwachungsbehörden dokumentierte Nachweise über die durchgeführten Überprüfungen bereit.\n\n(3) Auf dem Produkt oder auf seiner Verpackung, auf dem Paket oder in einer Begleitunterlage werden der Name, der eingetragene Handelsname oder die eingetragene Handelsmarke und die Kontaktdaten, einschließlich der Postanschrift und der ►C1 elekronische Adresse ◄ , des Wirtschaftsakteurs nach Absatz 1 angegeben.\n\n---\n\n[S5] General Product Safety Regulation | Document L01 | Article 21 | Artikel 21 | CELEX 02023R0988-20260529 | Consolidated version 2026-05-29\nUnbeschadet des Artikels 9 Absätze 5, 6 und 7, des Artikels 11 Absatz 3 und des Artikels 16 Absatz 3 sowie der einschlägigen Bestimmungen der Harmonisierungsrechtsvorschriften der Union können die Wirtschaftsakteure die in jenen Bestimmungen genannten Informationen zusätzlich in digitaler Form mittels elektronischer technischer Lösungen bereitstellen, die auf dem Produkt oder, wenn dies nicht möglich ist, auf seiner Verpackung oder in einer dem Produkt beigefügten Unterlage deutlich sichtbar sind. Diese Informationen werden in einer Sprache, die für Verbraucher leicht verständlich ist und die der Mitgliedstaat festlegt, in dem das Produkt auf dem Markt bereitgestellt wird, verfasst, auch in für Menschen mit Behinderungen zugänglichen Formaten.",
+      "context_tokens": 2368,
+      "raw_generated_answer": "Das Onlineangebot muss gemäß der GPSR folgende Produktinformationen und Angaben zu Wirtschaftsakteuren anzeigen:\n\n- Den Namen, den eingetragenen Handelsnamen oder die eingetragene Handelsmarke des Herstellers sowie die Postanschrift und die elektronische Adresse, unter denen er kontaktiert werden kann [S1].  \n- Falls der Hersteller nicht in der Union niedergelassen ist, den Namen, die Postanschrift und die elektronische Adresse der verantwortlichen Person im Sinne von Artikel 16 Absatz 1 der GPSR oder Artikel 4 Absatz 1 der Verordnung (EU) 2019/1020 [S1].  \n- Angaben, die die Identifizierung des Produkts ermöglichen, einschließlich einer Abbildung des Produkts, seiner Art und sonstiger Produktidentifikatoren [S1].  \n- Eventuelle Warnhinweise oder Sicherheitsinformationen, die gemäß der GPSR oder den anwendbaren Harmonisierungsrechtsvorschriften der Union in einer für die Verbraucher leicht verständlichen Sprache, die der Mitgliedstaat festlegt, auf dem Produkt oder in einer Begleitunterlage beizufügen sind [S1].  \n\nZusätzlich müssen bei Angeboten über Online-Marktplätze die Informationen gemäß [S2] bereitgestellt werden, wobei die Angaben zu Hersteller und verantwortlicher Person sowie die Identifizierung des Produkts in der Produktliste leicht zugänglich sein müssen.",
+      "raw_message_content": "Das Onlineangebot muss gemäß der GPSR folgende Produktinformationen und Angaben zu Wirtschaftsakteuren anzeigen:\n\n- Den Namen, den eingetragenen Handelsnamen oder die eingetragene Handelsmarke des Herstellers sowie die Postanschrift und die elektronische Adresse, unter denen er kontaktiert werden kann [S1].  \n- Falls der Hersteller nicht in der Union niedergelassen ist, den Namen, die Postanschrift und die elektronische Adresse der verantwortlichen Person im Sinne von Artikel 16 Absatz 1 der GPSR oder Artikel 4 Absatz 1 der Verordnung (EU) 2019/1020 [S1].  \n- Angaben, die die Identifizierung des Produkts ermöglichen, einschließlich einer Abbildung des Produkts, seiner Art und sonstiger Produktidentifikatoren [S1].  \n- Eventuelle Warnhinweise oder Sicherheitsinformationen, die gemäß der GPSR oder den anwendbaren Harmonisierungsrechtsvorschriften der Union in einer für die Verbraucher leicht verständlichen Sprache, die der Mitgliedstaat festlegt, auf dem Produkt oder in einer Begleitunterlage beizufügen sind [S1].  \n\nZusätzlich müssen bei Angeboten über Online-Marktplätze die Informationen gemäß [S2] bereitgestellt werden, wobei die Angaben zu Hersteller und verantwortlicher Person sowie die Identifizierung des Produkts in der Produktliste leicht zugänglich sein müssen.",
+      "generation_payload": {
+        "model": "qwen3-8b",
+        "messages": [
+          {
+            "role": "system",
+            "content": "You are a careful EU legislation information assistant. Answer in German, only using the supplied legal evidence. Give a concise answer to the actual question, not a catalogue of unrelated duties. Cite every legal proposition with its supporting source marker, e.g. [S1]. Use only markers supplied in the evidence. Do not write a Sources section. To avoid confusing a source provision with its internal cross-references, DO NOT WRITE ARTICLE NUMBERS in the answer body. Use the source markers alone; the application will add the exact article numbers and official URLs. Never cite a source for a rule it merely cross-refers to without supplying that rule. Preserve ALL material qualifications: where appropriate, as applicable, impossibility, disproportionate costs, minor defects, exceptions and once-only limits. A conditional duty must remain conditional in your answer. When applying a time limit, distinguish its triggering event from other dates, compare elapsed time with the stated period, and check that your conclusion agrees with that comparison. Do not add an unasked time limit or an extension unless its conditions and exceptions are also supported and explained. Attribute duties to the right actor. Distinguish withdrawal from statutory conformity remedies and voluntary guarantees. If the evidence is incomplete, explicitly say which conclusion cannot be established. State directive-level rules as directive-level information; do not claim complete German national-law advice. Do not invent order data, dates or refund decisions. This is legal information, not legal advice."
+          },
+          {
+            "role": "user",
+            "content": "QUESTION:\nWir verkaufen gewöhnliche Handyhüllen ohne Elektronik über unseren eigenen Onlineshop an Verbraucher in Deutschland. Der Hersteller sitzt außerhalb der EU. Welche Produktinformationen und Angaben zu Wirtschaftsakteuren muss das Onlineangebot nach der GPSR anzeigen?\n\nRETRIEVED LEGAL EVIDENCE:\n[S1] General Product Safety Regulation | Document L01 | Article 19 | Artikel 19 | CELEX 02023R0988-20260529 | Consolidated version 2026-05-29\nStellt ein Wirtschaftsakteur Produkte online oder über eine andere Form des Fernabsatzes auf dem Markt bereit, so muss das Angebot dieser Produkte mindestens die folgenden eindeutigen und gut sichtbaren Angaben enthalten:\n\nden Namen, den eingetragenen Handelsnamen oder die eingetragene Handelsmarke des Herstellers sowie die Postanschrift und die ►C1 elekronische Adresse ◄ , unter denen er kontaktiert werden kann,\n\nfalls der Hersteller nicht in der Union niedergelassen ist: den Namen, die Postanschrift und die ►C1 elekronische Adresse ◄ der verantwortlichen Person im Sinne des Artikels 16 Absatz 1 dieser Verordnung oder des Artikels 4 Absatz 1 der Verordnung (EU) 2019/1020,\n\nAngaben, die die Identifizierung des Produkts ermöglichen, einschließlich einer Abbildung des Produkts, seiner Art und sonstiger Produktidentifikatoren, und\n\netwaige Warnhinweise oder Sicherheitsinformationen, die gemäß dieser Verordnung oder den anwendbaren Harmonisierungsrechtsvorschriften der Union in einer Sprache, die für die Verbraucher leicht verständlich ist und die der Mitgliedstaat festlegt, in dem das Produkt auf dem Markt bereitgestellt wird, auf dem Produkt oder auf der Verpackung anzubringen oder in einer Begleitunterlage beizufügen sind.\n\n---\n\n[S2] General Product Safety Regulation | Document L01 | Article 22 | Artikel 22 | CELEX 02023R0988-20260529 | Consolidated version 2026-05-29\nRETRIEVED EXCERPT:\n(9) Um den Anforderungen des Artikels 31 Absätze 1 und 2 der Verordnung (EU) 2022/2065 hinsichtlich Informationen über die Produktsicherheit nachzukommen, gestalten und strukturieren die Anbieter von Online-Marktplätzen ihre Online-Schnittstelle so, dass Unternehmer, die das Produkt anbieten, für jedes angebotene Produkt mindestens die folgenden Informationen bereitstellen können und dass sichergestellt ist, dass die Informationen den Verbrauchern in der Produktliste angezeigt werden oder auf andere Weise leicht zugänglich sind: a) den Namen, den eingetragenen Handelsnamen oder die eingetragene Handelsmarke des Herstellers sowie die Postanschrift und die ►C1 elekronische Adresse ◄ , unter denen der Hersteller kontaktiert werden kann, b) falls der Hersteller nicht in der Union niedergelassen ist: den Namen, die Postanschrift und die ►C1 elekronische Adresse ◄ der verantwortlichen Person im Sinne des Artikels 16 Absatz 1 dieser Verordnung oder des Artikels 4 Absatz 1 der Verordnung (EU) 2019/1020, c) Angaben, die die Identifizierung des Produkts ermöglichen, einschließlich einer Abbildung des Produkts, seiner Art und sonstiger Produktidentifikatoren, und d) etwaige Warnhinweise oder Sicherheitsinformationen, die gemäß dieser Verordnung oder den anwendbaren Harmonisierungsrechtsvorschriften der Union in einer Sprache, die für die Verbraucher leicht verständlich ist und die der Mitgliedstaat festlegt, in dem das Produkt auf dem Markt bereitgestellt wird, auf dem Produkt anzubringen oder ihm beizufügen sind.\n\n---\n\n[S3] Consumer Rights Directive | Document L02 | Article 6a | Artikel 6a | CELEX 02011L0083-20260927 | Consolidated version 2026-09-27\n(1) Bevor ein Verbraucher durch einen Fernabsatzvertrag oder ein entsprechendes Vertragsangebot auf einem Online-Marktplatz gebunden ist, informiert der Anbieter des Online-Marktplatzes den Verbraucher, unbeschadet der Richtlinie 2005/29/EG, in klarer, verständlicher und in einer den benutzten Fernkommunikationsmitteln angepassten Weise über Folgendes: a) allgemeine Informationen, die die Hauptparameter zur Festlegung des Rankings der Angebote gemäß der Definition in Artikel 2 Absatz 1 Buchstabe m der Richtlinie 2005/29/EG, die dem Verbraucher als Ergebnis seiner Suchanfrage auf dem Online-Marktplatz präsentiert werden, sowie die relative Gewichtung dieser Parameter im Vergleich zu anderen Parametern betreffen und die in einem bestimmten Bereich der Online-Benutzeroberfläche zur Verfügung gestellt werden, der von der Seite, auf der die Angebote angezeigt werden, unmittelbar und leicht zugänglich ist; b) ob es sich bei dem Dritten, der die Waren, Dienstleistungen oder digitalen Inhalte anbietet, um einen Unternehmer handelt oder nicht, auf der Grundlage der Erklärung dieses Dritten gegenüber dem Anbieter des Online-Marktplatzes; c) sofern der Dritte, der die Waren, Dienstleistungen oder digitalen Inhalte anbietet, kein Unternehmer ist, dass die im Verbraucherschutzrecht der Union verankerten Verbraucherrechte auf den Vertrag keine Anwendung finden; d) gegebenenfalls wie die sich aus dem Vertrag ergebenden Verpflichtungen zwischen dem Dritten, der die Waren, Dienstleistungen oder digitalen Inhalte anbietet, und dem Anbieter des Online-Marktplatzes aufgeteilt werden, wobei diese Information die Verantwortung, die der Anbieter des Online-Marktplatzes oder der dritte Unternehmer in Bezug auf den Vertrag im Rahmen anderer Vorschriften des Unionsrechts oder des nationalen Rechts hat, nicht berührt.\n\n(2) Unbeschadet der Richtlinie 2000/31/EG hindert dieser Artikel die Mitgliedstaaten nicht daran, zusätzliche Informationspflichten für Anbieter von Online-Marktplätzen vorzusehen. Diese Bestimmungen müssen verhältnismäßig, nicht diskriminierend und aus Gründen des Verbraucherschutzes gerechtfertigt sein.\n\n---\n\n[S4] General Product Safety Regulation | Document L01 | Article 16 | Artikel 16 | CELEX 02023R0988-20260529 | Consolidated version 2026-05-29\n(1) Ein unter diese Verordnung fallendes Produkt darf nicht in Verkehr gebracht werden, es sei denn, es gibt einen in der Union niedergelassenen Wirtschaftsakteur, der in Bezug auf jenes Produkt für die in Artikel 4 Absatz 3 der Verordnung (EU) 2019/1020 genannten Aufgaben verantwortlich ist. Artikel 4 Absätze 2 und 3 jener Verordnung findet auf Produkte Anwendung, die unter die vorliegende Verordnung fallen. Für die Zwecke der vorliegenden Verordnung sind Bezugnahmen auf „Harmonisierungsrechtsvorschriften der Union“ und „anwendbare Harmonisierungsrechtsvorschriften der Union“ in Artikel 4 Absatz 3 jener Verordnung als „die vorliegende Verordnung“ zu verstehen.\n\n(2) Unbeschadet jeglicher Pflichten der Wirtschaftsakteure nach der vorliegenden Verordnung überprüft der Wirtschaftsakteur nach Absatz 1 des vorliegenden Artikels, zusätzlich zu den Aufgaben nach Artikel 4 Absatz 3 der Verordnung (EU) 2019/1020 und um die Sicherheit des Produkts zu gewährleisten, für das er verantwortlich ist, sofern dies angesichts der möglicherweise mit einem Produkt verbundenen Risiken angemessen ist, regelmäßig, a) dass das Produkt den technischen Unterlagen nach Artikel 9 Absatz 2 der vorliegenden Verordnung entspricht; b) dass das Produkt den Anforderungen nach Artikel 9 Absätze 5, 6 und 7 dieser Verordnung entspricht.\n\nDer Wirtschaftsakteur nach Absatz 1 des vorliegenden Artikels stellt auf Verlangen der Marktüberwachungsbehörden dokumentierte Nachweise über die durchgeführten Überprüfungen bereit.\n\n(3) Auf dem Produkt oder auf seiner Verpackung, auf dem Paket oder in einer Begleitunterlage werden der Name, der eingetragene Handelsname oder die eingetragene Handelsmarke und die Kontaktdaten, einschließlich der Postanschrift und der ►C1 elekronische Adresse ◄ , des Wirtschaftsakteurs nach Absatz 1 angegeben.\n\n---\n\n[S5] General Product Safety Regulation | Document L01 | Article 21 | Artikel 21 | CELEX 02023R0988-20260529 | Consolidated version 2026-05-29\nUnbeschadet des Artikels 9 Absätze 5, 6 und 7, des Artikels 11 Absatz 3 und des Artikels 16 Absatz 3 sowie der einschlägigen Bestimmungen der Harmonisierungsrechtsvorschriften der Union können die Wirtschaftsakteure die in jenen Bestimmungen genannten Informationen zusätzlich in digitaler Form mittels elektronischer technischer Lösungen bereitstellen, die auf dem Produkt oder, wenn dies nicht möglich ist, auf seiner Verpackung oder in einer dem Produkt beigefügten Unterlage deutlich sichtbar sind. Diese Informationen werden in einer Sprache, die für Verbraucher leicht verständlich ist und die der Mitgliedstaat festlegt, in dem das Produkt auf dem Markt bereitgestellt wird, verfasst, auch in für Menschen mit Behinderungen zugänglichen Formaten.\n\nAnswer the question concisely and precisely. Cite each material legal claim."
+          }
+        ],
+        "temperature": 0.1,
+        "max_tokens": 700,
+        "stream": false,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        }
+      },
+      "validation_error_locations": [
+        {
+          "type": "unanchored_article_reference",
+          "mentioned_article_number": "16",
+          "matched_text": "Artikel 16",
+          "spans": [
+            [
+              473,
+              483
+            ]
+          ]
+        },
+        {
+          "type": "unanchored_article_reference",
+          "mentioned_article_number": "4",
+          "matched_text": "Artikel 4",
+          "spans": [
+            [
+              507,
+              516
+            ]
+          ]
+        }
+      ],
+      "handoff_text_only": true
+    },
+    "citation_validation": {
+      "valid": false,
+      "errors": [
+        {
+          "type": "unanchored_article_reference",
+          "mentioned_article_number": "16",
+          "matched_text": "Artikel 16"
+        },
+        {
+          "type": "unanchored_article_reference",
+          "mentioned_article_number": "4",
+          "matched_text": "Artikel 4"
+        }
+      ],
+      "checked_pairs": [],
+      "cross_reference_checks": [],
+      "unknown_source_ids": [],
+      "has_citations": true,
+      "accepted": false
+    },
+    "retrieval": {
+      "candidate_chunks": 20,
+      "retrieved_articles": 5,
+      "evidence_articles": 5,
+      "context_tokens": 2368,
+      "context_token_budget": 2400,
+      "article_coverage": [
+        {
+          "source_id": "S1",
+          "article_id": "art_19",
+          "coverage": "full_retrieved_article",
+          "chunk_ids": [
+            "DE_L01_art_19_001"
+          ]
+        },
+        {
+          "source_id": "S2",
+          "article_id": "art_22",
+          "coverage": "best_matching_chunk_excerpt",
+          "chunk_ids": [
+            "DE_L01_art_22_005"
+          ]
+        },
+        {
+          "source_id": "S3",
+          "article_id": "art_6a",
+          "coverage": "full_retrieved_article",
+          "chunk_ids": [
+            "DE_L02_art_6a_001",
+            "DE_L02_art_6a_002"
+          ]
+        },
+        {
+          "source_id": "S4",
+          "article_id": "art_16",
+          "coverage": "full_retrieved_article",
+          "chunk_ids": [
+            "DE_L01_art_16_001",
+            "DE_L01_art_16_002"
+          ]
+        },
+        {
+          "source_id": "S5",
+          "article_id": "art_21",
+          "coverage": "full_retrieved_article",
+          "chunk_ids": [
+            "DE_L01_art_21_001"
+          ]
+        }
+      ]
+    },
+    "generation": {
+      "model": "qwen3-8b",
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 2773,
+        "total_tokens": 3113,
+        "completion_tokens": 340,
+        "completion_tokens_details": null
+      },
+      "thinking_disabled": true,
+      "output_truncated": false
+    }
+  },
+  "latency_seconds": 8.877871706150472,
+  "finished_utc": "2026-12-02T01:18:28.439064+00:00"
+}

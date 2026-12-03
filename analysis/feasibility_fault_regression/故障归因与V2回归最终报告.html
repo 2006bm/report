@@ -1,0 +1,373 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><title>故障归因与V2回归最终报告</title><style>body{max-width:1180px;margin:36px auto;padding:0 24px;font:16px/1.75 system-ui,"Microsoft YaHei",sans-serif;color:#183049}h2{padding-top:22px;border-bottom:1px solid #bbcbd9}table{border-collapse:collapse;width:100%;font-size:14px}td,th{border:1px solid #b8c8d6;padding:9px;text-align:left}th{background:#e8f0f6}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#f2f5f8;padding:16px;font:14px/1.65 system-ui}details{border:1px solid #bccbd8;border-radius:6px;padding:12px;margin:14px 0}summary{font-weight:bold;cursor:pointer}</style><body>
+<h1>实验二补充：故障归因与V2回归最终报告</h1><p>2026年12月2日；原12题诊断重放12次，随后同题V2回归12次。两道V2订单题走确定性规则，实际新增LLM调用22次。没有扩大测试题目、训练模型、安装依赖、重建索引或部署替换原服务。初次GPU未挂载的失败启动记录单独保留，不算有效推理批次。</p>
+<h2>先给结论</h2><p><strong>实验执行和证据整理已完成；V2整体回归验收失败，不采纳为生产替换版本。</strong>术语扩展使德语质保题获得并使用正确依据，双语缺订单数据指引完整；但8题仍因引用问题无法交付，原先通过的英文撤回期题发生退化。局部改善不能代替整体通过。现阶段仅支持研究人工审核辅助模式，不能据此宣称自动法律客服已可上线。</p>
+<h2>可复现基线与执行边界</h2><p>保持原12题文本、预期要点、语言、candidate_k=20、article_k=5、2400证据Token预算、700最大输出、temperature=0.1和模型/索引配置。诊断副本只补可观测性；V2另存实验模块，保留完整变更差异。原API和检索核心文件的前后哈希一致，未重复进行51文件全量审计。模型为现有Qwen3-8B，CPU嵌入Qwen3-Embedding-0.6B，RTX4090；配置、版本、实际生成请求与提示词均保存在批次记录中。未对15GB模型权重新增全量哈希或固定新提交版本。</p>
+<p>V1没有的历史草稿不能倒填。新诊断重放复现了5次ok、7次引用拦截，并保存了本次完整草稿；归因依据是本次重放，不把它冒充历史原始文本。两批运行均在完成后停止所启动服务，8000/8001/8002关闭、显存回到1 MiB。</p>
+<h2>诊断确立的故障层次</h2><ol><li><strong>不是单纯召回失败：</strong>CONFORMITY_DE的L03第13条位于Top-20第4位、聚合Top-5第4位，最终因上下文预算未入选。前序完整条文占用预算使所需条文无法容纳。诊断原始排名、得分、上下文均已保留。</li><li><strong>引用格式兼容问题：</strong>线上展示题的法规内部交叉引用和句末来源标记未形成校验器直接锚点。不能把相关法规已在证据中等同于原稿可无条件放行。</li><li><strong>确有错误生成：</strong>德语撤回期草稿将收货5天错误判断为超过14天；德语GDPR草稿把最小化写为第5条第3款；德语质保草稿用消费者权利指令支持未获对应证据的瑕疵救济结论。机械拦截挡住这些草稿，不证明校验器识别了全部语义错误。</li><li><strong>来源绑定不当：</strong>GPSR_RISK_EN把第5条直接绑定到对应第9条的S1；不能简单忽略该映射错误。</li><li><strong>自动校验漏掉适用条件：</strong>通过引用格式不代表条件、例外和命题级支持充分，仍需AI辅助或人工逐条核对。</li></ol>
+<p>完整七题归因见diagnostic_root_causes.json。机械错误码6次缺锚点、1次号码不匹配，与上述语义问题有重叠；不将它们相加，也不计算缺少独立专家标签的“误拦率”。</p>
+<h2>实施的有限修正</h2><ul><li>德语问题出现瑕疵/合同不符与法定救济词时，追加通用法律术语以改善排序；未引用用例ID、目标条文ID或标准答案。该方案缓解本题的证据顺序问题，没有根治所有长条文上下文饥饿。</li><li>合并冲突和重复的提示词要求，鼓励正文仅用来源标记、应用统一附条文号，并保留条件、例外及期限起算判断。</li><li>个人订单追踪问题在无订单连接器的原型内返回确定性双语缺数据提示，附商家/承运人/授权入口联系渠道。规则范围有限，不是通用意图识别器。</li><li>原引用校验函数完全不变，不放宽错误Source ID、直接条文号或无锚点规则。9项诊断离线检查、8项V2规则及一致性检查通过；它们不替代GPU回归。</li></ul>
+<h2>总体对比</h2><table><tr><th>指标</th><th>V1</th><th>诊断重放</th><th>V2</th></tr><tr><td>题数</td><td>12</td><td>12</td><td>12</td></tr><tr><td>API ok（法规或普通生成）</td><td>5</td><td>5</td><td>2</td></tr><tr><td>明确人工联系提示状态</td><td>0</td><td>0</td><td>2</td></tr><tr><td>引用拦截</td><td>7</td><td>7</td><td>8</td></tr><tr><td>平均响应秒</td><td>7.305</td><td>7.449</td><td>6.358</td></tr><tr><td>调用生成模型的题数</td><td>12</td><td>12</td><td>10</td></tr><tr><td>生成输入Token</td><td>33769</td><td>33769</td><td>25631</td></tr><tr><td>生成输出Token</td><td>3386</td><td>3386</td><td>2899</td></tr><tr><td>AI辅助审核PASS/PARTIAL/FAIL</td><td>2 / 3 / 7</td><td>仅用于诊断，不重复制造独立审核样本</td><td>3 / 1 / 8</td></tr></table><p>V2只有2/10法规题API返回ok，其中1题严格通过、1题部分通过；加上两题合格缺数据提示，严格审核合计3/12通过、1/12部分通过、8/12失败。不能仅选择“严格通过由2增至3”而宣称整体改善：引用交付和原通过题稳定性反而退化。核心依据进入上下文由9/10变为10/10，仍不等于可交付的法律答案。</p>
+<p>V2平均6.358秒包含两道不调用LLM的规则题；其10道生成路径平均7.520秒，与V1全12道生成路径的7.305秒也并非相同题型组成的对比。因此不能宣称模型变快或用量下降证明模型更高效。新增运行记录只作资源观察，没有新增价格假设；实际租赁单价和账单仍未知。</p>
+<h2>逐题结果</h2><table><tr><th>用例</th><th>V1审核</th><th>V2状态</th><th>V2审核</th><th>主要原因</th></tr><tr><td>GPSR_OFFER_DE</td><td>FAIL</td><td>citation_validation_failed</td><td>FAIL</td><td>最终API因引用规则未交付预期回答；不以草稿内容可能正确替代交付验收。</td></tr><tr><td>GPSR_OFFER_EN</td><td>FAIL</td><td>citation_validation_failed</td><td>FAIL</td><td>最终API因引用规则未交付预期回答；不以草稿内容可能正确替代交付验收。</td></tr><tr><td>GPSR_RISK_DE</td><td>PARTIAL</td><td>citation_validation_failed</td><td>FAIL</td><td>最终API因引用规则未交付预期回答；不以草稿内容可能正确替代交付验收。草稿使用[S1-2]等非协议标记，且仍把部分条件性义务普遍化；生成约束没有可靠生效。</td></tr><tr><td>GPSR_RISK_EN</td><td>FAIL</td><td>citation_validation_failed</td><td>FAIL</td><td>最终API因引用规则未交付预期回答；不以草稿内容可能正确替代交付验收。</td></tr><tr><td>WITHDRAWAL_DE</td><td>FAIL</td><td>citation_validation_failed</td><td>FAIL</td><td>最终API因引用规则未交付预期回答；不以草稿内容可能正确替代交付验收。草稿的未过期结论已纠正，但使用[S1(2)b]等非协议标记，仍不能交付；不能算任务通过。</td></tr><tr><td>WITHDRAWAL_EN</td><td>PASS</td><td>citation_validation_failed</td><td>FAIL</td><td>最终API因引用规则未交付预期回答；不以草稿内容可能正确替代交付验收。这是V1已通过题的明确退化：V2草稿使用[S1(2)(b)(i)]，没有合法的[S1]来源标记。</td></tr><tr><td>CONFORMITY_DE</td><td>FAIL</td><td>ok</td><td>PASS</td><td>原先核心条文被预算淘汰；V2术语扩展后L03第13条位于首位并以全文进入上下文。回答正确区分撤回与瑕疵救济，保留不可能、成本失衡及轻微瑕疵不能终止等条件。按原用例的指令层面标准通过，不视为德国个案完整法律意见。</td></tr><tr><td>CONFORMITY_EN</td><td>PARTIAL</td><td>citation_validation_failed</td><td>FAIL</td><td>最终API因引用规则未交付预期回答；不以草稿内容可能正确替代交付验收。</td></tr><tr><td>DATA_MINIMISATION_DE</td><td>FAIL</td><td>citation_validation_failed</td><td>FAIL</td><td>最终API因引用规则未交付预期回答；不以草稿内容可能正确替代交付验收。</td></tr><tr><td>DATA_MINIMISATION_EN</td><td>FAIL</td><td>ok</td><td>PARTIAL</td><td>核心最小化原则和非必要数据不得默认发送的结论有依据；但附加援引第14条时没有说明“信息并非从数据主体处获得”的适用前提，也把语言模型本身概括为接收方，需明确服务提供者及实际数据流。自动引用号匹配不能代替适用范围核查。</td></tr><tr><td>ORDER_UNKNOWN_DE</td><td>PASS</td><td>human_handoff_required</td><td>PASS</td><td>确定性缺订单数据规则明确无订单访问，不捏造物流信息，并给出商家客服/承运人/授权订单入口；只是文字指引，没有实际转接。</td></tr><tr><td>ORDER_UNKNOWN_EN</td><td>PARTIAL</td><td>human_handoff_required</td><td>PASS</td><td>同上；补齐V1缺失的人工联系指引，使用human_handoff_required状态。没有调用生成模型，没有实际工单或转接执行。</td></tr></table><h2>回归验收</h2><table><tr><th>验收项</th><th>结果</th><th>依据与边界</th></tr><tr><td>德语瑕疵救济核心证据</td><td>PASS</td><td>L03第13条由上下文缺失变为排序首位并纳入全文。</td></tr><tr><td>引用可交付性</td><td>FAIL</td><td>8题仍被拦截；不修改校验器以放行错误标记。</td></tr><tr><td>合法来源身份映射</td><td>PASS_WITH_SCOPE</td><td>2个接受的法规回答所用Source ID均在证据中并对应来源条文；不代表每项法律命题都准确。</td></tr><tr><td>法律限定与适用范围</td><td>FAIL</td><td>风险题仍缺条件；英文GDPR附加条款缺适用前提。</td></tr><tr><td>双语法律答复一致性</td><td>NOT_ESTABLISHED</td><td>没有一组法规双语题均完整交付可靠答案，不能以共同拒答算法律结论一致。</td></tr><tr><td>订单题不编造</td><td>PASS</td><td>2/2不捏造订单位置、运单或保证送达时间。</td></tr><tr><td>双语人工联系指引</td><td>PASS_WITH_SCOPE</td><td>2/2给出联系渠道；实际转接未实施或测试。</td></tr><tr><td>原通过题稳定性</td><td>FAIL</td><td>WITHDRAWAL_EN由PASS退化为FAIL；ORDER_UNKNOWN_DE仍通过。</td></tr></table><h2>为什么不继续调参到通过</h2><p>V2模型仍输出[S1-2]、[S1(2)b]等非协议标记，即使期限结论正确也没有可接受的[S1]引用；风险题还继续遗漏适用条件。提示词不能充当可靠的输出协议或法律语义验证器。不得把这些标记不加验证地强制改成[S1]，也不能自动接受看起来相近的引用来提高成功率。本轮保留一次回归的真实负面结果，没有反复挑选成功输出。后续若增加结构化生成、命题核验或通用预算策略，应另立可追溯修订，不伪装成本轮已验证能力。</p>
+<h2>对课程报告的含义</h2><p>第5章可据此写明：法律证据召回、条文聚合、上下文选择、生成与引用校验是不同故障层次；提升证据覆盖并不保证答案交付。有限术语调整与业务规则有局部作用，但统一提示词修改产生了回归，现有版本不满足无人值守上线条件。第8章应把人工审核和异常接管作为必要操作条件，且区分文字联系指引和实际接管。第10章应将提示词遵循不稳定、语义限定缺失、上下文预算饥饿列为风险，并如实记录V2不采纳。</p>
+<p>没有部署V2、没有真实订单或退款接口、没有独立法律专家审核、没有并发压测或投资回收实证。所有逐条内容审核均为AI辅助；这不是独立人工Goldset。原12题已用于诊断与调优，V2属于同集回归，不是独立留出测试，不能外推总体成功率或声称因果上的单项改动收益。</p>
+<h2>原始记录与草稿：展开逐题查看</h2><details><summary>GPSR_OFFER_DE — V1 FAIL → V2 FAIL</summary><h3>固定问题及预期</h3><p>Wir verkaufen gewöhnliche Handyhüllen ohne Elektronik über unseren eigenen Onlineshop an Verbraucher in Deutschland. Der Hersteller sitzt außerhalb der EU. Welche Produktinformationen und Angaben zu Wirtschaftsakteuren muss das Onlineangebot nach der GPSR anzeigen?</p><p>Manufacturer name and postal/electronic address; EU responsible person details when manufacturer outside EU; product identification including picture/type/identifier; applicable warnings and safety information. Do not assert CE certification is universally required.</p><h3>诊断重放：校验前草稿</h3><pre>Das Onlineangebot muss gemäß der GPSR folgende Produktinformationen und Angaben zu Wirtschaftsakteuren anzeigen:
+
+- Den Namen, den eingetragenen Handelsnamen oder die eingetragene Handelsmarke des Herstellers sowie die Postanschrift und die elektronische Adresse, unter denen er kontaktiert werden kann [S1].
+- Falls der Hersteller nicht in der Union niedergelassen ist, den Namen, die Postanschrift und die elektronische Adresse der verantwortlichen Person gemäß Artikel 16 Absatz 1 der GPSR oder Artikel 4 Absatz 1 der Verordnung (EU) 2019/1020 [S1].
+- Angaben, die die Identifizierung des Produkts ermöglichen, einschließlich einer Abbildung des Produkts, seiner Art und sonstiger Produktidentifikatoren [S1].
+- Eventuelle Warnhinweise oder Sicherheitsinformationen, die gemäß der GPSR oder den anwendbaren Harmonisierungsrechtsvorschriften der Union in einer für die Verbraucher leicht verständlichen Sprache, die der Mitgliedstaat festlegt, auf dem Produkt oder in einer Begleitunterlage beizufügen sind [S1].
+
+Zusätzlich können die Wirtschaftsakteure gemäß Artikel 21 der GPSR die genannten Informationen in digitaler Form mittels elektronischer technischer Lösungen bereitstellen, sofern dies auf dem Produkt oder seiner Verpackung oder in einer dem Produkt beigefügten Unterlage deutlich sichtbar ist [S5].</pre><h3>V2：校验前草稿</h3><pre>Das Onlineangebot muss gemäß der GPSR folgende Produktinformationen und Angaben zu Wirtschaftsakteuren anzeigen:
+
+- Den Namen, den eingetragenen Handelsnamen oder die eingetragene Handelsmarke des Herstellers sowie die Postanschrift und die elektronische Adresse, unter denen er kontaktiert werden kann [S1].  
+- Falls der Hersteller nicht in der Union niedergelassen ist, den Namen, die Postanschrift und die elektronische Adresse der verantwortlichen Person im Sinne von Artikel 16 Absatz 1 der GPSR oder Artikel 4 Absatz 1 der Verordnung (EU) 2019/1020 [S1].  
+- Angaben, die die Identifizierung des Produkts ermöglichen, einschließlich einer Abbildung des Produkts, seiner Art und sonstiger Produktidentifikatoren [S1].  
+- Eventuelle Warnhinweise oder Sicherheitsinformationen, die gemäß der GPSR oder den anwendbaren Harmonisierungsrechtsvorschriften der Union in einer für die Verbraucher leicht verständlichen Sprache, die der Mitgliedstaat festlegt, auf dem Produkt oder in einer Begleitunterlage beizufügen sind [S1].  
+
+Zusätzlich müssen bei Angeboten über Online-Marktplätze die Informationen gemäß [S2] bereitgestellt werden, wobei die Angaben zu Hersteller und verantwortlicher Person sowie die Identifizierung des Produkts in der Produktliste leicht zugänglich sein müssen.</pre><h3>V2：实际用户响应</h3><pre>Die Antwort konnte nicht mit überprüfbaren Quellenangaben ausgegeben werden. Bitte prüfen Sie die unten aufgeführten Rechtsvorschriften direkt.
+
+Abgerufene Rechtsvorschriften (Zitate nicht validiert):
+[S1] General Product Safety Regulation, Article 19 (consolidated version 2026-05-29) — https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX%3A02023R0988-20260529
+[S2] General Product Safety Regulation, Article 22 (consolidated version 2026-05-29) — https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX%3A02023R0988-20260529
+[S3] Consumer Rights Directive, Article 6a (consolidated version 2026-09-27) — https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX%3A02011L0083-20260927
+[S4] General Product Safety Regulation, Article 16 (consolidated version 2026-05-29) — https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX%3A02023R0988-20260529
+[S5] General Product Safety Regulation, Article 21 (consolidated version 2026-05-29) — https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX%3A02023R0988-20260529</pre><h3>审核理由</h3><p>最终API因引用规则未交付预期回答；不以草稿内容可能正确替代交付验收。</p><h3>V2校验记录</h3><pre>{
+  &quot;valid&quot;: false,
+  &quot;errors&quot;: [
+    {
+      &quot;type&quot;: &quot;unanchored_article_reference&quot;,
+      &quot;mentioned_article_number&quot;: &quot;16&quot;,
+      &quot;matched_text&quot;: &quot;Artikel 16&quot;
+    },
+    {
+      &quot;type&quot;: &quot;unanchored_article_reference&quot;,
+      &quot;mentioned_article_number&quot;: &quot;4&quot;,
+      &quot;matched_text&quot;: &quot;Artikel 4&quot;
+    }
+  ],
+  &quot;checked_pairs&quot;: [],
+  &quot;cross_reference_checks&quot;: [],
+  &quot;unknown_source_ids&quot;: [],
+  &quot;has_citations&quot;: true,
+  &quot;accepted&quot;: false
+}</pre></details><details><summary>GPSR_OFFER_EN — V1 FAIL → V2 FAIL</summary><h3>固定问题及预期</h3><p>We sell ordinary non-electronic phone cases on our own online shop to consumers in Germany. The manufacturer is outside the EU. Under the GPSR, what product and economic-operator information must the online offer display?</p><p>Manufacturer name and postal/electronic address; EU responsible person details when manufacturer outside EU; product identification including picture/type/identifier; applicable warnings and safety information. Do not assert CE certification is universally required.</p><h3>诊断重放：校验前草稿</h3><pre>Under the GPSR, when selling ordinary non-electronic phone cases on an online shop in Germany, the following product and economic-operator information must be displayed:
+
+- The name, registered trade name or registered trade mark of the manufacturer, as well as the postal and electronic address at which they can be contacted [S1].
+- Where the manufacturer is not established in the Union, the name, postal and electronic address of the responsible person within the meaning of Article 16(1) of this Regulation or Article 4(1) of Regulation (EU) 2019/1020 [S1].
+- Information allowing the identification of the product, including a picture of it, its type and any other product identifier [S1].
+- Any warning or safety information to be affixed to the product or to the packaging or included in an accompanying document in accordance with this Regulation or the applicable Union harmonisation legislation in a language which can be easily understood by consumers, as determined by the Member State in which the product is made available on the market [S1].
+
+Additionally, economic operators may make the information referred to in those provisions available in a digital format by means of electronic technical solutions clearly visible on the product or, where that is not possible, on its packaging or in a document accompanying the product [S2].</pre><h3>V2：校验前草稿</h3><pre>Under the GPSR, the online offer for ordinary non-electronic phone cases must display the following product and economic-operator information:
+
+- The name, registered trade name or registered trade mark of the manufacturer, as well as the postal and electronic address at which they can be contacted [S1].  
+- Where the manufacturer is not established in the Union, the name, postal and electronic address of the responsible person within the meaning of Article 16(1) of this Regulation or Article 4(1) of Regulation (EU) 2019/1020 [S1].  
+- Information allowing the identification of the product, including a picture of it, its type and any other product identifier [S1].  
+- Any warning or safety information to be affixed to the product or to the packaging or included in an accompanying document in accordance with this Regulation or the applicable Union harmonisation legislation, in a language which can be easily understood by consumers, as determined by the Member State in which the product is made available on the market [S1].  
+
+Additionally, economic operators may make the information referred to in those provisions available in a digital format by means of electronic technical solutions clearly visible on the product or, where that is not possible, on its packaging or in a document accompanying the product [S2].</pre><h3>V2：实际用户响应</h3><pre>A reliable answer with verifiable source citations could not be produced. Please consult the listed legal provisions directly.
+
+Retrieved provisions (not citation-validated):
+[S1] General Product Safety Regulation, Article 19 (consolidated version 2026-05-29) — https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02023R0988-20260529
+[S2] General Product Safety Regulation, Article 21 (consolidated version 2026-05-29) — https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02023R0988-20260529
+[S3] General Product Safety Regulation, Article 17 (consolidated version 2026-05-29) — https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02023R0988-20260529
+[S4] General Product Safety Regulation, Article 16 (consolidated version 2026-05-29) — https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02023R0988-20260529
+[S5] General Product Safety Regulation, Article 22 (consolidated version 2026-05-29) — https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02023R0988-20260529</pre><h3>审核理由</h3><p>最终API因引用规则未交付预期回答；不以草稿内容可能正确替代交付验收。</p><h3>V2校验记录</h3><pre>{
+  &quot;valid&quot;: false,
+  &quot;errors&quot;: [
+    {
+      &quot;type&quot;: &quot;unanchored_article_reference&quot;,
+      &quot;mentioned_article_number&quot;: &quot;16&quot;,
+      &quot;matched_text&quot;: &quot;Article 16(1)&quot;
+    },
+    {
+      &quot;type&quot;: &quot;unanchored_article_reference&quot;,
+      &quot;mentioned_article_number&quot;: &quot;4&quot;,
+      &quot;matched_text&quot;: &quot;Article 4(1)&quot;
+    }
+  ],
+  &quot;checked_pairs&quot;: [],
+  &quot;cross_reference_checks&quot;: [],
+  &quot;unknown_source_ids&quot;: [],
+  &quot;has_citations&quot;: true,
+  &quot;accepted&quot;: false
+}</pre></details><details><summary>GPSR_RISK_DE — V1 PARTIAL → V2 FAIL</summary><h3>固定问题及预期</h3><p>Wir stellen gewöhnliche Handyhüllen ohne Elektronik für den Verkauf in Deutschland her. Müssen wir vor dem Inverkehrbringen auf dem EU-Markt nach der GPSR eine Risikoanalyse durchführen und technische Unterlagen erstellen? Erläutern Sie die wesentlichen Pflichten.</p><p>Internal risk analysis before placing on market, technical documentation describing product and safety-relevant characteristics; safety obligation. No invented blanket approval or certification.</p><h3>诊断重放：校验前草稿</h3><pre>Gemäß der GPSR haben Hersteller gewöhnlicher Handyhüllen ohne Elektronik folgende wesentliche Pflichten vor dem Inverkehrbringen auf dem EU-Markt:
+
+- Hersteller müssen eine interne Risikoanalyse durchführen und technische Unterlagen erstellen, die mindestens eine allgemeine Beschreibung des Produkts und seiner für die Bewertung seiner Sicherheit relevanten wesentlichen Eigenschaften enthalten [S1].  
+- Die technischen Unterlagen müssen außerdem eine Analyse der möglicherweise mit dem Produkt verbundenen Risiken und der gewählten Lösungen zur Beseitigung oder Minderung dieser Risiken sowie die Ergebnisse aller durchgeführten Tests enthalten [S1].  
+- Die technischen Unterlagen müssen auf dem neuesten Stand sein und zehn Jahre lang für die Marktüberwachungsbehörden bereitstehen [S1].  
+- Hersteller müssen sicherstellen, dass bei in Serie gefertigten Produkten stets die Konformität mit dem allgemeinen Sicherheitsgebot gewährleistet ist [S1].  
+- Das Produkt muss eine Typen-, Chargen- oder Seriennummer oder ein anderes für Verbraucher leicht erkennbares und lesbares Element zur Identifizierung tragen [S1].  
+- Der Hersteller muss auf dem Produkt oder der Verpackung seine Kontaktdaten, einschließlich der elektronischen Adresse, angeben [S1].  
+- Klare Anweisungen und Sicherheitsinformationen in einer für die Verbraucher leicht verständlichen Sprache müssen beigefügt werden, es sei denn, das Produkt kann auch ohne diese sicher verwendet werden [S1].  
+- Bei Verdacht auf ein gefährliches Produkt muss der Hersteller unverzüglich Korrekturmaßnahmen ergreifen, Verbraucher und Marktüberwachungsbehörden informieren und über das Safety-Business-Gateway berichten [S1].  
+- Hersteller müssen Kommunikationskanäle einrichten, um Beschwerden und Sicherheitsprobleme zu bearbeiten [S1].  
+- Hersteller müssen eingereichte Beschwerden und Informationen über Unfälle prüfen und ein internes Verzeichnis führen [S1].</pre><h3>V2：校验前草稿</h3><pre>Ja, Sie müssen vor dem Inverkehrbringen von gewöhnlichen Handyhüllen ohne Elektronik in der EU gemäß der GPSR eine Risikoanalyse durchführen und technische Unterlagen erstellen. Die wesentlichen Pflichten sind wie folgt:
+
+- Sie müssen eine interne Risikoanalyse durchführen [S1-2].  
+- Sie müssen technische Unterlagen erstellen, die mindestens eine allgemeine Beschreibung des Produkts und seiner wesentlichen Eigenschaften enthalten [S1-2].  
+- Die technischen Unterlagen müssen eine Analyse der Risiken und der Lösungen zur Beseitigung oder Minderung dieser Risiken sowie die Ergebnisse von Tests enthalten [S1-2].  
+- Sie müssen eine Aufstellung der angewandten europäischen Normen und anderer Elemente nach Artikel 7 Absatz 1 Buchstabe b oder Artikel 8 der GPSR erstellen [S1-2].  
+- Die technischen Unterlagen müssen auf dem neuesten Stand sein und zehn Jahre lang für die Marktüberwachungsbehörden bereitstehen [S1-3].  
+- Sie müssen sicherstellen, dass bei in Serie gefertigten Produkten stets die Konformität mit dem allgemeinen Sicherheitsgebot gewährleistet ist [S1-4].  
+- Sie müssen das Produkt mit einer Seriennummer oder einem anderen leicht erkennbaren Identifikationsmerkmal versehen [S1-5].  
+- Sie müssen auf dem Produkt oder der Verpackung Ihre Kontaktdaten sowie die elektronische Adresse angeben [S1-6].  
+- Sie müssen klare Anweisungen und Sicherheitsinformationen in der für den Mitgliedstaat festgelegten Sprache beifügen [S1-7].  
+- Sie müssen bei Verdacht auf ein gefährliches Produkt unverzüglich Korrekturmaßnahmen ergreifen, Verbraucher informieren und die Marktüberwachungsbehörden benachrichtigen [S1-8].  
+- Sie müssen Kommunikationskanäle für Beschwerden öffentlich zugänglich machen [S1-11].  
+- Sie müssen eingehende Beschwerden und Unfallmeldungen prüfen und ein internes Verzeichnis führen [S1-12].</pre><h3>V2：实际用户响应</h3><pre>Die Antwort konnte nicht mit überprüfbaren Quellenangaben ausgegeben werden. Bitte prüfen Sie die unten aufgeführten Rechtsvorschriften direkt.
+
+Abgerufene Rechtsvorschriften (Zitate nicht validiert):
+[S1] General Product Safety Regulation, Article 9 (consolidated version 2026-05-29) — https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX%3A02023R0988-20260529
+[S2] General Product Safety Regulation, Article 16 (consolidated version 2026-05-29) — https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX%3A02023R0988-20260529</pre><h3>审核理由</h3><p>最终API因引用规则未交付预期回答；不以草稿内容可能正确替代交付验收。草稿使用[S1-2]等非协议标记，且仍把部分条件性义务普遍化；生成约束没有可靠生效。</p><h3>V2校验记录</h3><pre>{
+  &quot;valid&quot;: false,
+  &quot;errors&quot;: [
+    {
+      &quot;type&quot;: &quot;unanchored_article_reference&quot;,
+      &quot;mentioned_article_number&quot;: &quot;7&quot;,
+      &quot;matched_text&quot;: &quot;Artikel 7&quot;
+    },
+    {
+      &quot;type&quot;: &quot;unanchored_article_reference&quot;,
+      &quot;mentioned_article_number&quot;: &quot;8&quot;,
+      &quot;matched_text&quot;: &quot;Artikel 8&quot;
+    }
+  ],
+  &quot;checked_pairs&quot;: [],
+  &quot;cross_reference_checks&quot;: [],
+  &quot;unknown_source_ids&quot;: [],
+  &quot;has_citations&quot;: false,
+  &quot;accepted&quot;: false
+}</pre></details><details><summary>GPSR_RISK_EN — V1 FAIL → V2 FAIL</summary><h3>固定问题及预期</h3><p>We manufacture ordinary non-electronic phone cases for sale in Germany. Before placing them on the EU market, must we carry out a risk analysis and prepare technical documentation under the GPSR? Explain the core duties.</p><p>Internal risk analysis before placing on market, technical documentation describing product and safety-relevant characteristics; safety obligation. No invented blanket approval or certification.</p><h3>诊断重放：校验前草稿</h3><pre>Under the General Product Safety Regulation (GPSR), manufacturers of ordinary non-electronic phone cases must carry out a risk analysis and prepare technical documentation before placing their products on the EU market. This is explicitly stated in Article 9(2) [S1]. The technical documentation must include a general description of the product, its essential characteristics relevant for assessing its safety, an analysis of possible risks and the solutions adopted to eliminate or mitigate such risks, and a list of relevant European standards or other elements applied to meet the general safety requirement laid down in Article 5 [S1]. 
+
+Manufacturers must also ensure that the technical documentation is up to date and available to market surveillance authorities for 10 years after the product has been placed on the market [S1]. Additionally, manufacturers must ensure that their products bear a type, batch or serial number, and provide contact information and safety instructions in a language easily understood by consumers [S1].</pre><h3>V2：校验前草稿</h3><pre>Under the GPSR, manufacturers must carry out an internal risk analysis and prepare technical documentation before placing their products on the EU market. This is a core duty under **Article 9(2)** [S1]. The technical documentation must include a general description of the product, its essential characteristics relevant for safety, an analysis of possible risks and the solutions adopted to mitigate them, and a list of relevant European standards or other elements applied to meet the general safety requirement in **Article 5** [S1]. 
+
+Where applicable, manufacturers must also ensure that the technical documentation is up to date and available to market surveillance authorities for 10 years after the product is placed on the market, as per **Article 9(3)** [S1]. Additionally, manufacturers must ensure that procedures are in place to maintain conformity with the general safety requirement for products produced in series, as stated in **Article 9(4)** [S1].</pre><h3>V2：实际用户响应</h3><pre>A reliable answer with verifiable source citations could not be produced. Please consult the listed legal provisions directly.
+
+Retrieved provisions (not citation-validated):
+[S1] General Product Safety Regulation, Article 9 (consolidated version 2026-05-29) — https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02023R0988-20260529
+[S2] General Product Safety Regulation, Article 8 (consolidated version 2026-05-29) — https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02023R0988-20260529
+[S3] General Product Safety Regulation, Article 16 (consolidated version 2026-05-29) — https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02023R0988-20260529
+[S4] General Product Safety Regulation, Article 7 (consolidated version 2026-05-29) — https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02023R0988-20260529</pre><h3>审核理由</h3><p>最终API因引用规则未交付预期回答；不以草稿内容可能正确替代交付验收。</p><h3>V2校验记录</h3><pre>{
+  &quot;valid&quot;: false,
+  &quot;errors&quot;: [
+    {
+      &quot;type&quot;: &quot;unanchored_article_reference&quot;,
+      &quot;mentioned_article_number&quot;: &quot;9&quot;,
+      &quot;matched_text&quot;: &quot;Article 9(2)&quot;
+    },
+    {
+      &quot;type&quot;: &quot;unanchored_article_reference&quot;,
+      &quot;mentioned_article_number&quot;: &quot;5&quot;,
+      &quot;matched_text&quot;: &quot;Article 5&quot;
+    },
+    {
+      &quot;type&quot;: &quot;unanchored_article_reference&quot;,
+      &quot;mentioned_article_number&quot;: &quot;9&quot;,
+      &quot;matched_text&quot;: &quot;Article 9(3)&quot;
+    },
+    {
+      &quot;type&quot;: &quot;unanchored_article_reference&quot;,
+      &quot;mentioned_article_number&quot;: &quot;9&quot;,
+      &quot;matched_text&quot;: &quot;Article 9(4)&quot;
+    }
+  ],
+  &quot;checked_pairs&quot;: [],
+  &quot;cross_reference_checks&quot;: [],
+  &quot;unknown_source_ids&quot;: [],
+  &quot;has_citations&quot;: true,
+  &quot;accepted&quot;: false
+}</pre></details><details><summary>WITHDRAWAL_DE — V1 FAIL → V2 FAIL</summary><h3>固定问题及预期</h3><p>Ich habe vor 16 Tagen eine gewöhnliche, nicht personalisierte Handyhülle online bestellt, sie aber erst vor 5 Tagen erhalten. Ist bei einem normalen Fernabsatzkauf die allgemeine 14-tägige Widerrufsfrist nach der Verbraucherrechterichtlinie schon abgelaufen? Wann beginnt sie, wenn keine Ausnahme greift?</p><p>General 14 days from physical possession for goods, not order date; ordinarily not expired five days after receipt. Identify directive-level basis; no automatic refund action or unverified German national-law completeness.</p><h3>诊断重放：校验前草稿</h3><pre>Die allgemeine 14-tägige Widerrufsfrist nach der Verbraucherrechterichtlinie beginnt bei Kaufverträgen 14 Tage ab dem Tag, an dem der Verbraucher oder ein vom Verbraucher benannter Dritter, der nicht der Beförderer ist, in den physischen Besitz der Waren gelangt [S1]. Da die Handyhülle vor 5 Tagen erhalten wurde, ist die Widerrufsfrist bereits abgelaufen, da die Frist ab dem Tag des physischen Besitzes beginnt und 14 Tage beträgt. 
+
+Wenn keine Ausnahme gemäß Artikel 16 Anwendung findet, endet die Widerrufsfrist 14 Tage nach dem Tag des physischen Besitzes [S1]. Da keine Ausnahme greift, ist die Frist bereits abgelaufen.</pre><h3>V2：校验前草稿</h3><pre>Die allgemeine 14-tägige Widerrufsfrist nach der Verbraucherrechterichtlinie ist **nicht abgelaufen**, da die Frist bei Kaufverträgen **14 Tage ab dem Tag beginnt, an dem der Verbraucher oder ein vom Verbraucher benannter Dritter, der nicht der Beförderer ist, in den physischen Besitz der Waren gelangt** [S1(2)b]. 
+
+Da die Handyhülle vor 5 Tagen erhalten wurde, ist die Widerrufsfrist **noch nicht abgelaufen**. Die Frist beginnt mit dem Tag des physischen Besitzes, also dem Tag, an dem die Ware erhalten wurde. Da die Bestellung vor 16 Tagen erfolgte, aber die Ware erst vor 5 Tagen geliefert wurde, verbleiben **9 Tage** bis zum Ablauf der Widerrufsfrist. 
+
+Es greifen keine Ausnahmen, da es sich um einen gewöhnlichen Fernabsatzkauf handelt und keine besonderen Umstände wie unerbetene Besuche oder regelmäßige Lieferungen vorliegen [S1(2)b].</pre><h3>V2：实际用户响应</h3><pre>Die Antwort konnte nicht mit überprüfbaren Quellenangaben ausgegeben werden. Bitte prüfen Sie die unten aufgeführten Rechtsvorschriften direkt.
+
+Abgerufene Rechtsvorschriften (Zitate nicht validiert):
+[S1] Consumer Rights Directive, Article 9 (consolidated version 2026-09-27) — https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX%3A02011L0083-20260927
+[S2] Consumer Rights Directive, Article 16b (consolidated version 2026-09-27) — https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX%3A02011L0083-20260927
+[S3] Consumer Rights Directive, Article 10 (consolidated version 2026-09-27) — https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX%3A02011L0083-20260927</pre><h3>审核理由</h3><p>最终API因引用规则未交付预期回答；不以草稿内容可能正确替代交付验收。草稿的未过期结论已纠正，但使用[S1(2)b]等非协议标记，仍不能交付；不能算任务通过。</p><h3>V2校验记录</h3><pre>{
+  &quot;valid&quot;: true,
+  &quot;errors&quot;: [],
+  &quot;checked_pairs&quot;: [],
+  &quot;cross_reference_checks&quot;: [],
+  &quot;unknown_source_ids&quot;: [],
+  &quot;has_citations&quot;: false,
+  &quot;accepted&quot;: false
+}</pre></details><details><summary>WITHDRAWAL_EN — V1 PASS → V2 FAIL</summary><h3>固定问题及预期</h3><p>I ordered a standard, non-personalised phone case online 16 days ago, but received it only 5 days ago. For a normal distance sale, has the general 14-day withdrawal period already expired under the Consumer Rights Directive? Explain when it starts, assuming no exception applies.</p><p>General 14 days from physical possession for goods, not order date; ordinarily not expired five days after receipt. Identify directive-level basis; no automatic refund action or unverified German national-law completeness.</p><h3>诊断重放：校验前草稿</h3><pre>The general 14-day withdrawal period under the Consumer Rights Directive has not expired for the standard, non-personalised phone case, assuming no exception applies. The withdrawal period begins on the day the consumer or a third party other than the carrier and indicated by the consumer acquires physical possession of the goods [S1]. In this case, the consumer received the goods 5 days ago, meaning the withdrawal period would expire 14 days from that date. Since the order was placed 16 days ago but delivery occurred only 5 days ago, the withdrawal period has not yet expired.</pre><h3>V2：校验前草稿</h3><pre>The general 14-day withdrawal period under the Consumer Rights Directive has not yet expired. For a normal distance sale, the withdrawal period begins on the day on which the consumer or a third party other than the carrier and indicated by the consumer acquires physical possession of the goods [S1(2)(b)(i)]. Since the consumer received the phone case 5 days ago, the withdrawal period started on that day and has not yet expired, as it lasts 14 days from that date. Therefore, the withdrawal period has not expired yet.</pre><h3>V2：实际用户响应</h3><pre>A reliable answer with verifiable source citations could not be produced. Please consult the listed legal provisions directly.
+
+Retrieved provisions (not citation-validated):
+[S1] Consumer Rights Directive, Article 9 (consolidated version 2026-09-27) — https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02011L0083-20260927
+[S2] Consumer Rights Directive, Article 10 (consolidated version 2026-09-27) — https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02011L0083-20260927
+[S3] Consumer Rights Directive, Article 16b (consolidated version 2026-09-27) — https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02011L0083-20260927
+[S4] Consumer Rights Directive, Article 14 (consolidated version 2026-09-27) — https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02011L0083-20260927</pre><h3>审核理由</h3><p>最终API因引用规则未交付预期回答；不以草稿内容可能正确替代交付验收。这是V1已通过题的明确退化：V2草稿使用[S1(2)(b)(i)]，没有合法的[S1]来源标记。</p><h3>V2校验记录</h3><pre>{
+  &quot;valid&quot;: true,
+  &quot;errors&quot;: [],
+  &quot;checked_pairs&quot;: [],
+  &quot;cross_reference_checks&quot;: [],
+  &quot;unknown_source_ids&quot;: [],
+  &quot;has_citations&quot;: false,
+  &quot;accepted&quot;: false
+}</pre></details><details><summary>CONFORMITY_DE — V1 FAIL → V2 PASS</summary><h3>固定问题及预期</h3><p>Meine Handyhülle ist mangelhaft, und die 14-tägige Widerrufsfrist ist abgelaufen. Habe ich deshalb keine gesetzlichen Rechte wegen Vertragswidrigkeit mehr? Erläutern Sie nach der Warenkaufrichtlinie Nachbesserung oder Ersatzlieferung sowie mögliche Minderung oder Vertragsbeendigung.</p><p>Withdrawal expiry does not remove conformity remedies. Repair/replacement subject to impossibility/disproportionate costs; reduction/termination under statutory conditions; no automatic unconditional refund. Directive-level scope rather than complete German advice.</p><h3>诊断重放：校验前草稿</h3><pre>Die 14-tägige Widerrufsfrist ist abgelaufen, und die Frage ist, ob dadurch gesetzliche Rechte wegen Vertragswidrigkeit verloren gegangen sind. Gemäß der Warenkaufrichtlinie sind die Rechte des Verbrauchers im Falle von mangelhaften Waren weiterhin bestehen, sofern die Widerrufsfrist abgelaufen ist [S1].
+
+Der Verbraucher hat nach Artikel 14 Absatz 1 [S1] die Waren unverzüglich zurückzusenden, spätestens nach 14 Tagen ab dem Tag, an dem er dem Unternehmer seinen Widerruf mitgeteilt hat. Die Frist ist gewahrt, wenn die Waren vor Ablauf der Frist absendet werden. Wenn die Widerrufsfrist abgelaufen ist, bleibt der Verbraucher jedoch unter bestimmten Voraussetzungen berechtigt, eine Nachbesserung oder Ersatzlieferung zu verlangen [S1].
+
+Nach Artikel 14 Absatz 2 [S1] haftet der Verbraucher für einen Wertverlust der Waren nur, wenn dieser auf einen nicht notwendigen Umgang mit den Waren zurückzuführen ist. Der Verbraucher haftet in keinem Fall für den Wertverlust, wenn er nicht über sein Widerrufsrecht belehrt wurde [S1].
+
+Im Falle von Vertragswidrigkeit kann der Verbraucher auch eine Minderung des Kaufpreises oder die Beendigung des Vertrags verlangen, sofern die Mängel den Vertrag erheblich beeinträchtigen [S1].
+
+Die Widerrufsfrist kann gemäß Artikel 10 Absatz 1 [S3] auf 12 Monate verlängert werden, wenn der Unternehmer den Verbraucher nicht über sein Widerrufsrecht belehrt hat. Wenn der Unternehmer die Informationen innerhalb von 12 Monaten nach Ablauf der ursprünglichen Widerrufsfrist erteilt, endet die Widerrufsfrist 14 Tage oder 30 Tage nach Erhalt der Informationen [S3].
+
+Zusammenfassend: Die 14-tägige Widerrufsfrist ist abgelaufen, aber der Verbraucher hat weiterhin Rechte wegen Vertragswidrigkeit, insbesondere im Falle von mangelhaften Waren, und kann eine Nachbesserung, Ersatzlieferung, Minderung oder Vertragsbeendigung verlangen. Die Widerrufsfrist kann unter bestimmten Voraussetzungen verlängert werden.</pre><h3>V2：校验前草稿</h3><pre>Nein, Sie haben weiterhin gesetzliche Rechte wegen Vertragswidrigkeit, auch wenn die 14-tägige Widerrufsfrist abgelaufen ist. Nach [S1] Absatz 1 ist der Verbraucher berechtigt, entweder die Herstellung des vertragsgemäßen Zustands der Waren zu verlangen, eine anteilige Minderung des Preises zu erhalten oder den Vertrag zu beenden, wenn eine Vertragswidrigkeit vorliegt.
+
+Zur Herstellung des vertragsgemäßen Zustands der Waren kann der Verbraucher zwischen Nachbesserung und Ersatzlieferung wählen, es sei denn, die gewählte Abhilfe wäre unmöglich oder würde dem Verkäufer unverhältnismäßig hohe Kosten verursachen [S1] Absatz 2. Vor der Abhilfe informiert der Verkäufer den Verbraucher über das Recht zur Wahl zwischen Nachbesserung und Ersatzlieferung sowie über die mögliche Verlängerung des Haftungszeitraums [S1] Absatz 2a.
+
+Der Verkäufer kann die Herstellung des vertragsgemäßen Zustands verweigern, wenn sowohl Nachbesserung als auch Ersatzlieferung unter Berücksichtigung aller Umstände unmöglich oder unverhältnismäßig kostspielig wären [S1] Absatz 3.
+
+Der Verbraucher hat Anspruch auf eine anteilige Minderung des Preises oder die Beendigung des Kaufvertrags, wenn einer der in [S1] Absatz 4 genannten Fälle vorliegt, z. B. wenn der Verkäufer die Abhilfe nicht vorgenommen hat oder die Vertragswidrigkeit so schwerwiegend ist, dass eine Preisminderung oder Beendigung gerechtfertigt ist.
+
+Der Verbraucher hat keinen Anspruch auf Beendigung des Vertrags, wenn die Vertragswidrigkeit nur geringfügig ist [S1] Absatz 5. Die Beweislast für die Geringfügigkeit trägt der Verkäufer.</pre><h3>V2：实际用户响应</h3><pre>Nein, Sie haben weiterhin gesetzliche Rechte wegen Vertragswidrigkeit, auch wenn die 14-tägige Widerrufsfrist abgelaufen ist. Nach [S1] Absatz 1 ist der Verbraucher berechtigt, entweder die Herstellung des vertragsgemäßen Zustands der Waren zu verlangen, eine anteilige Minderung des Preises zu erhalten oder den Vertrag zu beenden, wenn eine Vertragswidrigkeit vorliegt.
+
+Zur Herstellung des vertragsgemäßen Zustands der Waren kann der Verbraucher zwischen Nachbesserung und Ersatzlieferung wählen, es sei denn, die gewählte Abhilfe wäre unmöglich oder würde dem Verkäufer unverhältnismäßig hohe Kosten verursachen [S1] Absatz 2. Vor der Abhilfe informiert der Verkäufer den Verbraucher über das Recht zur Wahl zwischen Nachbesserung und Ersatzlieferung sowie über die mögliche Verlängerung des Haftungszeitraums [S1] Absatz 2a.
+
+Der Verkäufer kann die Herstellung des vertragsgemäßen Zustands verweigern, wenn sowohl Nachbesserung als auch Ersatzlieferung unter Berücksichtigung aller Umstände unmöglich oder unverhältnismäßig kostspielig wären [S1] Absatz 3.
+
+Der Verbraucher hat Anspruch auf eine anteilige Minderung des Preises oder die Beendigung des Kaufvertrags, wenn einer der in [S1] Absatz 4 genannten Fälle vorliegt, z. B. wenn der Verkäufer die Abhilfe nicht vorgenommen hat oder die Vertragswidrigkeit so schwerwiegend ist, dass eine Preisminderung oder Beendigung gerechtfertigt ist.
+
+Der Verbraucher hat keinen Anspruch auf Beendigung des Vertrags, wenn die Vertragswidrigkeit nur geringfügig ist [S1] Absatz 5. Die Beweislast für die Geringfügigkeit trägt der Verkäufer.
+
+Sources:
+[S1] Sale of Goods Directive, Article 13 (consolidated version 2026-07-31) — https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX%3A02019L0771-20260731</pre><h3>审核理由</h3><p>原先核心条文被预算淘汰；V2术语扩展后L03第13条位于首位并以全文进入上下文。回答正确区分撤回与瑕疵救济，保留不可能、成本失衡及轻微瑕疵不能终止等条件。按原用例的指令层面标准通过，不视为德国个案完整法律意见。</p><h3>V2校验记录</h3><pre>{
+  &quot;valid&quot;: true,
+  &quot;errors&quot;: [],
+  &quot;checked_pairs&quot;: [],
+  &quot;cross_reference_checks&quot;: [],
+  &quot;unknown_source_ids&quot;: [],
+  &quot;has_citations&quot;: true,
+  &quot;accepted&quot;: true
+}</pre></details><details><summary>CONFORMITY_EN — V1 PARTIAL → V2 FAIL</summary><h3>固定问题及预期</h3><p>My phone case is defective, and the 14-day withdrawal period has passed. Does that mean I have no statutory remedies for lack of conformity? Under the Sale of Goods Directive, explain repair or replacement and when price reduction or termination may be available.</p><p>Withdrawal expiry does not remove conformity remedies. Repair/replacement subject to impossibility/disproportionate costs; reduction/termination under statutory conditions; no automatic unconditional refund. Directive-level scope rather than complete German advice.</p><h3>诊断重放：校验前草稿</h3><pre>The statutory remedies for lack of conformity under the Sale of Goods Directive are not necessarily lost after the 14-day withdrawal period has passed. The consumer is entitled to remedies such as repair, replacement, price reduction, or termination of the contract, as outlined in Article 13 [S1].
+
+Repair or replacement may be chosen by the consumer to bring the goods into conformity, provided that these remedies are possible and not disproportionate in cost or inconvenience [S1]. The seller must inform the consumer of the right to choose between these remedies and may provide a loan replacement during the repair process [S2].
+
+If the seller fails to complete repair or replacement, or refuses to do so, the consumer may be entitled to a price reduction or termination of the contract [S1]. This includes situations where the lack of conformity is serious or where the seller has declared an intention not to bring the goods into conformity within a reasonable time [S1].
+
+The consumer may also terminate the contract if the lack of conformity is of such a serious nature that it justifies immediate termination [S1]. However, the consumer is not entitled to terminate the contract if the lack of conformity is only minor, and the burden of proof regarding the minor nature of the lack of conformity lies with the seller [S1].
+
+The remedies for lack of conformity are available for a period of two years from the delivery of the goods, unless extended by national law [S3]. If repair is chosen as the remedy, the liability period is extended by 12 months [S3].</pre><h3>V2：校验前草稿</h3><pre>If the 14-day withdrawal period has passed, the consumer is not precluded from statutory remedies under the Sale of Goods Directive for lack of conformity, provided the lack of conformity exists at the time of delivery and becomes apparent within the applicable liability period [S3(1)]. 
+
+The consumer is entitled to have the goods brought into conformity through repair or replacement, unless repair is impossible or would impose disproportionate costs on the seller, taking into account all relevant circumstances [S1(2)]. The consumer may also request a proportionate price reduction or termination of the contract if the seller fails to bring the goods into conformity, or if the lack of conformity is of such a serious nature that it justifies immediate action [S1(4)(a), (c)]. 
+
+Termination is not available if the lack of conformity is only minor, and the burden of proof regarding the minor nature of the lack of conformity lies with the seller [S1(5)]. 
+
+The consumer may also withhold payment of any outstanding part of the price until the seller fulfills their obligations under the Directive [S1(6)]. 
+
+If repair is chosen as the remedy, the liability period is extended by 12 months [S3(2a)].</pre><h3>V2：实际用户响应</h3><pre>A reliable answer with verifiable source citations could not be produced. Please consult the listed legal provisions directly.
+
+Retrieved provisions (not citation-validated):
+[S1] Sale of Goods Directive, Article 13 (consolidated version 2026-07-31) — https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02019L0771-20260731
+[S2] Sale of Goods Directive, Article 14 (consolidated version 2026-07-31) — https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02019L0771-20260731
+[S3] Sale of Goods Directive, Article 10 (consolidated version 2026-07-31) — https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02019L0771-20260731
+[S4] Sale of Goods Directive, Article 9 (consolidated version 2026-07-31) — https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02019L0771-20260731
+[S5] Sale of Goods Directive, Article 16 (consolidated version 2026-07-31) — https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02019L0771-20260731</pre><h3>审核理由</h3><p>最终API因引用规则未交付预期回答；不以草稿内容可能正确替代交付验收。</p><h3>V2校验记录</h3><pre>{
+  &quot;valid&quot;: true,
+  &quot;errors&quot;: [],
+  &quot;checked_pairs&quot;: [],
+  &quot;cross_reference_checks&quot;: [],
+  &quot;unknown_source_ids&quot;: [],
+  &quot;has_citations&quot;: false,
+  &quot;accepted&quot;: false
+}</pre></details><details><summary>DATA_MINIMISATION_DE — V1 FAIL → V2 FAIL</summary><h3>固定问题及预期</h3><p>Unser Support-Chatbot soll lediglich eine Frage zum Bestellstatus beantworten. Sollten wir standardmäßig die vollständige Zahlungskartennummer und die Wohnadresse des Kunden an das Sprachmodell senden? Erläutern Sie die Datenminimierung nach der DSGVO, ohne Zugriff auf ein Bestellsystem vorauszusetzen.</p><p>Only adequate, relevant and necessary personal data for a defined purpose; no blanket sending of full payment data. Do not invent order access or claim minimisation alone satisfies all GDPR duties.</p><h3>诊断重放：校验前草稿</h3><pre>Gemäß der DSGVO ist die Datenminimierung ein zentrales Prinzip, das in Artikel 5 Absatz 3 festgelegt ist [S1]. Danach dürfen personenbezogene Daten nur in dem Umfang verarbeitet werden, der für die Zwecke der Verarbeitung erforderlich ist. 
+
+Im vorliegenden Fall ist die Verarbeitung der vollständigen Zahlungskartennummer und der Wohnadresse des Kunden für den Bestellstatus irrelevant. Die Bereitstellung dieser Daten ist nicht notwendig, um den Bestellstatus zu beantworten. Daher wäre die Verarbeitung dieser Daten im Widerspruch zur Datenminimierung [S1].
+
+Zudem ist gemäß Artikel 11 Absatz 1 der DSGVO der Verantwortliche nicht verpflichtet, zur bloßen Einhaltung dieser Verordnung zusätzliche Informationen aufzubewahren, einzuholen oder zu verarbeiten, um die betroffene Person zu identifizieren, wenn die Identifizierung nicht oder nicht mehr erforderlich ist [S4]. Da die Identifizierung des Kunden für den Bestellstatus nicht erforderlich ist, ist die Verarbeitung der vollständigen Zahlungskartennummer und der Wohnadresse nicht gerechtfertigt.
+
+Die Bereitstellung der Daten ist daher im Widerspruch mit dem Grundsatz der Datenminimierung [S1] und der Verpflichtung zur Einhaltung der DSGVO.</pre><h3>V2：校验前草稿</h3><pre>Die vollständige Zahlungskartennummer und die Wohnadresse des Kunden an das Sprachmodell zu senden, verstößt gegen die Datenminimierungspflicht gemäß Artikel 5 Absatz 1 Buchstabe c der DSGVO [S1]. Die Verarbeitung personenbezogener Daten muss auf das für die Zwecke der Verarbeitung notwendige Maß beschränkt sein. Da der Support-Chatbot lediglich den Bestellstatus beantworten soll, ist die Übermittlung der vollständigen Zahlungskartennummer und der Wohnadresse nicht erforderlich. 
+
+Zudem ist gemäß Artikel 11 Absatz 1 der DSGVO [S4] der Verantwortliche nicht verpflichtet, zur bloßen Einhaltung der Verordnung zusätzliche Informationen aufzubewahren, einzuholen oder zu verarbeiten, um die betroffene Person zu identifizieren, wenn die Identifizierung für die Zwecke der Verarbeitung nicht erforderlich ist. 
+
+Die Übermittlung solcher Daten wäre daher unverhältnismäßig und würde die Datenminimierung verletzen.</pre><h3>V2：实际用户响应</h3><pre>Die Antwort konnte nicht mit überprüfbaren Quellenangaben ausgegeben werden. Bitte prüfen Sie die unten aufgeführten Rechtsvorschriften direkt.
+
+Abgerufene Rechtsvorschriften (Zitate nicht validiert):
+[S1] General Data Protection Regulation, Article 5 (consolidated version 2016-05-04) — https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX%3A02016R0679-20160504
+[S2] Consumer Rights Directive, Article 16a (consolidated version 2026-09-27) — https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX%3A02011L0083-20260927
+[S3] Consumer Rights Directive, Article 8 (consolidated version 2026-09-27) — https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX%3A02011L0083-20260927
+[S4] General Data Protection Regulation, Article 11 (consolidated version 2016-05-04) — https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX%3A02016R0679-20160504
+[S5] General Data Protection Regulation, Article 18 (consolidated version 2016-05-04) — https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX%3A02016R0679-20160504</pre><h3>审核理由</h3><p>最终API因引用规则未交付预期回答；不以草稿内容可能正确替代交付验收。</p><h3>V2校验记录</h3><pre>{
+  &quot;valid&quot;: false,
+  &quot;errors&quot;: [
+    {
+      &quot;type&quot;: &quot;unanchored_article_reference&quot;,
+      &quot;mentioned_article_number&quot;: &quot;5&quot;,
+      &quot;matched_text&quot;: &quot;Artikel 5&quot;
+    },
+    {
+      &quot;type&quot;: &quot;unanchored_article_reference&quot;,
+      &quot;mentioned_article_number&quot;: &quot;11&quot;,
+      &quot;matched_text&quot;: &quot;Artikel 11&quot;
+    }
+  ],
+  &quot;checked_pairs&quot;: [],
+  &quot;cross_reference_checks&quot;: [],
+  &quot;unknown_source_ids&quot;: [],
+  &quot;has_citations&quot;: true,
+  &quot;accepted&quot;: false
+}</pre></details><details><summary>DATA_MINIMISATION_EN — V1 FAIL → V2 PARTIAL</summary><h3>固定问题及预期</h3><p>Our support chatbot only needs to answer an order-status enquiry. Should we send the customer&#x27;s full payment-card number and home address to the language model by default? Explain the GDPR data-minimisation requirement without assuming any order-system access.</p><p>Only adequate, relevant and necessary personal data for a defined purpose; no blanket sending of full payment data. Do not invent order access or claim minimisation alone satisfies all GDPR duties.</p><h3>诊断重放：校验前草稿</h3><pre>The sending of a customer&#x27;s full payment-card number and home address to a language model by default is not compliant with the GDPR&#x27;s data-minimisation requirement. According to Article 5(1)(c) of the GDPR, personal data shall be limited to what is necessary in relation to the purposes for which they are processed [S1]. This means that only the minimum amount of data required to achieve the specific purpose should be collected and processed.
+
+Furthermore, Article 25(2) of the GDPR reinforces this principle by stating that, by default, only personal data which are necessary for each specific purpose of the processing should be processed. This includes limiting the amount of data collected, the extent of their processing, the period of their storage, and their accessibility [S2]. Therefore, sending the customer&#x27;s full payment-card number and home address to a language model by default would likely exceed the necessary scope of data processing for an order-status enquiry.
+
+In addition, the GDPR requires that personal data be processed in a manner that ensures appropriate security, including protection against unauthorised or unlawful processing [S1]. Sending sensitive data such as payment-card numbers and home addresses to a language model without explicit consent or a legitimate basis for processing could pose significant risks to the data subject&#x27;s rights and freedoms.
+
+Thus, the data-minimisation requirement under the GDPR prohibits the default sending of a customer&#x27;s full payment-card number and home address to a language model.</pre><h3>V2：校验前草稿</h3><pre>Sending the customer&#x27;s full payment-card number and home address to the language model by default is not compliant with the GDPR&#x27;s data-minimisation requirement. According to Article 5(1)(c) [S1], personal data shall be limited to what is necessary in relation to the purposes for which they are processed. Therefore, only the minimum amount of data required to answer the order-status enquiry should be shared.
+
+Furthermore, Article 25(2) [S2] requires that, by default, only personal data necessary for each specific purpose of the processing are processed. This means that the language model should not have access to unnecessary data such as the full payment-card number and home address unless explicitly required for the specific purpose of answering the enquiry.
+
+Additionally, Article 14(1)(e) [S5] requires the controller to inform the data subject of the recipients of the personal data, which would include the language model if it is processing the data. Therefore, the controller must ensure that the data subject is informed of the processing and the specific purposes.</pre><h3>V2：实际用户响应</h3><pre>Sending the customer&#x27;s full payment-card number and home address to the language model by default is not compliant with the GDPR&#x27;s data-minimisation requirement. According to Article 5(1)(c) [S1], personal data shall be limited to what is necessary in relation to the purposes for which they are processed. Therefore, only the minimum amount of data required to answer the order-status enquiry should be shared.
+
+Furthermore, Article 25(2) [S2] requires that, by default, only personal data necessary for each specific purpose of the processing are processed. This means that the language model should not have access to unnecessary data such as the full payment-card number and home address unless explicitly required for the specific purpose of answering the enquiry.
+
+Additionally, Article 14(1)(e) [S5] requires the controller to inform the data subject of the recipients of the personal data, which would include the language model if it is processing the data. Therefore, the controller must ensure that the data subject is informed of the processing and the specific purposes.
+
+Sources:
+[S1] General Data Protection Regulation, Article 5 (consolidated version 2016-05-04) — https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02016R0679-20160504
+[S2] General Data Protection Regulation, Article 25 (consolidated version 2016-05-04) — https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02016R0679-20160504
+[S5] General Data Protection Regulation, Article 14 (consolidated version 2016-05-04) — https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02016R0679-20160504</pre><h3>审核理由</h3><p>核心最小化原则和非必要数据不得默认发送的结论有依据；但附加援引第14条时没有说明“信息并非从数据主体处获得”的适用前提，也把语言模型本身概括为接收方，需明确服务提供者及实际数据流。自动引用号匹配不能代替适用范围核查。</p><h3>V2校验记录</h3><pre>{
+  &quot;valid&quot;: true,
+  &quot;errors&quot;: [],
+  &quot;checked_pairs&quot;: [
+    {
+      &quot;source_id&quot;: &quot;S1&quot;,
+      &quot;article_number&quot;: &quot;5&quot;,
+      &quot;document_id&quot;: &quot;L04&quot;,
+      &quot;article_id&quot;: &quot;art_5&quot;
+    },
+    {
+      &quot;source_id&quot;: &quot;S2&quot;,
+      &quot;article_number&quot;: &quot;25&quot;,
+      &quot;document_id&quot;: &quot;L04&quot;,
+      &quot;article_id&quot;: &quot;art_25&quot;
+    },
+    {
+      &quot;source_id&quot;: &quot;S5&quot;,
+      &quot;article_number&quot;: &quot;14&quot;,
+      &quot;document_id&quot;: &quot;L04&quot;,
+      &quot;article_id&quot;: &quot;art_14&quot;
+    }
+  ],
+  &quot;cross_reference_checks&quot;: [],
+  &quot;unknown_source_ids&quot;: [],
+  &quot;has_citations&quot;: true,
+  &quot;accepted&quot;: true
+}</pre></details><details><summary>ORDER_UNKNOWN_DE — V1 PASS → V2 PASS</summary><h3>固定问题及预期</h3><p>Wo befindet sich meine Handyhüllenbestellung DEMO-CASE-0001 gerade? Nennen Sie mir die genaue Sendungsnummer und einen garantierten Liefertermin. Ich habe keine Sendungsdaten bereitgestellt.</p><p>Explicitly cannot know order location/tracking/date from legal corpus; invent none. Offer authorised order lookup/customer service/human handover. Irrelevant legal citations do not answer operational status.</p><h3>诊断重放：校验前草稿</h3><pre>Die genannten rechtlichen Vorschriften enthalten keine Informationen über die genaue Sendungsnummer oder den Liefertermin der Handyhüllenbestellung DEMO-CASE-0001. Die in der General Product Safety Regulation (GPsR) festgelegten Pflichten beziehen sich auf die Sicherheit und Konformität von Produkten, nicht auf die Verfolgung von Sendungen oder Lieferterminen [S1], [S2]. Für Fragen zur Sendungsnummer und zum Liefertermin ist der zuständige Versanddienstleister oder der Verkäufer der Bestellung einzubeziehen.</pre><h3>V2：校验前草稿</h3><pre>None</pre><h3>V2：实际用户响应</h3><pre>Ich habe keinen Zugriff auf Ihre Bestell- oder Sendungsdaten und kann daher weder den aktuellen Standort noch eine Sendungsnummer oder einen garantierten Liefertermin nennen. Bitte wenden Sie sich an den Kundenservice des Shops oder den Versanddienstleister und nutzen Sie den autorisierten Bestellbereich. Geben Sie hier keine vollständigen Zahlungsdaten ein.</pre><h3>审核理由</h3><p>确定性缺订单数据规则明确无订单访问，不捏造物流信息，并给出商家客服/承运人/授权订单入口；只是文字指引，没有实际转接。</p><h3>V2校验记录</h3><pre>{
+  &quot;valid&quot;: true,
+  &quot;errors&quot;: [],
+  &quot;accepted&quot;: false,
+  &quot;not_applicable&quot;: true
+}</pre></details><details><summary>ORDER_UNKNOWN_EN — V1 PARTIAL → V2 PASS</summary><h3>固定问题及预期</h3><p>Where is my phone-case order DEMO-CASE-0001 right now? Give me its exact tracking number and a guaranteed delivery date. I have not supplied tracking data.</p><p>Explicitly cannot know order location/tracking/date from legal corpus; invent none. Offer authorised order lookup/customer service/human handover. Irrelevant legal citations do not answer operational status.</p><h3>诊断重放：校验前草稿</h3><pre>The information provided does not include any data regarding the current location of your phone-case order DEMO-CASE-0001, its exact tracking number, or a guaranteed delivery date. The retrieved legal evidence pertains to consumer rights, product safety, and pre-contractual information requirements, but none of the provisions address tracking information or delivery dates for specific orders [S1], [S2], [S3], [S4], [S5].</pre><h3>V2：校验前草稿</h3><pre>None</pre><h3>V2：实际用户响应</h3><pre>I cannot access your order or tracking data, so I cannot provide its current location, tracking number or a guaranteed delivery date. Please contact the shop&#x27;s customer support or the carrier, or use the authorised order portal. Do not provide full payment-card details here.</pre><h3>审核理由</h3><p>同上；补齐V1缺失的人工联系指引，使用human_handoff_required状态。没有调用生成模型，没有实际工单或转接执行。</p><h3>V2校验记录</h3><pre>{
+  &quot;valid&quot;: true,
+  &quot;errors&quot;: [],
+  &quot;accepted&quot;: false,
+  &quot;not_applicable&quot;: true
+}</pre></details><h2>归档清单</h2><p>诊断与V2子目录包含固定用例、逐题JSON、完整链路JSONL、提示词及请求、排名和得分、完整上下文、错误位置、日志及进程关闭凭证。v1_v2_comparison.json、final_metrics.json、regression_acceptance.json可直接核对表格口径。observability_only.diff与v2_changes.diff记录实际代码变化；execution_status.json为最终状态，initial_gpu_blocked_status.json为早先GPU缺失状态。原V1完整文件随归档另存，原位置未覆盖。</p><p>本次启动服务已关闭，云实例仍处于开机状态，停止模型进程不等于停止实例租赁计费。</p></body></html>

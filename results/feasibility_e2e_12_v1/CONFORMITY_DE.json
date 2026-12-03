@@ -1,0 +1,150 @@
+{
+  "case_id": "CONFORMITY_DE",
+  "request": {
+    "question": "Meine Handyhülle ist mangelhaft, und die 14-tägige Widerrufsfrist ist abgelaufen. Habe ich deshalb keine gesetzlichen Rechte wegen Vertragswidrigkeit mehr? Erläutern Sie nach der Warenkaufrichtlinie Nachbesserung oder Ersatzlieferung sowie mögliche Minderung oder Vertragsbeendigung.",
+    "language": "DE",
+    "candidate_k": 20,
+    "article_k": 5
+  },
+  "started_utc": "2026-12-01T15:03:22.078864+00:00",
+  "http_status": 200,
+  "response": {
+    "status": "citation_validation_failed",
+    "language": "DE",
+    "answer": "Die Antwort konnte nicht mit überprüfbaren Quellenangaben ausgegeben werden. Bitte prüfen Sie die unten aufgeführten Rechtsvorschriften direkt.\n\nAbgerufene Rechtsvorschriften (Zitate nicht validiert):\n[S1] Consumer Rights Directive, Article 14 (consolidated version 2026-09-27) — https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX%3A02011L0083-20260927\n[S2] Consumer Rights Directive, Article 9 (consolidated version 2026-09-27) — https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX%3A02011L0083-20260927\n[S3] Consumer Rights Directive, Article 10 (consolidated version 2026-09-27) — https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX%3A02011L0083-20260927",
+    "sources": [],
+    "retrieved_sources": [
+      {
+        "source_id": "S1",
+        "document_id": "L02",
+        "article_id": "art_14",
+        "article_number": "14",
+        "law_title": "Consumer Rights Directive",
+        "article_heading": "Artikel 14",
+        "score": 0.6516085863113403,
+        "source_url": "https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX%3A02011L0083-20260927",
+        "celex": "02011L0083-20260927",
+        "consolidated_version_date": "2026-09-27",
+        "coverage": "full_retrieved_article",
+        "included_chunk_ids": [
+          "DE_L02_art_14_001",
+          "DE_L02_art_14_002",
+          "DE_L02_art_14_003"
+        ],
+        "text": "(1) Der Verbraucher hat die Waren unverzüglich und in jedem Fall spätestens nach 14 Tagen ab dem Tag, an dem er dem Unternehmer gemäß Artikel 11 seinen Entschluss mitgeteilt hat, den Vertrag zu widerrufen, an den Unternehmer oder eine von diesem zur Entgegennahme der Waren ermächtigte Person zurückzusenden oder zu übergeben, es sei denn, der Unternehmer hat angeboten, die Waren selbst abzuholen. Die Frist ist gewahrt, wenn der Verbraucher die Waren vor Ablauf der Frist von 14 Tagen absendet.\n\nDer Verbraucher hat nur die unmittelbaren Kosten der Rücksendung der Waren zu tragen, es sei denn, der Unternehmer hat sich bereit erklärt, diese Kosten zu tragen oder der Unternehmer hat es unterlassen, den Verbraucher darüber zu unterrichten, dass er diese Kosten zu tragen hat.\n\nIm Falle von außerhalb von Geschäftsräumen geschlossenen Verträgen, bei denen die Waren zum Zeitpunkt des Vertragsabschlusses zur Wohnung des Verbrauchers geliefert worden sind, holt der Unternehmer die Waren auf eigene Kosten ab, wenn die Waren so beschaffen sind, dass sie normalerweise nicht per Post zurückgesandt werden können.\n\n(2) Der Verbraucher haftet für einen etwaigen Wertverlust der Waren nur, wenn dieser Wertverlust auf einen zur Prüfung der Beschaffenheit, Eigenschaften und Funktionsweise der Waren nicht notwendigen Umgang mit den Waren zurückzuführen ist. Der Verbraucher haftet in keinem Fall für den Wertverlust der Waren, wenn er vom Unternehmer nicht gemäß Artikel 6 Absatz 1 Buchstabe h über sein Widerrufsrecht belehrt wurde.\n\n(2a) Im Falle des Widerrufs des Vertrags hat der Verbraucher die Nutzung der digitalen Inhalte oder der digitalen Dienstleistungen sowie deren Zurverfügungstellung an Dritte zu unterlassen.\n\n(3) Übt ein Verbraucher das Widerrufsrecht aus, nachdem er ein Verlangen gemäß Artikel 7 Absatz 3 oder Artikel 8 Absatz 8 erklärt hat, so zahlt er dem Unternehmer einen Betrag, der verhältnismäßig dem entspricht, was bis zu dem Zeitpunkt, zu dem der Verbraucher den Unternehmer von der Ausübung des Widerrufsrechts unterrichtet, im Vergleich zum Gesamtumfang der vertraglich vereinbarten Leistungen geleistet worden ist. Der anteilige Betrag, den der Verbraucher an den Unternehmer zu zahlen hat, wird auf der Grundlage des vertraglich vereinbarten Gesamtpreises berechnet. Ist der Gesamtpreis überhöht, so wird der anteilige Betrag auf der Grundlage des Marktwerts der erbrachten Leistung berechnet.\n\n(4) Der Verbraucher hat nicht aufzukommen für: a) Dienstleistungen, die Lieferung von Wasser, Gas oder Strom, wenn sie nicht in einem begrenzten Volumen oder in einer bestimmten Menge zum Verkauf angeboten werden, oder von Fernwärme, die während der Widerrufsfrist ganz oder teilweise erbracht wurden, wenn i) der Unternehmer es unterlassen hat, die Informationen gemäß Artikel 6 Absatz 1 Buchstaben h oder j bereitzustellen oder ii) der Verbraucher nicht ausdrücklich gemäß Artikel 7 Absatz 3 und Artikel 8 Absatz 8 verlangt hat, dass die Erbringung der Leistung während der Widerrufsfrist beginnen soll, oder b) die vollständige oder teilweise Bereitstellung von digitalen Inhalten, die nicht auf einem körperlichen Datenträger geliefert werden, wenn ▼M2 i) der Verbraucher sich nicht zuvor ausdrücklich damit einverstanden erklärt hat, dass die Erfüllung des Vertrags vor Ablauf der in Artikel 9 genannten Frist von 14 oder 30 Tagen beginnt; ▼B ii) der Verbraucher nicht zur Kenntnis genommen hat, dass er mit seiner Zustimmung sein Widerrufsrecht verliert, oder iii) der Unternehmer es unterlassen hat, eine Bestätigung gemäß Artikel 7 Absatz 2 oder Artikel 8 Absatz 7 zur Verfügung zu stellen.\n\n(5) Sofern in Artikel 13 Absatz 2 und diesem Artikel nichts anderes vorgesehen ist, kann der Verbraucher aufgrund der Ausübung seines Widerrufsrechts nicht in Anspruch genommen werden."
+      },
+      {
+        "source_id": "S2",
+        "document_id": "L02",
+        "article_id": "art_9",
+        "article_number": "9",
+        "law_title": "Consumer Rights Directive",
+        "article_heading": "Artikel 9",
+        "score": 0.633908212184906,
+        "source_url": "https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX%3A02011L0083-20260927",
+        "celex": "02011L0083-20260927",
+        "consolidated_version_date": "2026-09-27",
+        "coverage": "full_retrieved_article",
+        "included_chunk_ids": [
+          "DE_L02_art_9_001",
+          "DE_L02_art_9_002",
+          "DE_L02_art_9_003"
+        ],
+        "text": "(1) Sofern nicht eine der Ausnahmen gemäß Artikel 16 Anwendung findet, steht dem Verbraucher eine Frist von 14 Tagen zu, in der er einen Fernabsatz- oder einen außerhalb von Geschäftsräumen geschlossenen Vertrag ohne Angabe von Gründen und ohne andere Kosten als in Artikel 13 Absatz 2 und Artikel 14 vorgesehen widerrufen kann.\n\n(1a) Zum Schutz der berechtigten Interessen der Verbraucher in Bezug auf aggressive oder irreführende Vermarktungs- oder Verkaufspraktiken kann ein Mitgliedstaat Bestimmungen erlassen, gemäß derer die in Absatz 1 genannte Widerrufsfrist von 14 Tagen auf 30 Tage verlängert wird, wenn die Verträge im Zusammenhang mit unerbetenen Besuchen eines Unternehmers in der Wohnung eines Verbrauchers oder im Zusammenhang mit Ausflügen geschlossen werden, die von einem Unternehmer in der Absicht oder mit dem Ergebnis organisiert werden, dass für den Verkauf von Produkten bei Verbrauchern geworben wird oder Produkte an Verbraucher verkauft werden. Diese Bestimmungen müssen verhältnismäßig, nicht diskriminierend und aus Gründen des Verbraucherschutzes gerechtfertigt sein.\n\n(2) Unbeschadet des Artikels 10 endet die in Absatz 1 genannte Widerrufsfrist wie folgt, wobei die Dauer der Frist 30 Tage beträgt, sofern ein Mitgliedstaat Bestimmungen gemäß Absatz 1a erlassen hat: ▼B a) bei Dienstleistungsverträgen 14 Tage ab dem Tag des Vertragsabschlusses, b) bei Kaufverträgen 14 Tage ab dem Tag, an dem der Verbraucher oder ein vom Verbraucher benannter Dritter, der nicht der Beförderer ist, in den physischen Besitz der Waren gelangt, oder i) wenn der Verbraucher mehrere Waren im Rahmen einer einheitlichen Bestellung bestellt hat, die getrennt geliefert werden, ab dem Tag, an dem der Verbraucher oder ein vom Verbraucher benannter Dritter, der nicht der Beförderer ist, in den physischen Besitz der letzten Ware gelangt, ii) bei Lieferung einer Ware in mehreren Teilsendungen oder Stücken ab dem Tag, an dem der Verbraucher oder ein vom Verbraucher benannter Dritter, der nicht der Beförderer ist, in den physischen Besitz der letzten Teilsendung oder des letzten Stücks gelangt, iii) bei Verträgen zur regelmäßigen Lieferung von Waren über einen festgelegten Zeitraum hinweg ab dem Tag, an dem der Verbraucher oder ein vom Verbraucher benannter Dritter, der nicht der Beförderer ist, in den physischen Besitz der ersten Ware gelangt, c) bei Verträgen über die Lieferung von Wasser, Gas oder Strom, wenn sie nicht in einem begrenzten Volumen oder in einer bestimmten Menge zum Verkauf angeboten werden, von Fernwärme oder von digitalen Inhalten, die nicht auf einem körperlichen Datenträger geliefert werden, 14 Tage ab dem Tag des Vertragsabschlusses.\n\n(3) Die Mitgliedstaaten verbieten den Vertragsparteien eine Erfüllung ihrer vertraglichen Verpflichtungen während der Widerrufsfrist nicht. Die Mitgliedstaaten können jedoch bei außerhalb von Geschäftsräumen geschlossenen Verträgen innerstaatliche Rechtsvorschriften aufrechterhalten, die dem Unternehmer verbieten, innerhalb eines bestimmten Zeitraums nach Vertragsabschluss Zahlung vom Verbraucher zu fordern und entgegenzunehmen."
+      },
+      {
+        "source_id": "S3",
+        "document_id": "L02",
+        "article_id": "art_10",
+        "article_number": "10",
+        "law_title": "Consumer Rights Directive",
+        "article_heading": "Artikel 10",
+        "score": 0.6042460203170776,
+        "source_url": "https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX%3A02011L0083-20260927",
+        "celex": "02011L0083-20260927",
+        "consolidated_version_date": "2026-09-27",
+        "coverage": "full_retrieved_article",
+        "included_chunk_ids": [
+          "DE_L02_art_10_001"
+        ],
+        "text": "(1) Hat der Unternehmer den Verbraucher nicht gemäß Artikel 6 Absatz 1 Buchstabe h über sein Widerrufsrecht belehrt, so läuft die Widerrufsfrist 12 Monate nach Ablauf der ursprünglichen Widerrufsfrist gemäß Artikel 9 Absatz 2 ab.\n\n(2) Hat der Unternehmer dem Verbraucher die in Absatz 1 genannten Informationen binnen 12 Monaten ab dem in Artikel 9 Absatz 2 genannten Tag erteilt, so endet die Widerrufsfrist 14 Tage oder, sofern ein Mitgliedstaat Bestimmungen gemäß Artikel 9 Absatz 1a erlassen hat, 30 Tage nach dem Tag, an dem der Verbraucher diese Informationen erhalten hat."
+      }
+    ],
+    "citation_validation": {
+      "valid": false,
+      "errors": [
+        {
+          "type": "unanchored_article_reference",
+          "mentioned_article_number": "14",
+          "matched_text": "Artikel 14"
+        },
+        {
+          "type": "unanchored_article_reference",
+          "mentioned_article_number": "14",
+          "matched_text": "Artikel 14"
+        },
+        {
+          "type": "unanchored_article_reference",
+          "mentioned_article_number": "10",
+          "matched_text": "Artikel 10"
+        }
+      ],
+      "checked_pairs": [],
+      "cross_reference_checks": [],
+      "unknown_source_ids": [],
+      "has_citations": true,
+      "accepted": false
+    },
+    "retrieval": {
+      "candidate_chunks": 20,
+      "retrieved_articles": 5,
+      "evidence_articles": 3,
+      "context_tokens": 2317,
+      "context_token_budget": 2400,
+      "article_coverage": [
+        {
+          "source_id": "S1",
+          "article_id": "art_14",
+          "coverage": "full_retrieved_article",
+          "chunk_ids": [
+            "DE_L02_art_14_001",
+            "DE_L02_art_14_002",
+            "DE_L02_art_14_003"
+          ]
+        },
+        {
+          "source_id": "S2",
+          "article_id": "art_9",
+          "coverage": "full_retrieved_article",
+          "chunk_ids": [
+            "DE_L02_art_9_001",
+            "DE_L02_art_9_002",
+            "DE_L02_art_9_003"
+          ]
+        },
+        {
+          "source_id": "S3",
+          "article_id": "art_10",
+          "coverage": "full_retrieved_article",
+          "chunk_ids": [
+            "DE_L02_art_10_001"
+          ]
+        }
+      ]
+    },
+    "generation": {
+      "model": "qwen3-8b",
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 3016,
+        "total_tokens": 3616,
+        "completion_tokens": 600,
+        "completion_tokens_details": null
+      },
+      "thinking_disabled": true,
+      "output_truncated": false
+    }
+  },
+  "latency_seconds": 14.621234811842442,
+  "finished_utc": "2026-12-01T15:03:36.700127+00:00"
+}

@@ -1,0 +1,2790 @@
+{
+  "status": "PASS",
+  "experiment": "RAG-05.8",
+  "method": "Language routing + overfetch + article dedup",
+  "total_queries": 40,
+  "index_routing": "query_language == index_language",
+  "candidate_top_k": 20,
+  "final_article_k": [
+    3,
+    5,
+    10
+  ],
+  "overall": {
+    "raw_chunk": {
+      "Recall@3": 0.958333,
+      "Recall@5": 0.966667,
+      "Recall@10": 1.0,
+      "HitRate@5": 0.975,
+      "MRR@5": 0.7875
+    },
+    "article_dedup": {
+      "Recall@3": 0.958333,
+      "Recall@5": 1.0,
+      "Recall@10": 1.0,
+      "HitRate@5": 1.0,
+      "MRR@5": 0.79375
+    }
+  },
+  "by_language": {
+    "EN": {
+      "raw_chunk": {
+        "Recall@3": 0.983333,
+        "Recall@5": 1.0,
+        "Recall@10": 1.0,
+        "HitRate@5": 1.0,
+        "MRR@5": 0.783333
+      },
+      "article_dedup": {
+        "Recall@3": 0.983333,
+        "Recall@5": 1.0,
+        "Recall@10": 1.0,
+        "HitRate@5": 1.0,
+        "MRR@5": 0.783333
+      }
+    },
+    "DE": {
+      "raw_chunk": {
+        "Recall@3": 0.933333,
+        "Recall@5": 0.933333,
+        "Recall@10": 1.0,
+        "HitRate@5": 0.95,
+        "MRR@5": 0.791667
+      },
+      "article_dedup": {
+        "Recall@3": 0.933333,
+        "Recall@5": 1.0,
+        "Recall@10": 1.0,
+        "HitRate@5": 1.0,
+        "MRR@5": 0.804167
+      }
+    }
+  },
+  "query_results": [
+    {
+      "test_id": "GPSR-01-EN",
+      "target_article_ranks": {
+        "art_9": {
+          "chunk_rank": 2,
+          "article_rank": 2
+        }
+      },
+      "raw": {
+        "Recall@3": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 0.5,
+          "found_articles": [
+            "art_9"
+          ],
+          "missing_articles": []
+        },
+        "Recall@5": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 0.5,
+          "found_articles": [
+            "art_9"
+          ],
+          "missing_articles": []
+        },
+        "Recall@10": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 0.5,
+          "found_articles": [
+            "art_9"
+          ],
+          "missing_articles": []
+        }
+      },
+      "deduplicated": {
+        "Recall@3": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 0.5,
+          "found_articles": [
+            "art_9"
+          ],
+          "missing_articles": []
+        },
+        "Recall@5": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 0.5,
+          "found_articles": [
+            "art_9"
+          ],
+          "missing_articles": []
+        },
+        "Recall@10": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 0.5,
+          "found_articles": [
+            "art_9"
+          ],
+          "missing_articles": []
+        }
+      }
+    },
+    {
+      "test_id": "GPSR-01-DE",
+      "target_article_ranks": {
+        "art_9": {
+          "chunk_rank": 1,
+          "article_rank": 1
+        }
+      },
+      "raw": {
+        "Recall@3": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 1.0,
+          "found_articles": [
+            "art_9"
+          ],
+          "missing_articles": []
+        },
+        "Recall@5": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 1.0,
+          "found_articles": [
+            "art_9"
+          ],
+          "missing_articles": []
+        },
+        "Recall@10": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 1.0,
+          "found_articles": [
+            "art_9"
+          ],
+          "missing_articles": []
+        }
+      },
+      "deduplicated": {
+        "Recall@3": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 1.0,
+          "found_articles": [
+            "art_9"
+          ],
+          "missing_articles": []
+        },
+        "Recall@5": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 1.0,
+          "found_articles": [
+            "art_9"
+          ],
+          "missing_articles": []
+        },
+        "Recall@10": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 1.0,
+          "found_articles": [
+            "art_9"
+          ],
+          "missing_articles": []
+        }
+      }
+    },
+    {
+      "test_id": "GPSR-02-EN",
+      "target_article_ranks": {
+        "art_11": {
+          "chunk_rank": 1,
+          "article_rank": 1
+        }
+      },
+      "raw": {
+        "Recall@3": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 1.0,
+          "found_articles": [
+            "art_11"
+          ],
+          "missing_articles": []
+        },
+        "Recall@5": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 1.0,
+          "found_articles": [
+            "art_11"
+          ],
+          "missing_articles": []
+        },
+        "Recall@10": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 1.0,
+          "found_articles": [
+            "art_11"
+          ],
+          "missing_articles": []
+        }
+      },
+      "deduplicated": {
+        "Recall@3": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 1.0,
+          "found_articles": [
+            "art_11"
+          ],
+          "missing_articles": []
+        },
+        "Recall@5": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 1.0,
+          "found_articles": [
+            "art_11"
+          ],
+          "missing_articles": []
+        },
+        "Recall@10": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 1.0,
+          "found_articles": [
+            "art_11"
+          ],
+          "missing_articles": []
+        }
+      }
+    },
+    {
+      "test_id": "GPSR-02-DE",
+      "target_article_ranks": {
+        "art_11": {
+          "chunk_rank": 2,
+          "article_rank": 2
+        }
+      },
+      "raw": {
+        "Recall@3": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 0.5,
+          "found_articles": [
+            "art_11"
+          ],
+          "missing_articles": []
+        },
+        "Recall@5": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 0.5,
+          "found_articles": [
+            "art_11"
+          ],
+          "missing_articles": []
+        },
+        "Recall@10": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 0.5,
+          "found_articles": [
+            "art_11"
+          ],
+          "missing_articles": []
+        }
+      },
+      "deduplicated": {
+        "Recall@3": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 0.5,
+          "found_articles": [
+            "art_11"
+          ],
+          "missing_articles": []
+        },
+        "Recall@5": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 0.5,
+          "found_articles": [
+            "art_11"
+          ],
+          "missing_articles": []
+        },
+        "Recall@10": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 0.5,
+          "found_articles": [
+            "art_11"
+          ],
+          "missing_articles": []
+        }
+      }
+    },
+    {
+      "test_id": "GPSR-03-EN",
+      "target_article_ranks": {
+        "art_12": {
+          "chunk_rank": 1,
+          "article_rank": 1
+        }
+      },
+      "raw": {
+        "Recall@3": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 1.0,
+          "found_articles": [
+            "art_12"
+          ],
+          "missing_articles": []
+        },
+        "Recall@5": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 1.0,
+          "found_articles": [
+            "art_12"
+          ],
+          "missing_articles": []
+        },
+        "Recall@10": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 1.0,
+          "found_articles": [
+            "art_12"
+          ],
+          "missing_articles": []
+        }
+      },
+      "deduplicated": {
+        "Recall@3": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 1.0,
+          "found_articles": [
+            "art_12"
+          ],
+          "missing_articles": []
+        },
+        "Recall@5": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 1.0,
+          "found_articles": [
+            "art_12"
+          ],
+          "missing_articles": []
+        },
+        "Recall@10": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 1.0,
+          "found_articles": [
+            "art_12"
+          ],
+          "missing_articles": []
+        }
+      }
+    },
+    {
+      "test_id": "GPSR-03-DE",
+      "target_article_ranks": {
+        "art_12": {
+          "chunk_rank": 1,
+          "article_rank": 1
+        }
+      },
+      "raw": {
+        "Recall@3": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 1.0,
+          "found_articles": [
+            "art_12"
+          ],
+          "missing_articles": []
+        },
+        "Recall@5": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 1.0,
+          "found_articles": [
+            "art_12"
+          ],
+          "missing_articles": []
+        },
+        "Recall@10": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 1.0,
+          "found_articles": [
+            "art_12"
+          ],
+          "missing_articles": []
+        }
+      },
+      "deduplicated": {
+        "Recall@3": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 1.0,
+          "found_articles": [
+            "art_12"
+          ],
+          "missing_articles": []
+        },
+        "Recall@5": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 1.0,
+          "found_articles": [
+            "art_12"
+          ],
+          "missing_articles": []
+        },
+        "Recall@10": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 1.0,
+          "found_articles": [
+            "art_12"
+          ],
+          "missing_articles": []
+        }
+      }
+    },
+    {
+      "test_id": "GPSR-04-EN",
+      "target_article_ranks": {
+        "art_16": {
+          "chunk_rank": 1,
+          "article_rank": 1
+        }
+      },
+      "raw": {
+        "Recall@3": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 1.0,
+          "found_articles": [
+            "art_16"
+          ],
+          "missing_articles": []
+        },
+        "Recall@5": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 1.0,
+          "found_articles": [
+            "art_16"
+          ],
+          "missing_articles": []
+        },
+        "Recall@10": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 1.0,
+          "found_articles": [
+            "art_16"
+          ],
+          "missing_articles": []
+        }
+      },
+      "deduplicated": {
+        "Recall@3": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 1.0,
+          "found_articles": [
+            "art_16"
+          ],
+          "missing_articles": []
+        },
+        "Recall@5": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 1.0,
+          "found_articles": [
+            "art_16"
+          ],
+          "missing_articles": []
+        },
+        "Recall@10": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 1.0,
+          "found_articles": [
+            "art_16"
+          ],
+          "missing_articles": []
+        }
+      }
+    },
+    {
+      "test_id": "GPSR-04-DE",
+      "target_article_ranks": {
+        "art_16": {
+          "chunk_rank": 1,
+          "article_rank": 1
+        }
+      },
+      "raw": {
+        "Recall@3": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 1.0,
+          "found_articles": [
+            "art_16"
+          ],
+          "missing_articles": []
+        },
+        "Recall@5": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 1.0,
+          "found_articles": [
+            "art_16"
+          ],
+          "missing_articles": []
+        },
+        "Recall@10": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 1.0,
+          "found_articles": [
+            "art_16"
+          ],
+          "missing_articles": []
+        }
+      },
+      "deduplicated": {
+        "Recall@3": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 1.0,
+          "found_articles": [
+            "art_16"
+          ],
+          "missing_articles": []
+        },
+        "Recall@5": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 1.0,
+          "found_articles": [
+            "art_16"
+          ],
+          "missing_articles": []
+        },
+        "Recall@10": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 1.0,
+          "found_articles": [
+            "art_16"
+          ],
+          "missing_articles": []
+        }
+      }
+    },
+    {
+      "test_id": "GPSR-05-EN",
+      "target_article_ranks": {
+        "art_19": {
+          "chunk_rank": 2,
+          "article_rank": 2
+        }
+      },
+      "raw": {
+        "Recall@3": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 0.5,
+          "found_articles": [
+            "art_19"
+          ],
+          "missing_articles": []
+        },
+        "Recall@5": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 0.5,
+          "found_articles": [
+            "art_19"
+          ],
+          "missing_articles": []
+        },
+        "Recall@10": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 0.5,
+          "found_articles": [
+            "art_19"
+          ],
+          "missing_articles": []
+        }
+      },
+      "deduplicated": {
+        "Recall@3": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 0.5,
+          "found_articles": [
+            "art_19"
+          ],
+          "missing_articles": []
+        },
+        "Recall@5": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 0.5,
+          "found_articles": [
+            "art_19"
+          ],
+          "missing_articles": []
+        },
+        "Recall@10": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 0.5,
+          "found_articles": [
+            "art_19"
+          ],
+          "missing_articles": []
+        }
+      }
+    },
+    {
+      "test_id": "GPSR-05-DE",
+      "target_article_ranks": {
+        "art_19": {
+          "chunk_rank": 2,
+          "article_rank": 2
+        }
+      },
+      "raw": {
+        "Recall@3": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 0.5,
+          "found_articles": [
+            "art_19"
+          ],
+          "missing_articles": []
+        },
+        "Recall@5": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 0.5,
+          "found_articles": [
+            "art_19"
+          ],
+          "missing_articles": []
+        },
+        "Recall@10": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 0.5,
+          "found_articles": [
+            "art_19"
+          ],
+          "missing_articles": []
+        }
+      },
+      "deduplicated": {
+        "Recall@3": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 0.5,
+          "found_articles": [
+            "art_19"
+          ],
+          "missing_articles": []
+        },
+        "Recall@5": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 0.5,
+          "found_articles": [
+            "art_19"
+          ],
+          "missing_articles": []
+        },
+        "Recall@10": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 0.5,
+          "found_articles": [
+            "art_19"
+          ],
+          "missing_articles": []
+        }
+      }
+    },
+    {
+      "test_id": "CRD-01-EN",
+      "target_article_ranks": {
+        "art_6": {
+          "chunk_rank": 3,
+          "article_rank": 3
+        }
+      },
+      "raw": {
+        "Recall@3": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 0.3333333333333333,
+          "found_articles": [
+            "art_6"
+          ],
+          "missing_articles": []
+        },
+        "Recall@5": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 0.3333333333333333,
+          "found_articles": [
+            "art_6"
+          ],
+          "missing_articles": []
+        },
+        "Recall@10": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 0.3333333333333333,
+          "found_articles": [
+            "art_6"
+          ],
+          "missing_articles": []
+        }
+      },
+      "deduplicated": {
+        "Recall@3": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 0.3333333333333333,
+          "found_articles": [
+            "art_6"
+          ],
+          "missing_articles": []
+        },
+        "Recall@5": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 0.3333333333333333,
+          "found_articles": [
+            "art_6"
+          ],
+          "missing_articles": []
+        },
+        "Recall@10": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 0.3333333333333333,
+          "found_articles": [
+            "art_6"
+          ],
+          "missing_articles": []
+        }
+      }
+    },
+    {
+      "test_id": "CRD-01-DE",
+      "target_article_ranks": {
+        "art_6": {
+          "chunk_rank": 7,
+          "article_rank": 4
+        }
+      },
+      "raw": {
+        "Recall@3": {
+          "recall": 0.0,
+          "hit_rate": 0,
+          "mrr": 0.0,
+          "found_articles": [],
+          "missing_articles": [
+            "art_6"
+          ]
+        },
+        "Recall@5": {
+          "recall": 0.0,
+          "hit_rate": 0,
+          "mrr": 0.0,
+          "found_articles": [],
+          "missing_articles": [
+            "art_6"
+          ]
+        },
+        "Recall@10": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 0.14285714285714285,
+          "found_articles": [
+            "art_6"
+          ],
+          "missing_articles": []
+        }
+      },
+      "deduplicated": {
+        "Recall@3": {
+          "recall": 0.0,
+          "hit_rate": 0,
+          "mrr": 0.0,
+          "found_articles": [],
+          "missing_articles": [
+            "art_6"
+          ]
+        },
+        "Recall@5": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 0.25,
+          "found_articles": [
+            "art_6"
+          ],
+          "missing_articles": []
+        },
+        "Recall@10": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 0.25,
+          "found_articles": [
+            "art_6"
+          ],
+          "missing_articles": []
+        }
+      }
+    },
+    {
+      "test_id": "CRD-02-EN",
+      "target_article_ranks": {
+        "art_9": {
+          "chunk_rank": 1,
+          "article_rank": 1
+        }
+      },
+      "raw": {
+        "Recall@3": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 1.0,
+          "found_articles": [
+            "art_9"
+          ],
+          "missing_articles": []
+        },
+        "Recall@5": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 1.0,
+          "found_articles": [
+            "art_9"
+          ],
+          "missing_articles": []
+        },
+        "Recall@10": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 1.0,
+          "found_articles": [
+            "art_9"
+          ],
+          "missing_articles": []
+        }
+      },
+      "deduplicated": {
+        "Recall@3": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 1.0,
+          "found_articles": [
+            "art_9"
+          ],
+          "missing_articles": []
+        },
+        "Recall@5": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 1.0,
+          "found_articles": [
+            "art_9"
+          ],
+          "missing_articles": []
+        },
+        "Recall@10": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 1.0,
+          "found_articles": [
+            "art_9"
+          ],
+          "missing_articles": []
+        }
+      }
+    },
+    {
+      "test_id": "CRD-02-DE",
+      "target_article_ranks": {
+        "art_9": {
+          "chunk_rank": 2,
+          "article_rank": 2
+        }
+      },
+      "raw": {
+        "Recall@3": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 0.5,
+          "found_articles": [
+            "art_9"
+          ],
+          "missing_articles": []
+        },
+        "Recall@5": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 0.5,
+          "found_articles": [
+            "art_9"
+          ],
+          "missing_articles": []
+        },
+        "Recall@10": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 0.5,
+          "found_articles": [
+            "art_9"
+          ],
+          "missing_articles": []
+        }
+      },
+      "deduplicated": {
+        "Recall@3": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 0.5,
+          "found_articles": [
+            "art_9"
+          ],
+          "missing_articles": []
+        },
+        "Recall@5": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 0.5,
+          "found_articles": [
+            "art_9"
+          ],
+          "missing_articles": []
+        },
+        "Recall@10": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 0.5,
+          "found_articles": [
+            "art_9"
+          ],
+          "missing_articles": []
+        }
+      }
+    },
+    {
+      "test_id": "CRD-03-EN",
+      "target_article_ranks": {
+        "art_11": {
+          "chunk_rank": 1,
+          "article_rank": 1
+        }
+      },
+      "raw": {
+        "Recall@3": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 1.0,
+          "found_articles": [
+            "art_11"
+          ],
+          "missing_articles": []
+        },
+        "Recall@5": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 1.0,
+          "found_articles": [
+            "art_11"
+          ],
+          "missing_articles": []
+        },
+        "Recall@10": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 1.0,
+          "found_articles": [
+            "art_11"
+          ],
+          "missing_articles": []
+        }
+      },
+      "deduplicated": {
+        "Recall@3": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 1.0,
+          "found_articles": [
+            "art_11"
+          ],
+          "missing_articles": []
+        },
+        "Recall@5": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 1.0,
+          "found_articles": [
+            "art_11"
+          ],
+          "missing_articles": []
+        },
+        "Recall@10": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 1.0,
+          "found_articles": [
+            "art_11"
+          ],
+          "missing_articles": []
+        }
+      }
+    },
+    {
+      "test_id": "CRD-03-DE",
+      "target_article_ranks": {
+        "art_11": {
+          "chunk_rank": 1,
+          "article_rank": 1
+        }
+      },
+      "raw": {
+        "Recall@3": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 1.0,
+          "found_articles": [
+            "art_11"
+          ],
+          "missing_articles": []
+        },
+        "Recall@5": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 1.0,
+          "found_articles": [
+            "art_11"
+          ],
+          "missing_articles": []
+        },
+        "Recall@10": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 1.0,
+          "found_articles": [
+            "art_11"
+          ],
+          "missing_articles": []
+        }
+      },
+      "deduplicated": {
+        "Recall@3": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 1.0,
+          "found_articles": [
+            "art_11"
+          ],
+          "missing_articles": []
+        },
+        "Recall@5": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 1.0,
+          "found_articles": [
+            "art_11"
+          ],
+          "missing_articles": []
+        },
+        "Recall@10": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 1.0,
+          "found_articles": [
+            "art_11"
+          ],
+          "missing_articles": []
+        }
+      }
+    },
+    {
+      "test_id": "CRD-04-EN",
+      "target_article_ranks": {
+        "art_12": {
+          "chunk_rank": 3,
+          "article_rank": 3
+        }
+      },
+      "raw": {
+        "Recall@3": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 0.3333333333333333,
+          "found_articles": [
+            "art_12"
+          ],
+          "missing_articles": []
+        },
+        "Recall@5": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 0.3333333333333333,
+          "found_articles": [
+            "art_12"
+          ],
+          "missing_articles": []
+        },
+        "Recall@10": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 0.3333333333333333,
+          "found_articles": [
+            "art_12"
+          ],
+          "missing_articles": []
+        }
+      },
+      "deduplicated": {
+        "Recall@3": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 0.3333333333333333,
+          "found_articles": [
+            "art_12"
+          ],
+          "missing_articles": []
+        },
+        "Recall@5": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 0.3333333333333333,
+          "found_articles": [
+            "art_12"
+          ],
+          "missing_articles": []
+        },
+        "Recall@10": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 0.3333333333333333,
+          "found_articles": [
+            "art_12"
+          ],
+          "missing_articles": []
+        }
+      }
+    },
+    {
+      "test_id": "CRD-04-DE",
+      "target_article_ranks": {
+        "art_12": {
+          "chunk_rank": 1,
+          "article_rank": 1
+        }
+      },
+      "raw": {
+        "Recall@3": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 1.0,
+          "found_articles": [
+            "art_12"
+          ],
+          "missing_articles": []
+        },
+        "Recall@5": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 1.0,
+          "found_articles": [
+            "art_12"
+          ],
+          "missing_articles": []
+        },
+        "Recall@10": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 1.0,
+          "found_articles": [
+            "art_12"
+          ],
+          "missing_articles": []
+        }
+      },
+      "deduplicated": {
+        "Recall@3": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 1.0,
+          "found_articles": [
+            "art_12"
+          ],
+          "missing_articles": []
+        },
+        "Recall@5": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 1.0,
+          "found_articles": [
+            "art_12"
+          ],
+          "missing_articles": []
+        },
+        "Recall@10": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 1.0,
+          "found_articles": [
+            "art_12"
+          ],
+          "missing_articles": []
+        }
+      }
+    },
+    {
+      "test_id": "CRD-05-EN",
+      "target_article_ranks": {
+        "art_16": {
+          "chunk_rank": 2,
+          "article_rank": 2
+        }
+      },
+      "raw": {
+        "Recall@3": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 0.5,
+          "found_articles": [
+            "art_16"
+          ],
+          "missing_articles": []
+        },
+        "Recall@5": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 0.5,
+          "found_articles": [
+            "art_16"
+          ],
+          "missing_articles": []
+        },
+        "Recall@10": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 0.5,
+          "found_articles": [
+            "art_16"
+          ],
+          "missing_articles": []
+        }
+      },
+      "deduplicated": {
+        "Recall@3": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 0.5,
+          "found_articles": [
+            "art_16"
+          ],
+          "missing_articles": []
+        },
+        "Recall@5": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 0.5,
+          "found_articles": [
+            "art_16"
+          ],
+          "missing_articles": []
+        },
+        "Recall@10": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 0.5,
+          "found_articles": [
+            "art_16"
+          ],
+          "missing_articles": []
+        }
+      }
+    },
+    {
+      "test_id": "CRD-05-DE",
+      "target_article_ranks": {
+        "art_16": {
+          "chunk_rank": 1,
+          "article_rank": 1
+        }
+      },
+      "raw": {
+        "Recall@3": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 1.0,
+          "found_articles": [
+            "art_16"
+          ],
+          "missing_articles": []
+        },
+        "Recall@5": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 1.0,
+          "found_articles": [
+            "art_16"
+          ],
+          "missing_articles": []
+        },
+        "Recall@10": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 1.0,
+          "found_articles": [
+            "art_16"
+          ],
+          "missing_articles": []
+        }
+      },
+      "deduplicated": {
+        "Recall@3": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 1.0,
+          "found_articles": [
+            "art_16"
+          ],
+          "missing_articles": []
+        },
+        "Recall@5": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 1.0,
+          "found_articles": [
+            "art_16"
+          ],
+          "missing_articles": []
+        },
+        "Recall@10": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 1.0,
+          "found_articles": [
+            "art_16"
+          ],
+          "missing_articles": []
+        }
+      }
+    },
+    {
+      "test_id": "SOGD-01-EN",
+      "target_article_ranks": {
+        "art_10": {
+          "chunk_rank": 1,
+          "article_rank": 1
+        }
+      },
+      "raw": {
+        "Recall@3": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 1.0,
+          "found_articles": [
+            "art_10"
+          ],
+          "missing_articles": []
+        },
+        "Recall@5": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 1.0,
+          "found_articles": [
+            "art_10"
+          ],
+          "missing_articles": []
+        },
+        "Recall@10": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 1.0,
+          "found_articles": [
+            "art_10"
+          ],
+          "missing_articles": []
+        }
+      },
+      "deduplicated": {
+        "Recall@3": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 1.0,
+          "found_articles": [
+            "art_10"
+          ],
+          "missing_articles": []
+        },
+        "Recall@5": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 1.0,
+          "found_articles": [
+            "art_10"
+          ],
+          "missing_articles": []
+        },
+        "Recall@10": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 1.0,
+          "found_articles": [
+            "art_10"
+          ],
+          "missing_articles": []
+        }
+      }
+    },
+    {
+      "test_id": "SOGD-01-DE",
+      "target_article_ranks": {
+        "art_10": {
+          "chunk_rank": 2,
+          "article_rank": 2
+        }
+      },
+      "raw": {
+        "Recall@3": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 0.5,
+          "found_articles": [
+            "art_10"
+          ],
+          "missing_articles": []
+        },
+        "Recall@5": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 0.5,
+          "found_articles": [
+            "art_10"
+          ],
+          "missing_articles": []
+        },
+        "Recall@10": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 0.5,
+          "found_articles": [
+            "art_10"
+          ],
+          "missing_articles": []
+        }
+      },
+      "deduplicated": {
+        "Recall@3": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 0.5,
+          "found_articles": [
+            "art_10"
+          ],
+          "missing_articles": []
+        },
+        "Recall@5": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 0.5,
+          "found_articles": [
+            "art_10"
+          ],
+          "missing_articles": []
+        },
+        "Recall@10": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 0.5,
+          "found_articles": [
+            "art_10"
+          ],
+          "missing_articles": []
+        }
+      }
+    },
+    {
+      "test_id": "SOGD-02-EN",
+      "target_article_ranks": {
+        "art_13": {
+          "chunk_rank": 1,
+          "article_rank": 1
+        }
+      },
+      "raw": {
+        "Recall@3": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 1.0,
+          "found_articles": [
+            "art_13"
+          ],
+          "missing_articles": []
+        },
+        "Recall@5": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 1.0,
+          "found_articles": [
+            "art_13"
+          ],
+          "missing_articles": []
+        },
+        "Recall@10": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 1.0,
+          "found_articles": [
+            "art_13"
+          ],
+          "missing_articles": []
+        }
+      },
+      "deduplicated": {
+        "Recall@3": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 1.0,
+          "found_articles": [
+            "art_13"
+          ],
+          "missing_articles": []
+        },
+        "Recall@5": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 1.0,
+          "found_articles": [
+            "art_13"
+          ],
+          "missing_articles": []
+        },
+        "Recall@10": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 1.0,
+          "found_articles": [
+            "art_13"
+          ],
+          "missing_articles": []
+        }
+      }
+    },
+    {
+      "test_id": "SOGD-02-DE",
+      "target_article_ranks": {
+        "art_13": {
+          "chunk_rank": 3,
+          "article_rank": 3
+        }
+      },
+      "raw": {
+        "Recall@3": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 0.3333333333333333,
+          "found_articles": [
+            "art_13"
+          ],
+          "missing_articles": []
+        },
+        "Recall@5": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 0.3333333333333333,
+          "found_articles": [
+            "art_13"
+          ],
+          "missing_articles": []
+        },
+        "Recall@10": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 0.3333333333333333,
+          "found_articles": [
+            "art_13"
+          ],
+          "missing_articles": []
+        }
+      },
+      "deduplicated": {
+        "Recall@3": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 0.3333333333333333,
+          "found_articles": [
+            "art_13"
+          ],
+          "missing_articles": []
+        },
+        "Recall@5": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 0.3333333333333333,
+          "found_articles": [
+            "art_13"
+          ],
+          "missing_articles": []
+        },
+        "Recall@10": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 0.3333333333333333,
+          "found_articles": [
+            "art_13"
+          ],
+          "missing_articles": []
+        }
+      }
+    },
+    {
+      "test_id": "SOGD-03-EN",
+      "target_article_ranks": {
+        "art_14": {
+          "chunk_rank": 2,
+          "article_rank": 2
+        }
+      },
+      "raw": {
+        "Recall@3": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 0.5,
+          "found_articles": [
+            "art_14"
+          ],
+          "missing_articles": []
+        },
+        "Recall@5": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 0.5,
+          "found_articles": [
+            "art_14"
+          ],
+          "missing_articles": []
+        },
+        "Recall@10": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 0.5,
+          "found_articles": [
+            "art_14"
+          ],
+          "missing_articles": []
+        }
+      },
+      "deduplicated": {
+        "Recall@3": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 0.5,
+          "found_articles": [
+            "art_14"
+          ],
+          "missing_articles": []
+        },
+        "Recall@5": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 0.5,
+          "found_articles": [
+            "art_14"
+          ],
+          "missing_articles": []
+        },
+        "Recall@10": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 0.5,
+          "found_articles": [
+            "art_14"
+          ],
+          "missing_articles": []
+        }
+      }
+    },
+    {
+      "test_id": "SOGD-03-DE",
+      "target_article_ranks": {
+        "art_14": {
+          "chunk_rank": 1,
+          "article_rank": 1
+        }
+      },
+      "raw": {
+        "Recall@3": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 1.0,
+          "found_articles": [
+            "art_14"
+          ],
+          "missing_articles": []
+        },
+        "Recall@5": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 1.0,
+          "found_articles": [
+            "art_14"
+          ],
+          "missing_articles": []
+        },
+        "Recall@10": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 1.0,
+          "found_articles": [
+            "art_14"
+          ],
+          "missing_articles": []
+        }
+      },
+      "deduplicated": {
+        "Recall@3": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 1.0,
+          "found_articles": [
+            "art_14"
+          ],
+          "missing_articles": []
+        },
+        "Recall@5": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 1.0,
+          "found_articles": [
+            "art_14"
+          ],
+          "missing_articles": []
+        },
+        "Recall@10": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 1.0,
+          "found_articles": [
+            "art_14"
+          ],
+          "missing_articles": []
+        }
+      }
+    },
+    {
+      "test_id": "SOGD-04-EN",
+      "target_article_ranks": {
+        "art_15": {
+          "chunk_rank": 1,
+          "article_rank": 1
+        }
+      },
+      "raw": {
+        "Recall@3": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 1.0,
+          "found_articles": [
+            "art_15"
+          ],
+          "missing_articles": []
+        },
+        "Recall@5": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 1.0,
+          "found_articles": [
+            "art_15"
+          ],
+          "missing_articles": []
+        },
+        "Recall@10": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 1.0,
+          "found_articles": [
+            "art_15"
+          ],
+          "missing_articles": []
+        }
+      },
+      "deduplicated": {
+        "Recall@3": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 1.0,
+          "found_articles": [
+            "art_15"
+          ],
+          "missing_articles": []
+        },
+        "Recall@5": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 1.0,
+          "found_articles": [
+            "art_15"
+          ],
+          "missing_articles": []
+        },
+        "Recall@10": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 1.0,
+          "found_articles": [
+            "art_15"
+          ],
+          "missing_articles": []
+        }
+      }
+    },
+    {
+      "test_id": "SOGD-04-DE",
+      "target_article_ranks": {
+        "art_15": {
+          "chunk_rank": 2,
+          "article_rank": 2
+        }
+      },
+      "raw": {
+        "Recall@3": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 0.5,
+          "found_articles": [
+            "art_15"
+          ],
+          "missing_articles": []
+        },
+        "Recall@5": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 0.5,
+          "found_articles": [
+            "art_15"
+          ],
+          "missing_articles": []
+        },
+        "Recall@10": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 0.5,
+          "found_articles": [
+            "art_15"
+          ],
+          "missing_articles": []
+        }
+      },
+      "deduplicated": {
+        "Recall@3": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 0.5,
+          "found_articles": [
+            "art_15"
+          ],
+          "missing_articles": []
+        },
+        "Recall@5": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 0.5,
+          "found_articles": [
+            "art_15"
+          ],
+          "missing_articles": []
+        },
+        "Recall@10": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 0.5,
+          "found_articles": [
+            "art_15"
+          ],
+          "missing_articles": []
+        }
+      }
+    },
+    {
+      "test_id": "SOGD-05-EN",
+      "target_article_ranks": {
+        "art_16": {
+          "chunk_rank": 1,
+          "article_rank": 1
+        }
+      },
+      "raw": {
+        "Recall@3": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 1.0,
+          "found_articles": [
+            "art_16"
+          ],
+          "missing_articles": []
+        },
+        "Recall@5": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 1.0,
+          "found_articles": [
+            "art_16"
+          ],
+          "missing_articles": []
+        },
+        "Recall@10": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 1.0,
+          "found_articles": [
+            "art_16"
+          ],
+          "missing_articles": []
+        }
+      },
+      "deduplicated": {
+        "Recall@3": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 1.0,
+          "found_articles": [
+            "art_16"
+          ],
+          "missing_articles": []
+        },
+        "Recall@5": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 1.0,
+          "found_articles": [
+            "art_16"
+          ],
+          "missing_articles": []
+        },
+        "Recall@10": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 1.0,
+          "found_articles": [
+            "art_16"
+          ],
+          "missing_articles": []
+        }
+      }
+    },
+    {
+      "test_id": "SOGD-05-DE",
+      "target_article_ranks": {
+        "art_16": {
+          "chunk_rank": 1,
+          "article_rank": 1
+        }
+      },
+      "raw": {
+        "Recall@3": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 1.0,
+          "found_articles": [
+            "art_16"
+          ],
+          "missing_articles": []
+        },
+        "Recall@5": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 1.0,
+          "found_articles": [
+            "art_16"
+          ],
+          "missing_articles": []
+        },
+        "Recall@10": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 1.0,
+          "found_articles": [
+            "art_16"
+          ],
+          "missing_articles": []
+        }
+      },
+      "deduplicated": {
+        "Recall@3": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 1.0,
+          "found_articles": [
+            "art_16"
+          ],
+          "missing_articles": []
+        },
+        "Recall@5": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 1.0,
+          "found_articles": [
+            "art_16"
+          ],
+          "missing_articles": []
+        },
+        "Recall@10": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 1.0,
+          "found_articles": [
+            "art_16"
+          ],
+          "missing_articles": []
+        }
+      }
+    },
+    {
+      "test_id": "GDPR-01-EN",
+      "target_article_ranks": {
+        "art_5": {
+          "chunk_rank": 2,
+          "article_rank": 2
+        }
+      },
+      "raw": {
+        "Recall@3": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 0.5,
+          "found_articles": [
+            "art_5"
+          ],
+          "missing_articles": []
+        },
+        "Recall@5": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 0.5,
+          "found_articles": [
+            "art_5"
+          ],
+          "missing_articles": []
+        },
+        "Recall@10": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 0.5,
+          "found_articles": [
+            "art_5"
+          ],
+          "missing_articles": []
+        }
+      },
+      "deduplicated": {
+        "Recall@3": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 0.5,
+          "found_articles": [
+            "art_5"
+          ],
+          "missing_articles": []
+        },
+        "Recall@5": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 0.5,
+          "found_articles": [
+            "art_5"
+          ],
+          "missing_articles": []
+        },
+        "Recall@10": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 0.5,
+          "found_articles": [
+            "art_5"
+          ],
+          "missing_articles": []
+        }
+      }
+    },
+    {
+      "test_id": "GDPR-01-DE",
+      "target_article_ranks": {
+        "art_5": {
+          "chunk_rank": 1,
+          "article_rank": 1
+        }
+      },
+      "raw": {
+        "Recall@3": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 1.0,
+          "found_articles": [
+            "art_5"
+          ],
+          "missing_articles": []
+        },
+        "Recall@5": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 1.0,
+          "found_articles": [
+            "art_5"
+          ],
+          "missing_articles": []
+        },
+        "Recall@10": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 1.0,
+          "found_articles": [
+            "art_5"
+          ],
+          "missing_articles": []
+        }
+      },
+      "deduplicated": {
+        "Recall@3": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 1.0,
+          "found_articles": [
+            "art_5"
+          ],
+          "missing_articles": []
+        },
+        "Recall@5": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 1.0,
+          "found_articles": [
+            "art_5"
+          ],
+          "missing_articles": []
+        },
+        "Recall@10": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 1.0,
+          "found_articles": [
+            "art_5"
+          ],
+          "missing_articles": []
+        }
+      }
+    },
+    {
+      "test_id": "GDPR-02-EN",
+      "target_article_ranks": {
+        "art_6": {
+          "chunk_rank": 1,
+          "article_rank": 1
+        }
+      },
+      "raw": {
+        "Recall@3": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 1.0,
+          "found_articles": [
+            "art_6"
+          ],
+          "missing_articles": []
+        },
+        "Recall@5": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 1.0,
+          "found_articles": [
+            "art_6"
+          ],
+          "missing_articles": []
+        },
+        "Recall@10": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 1.0,
+          "found_articles": [
+            "art_6"
+          ],
+          "missing_articles": []
+        }
+      },
+      "deduplicated": {
+        "Recall@3": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 1.0,
+          "found_articles": [
+            "art_6"
+          ],
+          "missing_articles": []
+        },
+        "Recall@5": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 1.0,
+          "found_articles": [
+            "art_6"
+          ],
+          "missing_articles": []
+        },
+        "Recall@10": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 1.0,
+          "found_articles": [
+            "art_6"
+          ],
+          "missing_articles": []
+        }
+      }
+    },
+    {
+      "test_id": "GDPR-02-DE",
+      "target_article_ranks": {
+        "art_6": {
+          "chunk_rank": 1,
+          "article_rank": 1
+        }
+      },
+      "raw": {
+        "Recall@3": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 1.0,
+          "found_articles": [
+            "art_6"
+          ],
+          "missing_articles": []
+        },
+        "Recall@5": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 1.0,
+          "found_articles": [
+            "art_6"
+          ],
+          "missing_articles": []
+        },
+        "Recall@10": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 1.0,
+          "found_articles": [
+            "art_6"
+          ],
+          "missing_articles": []
+        }
+      },
+      "deduplicated": {
+        "Recall@3": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 1.0,
+          "found_articles": [
+            "art_6"
+          ],
+          "missing_articles": []
+        },
+        "Recall@5": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 1.0,
+          "found_articles": [
+            "art_6"
+          ],
+          "missing_articles": []
+        },
+        "Recall@10": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 1.0,
+          "found_articles": [
+            "art_6"
+          ],
+          "missing_articles": []
+        }
+      }
+    },
+    {
+      "test_id": "GDPR-03-EN",
+      "target_article_ranks": {
+        "art_13": {
+          "chunk_rank": 1,
+          "article_rank": 1
+        }
+      },
+      "raw": {
+        "Recall@3": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 1.0,
+          "found_articles": [
+            "art_13"
+          ],
+          "missing_articles": []
+        },
+        "Recall@5": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 1.0,
+          "found_articles": [
+            "art_13"
+          ],
+          "missing_articles": []
+        },
+        "Recall@10": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 1.0,
+          "found_articles": [
+            "art_13"
+          ],
+          "missing_articles": []
+        }
+      },
+      "deduplicated": {
+        "Recall@3": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 1.0,
+          "found_articles": [
+            "art_13"
+          ],
+          "missing_articles": []
+        },
+        "Recall@5": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 1.0,
+          "found_articles": [
+            "art_13"
+          ],
+          "missing_articles": []
+        },
+        "Recall@10": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 1.0,
+          "found_articles": [
+            "art_13"
+          ],
+          "missing_articles": []
+        }
+      }
+    },
+    {
+      "test_id": "GDPR-03-DE",
+      "target_article_ranks": {
+        "art_13": {
+          "chunk_rank": 1,
+          "article_rank": 1
+        }
+      },
+      "raw": {
+        "Recall@3": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 1.0,
+          "found_articles": [
+            "art_13"
+          ],
+          "missing_articles": []
+        },
+        "Recall@5": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 1.0,
+          "found_articles": [
+            "art_13"
+          ],
+          "missing_articles": []
+        },
+        "Recall@10": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 1.0,
+          "found_articles": [
+            "art_13"
+          ],
+          "missing_articles": []
+        }
+      },
+      "deduplicated": {
+        "Recall@3": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 1.0,
+          "found_articles": [
+            "art_13"
+          ],
+          "missing_articles": []
+        },
+        "Recall@5": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 1.0,
+          "found_articles": [
+            "art_13"
+          ],
+          "missing_articles": []
+        },
+        "Recall@10": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 1.0,
+          "found_articles": [
+            "art_13"
+          ],
+          "missing_articles": []
+        }
+      }
+    },
+    {
+      "test_id": "GDPR-04-EN",
+      "target_article_ranks": {
+        "art_28": {
+          "chunk_rank": 1,
+          "article_rank": 1
+        }
+      },
+      "raw": {
+        "Recall@3": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 1.0,
+          "found_articles": [
+            "art_28"
+          ],
+          "missing_articles": []
+        },
+        "Recall@5": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 1.0,
+          "found_articles": [
+            "art_28"
+          ],
+          "missing_articles": []
+        },
+        "Recall@10": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 1.0,
+          "found_articles": [
+            "art_28"
+          ],
+          "missing_articles": []
+        }
+      },
+      "deduplicated": {
+        "Recall@3": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 1.0,
+          "found_articles": [
+            "art_28"
+          ],
+          "missing_articles": []
+        },
+        "Recall@5": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 1.0,
+          "found_articles": [
+            "art_28"
+          ],
+          "missing_articles": []
+        },
+        "Recall@10": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 1.0,
+          "found_articles": [
+            "art_28"
+          ],
+          "missing_articles": []
+        }
+      }
+    },
+    {
+      "test_id": "GDPR-04-DE",
+      "target_article_ranks": {
+        "art_28": {
+          "chunk_rank": 1,
+          "article_rank": 1
+        }
+      },
+      "raw": {
+        "Recall@3": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 1.0,
+          "found_articles": [
+            "art_28"
+          ],
+          "missing_articles": []
+        },
+        "Recall@5": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 1.0,
+          "found_articles": [
+            "art_28"
+          ],
+          "missing_articles": []
+        },
+        "Recall@10": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 1.0,
+          "found_articles": [
+            "art_28"
+          ],
+          "missing_articles": []
+        }
+      },
+      "deduplicated": {
+        "Recall@3": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 1.0,
+          "found_articles": [
+            "art_28"
+          ],
+          "missing_articles": []
+        },
+        "Recall@5": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 1.0,
+          "found_articles": [
+            "art_28"
+          ],
+          "missing_articles": []
+        },
+        "Recall@10": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 1.0,
+          "found_articles": [
+            "art_28"
+          ],
+          "missing_articles": []
+        }
+      }
+    },
+    {
+      "test_id": "GDPR-05-EN",
+      "target_article_ranks": {
+        "art_44": {
+          "chunk_rank": 5,
+          "article_rank": 4
+        },
+        "art_45": {
+          "chunk_rank": 2,
+          "article_rank": 2
+        },
+        "art_46": {
+          "chunk_rank": 3,
+          "article_rank": 3
+        }
+      },
+      "raw": {
+        "Recall@3": {
+          "recall": 0.6666666666666666,
+          "hit_rate": 1,
+          "mrr": 0.5,
+          "found_articles": [
+            "art_45",
+            "art_46"
+          ],
+          "missing_articles": [
+            "art_44"
+          ]
+        },
+        "Recall@5": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 0.5,
+          "found_articles": [
+            "art_44",
+            "art_45",
+            "art_46"
+          ],
+          "missing_articles": []
+        },
+        "Recall@10": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 0.5,
+          "found_articles": [
+            "art_44",
+            "art_45",
+            "art_46"
+          ],
+          "missing_articles": []
+        }
+      },
+      "deduplicated": {
+        "Recall@3": {
+          "recall": 0.6666666666666666,
+          "hit_rate": 1,
+          "mrr": 0.5,
+          "found_articles": [
+            "art_45",
+            "art_46"
+          ],
+          "missing_articles": [
+            "art_44"
+          ]
+        },
+        "Recall@5": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 0.5,
+          "found_articles": [
+            "art_44",
+            "art_45",
+            "art_46"
+          ],
+          "missing_articles": []
+        },
+        "Recall@10": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 0.5,
+          "found_articles": [
+            "art_44",
+            "art_45",
+            "art_46"
+          ],
+          "missing_articles": []
+        }
+      }
+    },
+    {
+      "test_id": "GDPR-05-DE",
+      "target_article_ranks": {
+        "art_44": {
+          "chunk_rank": 3,
+          "article_rank": 3
+        },
+        "art_45": {
+          "chunk_rank": 6,
+          "article_rank": 5
+        },
+        "art_46": {
+          "chunk_rank": 1,
+          "article_rank": 1
+        }
+      },
+      "raw": {
+        "Recall@3": {
+          "recall": 0.6666666666666666,
+          "hit_rate": 1,
+          "mrr": 1.0,
+          "found_articles": [
+            "art_44",
+            "art_46"
+          ],
+          "missing_articles": [
+            "art_45"
+          ]
+        },
+        "Recall@5": {
+          "recall": 0.6666666666666666,
+          "hit_rate": 1,
+          "mrr": 1.0,
+          "found_articles": [
+            "art_44",
+            "art_46"
+          ],
+          "missing_articles": [
+            "art_45"
+          ]
+        },
+        "Recall@10": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 1.0,
+          "found_articles": [
+            "art_44",
+            "art_45",
+            "art_46"
+          ],
+          "missing_articles": []
+        }
+      },
+      "deduplicated": {
+        "Recall@3": {
+          "recall": 0.6666666666666666,
+          "hit_rate": 1,
+          "mrr": 1.0,
+          "found_articles": [
+            "art_44",
+            "art_46"
+          ],
+          "missing_articles": [
+            "art_45"
+          ]
+        },
+        "Recall@5": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 1.0,
+          "found_articles": [
+            "art_44",
+            "art_45",
+            "art_46"
+          ],
+          "missing_articles": []
+        },
+        "Recall@10": {
+          "recall": 1.0,
+          "hit_rate": 1,
+          "mrr": 1.0,
+          "found_articles": [
+            "art_44",
+            "art_45",
+            "art_46"
+          ],
+          "missing_articles": []
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "original_check_date": "2026-12-02",
+  "not_all_rechecked_today": true,
+  "sources": [
+    {
+      "id": "S01",
+      "author": "Klarna Group plc",
+      "title": "Annual Report 2025",
+      "url": "https://www.sec.gov/Archives/edgar/data/2003292/000162828026038366/annualreport2025.htm",
+      "access_date": "2026-12-02",
+      "verification": "web tool readable page; no local original HTML/PDF snapshot",
+      "finding": "年度报告第10页披露2025年AI处理80%客服聊天、满意度未下降。公司披露，不是本系统收益；所给页面为EX-99.3，不直接称为20-F。31 million及3900万美元本轮未核实，不采用。"
+    },
+    {
+      "id": "S02",
+      "author": "Lemberg Solutions",
+      "title": "AI-powered automation: streamlined document processing for a German retail enterprise",
+      "url": "https://lembergsolutions.com/case-study/ai-powered-automation-streamlined-document-processing-german-retail-enterprise",
+      "access_date": "2026-12-02",
+      "verification": "web tool readable page; no local original HTML/PDF snapshot",
+      "finding": "供应商披露hagebau安全数据表结构化处理能力最多10000份；没有可复算的人工前后工时，不换算节省比例。"
+    },
+    {
+      "id": "S03",
+      "author": "OpenAI",
+      "title": "BNY builds AI for everyone, everywhere",
+      "url": "https://openai.com/index/bny/",
+      "access_date": "2026-12-02",
+      "verification": "web tool readable page; no local original HTML/PDF snapshot",
+      "finding": "2025-12-12供应商案例披露法律审核4小时降至1小时，覆盖每年3000多份协议；金融大企业经验不能直接外推本项目。"
+    },
+    {
+      "id": "S04",
+      "author": "Verbraucherzentrale",
+      "title": "Verbraucherreport 2025: Besserer Schutz beim Online-Shopping notwendig",
+      "url": "https://www.verbraucherzentrale.de/wissen/vertraege-reklamation/kundenrechte/verbraucherreport-2025-besserer-schutz-beim-onlineshopping-notwendig-112098",
+      "access_date": "2026-12-02",
+      "verification": "web tool readable page; no local original HTML/PDF snapshot",
+      "finding": "2026-11-03页面总结2025年调查：1503名14岁及以上德国私人住户德语居民，电话调查2025-09-01至12日；78%过去两年遇到网购问题，55%配送晚于承诺，51%客服难联系，49%质量不满。不是手机壳专门调查，也不是AI可解决比例。"
+    },
+    {
+      "id": "S05",
+      "author": "European Commission",
+      "title": "Safety Gate 2025 annual report",
+      "url": "https://op.europa.eu/webpub/just/safety-gate-2025-report/en/",
+      "access_date": "2026-12-02",
+      "verification": "web tool readable page; no local original HTML/PDF snapshot",
+      "finding": "官方年报入口已核实。附件所列4671、5794、465及SR/03753/25具体检测值本轮未逐项核实，不纳入定量结论。"
+    },
+    {
+      "id": "S06",
+      "author": "NALIA Berlin",
+      "title": "iPhone 17 Pro Hülle – Phantom",
+      "url": "https://www.nalia-berlin.de/products/nalia-hulle-phantom-fur-apple-iphone-17-pro-extrem-dunn-ultradunnes-0-3mm-case-matte-anti-schlieren-oberflache-slim-fit-hardcover-minimalistische-handyhulle",
+      "access_date": "2026-12-02",
+      "verification": "web tool readable page; no local original HTML/PDF snapshot",
+      "finding": "商品名称、图片标记、型号和编号de-6445_02可见；明确链接产品安全页。"
+    },
+    {
+      "id": "S07",
+      "author": "NALIA Berlin",
+      "title": "Informationen zur Produktsicherheit",
+      "url": "https://www.nalia-berlin.de/pages/informationen-zur-produktsicherheit",
+      "access_date": "2026-12-02",
+      "verification": "web tool readable page; no local original HTML/PDF snapshot",
+      "finding": "该页明确覆盖全店，制造商BF-Commerce GmbH、德国邮政地址及电子联系资料可见；有普通保护壳安全信息。"
+    },
+    {
+      "id": "S08",
+      "author": "d’origine",
+      "title": "Deutschland Handyhülle für iPhone",
+      "url": "https://www.dorigine.de/products/deutschland",
+      "access_date": "2026-12-02",
+      "verification": "web tool readable page; no local original HTML/PDF snapshot",
+      "finding": "名称、图片、型号可见；欧盟责任人dorigine GmbH及德国地址、电子联系方式可见，但不能把责任人标签直接改称制造商。"
+    },
+    {
+      "id": "S09",
+      "author": "favouritecases",
+      "title": "Personalisierte Handyhülle",
+      "url": "https://favouritecases.de/products/personalisierte-handyhulle",
+      "access_date": "2026-12-02",
+      "verification": "web tool readable page; no local original HTML/PDF snapshot",
+      "finding": "商品名称、图片、材质及制造商、德国地址、电子联系方式、警告可见；该页属于个性化商品，应仅作页面结构补充样本，不作为普通非定制商品的撤回权样本。"
+    }
+  ]
+}

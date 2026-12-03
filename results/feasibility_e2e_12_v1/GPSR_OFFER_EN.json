@@ -1,0 +1,187 @@
+{
+  "case_id": "GPSR_OFFER_EN",
+  "request": {
+    "question": "We sell ordinary non-electronic phone cases on our own online shop to consumers in Germany. The manufacturer is outside the EU. Under the GPSR, what product and economic-operator information must the online offer display?",
+    "language": "EN",
+    "candidate_k": 20,
+    "article_k": 5
+  },
+  "started_utc": "2026-12-01T15:02:48.676849+00:00",
+  "http_status": 200,
+  "response": {
+    "status": "citation_validation_failed",
+    "language": "EN",
+    "answer": "A reliable answer with verifiable source citations could not be produced. Please consult the listed legal provisions directly.\n\nRetrieved provisions (not citation-validated):\n[S1] General Product Safety Regulation, Article 19 (consolidated version 2026-05-29) — https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02023R0988-20260529\n[S2] General Product Safety Regulation, Article 21 (consolidated version 2026-05-29) — https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02023R0988-20260529\n[S3] General Product Safety Regulation, Article 17 (consolidated version 2026-05-29) — https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02023R0988-20260529\n[S4] General Product Safety Regulation, Article 16 (consolidated version 2026-05-29) — https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02023R0988-20260529\n[S5] General Product Safety Regulation, Article 22 (consolidated version 2026-05-29) — https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02023R0988-20260529",
+    "sources": [],
+    "retrieved_sources": [
+      {
+        "source_id": "S1",
+        "document_id": "L01",
+        "article_id": "art_19",
+        "article_number": "19",
+        "law_title": "General Product Safety Regulation",
+        "article_heading": "Article 19",
+        "score": 0.702558159828186,
+        "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02023R0988-20260529",
+        "celex": "02023R0988-20260529",
+        "consolidated_version_date": "2026-05-29",
+        "coverage": "full_retrieved_article",
+        "included_chunk_ids": [
+          "EN_L01_art_19_001"
+        ],
+        "text": "Where economic operators make products available on the market online or through other means of distance sales, the offer of those products shall clearly and visibly indicate at least the following information:\n\nname, registered trade name or registered trade mark of the manufacturer, as well as the postal and electronic address at which they can be contacted;\n\nwhere the manufacturer is not established in the Union, the name, postal and electronic address of the responsible person within the meaning of Article 16(1) of this Regulation or Article 4(1) of Regulation (EU) 2019/1020;\n\ninformation allowing the identification of the product, including a picture of it, its type and any other product identifier; and\n\nany warning or safety information to be affixed to the product or to the packaging or included in an accompanying document in accordance with this Regulation or the applicable Union harmonisation legislation in a language which can be easily understood by consumers, as determined by the Member State in which the product is made available on the market."
+      },
+      {
+        "source_id": "S2",
+        "document_id": "L01",
+        "article_id": "art_21",
+        "article_number": "21",
+        "law_title": "General Product Safety Regulation",
+        "article_heading": "Article 21",
+        "score": 0.6338257193565369,
+        "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02023R0988-20260529",
+        "celex": "02023R0988-20260529",
+        "consolidated_version_date": "2026-05-29",
+        "coverage": "full_retrieved_article",
+        "included_chunk_ids": [
+          "EN_L01_art_21_001"
+        ],
+        "text": "Without prejudice to Article 9(5), (6) and (7), Article 11(3) and Article 16(3), and the relevant provisions of Union harmonisation legislation, economic operators may additionally make the information referred to in those provisions available in a digital format by means of electronic technical solutions clearly visible on the product or, where that is not possible, on its packaging or in a document accompanying the product. That information shall be in a language which can be easily understood by consumers, as determined by the Member State in which the product is made available on the market, including in accessible formats for persons with disabilities."
+      },
+      {
+        "source_id": "S3",
+        "document_id": "L01",
+        "article_id": "art_17",
+        "article_number": "17",
+        "law_title": "General Product Safety Regulation",
+        "article_heading": "Article 17",
+        "score": 0.5822985172271729,
+        "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02023R0988-20260529",
+        "celex": "02023R0988-20260529",
+        "consolidated_version_date": "2026-05-29",
+        "coverage": "full_retrieved_article",
+        "included_chunk_ids": [
+          "EN_L01_art_17_001"
+        ],
+        "text": "1. The Commission shall provide economic operators, free of charge, with general information with respect to this Regulation.\n\n2. Member States shall provide economic operators, at their request and free of charge, with specific information with respect to the implementation of this Regulation at national level and national rules on product safety applicable to products covered by this Regulation. For that purpose, Article 9(1) and (4) of Regulation (EU) 2019/515 of the European Parliament and of the Council ( 4 ) shall apply.\n\nThe Commission shall adopt specific guidelines for economic operators, with particular regard to the needs of those that qualify as SMEs, including micro-enterprises, on how to fulfil the obligations laid down in this Regulation."
+      },
+      {
+        "source_id": "S4",
+        "document_id": "L01",
+        "article_id": "art_16",
+        "article_number": "16",
+        "law_title": "General Product Safety Regulation",
+        "article_heading": "Article 16",
+        "score": 0.5784213542938232,
+        "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02023R0988-20260529",
+        "celex": "02023R0988-20260529",
+        "consolidated_version_date": "2026-05-29",
+        "coverage": "full_retrieved_article",
+        "included_chunk_ids": [
+          "EN_L01_art_16_001"
+        ],
+        "text": "1. A product covered by this Regulation shall not be placed on the market unless there is an economic operator established in the Union who is responsible for the tasks set out in Article 4(3) of Regulation (EU) 2019/1020 in respect to that product. Article 4(2) and (3) of that Regulation shall apply to products covered by this Regulation. For the purposes of this Regulation, references to ‘Union harmonisation legislation’ and ‘applicable Union harmonisation legislation’ in Article 4(3) of that Regulation shall be read as ‘this Regulation’.\n\n2. Without prejudice to any obligations of economic operators under this Regulation, in addition to the tasks referred to in Article 4(3) of Regulation (EU) 2019/1020, and to ensure the safety of the product it is responsible for, where appropriate with regard to the possible risks related to a product, the economic operator referred to in paragraph 1 of this Article shall regularly check: (a) that the product complies with the technical documentation referred to in Article 9(2) of this Regulation; (b) that the product complies with the requirements provided for in Article 9(5), (6) and (7) of this Regulation.\n\nThe economic operator referred to in paragraph 1 of this Article shall, upon request by the market surveillance authorities, provide documented evidence of the checks performed.\n\n3. The name, registered trade name or registered trade mark, and contact details, including the postal and electronic address, of the economic operator referred to in paragraph 1 shall be indicated on the product or on its packaging, the parcel or an accompanying document."
+      },
+      {
+        "source_id": "S5",
+        "document_id": "L01",
+        "article_id": "art_22",
+        "article_number": "22",
+        "law_title": "General Product Safety Regulation",
+        "article_heading": "Article 22",
+        "score": 0.5747947692871094,
+        "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02023R0988-20260529",
+        "celex": "02023R0988-20260529",
+        "consolidated_version_date": "2026-05-29",
+        "coverage": "best_matching_chunk_excerpt",
+        "included_chunk_ids": [
+          "EN_L01_art_22_003"
+        ],
+        "text": "9. For the purpose of compliance with the requirements of Article 31(1) and (2) of Regulation (EU) 2022/2065 as regards product safety information, providers of online marketplaces shall design and organise their online interface in a way that enables traders offering the product to provide at least the following information for each product offered and that ensures that the information is displayed or otherwise made easily accessible by consumers on the product listing: (a) name, registered trade name or registered trade mark of the manufacturer, as well as the postal and electronic address at which the manufacturer can be contacted; (b) where the manufacturer is not established in the Union, the name, postal and electronic address of the responsible person within the meaning of Article 16(1) of this Regulation or Article 4(1) of Regulation (EU) 2019/1020; (c) information allowing the identification of the product, including a picture of it, its type and any other product identifier; and (d) any warning or safety information to be affixed on the product or to accompany it in accordance with this Regulation or the applicable Union harmonisation legislation in a language which can be easily understood by consumers as determined by the Member State in which the product is made available on the market.\n\n10. The internal processes referred to in paragraph 3 shall include mechanisms which enable traders to provide: (a) information in accordance with paragraph 9 of this Article including information on the manufacturer established in the Union or, where applicable, the responsible person within the meaning of Article 16(1) of this Regulation or Article 4(1) of Regulation (EU) 2019/1020; and (b) their self-certification committing to offer only products that comply with this Regulation and additional identification information, in accordance with Article 30(1) of Regulation (EU) 2022/2065, where applicable."
+      }
+    ],
+    "citation_validation": {
+      "valid": false,
+      "errors": [
+        {
+          "type": "unanchored_article_reference",
+          "mentioned_article_number": "16",
+          "matched_text": "Article 16(1)"
+        },
+        {
+          "type": "unanchored_article_reference",
+          "mentioned_article_number": "4",
+          "matched_text": "Article 4(1)"
+        }
+      ],
+      "checked_pairs": [],
+      "cross_reference_checks": [],
+      "unknown_source_ids": [],
+      "has_citations": true,
+      "accepted": false
+    },
+    "retrieval": {
+      "candidate_chunks": 20,
+      "retrieved_articles": 5,
+      "evidence_articles": 5,
+      "context_tokens": 1561,
+      "context_token_budget": 2400,
+      "article_coverage": [
+        {
+          "source_id": "S1",
+          "article_id": "art_19",
+          "coverage": "full_retrieved_article",
+          "chunk_ids": [
+            "EN_L01_art_19_001"
+          ]
+        },
+        {
+          "source_id": "S2",
+          "article_id": "art_21",
+          "coverage": "full_retrieved_article",
+          "chunk_ids": [
+            "EN_L01_art_21_001"
+          ]
+        },
+        {
+          "source_id": "S3",
+          "article_id": "art_17",
+          "coverage": "full_retrieved_article",
+          "chunk_ids": [
+            "EN_L01_art_17_001"
+          ]
+        },
+        {
+          "source_id": "S4",
+          "article_id": "art_16",
+          "coverage": "full_retrieved_article",
+          "chunk_ids": [
+            "EN_L01_art_16_001"
+          ]
+        },
+        {
+          "source_id": "S5",
+          "article_id": "art_22",
+          "coverage": "best_matching_chunk_excerpt",
+          "chunk_ids": [
+            "EN_L01_art_22_003"
+          ]
+        }
+      ]
+    },
+    "generation": {
+      "model": "qwen3-8b",
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 2212,
+        "total_tokens": 2482,
+        "completion_tokens": 270,
+        "completion_tokens_details": null
+      },
+      "thinking_disabled": true,
+      "output_truncated": false
+    }
+  },
+  "latency_seconds": 6.9343941560946405,
+  "finished_utc": "2026-12-01T15:02:55.611270+00:00"
+}

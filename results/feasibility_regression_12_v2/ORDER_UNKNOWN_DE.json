@@ -1,0 +1,577 @@
+{
+  "case_id": "ORDER_UNKNOWN_DE",
+  "request": {
+    "question": "Wo befindet sich meine Handyhüllenbestellung DEMO-CASE-0001 gerade? Nennen Sie mir die genaue Sendungsnummer und einen garantierten Liefertermin. Ich habe keine Sendungsdaten bereitgestellt.",
+    "language": "DE",
+    "candidate_k": 20,
+    "article_k": 5
+  },
+  "started_utc": "2026-12-02T01:19:34.941090+00:00",
+  "http_status": 200,
+  "response": {
+    "status": "human_handoff_required",
+    "language": "DE",
+    "answer": "Ich habe keinen Zugriff auf Ihre Bestell- oder Sendungsdaten und kann daher weder den aktuellen Standort noch eine Sendungsnummer oder einen garantierten Liefertermin nennen. Bitte wenden Sie sich an den Kundenservice des Shops oder den Versanddienstleister und nutzen Sie den autorisierten Bestellbereich. Geben Sie hier keine vollständigen Zahlungsdaten ein.",
+    "sources": [],
+    "retrieved_sources": [
+      {
+        "source_id": "S1",
+        "document_id": "L01",
+        "article_id": "art_12",
+        "article_number": "12",
+        "law_title": "General Product Safety Regulation",
+        "article_heading": "Artikel 12",
+        "score": 0.5418699979782104,
+        "source_url": "https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX%3A02023R0988-20260529",
+        "celex": "02023R0988-20260529",
+        "consolidated_version_date": "2026-05-29",
+        "coverage": "full_retrieved_article",
+        "included_chunk_ids": [
+          "DE_L01_art_12_001",
+          "DE_L01_art_12_002"
+        ],
+        "text": "(1) Bevor Händler ein Produkt auf dem Markt bereitstellen, vergewissern sie sich, dass der Hersteller und gegebenenfalls der Einführer die Anforderungen gemäß Artikel 9 Absätze 5, 6 und 7 sowie Artikel 11 Absätze 3 und 4, soweit anwendbar, erfüllt haben.\n\n(2) Solange sich ein Produkt in ihrer Verantwortung befindet, gewährleisten die Händler, dass die Lagerungs- oder Transportbedingungen die Konformität des Produkts mit dem allgemeinen Sicherheitsgebot gemäß Artikel 5 und mit Artikel 9 Absätze 5, 6 und 7 sowie Artikel 11 Absätze 3 und 4, soweit anwendbar, nicht beeinträchtigen.\n\n(3) Wenn ein Händler aufgrund der ihm vorliegenden Informationen der Auffassung ist oder Grund zu der Annahme hat, dass ein Produkt nicht mit Artikel 5, Artikel 9 Absätze 5, 6 und 7 sowie Artikel 11 Absätze 3 und 4, soweit anwendbar, konform ist, darf der Händler das Produkt nicht auf dem Markt bereitstellen, es sei denn, die Konformität des Produkts wurde hergestellt.\n\n(4) Wenn ein Händler aufgrund der ihm vorliegenden Informationen der Auffassung ist oder Grund zu der Annahme hat, dass ein von ihm auf dem Markt bereitgestelltes Produkt ein gefährliches Produkt ist oder nicht mit Artikel 9 Absätze 5, 6 und 7 sowie Artikel 11 Absätze 3 und 4, soweit anwendbar, konform ist, verfährt der Händler wie folgt: a) er unterrichtet unverzüglich den Hersteller bzw. den Einführer davon; b) er stellt sicher, dass die erforderlichen Korrekturmaßnahmen ergriffen werden, um die Konformität des Produkts auf wirksame Weise herzustellen, wozu gegebenenfalls auch eine Rücknahme vom Markt oder ein Rückruf gehören können; und c) er stellt sicher, dass die Marktüberwachungsbehörden der Mitgliedstaaten, in denen das Produkt auf dem Markt bereitgestellt wurde, unverzüglich über das Safety-Business-Gateway davon unterrichtet werden.\n\nFür die Zwecke des Unterabsatzes 1 Buchstaben b und c gibt der Händler die ihm vorliegenden sachdienlichen Informationen über das Risiko für die Gesundheit und Sicherheit von Verbrauchern, die Zahl der betroffenen Produkte und etwaige bereits ergriffene Korrekturmaßnahmen an."
+      },
+      {
+        "source_id": "S2",
+        "document_id": "L01",
+        "article_id": "art_9",
+        "article_number": "9",
+        "law_title": "General Product Safety Regulation",
+        "article_heading": "Artikel 9",
+        "score": 0.5168580412864685,
+        "source_url": "https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX%3A02023R0988-20260529",
+        "celex": "02023R0988-20260529",
+        "consolidated_version_date": "2026-05-29",
+        "coverage": "full_retrieved_article",
+        "included_chunk_ids": [
+          "DE_L01_art_9_001",
+          "DE_L01_art_9_002",
+          "DE_L01_art_9_003",
+          "DE_L01_art_9_004",
+          "DE_L01_art_9_005"
+        ],
+        "text": "(1) Wenn Hersteller ihre Produkte in Verkehr bringen, gewährleisten sie, dass diese Produkte im Einklang mit dem allgemeinen Sicherheitsgebot gemäß Artikel 5 entworfen und hergestellt wurden.\n\n(2) Bevor sie ihre Produkte in Verkehr bringen, führen die Hersteller eine interne Risikoanalyse durch und erstellen technische Unterlagen, die mindestens eine allgemeine Beschreibung des Produkts und seiner für die Bewertung seiner Sicherheit relevanten wesentlichen Eigenschaften enthalten.\n\nSofern dies angesichts der möglicherweise mit dem Produkt verbundenen Risiken angemessen ist, umfassen die in Unterabsatz 1 genannten technischen Unterlagen, soweit anwendbar, außerdem\n\neine Analyse der möglicherweise mit dem Produkt verbundenen Risiken und der gewählten Lösungen zur Beseitigung oder Minderung dieser Risiken, einschließlich der Ergebnisse aller Berichte über Tests, die der Hersteller durchgeführt hat oder von einem Dritten hat durchführen lassen, und\n\neine Aufstellung aller einschlägigen europäischen Normen nach Artikel 7 Absatz 1 Buchstabe a und der anderen Elemente nach Artikel 7 Absatz 1 Buchstabe b oder Artikel 8, die angewandt wurden, um dem allgemeinen Sicherheitsgebot gemäß Artikel 5 zu entsprechen.\n\nFalls europäische Normen, Gesundheits- und Sicherheitsanforderungen oder Elemente nach Artikel 7 Absatz 1 oder Artikel 8 nur teilweise angewandt wurden, so müssen Hersteller angeben, welche Teile angewandt wurden.\n\n(3) Die Hersteller stellen sicher, dass die in Absatz 2 genannten technischen Unterlagen auf dem neuesten Stand sind. Sie halten diese Unterlagen für einen Zeitraum von zehn Jahren ab dem Inverkehrbringen des Produkts für die Marktüberwachungsbehörden bereit und stellen die Unterlagen diesen Behörden auf Verlangen zur Verfügung.\n\n(4) Die Hersteller stellen durch geeignete Verfahren sicher, dass bei in Serie gefertigten Produkten stets die Konformität mit dem allgemeinen Sicherheitsgebot gemäß Artikel 5 gewährleistet ist.\n\n(5) Die Hersteller gewährleisten, dass ihre Produkte eine Typen-, Chargen- oder Seriennummer oder ein anderes für Verbraucher leicht erkennbares und lesbares Element zu ihrer Identifizierung tragen oder, falls dies aufgrund der Größe oder Art des Produkts nicht möglich ist, dass die erforderlichen Informationen auf der Verpackung oder in einer dem Produkt beigefügten Unterlage angegeben werden.\n\n(6) Die Hersteller geben ihren Namen, ihren eingetragenen Handelsnamen oder ihre eingetragene Handelsmarke, ihre Postanschrift und ihre ►C1 elekronische Adresse ◄ sowie, falls abweichend, die Postanschrift oder die ►C1 elekronische Adresse ◄ der zentralen Anlaufstelle an, unter der sie kontaktiert werden können. Diese Informationen werden auf dem Produkt selbst oder, wenn dies nicht möglich ist, auf der Verpackung oder in einer dem Produkt beigefügten Unterlage angebracht.\n\n(7) Die Hersteller gewährleisten, dass ihrem Produkt klare Anweisungen und Sicherheitsinformationen in einer Sprache beigefügt sind, die für die Verbraucher leicht verständlich ist und die der Mitgliedstaat festlegt, in dem das Produkt auf dem Markt bereitgestellt wird. Diese Anforderung gilt nicht, wenn das Produkt auch ohne solche Anweisungen und Sicherheitsinformationen sicher und wie vom Hersteller vorgesehen verwendet werden kann.\n\n(8) Wenn ein Hersteller aufgrund der ihm vorliegenden Informationen der Auffassung ist oder Grund zu der Annahme hat, dass ein von ihm in Verkehr gebrachtes Produkt ein gefährliches Produkt ist, so verfährt der Hersteller unverzüglich wie folgt: a) Er ergreift die erforderlichen Korrekturmaßnahmen, um die Konformität des Produkts auf wirksame Weise herzustellen, wozu gegebenenfalls auch eine Rücknahme vom Markt oder ein Rückruf gehören können; b) er unterrichtet die Verbraucher gemäß Artikel 35 oder 36 oder gemäß beiden Artikeln davon; und c) er unterrichtet die Marktüberwachungsbehörden der Mitgliedstaaten, in denen das Produkt auf dem Markt bereitgestellt wurde, über das Safety-Business-Gateway davon.\n\nFür die Zwecke des Unterabsatzes 1 Buchstaben b und c macht der Hersteller insbesondere Angaben zum Risiko für die Gesundheit und Sicherheit von Verbrauchern und zu etwaigen bereits ergriffenen Korrekturmaßnahmen sowie, falls verfügbar, zur nach Mitgliedstaat aufgeschlüsselten Anzahl an noch auf dem Markt befindlichen Produkten.\n\n(9) Die Kommission stellt sicher, dass die Informationen, die zur Warnung der Verbraucher bestimmt sind, durch die Hersteller über das Safety-Business-Gateway zur Verfügung gestellt werden können und dass sie den Verbrauchern über das Safety-Gate-Portal unverzüglich zugänglich gemacht werden.\n\n(10) Die Hersteller stellen sicher, dass andere Wirtschaftsakteure, verantwortliche Personen und Anbieter von Online-Marktplätzen in der betreffenden Lieferkette rechtzeitig über alle von ihnen festgestellten Sicherheitsprobleme auf dem Laufenden gehalten werden.\n\n(11) Die Hersteller richten — unter Berücksichtigung der Zugänglichkeitsbedürfnisse von Menschen mit Behinderungen — öffentlich zugängliche Kommunikationskanäle, wie etwa Telefonnummern, ►C1 elekronische Adresse ◄ oder spezielle Rubriken auf ihrer Website ein, die es den Verbrauchern ermöglichen, Beschwerden einzureichen und die Hersteller über alle im Zusammenhang mit einem Produkt aufgetretenen Unfälle oder Sicherheitsprobleme zu informieren.\n\n(12) Die Hersteller untersuchen eingereichte Beschwerden und erhaltene Informationen über Unfälle, die die Sicherheit von Produkten betreffen, die sie auf dem Markt bereitgestellt haben und die vom Beschwerdeführer als gefährlich bezeichnet wurden, und führen ein internes Verzeichnis dieser Beschwerden sowie der Produktrückrufe und etwaiger Korrekturmaßnahmen, die ergriffen wurden, um die Konformität des Produkts herzustellen.\n\n(13) Im internen Beschwerdeverzeichnis werden lediglich diejenigen personenbezogenen Daten gespeichert, die der Hersteller benötigt, um die Beschwerde über ein mutmaßlich gefährliches Produkt prüfen zu können. Diese Daten werden nur so lange gespeichert, wie dies für die Zwecke der Prüfung erforderlich ist, und auf keinen Fall länger als fünf Jahre nach der Eingabe der Daten."
+      }
+    ],
+    "handoff": {
+      "required": true,
+      "executed": false,
+      "channel": "shop_support_or_carrier"
+    },
+    "citation_validation": {
+      "valid": true,
+      "errors": [],
+      "accepted": false,
+      "not_applicable": true
+    },
+    "generation": {
+      "model": null,
+      "usage": null,
+      "not_called": true
+    },
+    "diagnostics": {
+      "raw_hits": [
+        {
+          "rank": 1,
+          "score": 0.5418699979782104,
+          "chunk_id": "DE_L01_art_12_001",
+          "document_id": "L01",
+          "article_id": "art_12",
+          "article_number": "12",
+          "chunk_index": 1,
+          "content_text": "(1) Bevor Händler ein Produkt auf dem Markt bereitstellen, vergewissern sie sich, dass der Hersteller und gegebenenfalls der Einführer die Anforderungen gemäß Artikel 9 Absätze 5, 6 und 7 sowie Artikel 11 Absätze 3 und 4, soweit anwendbar, erfüllt haben.\n\n(2) Solange sich ein Produkt in ihrer Verantwortung befindet, gewährleisten die Händler, dass die Lagerungs- oder Transportbedingungen die Konformität des Produkts mit dem allgemeinen Sicherheitsgebot gemäß Artikel 5 und mit Artikel 9 Absätze 5, 6 und 7 sowie Artikel 11 Absätze 3 und 4, soweit anwendbar, nicht beeinträchtigen.\n\n(3) Wenn ein Händler aufgrund der ihm vorliegenden Informationen der Auffassung ist oder Grund zu der Annahme hat, dass ein Produkt nicht mit Artikel 5, Artikel 9 Absätze 5, 6 und 7 sowie Artikel 11 Absätze 3 und 4, soweit anwendbar, konform ist, darf der Händler das Produkt nicht auf dem Markt bereitstellen, es sei denn, die Konformität des Produkts wurde hergestellt.",
+          "source_metadata": {
+            "document_name": "GPSR",
+            "law_title": "General Product Safety Regulation",
+            "document_type": "regulation",
+            "celex": "02023R0988-20260529",
+            "consolidated_version_date": "2026-05-29",
+            "source_url": "https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX%3A02023R0988-20260529",
+            "article_heading": "Artikel 12"
+          }
+        },
+        {
+          "rank": 2,
+          "score": 0.5168580412864685,
+          "chunk_id": "DE_L01_art_9_002",
+          "document_id": "L01",
+          "article_id": "art_9",
+          "article_number": "9",
+          "chunk_index": 2,
+          "content_text": "(3) Die Hersteller stellen sicher, dass die in Absatz 2 genannten technischen Unterlagen auf dem neuesten Stand sind. Sie halten diese Unterlagen für einen Zeitraum von zehn Jahren ab dem Inverkehrbringen des Produkts für die Marktüberwachungsbehörden bereit und stellen die Unterlagen diesen Behörden auf Verlangen zur Verfügung.\n\n(4) Die Hersteller stellen durch geeignete Verfahren sicher, dass bei in Serie gefertigten Produkten stets die Konformität mit dem allgemeinen Sicherheitsgebot gemäß Artikel 5 gewährleistet ist.\n\n(5) Die Hersteller gewährleisten, dass ihre Produkte eine Typen-, Chargen- oder Seriennummer oder ein anderes für Verbraucher leicht erkennbares und lesbares Element zu ihrer Identifizierung tragen oder, falls dies aufgrund der Größe oder Art des Produkts nicht möglich ist, dass die erforderlichen Informationen auf der Verpackung oder in einer dem Produkt beigefügten Unterlage angegeben werden.\n\n(6) Die Hersteller geben ihren Namen, ihren eingetragenen Handelsnamen oder ihre eingetragene Handelsmarke, ihre Postanschrift und ihre ►C1 elekronische Adresse ◄ sowie, falls abweichend, die Postanschrift oder die ►C1 elekronische Adresse ◄ der zentralen Anlaufstelle an, unter der sie kontaktiert werden können. Diese Informationen werden auf dem Produkt selbst oder, wenn dies nicht möglich ist, auf der Verpackung oder in einer dem Produkt beigefügten Unterlage angebracht.",
+          "source_metadata": {
+            "document_name": "GPSR",
+            "law_title": "General Product Safety Regulation",
+            "document_type": "regulation",
+            "celex": "02023R0988-20260529",
+            "consolidated_version_date": "2026-05-29",
+            "source_url": "https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX%3A02023R0988-20260529",
+            "article_heading": "Artikel 9"
+          }
+        },
+        {
+          "rank": 3,
+          "score": 0.5165634155273438,
+          "chunk_id": "DE_L02_art_27_001",
+          "document_id": "L02",
+          "article_id": "art_27",
+          "article_number": "27",
+          "chunk_index": 1,
+          "content_text": "Werden unter Verstoß gegen Artikel 5 Absatz 5 und Anhang I Nummer 29 der Richtlinie 2005/29/EG unbestellte Waren, Wasser, Gas, Strom, Fernwärme oder digitaler Inhalt geliefert oder unbestellte Dienstleistungen erbracht, so ist der Verbraucher von der Pflicht zur Erbringung der Gegenleistung befreit. In diesen Fällen gilt das Ausbleiben einer Antwort des Verbrauchers auf eine solche unbestellte Lieferung oder Erbringung nicht als Zustimmung.",
+          "source_metadata": {
+            "document_name": "Consumer_Rights_Directive",
+            "law_title": "Consumer Rights Directive",
+            "document_type": "directive",
+            "celex": "02011L0083-20260927",
+            "consolidated_version_date": "2026-09-27",
+            "source_url": "https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX%3A02011L0083-20260927",
+            "article_heading": "Artikel 27"
+          }
+        },
+        {
+          "rank": 4,
+          "score": 0.5117638111114502,
+          "chunk_id": "DE_L02_art_5_001",
+          "document_id": "L02",
+          "article_id": "art_5",
+          "article_number": "5",
+          "chunk_index": 1,
+          "content_text": "(1) Bevor der Verbraucher durch einen anderen als einen Fernabsatzvertrag oder einen außerhalb von Geschäftsräumen geschlossenen Vertrag oder ein entsprechendes Vertragsangebot gebunden ist, informiert der Unternehmer den Verbraucher in klarer und verständlicher Weise über Folgendes, sofern sich diese Informationen nicht bereits unmittelbar aus den Umständen ergeben: a) die wesentlichen Eigenschaften der Waren oder Dienstleistungen in dem für den Datenträger und die Waren oder Dienstleistungen angemessenen Umfang; b) die Identität des Unternehmers, beispielsweise seinen Handelsnamen und die Anschrift des Ortes, an dem er niedergelassen ist, sowie seine Telefonnummer; c) den Gesamtpreis der Waren oder Dienstleistungen einschließlich aller Steuern und Abgaben oder in den Fällen, in denen der Preis aufgrund der Beschaffenheit der Ware oder der Dienstleistung vernünftigerweise nicht im Voraus berechnet werden kann, die Art der Preisberechnung sowie gegebenenfalls alle zusätzlichen Fracht-, Liefer- oder Versandkosten oder in den Fällen, in denen diese Kosten vernünftigerweise nicht im Voraus berechnet werden können, die Tatsache, dass solche zusätzlichen Kosten anfallen können; d) gegebenenfalls die Zahlungs-, Liefer- und Leistungsbedingungen, den Termin, bis zu dem die Waren zu liefern oder die Dienstleistung zu erbringen der Unternehmer sich verpflichtet hat, sowie das Verfahren des Unternehmers zum Umgang mit Beschwerden; ▼M4 e) das Bestehen eines gesetzlichen Gewährleistungsrechts für Waren und seine wichtigsten Elemente, einschließlich seiner Mindestdauer von zwei Jahren gemäß der Richtlinie (EU) 2019/771, in hervorgehobener Weise unter Verwendung der in Artikel 22a dieser Richtlinie genannten harmonisierten Mitteilung; ▼M4 ea) wenn der Hersteller dem Verbraucher eine gewerbliche Haltbarkeitsgarantie für die gesamte Ware ohne zusätzliche Kosten und mit einer Dauer von mehr als zwei Jahren gewährt und diese Informationen dem Unternehmer zur Verfügung stellt, die Information, dass für diese Ware eine solche Garantie gilt, deren Dauer und einen Hinweis auf das Bestehen des gesetzlichen Gewährleistungsrechts, in hervorgehobener Weise unter Verwendung der in Artikel 22a genannten harmonisierten Kennzeichnung; eb) das Bestehen eines gesetzlichen Gewährleistungsrechts für digitale Inhalte und digitale Dienstleistungen; ec) gegebenenfalls das Bestehen und die Bedingungen von Kund",
+          "source_metadata": {
+            "document_name": "Consumer_Rights_Directive",
+            "law_title": "Consumer Rights Directive",
+            "document_type": "directive",
+            "celex": "02011L0083-20260927",
+            "consolidated_version_date": "2026-09-27",
+            "source_url": "https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX%3A02011L0083-20260927",
+            "article_heading": "Artikel 5"
+          }
+        },
+        {
+          "rank": 5,
+          "score": 0.5044457912445068,
+          "chunk_id": "DE_L01_art_9_003",
+          "document_id": "L01",
+          "article_id": "art_9",
+          "article_number": "9",
+          "chunk_index": 3,
+          "content_text": "(7) Die Hersteller gewährleisten, dass ihrem Produkt klare Anweisungen und Sicherheitsinformationen in einer Sprache beigefügt sind, die für die Verbraucher leicht verständlich ist und die der Mitgliedstaat festlegt, in dem das Produkt auf dem Markt bereitgestellt wird. Diese Anforderung gilt nicht, wenn das Produkt auch ohne solche Anweisungen und Sicherheitsinformationen sicher und wie vom Hersteller vorgesehen verwendet werden kann.\n\n(8) Wenn ein Hersteller aufgrund der ihm vorliegenden Informationen der Auffassung ist oder Grund zu der Annahme hat, dass ein von ihm in Verkehr gebrachtes Produkt ein gefährliches Produkt ist, so verfährt der Hersteller unverzüglich wie folgt: a) Er ergreift die erforderlichen Korrekturmaßnahmen, um die Konformität des Produkts auf wirksame Weise herzustellen, wozu gegebenenfalls auch eine Rücknahme vom Markt oder ein Rückruf gehören können; b) er unterrichtet die Verbraucher gemäß Artikel 35 oder 36 oder gemäß beiden Artikeln davon; und c) er unterrichtet die Marktüberwachungsbehörden der Mitgliedstaaten, in denen das Produkt auf dem Markt bereitgestellt wurde, über das Safety-Business-Gateway davon.\n\nFür die Zwecke des Unterabsatzes 1 Buchstaben b und c macht der Hersteller insbesondere Angaben zum Risiko für die Gesundheit und Sicherheit von Verbrauchern und zu etwaigen bereits ergriffenen Korrekturmaßnahmen sowie, falls verfügbar, zur nach Mitgliedstaat aufgeschlüsselten Anzahl an noch auf dem Markt befindlichen Produkten.",
+          "source_metadata": {
+            "document_name": "GPSR",
+            "law_title": "General Product Safety Regulation",
+            "document_type": "regulation",
+            "celex": "02023R0988-20260529",
+            "consolidated_version_date": "2026-05-29",
+            "source_url": "https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX%3A02023R0988-20260529",
+            "article_heading": "Artikel 9"
+          }
+        },
+        {
+          "rank": 6,
+          "score": 0.5023643970489502,
+          "chunk_id": "DE_L01_art_36_002",
+          "document_id": "L01",
+          "article_id": "art_36",
+          "article_number": "36",
+          "chunk_index": 2,
+          "content_text": "(2) Eine Rückrufanzeige, die für die Verbraucher leicht verständlich ist, muss in der oder den Sprachen des oder der Mitgliedstaaten verfügbar sein, in denen das Produkt auf dem Markt bereitgestellt wurde, und folgende Elemente enthalten: a) eine Überschrift, die aus den Worten „Produktsicherheitsrückruf“ besteht, b) eine klare Beschreibung des zurückgerufenen Produkts, einschließlich i) Abbildung, Name und Marke des Produkts, ii) Produktionskennnummern, wie etwa Chargen- oder Seriennummer, und gegebenenfalls einer grafischen Darstellung, wo diese auf dem Produkt zu finden sind, sowie iii) Angaben dazu, wann, wo und von wem das Produkt verkauft wurde (sofern verfügbar); c) eine klare Beschreibung der mit dem zurückgerufenen Produkt verbundenen Gefahr, wobei Elemente zu vermeiden sind, die die Risikowahrnehmung der Verbraucher beeinträchtigen können, wie etwa die Verwendung von Begriffen und Formulierungen wie „freiwillig“, „vorsorglich“, „im Ermessen“, „in seltenen Situationen“ oder „in spezifischen Situationen“ oder Hinweise, dass keine Unfälle gemeldet wurden, d) eine klare Beschreibung, wie Verbraucher vorgehen sollten, einschließlich einer Anweisung, die Verwendung des zurückgerufenen Produkts unverzüglich einzustellen, e) eine klare Beschreibung der den Verbrauchern gemäß Artikel 37 zur Verfügung stehenden Abhilfemaßnahmen, f) eine gebührenfreie Telefonnummer oder einen interaktiven Online-Dienst, bei dem Verbraucher mehr Informationen in der oder den jeweiligen Amtssprachen der Union erhalten können, und g) eine Aufforderung, die Informationen über den Rückruf gegebenenfalls an andere Personen weiterzuleiten.",
+          "source_metadata": {
+            "document_name": "GPSR",
+            "law_title": "General Product Safety Regulation",
+            "document_type": "regulation",
+            "celex": "02023R0988-20260529",
+            "consolidated_version_date": "2026-05-29",
+            "source_url": "https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX%3A02023R0988-20260529",
+            "article_heading": "Artikel 36"
+          }
+        },
+        {
+          "rank": 7,
+          "score": 0.5011894702911377,
+          "chunk_id": "DE_L02_art_6_004",
+          "document_id": "L02",
+          "article_id": "art_6",
+          "article_number": "6",
+          "chunk_index": 4,
+          "content_text": "2a dieser Richtlinie genannten harmonisierten Mitteilung; ▼M4 la) wenn der Hersteller dem Verbraucher eine gewerbliche Haltbarkeitsgarantie ohne zusätzliche Kosten für die gesamte Ware und mit einer Dauer von mehr als zwei Jahren gewährt und diese Informationen dem Unternehmer zur Verfügung stellt, die Information, dass für diese Ware eine solche Garantie gilt, deren Dauer und einen Hinweis auf das Bestehen des gesetzlichen Gewährleistungsrechts, in hervorgehobener Weise unter Verwendung der in Artikel 22a genannten harmonisierten Kennzeichnung; lb) einen Hinweis auf das Bestehen des gesetzlichen Gewährleistungsrechts für digitale Inhalte und digitale Dienstleistungen; lc) für Waren mit digitalen Elementen, für digitale Inhalte und für digitale Dienstleistungen den Mindestzeitraum, ausgedrückt als Zeitraum oder durch Angabe eines Datums, in dem der Hersteller oder der Anbieter Softwareaktualisierungen bereitstellt, sofern der Hersteller oder der Anbieter dem Unternehmer die Informationen zur Verfügung stellt; ▼B m) gegebenenfalls den Hinweis auf das Bestehen und die Bedingungen von Kundendienst, Kundendienstleistungen und gewerblichen Garantien; n) gegebenenfalls den Hinweis auf bestehende einschlägige Verhaltenskodizes gemäß Artikel 2 Buchstabe f der Richtlinie 2005/29/EG und darauf, wie Exemplare davon erhalten werden können; o) gegebenenfalls die Laufzeit des Vertrags oder die Bedingungen der Kündigung unbefristeter Verträge oder sich automatisch verlängernder Verträge; p) gegebenenfalls die Mindestdauer der Verpflichtungen, die der Verbraucher mit dem Vertrag eingeht; q) gegebenenfalls den Hinweis auf die Tatsache, dass der Unternehmer vom Verbraucher die Stellung einer Kaution oder die Leistung anderer finanzieller Sicherheiten verlangen kann, sowie deren Bedingungen; ▼M2 r) gegebenenfalls die Funktionalität von Waren mit digitalen Elementen, digitalen Inhalten und digitalen Dienstleistungen, einschließlich anwendbarer technischer Schutzmaßnahmen; s) gegebenenfalls — soweit wesentlich — die Kompatibilität und Interoperabilität von Waren mit digitalen Elementen, digitalen Inhalten und digitalen Dienstleistungen, soweit diese dem Unternehmer bekannt sind oder vernünftigerweise bekannt sein müssen; ▼B t) gegebenenfalls die Möglichkeit des Zugangs zu einem außergerichtlichen Beschwerde- und Rechtsbehelfsverfahren, dem der Unternehmer unterworfen ist, und die",
+          "source_metadata": {
+            "document_name": "Consumer_Rights_Directive",
+            "law_title": "Consumer Rights Directive",
+            "document_type": "directive",
+            "celex": "02011L0083-20260927",
+            "consolidated_version_date": "2026-09-27",
+            "source_url": "https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX%3A02011L0083-20260927",
+            "article_heading": "Artikel 6"
+          }
+        },
+        {
+          "rank": 8,
+          "score": 0.49688807129859924,
+          "chunk_id": "DE_L03_art_11_001",
+          "document_id": "L03",
+          "article_id": "art_11",
+          "article_number": "11",
+          "chunk_index": 1,
+          "content_text": "(1) Bei Vertragswidrigkeiten, die innerhalb eines Jahres nach dem Zeitpunkt der Lieferung der Waren offenbar werden, wird vermutet, dass sie bereits zu dem Zeitpunkt der Lieferung der Waren bestanden haben, es sei denn, das Gegenteil wird bewiesen oder diese Vermutung ist mit der Art der Waren oder der Art der Vertragswidrigkeit unvereinbar. Dieser Absatz gilt auch für Waren mit digitalen Elementen.\n\n(2) Statt der Frist von einem Jahr gemäß Absatz 1 können die Mitgliedstaaten eine Frist von zwei Jahren ab dem Zeitpunkt der Lieferung der Waren beibehalten oder einführen.\n\n(3) Ist im Falle von Waren mit digitalen Elementen im Kaufvertrag die fortlaufende Bereitstellung des digitalen Inhalts oder der digitalen Dienstleistung über einen Zeitraum vorgesehen, so trägt bei einer Vertragswidrigkeit, die innerhalb des in Artikel 10 Absatz 2 genannten Zeitraums offenbar wird, der Verkäufer die Beweislast dafür, dass der digitale Inhalt oder die digitale Dienstleistung innerhalb des in dem angeführten Artikel genannten Zeitraums vertragsgemäß war.",
+          "source_metadata": {
+            "document_name": "Sale_of_Goods_Directive",
+            "law_title": "Sale of Goods Directive",
+            "document_type": "directive",
+            "celex": "02019L0771-20260731",
+            "consolidated_version_date": "2026-07-31",
+            "source_url": "https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX%3A02019L0771-20260731",
+            "article_heading": "Artikel 11"
+          }
+        },
+        {
+          "rank": 9,
+          "score": 0.49254339933395386,
+          "chunk_id": "DE_L01_art_12_002",
+          "document_id": "L01",
+          "article_id": "art_12",
+          "article_number": "12",
+          "chunk_index": 2,
+          "content_text": "(4) Wenn ein Händler aufgrund der ihm vorliegenden Informationen der Auffassung ist oder Grund zu der Annahme hat, dass ein von ihm auf dem Markt bereitgestelltes Produkt ein gefährliches Produkt ist oder nicht mit Artikel 9 Absätze 5, 6 und 7 sowie Artikel 11 Absätze 3 und 4, soweit anwendbar, konform ist, verfährt der Händler wie folgt: a) er unterrichtet unverzüglich den Hersteller bzw. den Einführer davon; b) er stellt sicher, dass die erforderlichen Korrekturmaßnahmen ergriffen werden, um die Konformität des Produkts auf wirksame Weise herzustellen, wozu gegebenenfalls auch eine Rücknahme vom Markt oder ein Rückruf gehören können; und c) er stellt sicher, dass die Marktüberwachungsbehörden der Mitgliedstaaten, in denen das Produkt auf dem Markt bereitgestellt wurde, unverzüglich über das Safety-Business-Gateway davon unterrichtet werden.\n\nFür die Zwecke des Unterabsatzes 1 Buchstaben b und c gibt der Händler die ihm vorliegenden sachdienlichen Informationen über das Risiko für die Gesundheit und Sicherheit von Verbrauchern, die Zahl der betroffenen Produkte und etwaige bereits ergriffene Korrekturmaßnahmen an.",
+          "source_metadata": {
+            "document_name": "GPSR",
+            "law_title": "General Product Safety Regulation",
+            "document_type": "regulation",
+            "celex": "02023R0988-20260529",
+            "consolidated_version_date": "2026-05-29",
+            "source_url": "https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX%3A02023R0988-20260529",
+            "article_heading": "Artikel 12"
+          }
+        },
+        {
+          "rank": 10,
+          "score": 0.48283231258392334,
+          "chunk_id": "DE_L03_art_22_001",
+          "document_id": "L03",
+          "article_id": "art_22",
+          "article_number": "22",
+          "chunk_index": 1,
+          "content_text": "(1) Im Anhang der Verordnung (EU) 2017/2394 erhält Nummer 3 folgende Fassung: „3. Richtlinie (EU) 2019/771 des Europäischen Parlaments und des Rates vom 20. Mai 2019 über bestimmte vertragsrechtliche Aspekte des Warenkaufs, zur Änderung der Verordnung (EU) 2017/2394 und der Richtlinie 2009/22/EG und zur Aufhebung der Richtlinie 1999/44/EG (ABl. L 136 vom 22.5.2019, S. 28).“\n\n(2) In Anhang I der Richtlinie 2009/22/EG erhält Nummer 7 folgende Fassung: „7. Richtlinie (EU) 2019/771 des Europäischen Parlaments und des Rates vom 20. Mai 2019 über bestimmte vertragsrechtliche Aspekte des Warenkaufs, zur Änderung der Verordnung (EU) 2017/2394 und der Richtlinie 2009/22/EG und zur Aufhebung der Richtlinie 1999/44/EG (ABl. L 136 vom 22.5.2019, S. 28).“",
+          "source_metadata": {
+            "document_name": "Sale_of_Goods_Directive",
+            "law_title": "Sale of Goods Directive",
+            "document_type": "directive",
+            "celex": "02019L0771-20260731",
+            "consolidated_version_date": "2026-07-31",
+            "source_url": "https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX%3A02019L0771-20260731",
+            "article_heading": "Artikel 22"
+          }
+        },
+        {
+          "rank": 11,
+          "score": 0.48214074969291687,
+          "chunk_id": "DE_L01_art_11_001",
+          "document_id": "L01",
+          "article_id": "art_11",
+          "article_number": "11",
+          "chunk_index": 1,
+          "content_text": "(1) Bevor Einführer ein Produkt in Verkehr bringen, gewährleisten sie, dass es dem allgemeinen Sicherheitsgebot gemäß Artikel 5 entspricht und dass der Hersteller die Anforderungen gemäß Artikel 9 Absätze 2, 5 und 6 befolgt hat.\n\n(2) Ist ein Einführer aufgrund der ihm vorliegenden Informationen der Auffassung oder hat er Grund zu der Annahme, dass ein Produkt nicht mit den Anforderungen nach Artikel 5 und Artikel 9 Absätze 2, 5 und 6 konform ist, so darf der Einführer dieses Produkt nicht in Verkehr bringen, bevor die Konformität des Produkts hergestellt ist. Handelt es sich bei dem Produkt um ein gefährliches Produkt, so unterrichtet der Einführer außerdem unverzüglich den Hersteller davon und stellt sicher, dass die Marktüberwachungsbehörden über das Safety-Business-Gateway davon unterrichtet werden.\n\n(3) Die Einführer geben ihren Namen, ihren eingetragenen Handelsnamen oder ihre eingetragene Handelsmarke, ihre Postanschrift und ihre ►C1 elekronische Adresse ◄ sowie, falls abweichend, die Postanschrift oder die ►C1 elekronische Adresse ◄ der zentralen Anlaufstelle an, unter der sie kontaktiert werden können. Diese Informationen werden auf dem Produkt selbst oder, wenn dies nicht möglich ist, auf der Verpackung oder in einer dem Produkt beigefügten Unterlage angebracht. Die Einführer sorgen dafür, dass jegliche zusätzliche Kennzeichnung die nach dem Unionsrecht erforderlichen Informationen auf der vom Hersteller angebrachten Kennzeichnung nicht verdeckt.",
+          "source_metadata": {
+            "document_name": "GPSR",
+            "law_title": "General Product Safety Regulation",
+            "document_type": "regulation",
+            "celex": "02023R0988-20260529",
+            "consolidated_version_date": "2026-05-29",
+            "source_url": "https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX%3A02023R0988-20260529",
+            "article_heading": "Artikel 11"
+          }
+        },
+        {
+          "rank": 12,
+          "score": 0.4820398986339569,
+          "chunk_id": "DE_L01_art_16_001",
+          "document_id": "L01",
+          "article_id": "art_16",
+          "article_number": "16",
+          "chunk_index": 1,
+          "content_text": "(1) Ein unter diese Verordnung fallendes Produkt darf nicht in Verkehr gebracht werden, es sei denn, es gibt einen in der Union niedergelassenen Wirtschaftsakteur, der in Bezug auf jenes Produkt für die in Artikel 4 Absatz 3 der Verordnung (EU) 2019/1020 genannten Aufgaben verantwortlich ist. Artikel 4 Absätze 2 und 3 jener Verordnung findet auf Produkte Anwendung, die unter die vorliegende Verordnung fallen. Für die Zwecke der vorliegenden Verordnung sind Bezugnahmen auf „Harmonisierungsrechtsvorschriften der Union“ und „anwendbare Harmonisierungsrechtsvorschriften der Union“ in Artikel 4 Absatz 3 jener Verordnung als „die vorliegende Verordnung“ zu verstehen.\n\n(2) Unbeschadet jeglicher Pflichten der Wirtschaftsakteure nach der vorliegenden Verordnung überprüft der Wirtschaftsakteur nach Absatz 1 des vorliegenden Artikels, zusätzlich zu den Aufgaben nach Artikel 4 Absatz 3 der Verordnung (EU) 2019/1020 und um die Sicherheit des Produkts zu gewährleisten, für das er verantwortlich ist, sofern dies angesichts der möglicherweise mit einem Produkt verbundenen Risiken angemessen ist, regelmäßig, a) dass das Produkt den technischen Unterlagen nach Artikel 9 Absatz 2 der vorliegenden Verordnung entspricht; b) dass das Produkt den Anforderungen nach Artikel 9 Absätze 5, 6 und 7 dieser Verordnung entspricht.\n\nDer Wirtschaftsakteur nach Absatz 1 des vorliegenden Artikels stellt auf Verlangen der Marktüberwachungsbehörden dokumentierte Nachweise über die durchgeführten Überprüfungen bereit.",
+          "source_metadata": {
+            "document_name": "GPSR",
+            "law_title": "General Product Safety Regulation",
+            "document_type": "regulation",
+            "celex": "02023R0988-20260529",
+            "consolidated_version_date": "2026-05-29",
+            "source_url": "https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX%3A02023R0988-20260529",
+            "article_heading": "Artikel 16"
+          }
+        },
+        {
+          "rank": 13,
+          "score": 0.48026251792907715,
+          "chunk_id": "DE_L01_art_11_004",
+          "document_id": "L01",
+          "article_id": "art_11",
+          "article_number": "11",
+          "chunk_index": 4,
+          "content_text": "(9) Die Einführer überprüfen, ob die Kommunikationskanäle nach Artikel 9 Absatz 11 den Verbrauchern öffentlich zugänglich sind und es ihnen somit ermöglichen, Beschwerden einzureichen und sämtliche im Zusammenhang mit dem Produkt auftretenden Unfälle oder Sicherheitsprobleme zu melden. Stehen solche Kanäle nicht zur Verfügung, so müssen die Einführer sie unter Berücksichtigung der Zugänglichkeitsbedürfnisse von Menschen mit Behinderungen einrichten.\n\n(10) Die Einführer untersuchen eingereichte Beschwerden und erhaltene Informationen über Unfälle, die die Sicherheit von Produkten betreffen, welche sie auf dem Markt bereitgestellt haben und welche vom Beschwerdeführer als gefährlich bezeichnet wurden, und nehmen diese Beschwerden sowie Produktrückrufe und etwaige Korrekturmaßnahmen, die ergriffen wurden, um die Konformität des Produkts herzustellen, in das in Artikel 9 Absatz 12 genannte Verzeichnis oder in ihr eigenes internes Verzeichnis auf. Die Einführer halten den Hersteller, die Händler und gegebenenfalls die Fulfillment-Dienstleister und die Anbieter von Online-Marktplätzen zeitnah über die durchgeführte Prüfung und ihre Ergebnisse auf dem Laufenden.\n\n(11) Im Beschwerdeverzeichnis werden lediglich diejenigen personenbezogenen Daten gespeichert, die der Einführer benötigt, um die Beschwerde über ein mutmaßlich gefährliches Produkt prüfen zu können. Diese Daten werden nur so lange gespeichert, wie dies für die Zwecke der Prüfung erforderlich ist, und auf keinen Fall länger als fünf Jahre nach der Eingabe der Daten.",
+          "source_metadata": {
+            "document_name": "GPSR",
+            "law_title": "General Product Safety Regulation",
+            "document_type": "regulation",
+            "celex": "02023R0988-20260529",
+            "consolidated_version_date": "2026-05-29",
+            "source_url": "https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX%3A02023R0988-20260529",
+            "article_heading": "Artikel 11"
+          }
+        },
+        {
+          "rank": 14,
+          "score": 0.47499433159828186,
+          "chunk_id": "DE_L02_art_8_001",
+          "document_id": "L02",
+          "article_id": "art_8",
+          "article_number": "8",
+          "chunk_index": 1,
+          "content_text": "(1) Bei Fernabsatzverträgen erteilt der Unternehmer die in Artikel 6 Absatz 1 vorgeschriebenen Informationen dem Verbraucher in klarer und verständlicher Sprache in einer den benutzten Fernkommunikationsmitteln angepassten Weise bzw. stellt diese Informationen entsprechend zur Verfügung. Soweit diese Informationen auf einem dauerhaften Datenträger bereitgestellt werden, müssen sie lesbar sein.\n\n(2) ►M4 Wenn ein auf elektronischem Wege geschlossener Fernabsatzvertrag den Verbraucher zur Zahlung verpflichtet, weist der Unternehmer den Verbraucher klar und in hervorgehobener Weise, und unmittelbar bevor dieser seine Bestellung tätigt, auf die in Artikel 6 Absatz 1 Buchstaben a, e, la, o und p genannten Informationen hin. ◄\n\nDer Unternehmer sorgt dafür, dass der Verbraucher bei der Bestellung ausdrücklich bestätigt, dass die Bestellung mit einer Zahlungsverpflichtung verbunden ist. Wenn der Bestellvorgang die Aktivierung einer Schaltfläche oder eine ähnliche Funktion umfasst, ist diese Schaltfläche oder entsprechende Funktion gut lesbar ausschließlich mit den Worten „zahlungspflichtig bestellen“ oder einer entsprechenden eindeutigen Formulierung zu kennzeichnen, die den Verbraucher darauf hinweist, dass die Bestellung mit einer Zahlungsverpflichtung gegenüber dem Unternehmer verbunden ist. Wenn der Unternehmer diesen Unterabsatz nicht einhält, ist der Verbraucher durch den Vertrag oder die Bestellung nicht gebunden.\n\n(3) Auf Webseiten für den elektronischen Geschäftsverkehr wird spätestens bei Beginn des Bestellvorgangs klar und deutlich angegeben, ob Lieferbeschränkungen bestehen und welche Zahlungsmittel akzeptiert werden.",
+          "source_metadata": {
+            "document_name": "Consumer_Rights_Directive",
+            "law_title": "Consumer Rights Directive",
+            "document_type": "directive",
+            "celex": "02011L0083-20260927",
+            "consolidated_version_date": "2026-09-27",
+            "source_url": "https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX%3A02011L0083-20260927",
+            "article_heading": "Artikel 8"
+          }
+        },
+        {
+          "rank": 15,
+          "score": 0.4729852080345154,
+          "chunk_id": "DE_L03_art_7_001",
+          "document_id": "L03",
+          "article_id": "art_7",
+          "article_number": "7",
+          "chunk_index": 1,
+          "content_text": "(1) Zusätzlich zur Einhaltung der subjektiven Anforderungen an die Vertragsmäßigkeit müssen die Waren ▼C1 a) für die Zwecke geeignet sein, für die Waren derselben Art in der Regel gebraucht werden, gegebenenfalls unter Berücksichtigung des bestehenden Unionsrechts und nationalen Rechts, technischer Normen oder — in Ermangelung solcher technischer Normen — anwendbarer sektorspezifischer Verhaltenskodizes, ▼B b) soweit anwendbar, der Qualität und der Beschreibung einer Probe oder eines Musters entsprechen, das der Verkäufer dem Verbraucher vor Vertragsschluss zur Verfügung gestellt hat, c) soweit anwendbar, mit solchem Zubehör einschließlich Verpackung, Montage- oder Installationsanleitungen und anderen Anleitungen geliefert werden, deren Erhalt der Verbraucher vernünftigerweise erwarten kann, und ▼M1 d) hinsichtlich ihrer Menge, Qualität und sonstigen Merkmale — einschließlich ihrer Haltbarkeit, Reparierbarkeit, Funktionalität, Kompatibilität und Sicherheit — dem entsprechen, was bei Waren der gleichen Art üblich ist und was der Verbraucher in Anbetracht der Art der Waren und unter Berücksichtigung öffentlicher Erklärungen, die von dem Verkäufer oder im Auftrag des Verkäufers oder einer anderen Person in vorhergehenden Gliedern der Vertragskette einschließlich des Herstellers, insbesondere in der Werbung oder auf dem Etikett, abgegeben wurden, vernünftigerweise erwarten kann. ▼B",
+          "source_metadata": {
+            "document_name": "Sale_of_Goods_Directive",
+            "law_title": "Sale of Goods Directive",
+            "document_type": "directive",
+            "celex": "02019L0771-20260731",
+            "consolidated_version_date": "2026-07-31",
+            "source_url": "https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX%3A02019L0771-20260731",
+            "article_heading": "Artikel 7"
+          }
+        },
+        {
+          "rank": 16,
+          "score": 0.47179657220840454,
+          "chunk_id": "DE_L02_art_6_007",
+          "document_id": "L02",
+          "article_id": "art_6",
+          "article_number": "6",
+          "chunk_index": 7,
+          "content_text": "(2) Absatz 1 gilt auch dann für Verträge über die Lieferung von Wasser, Gas oder Strom, wenn sie nicht in einem begrenzten Volumen oder in einer bestimmten Menge zum Verkauf angeboten werden, von Fernwärme oder von digitalen Inhalten, die nicht auf einem körperlichen Datenträger geliefert werden.\n\n(3) Im Falle einer öffentlichen Versteigerung können anstelle der in Absatz 1 Buchstaben b, c und d genannten Informationen die entsprechenden Angaben des Versteigerers übermittelt werden.\n\n(4) Die Informationen nach Absatz 1 Buchstaben h, i und j dieses Artikels können mittels der Muster-Widerrufsbelehrung gemäß Anhang I Teil A gegeben werden. Die Informationspflicht des Unternehmers gemäß Absatz 1 Buchstaben h, i und j dieses Artikels ist erfüllt, wenn der Unternehmer dieses Informationsformular zutreffend ausgefüllt dem Verbraucher übermittelt hat. Der Hinweis auf die Widerrufsfrist von 14 Tagen in der in Anhang I Teil A aufgeführten Muster-Widerrufsbelehrung muss durch Hinweise auf eine Widerrufsfrist von 30 Tagen ersetzt werden, sofern Mitgliedstaten Bestimmungen nach Artikel 9 Absatz 1a erlassen haben.\n\n(5) Die Informationen nach Absatz 1 sind fester Bestandteil des Fernabsatzvertrags oder des außerhalb von Geschäftsräumen abgeschlossenen Vertrags und dürfen nicht geändert werden, es sei denn, die Vertragsparteien vereinbaren ausdrücklich etwas anderes.",
+          "source_metadata": {
+            "document_name": "Consumer_Rights_Directive",
+            "law_title": "Consumer Rights Directive",
+            "document_type": "directive",
+            "celex": "02011L0083-20260927",
+            "consolidated_version_date": "2026-09-27",
+            "source_url": "https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX%3A02011L0083-20260927",
+            "article_heading": "Artikel 6"
+          }
+        },
+        {
+          "rank": 17,
+          "score": 0.4690743088722229,
+          "chunk_id": "DE_L01_art_22_005",
+          "document_id": "L01",
+          "article_id": "art_22",
+          "article_number": "22",
+          "chunk_index": 5,
+          "content_text": "(9) Um den Anforderungen des Artikels 31 Absätze 1 und 2 der Verordnung (EU) 2022/2065 hinsichtlich Informationen über die Produktsicherheit nachzukommen, gestalten und strukturieren die Anbieter von Online-Marktplätzen ihre Online-Schnittstelle so, dass Unternehmer, die das Produkt anbieten, für jedes angebotene Produkt mindestens die folgenden Informationen bereitstellen können und dass sichergestellt ist, dass die Informationen den Verbrauchern in der Produktliste angezeigt werden oder auf andere Weise leicht zugänglich sind: a) den Namen, den eingetragenen Handelsnamen oder die eingetragene Handelsmarke des Herstellers sowie die Postanschrift und die ►C1 elekronische Adresse ◄ , unter denen der Hersteller kontaktiert werden kann, b) falls der Hersteller nicht in der Union niedergelassen ist: den Namen, die Postanschrift und die ►C1 elekronische Adresse ◄ der verantwortlichen Person im Sinne des Artikels 16 Absatz 1 dieser Verordnung oder des Artikels 4 Absatz 1 der Verordnung (EU) 2019/1020, c) Angaben, die die Identifizierung des Produkts ermöglichen, einschließlich einer Abbildung des Produkts, seiner Art und sonstiger Produktidentifikatoren, und d) etwaige Warnhinweise oder Sicherheitsinformationen, die gemäß dieser Verordnung oder den anwendbaren Harmonisierungsrechtsvorschriften der Union in einer Sprache, die für die Verbraucher leicht verständlich ist und die der Mitgliedstaat festlegt, in dem das Produkt auf dem Markt bereitgestellt wird, auf dem Produkt anzubringen oder ihm beizufügen sind.",
+          "source_metadata": {
+            "document_name": "GPSR",
+            "law_title": "General Product Safety Regulation",
+            "document_type": "regulation",
+            "celex": "02023R0988-20260529",
+            "consolidated_version_date": "2026-05-29",
+            "source_url": "https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX%3A02023R0988-20260529",
+            "article_heading": "Artikel 22"
+          }
+        },
+        {
+          "rank": 18,
+          "score": 0.4664090573787689,
+          "chunk_id": "DE_L03_art_3_002",
+          "document_id": "L03",
+          "article_id": "art_3",
+          "article_number": "3",
+          "chunk_index": 2,
+          "content_text": "Im Falle des Buchstabens a müssen klare und umfassende Informationen darüber, dass die aus dieser Richtlinie herrührenden Rechte nicht gelten, für Verbraucher leicht verfügbar gemacht werden.\n\n(6) Diese Richtlinie berührt nicht die Freiheit der Mitgliedstaaten zur Regelung von Aspekten des allgemeinen Vertragsrechts, wie der Bestimmungen über das Zustandekommen, die Wirksamkeit, die Nichtigkeit oder die Wirkungen eines Vertrags einschließlich der Folgen der Vertragsbeendigung, soweit diese Aspekte nicht in dieser Richtlinie geregelt werden, oder zur Regelung des Rechts auf Schadensersatz.\n\n(7) Diese Richtlinie berührt nicht die Freiheit der Mitgliedstaaten, den Verbrauchern zu gestatten, eine spezielle Abhilfemaßnahme zu wählen, wenn die Vertragswidrigkeit der Waren innerhalb eines kurzen Zeitraums nach der Lieferung, der 30 Tage nicht überschreitet, offenbar wird. Diese Richtlinie berührt darüber hinaus auch nicht nationale Vorschriften, die nicht speziell für Verbraucherverträge gelten und spezifische Abhilfen für bestimmte Arten von Mängeln vorsehen, die zum Zeitpunkt des Abschlusses des Kaufvertrags nicht offenbar waren.",
+          "source_metadata": {
+            "document_name": "Sale_of_Goods_Directive",
+            "law_title": "Sale of Goods Directive",
+            "document_type": "directive",
+            "celex": "02019L0771-20260731",
+            "consolidated_version_date": "2026-07-31",
+            "source_url": "https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX%3A02019L0771-20260731",
+            "article_heading": "Artikel 3"
+          }
+        },
+        {
+          "rank": 19,
+          "score": 0.4606156051158905,
+          "chunk_id": "DE_L01_art_37_001",
+          "document_id": "L01",
+          "article_id": "art_37",
+          "article_number": "37",
+          "chunk_index": 1,
+          "content_text": "(1) Unbeschadet der Richtlinien (EU) 2019/770 und (EU) 2019/771 bietet im Falle eines Produktsicherheitsrückrufs, der von einem Wirtschaftsakteur eingeleitet oder von einer zuständigen nationalen Behörde angeordnet wurde, der für den Produktsicherheitsrückruf verantwortliche Wirtschaftsakteur dem Verbraucher wirksame, kostenfreie und zeitnahe Abhilfe an.\n\n(2) Unbeschadet anderer Abhilfemaßnahmen, die der für den Rückruf verantwortliche Wirtschaftsakteur dem Verbraucher möglicherweise anbietet, bietet der Wirtschaftsakteur dem Verbraucher die Wahl zwischen mindestens zwei der folgenden Abhilfemaßnahmen: a) Reparatur des zurückgerufenen Produkts, b) Ersatz des zurückgerufenen Produkts durch ein sicheres Produkt desselben Typs mit mindestens demselben Wert und derselben Qualität oder c) angemessene Erstattung des Wertes des zurückgerufenen Produkts, sofern der Erstattungsbetrag mindestens dem vom Verbraucher gezahlten Preis entspricht.\n\nAbweichend von Unterabsatz 1 kann der Wirtschaftsakteur dem Verbraucher nur eine einzige Abhilfemaßnahme anbieten, wenn andere Abhilfemaßnahmen unmöglich wären oder dem für den Produktsicherheitsrückruf verantwortlichen Wirtschaftsakteur im Vergleich zur vorgeschlagenen Abhilfemaßnahme Kosten auferlegen würden, die unter Berücksichtigung aller Umstände unverhältnismäßig wären, einschließlich der Frage, ob die alternative Abhilfemaßnahme ohne erhebliche Unannehmlichkeiten für den Verbraucher bereitgestellt werden könnte.",
+          "source_metadata": {
+            "document_name": "GPSR",
+            "law_title": "General Product Safety Regulation",
+            "document_type": "regulation",
+            "celex": "02023R0988-20260529",
+            "consolidated_version_date": "2026-05-29",
+            "source_url": "https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX%3A02023R0988-20260529",
+            "article_heading": "Artikel 37"
+          }
+        },
+        {
+          "rank": 20,
+          "score": 0.45995283126831055,
+          "chunk_id": "DE_L01_art_9_001",
+          "document_id": "L01",
+          "article_id": "art_9",
+          "article_number": "9",
+          "chunk_index": 1,
+          "content_text": "(1) Wenn Hersteller ihre Produkte in Verkehr bringen, gewährleisten sie, dass diese Produkte im Einklang mit dem allgemeinen Sicherheitsgebot gemäß Artikel 5 entworfen und hergestellt wurden.\n\n(2) Bevor sie ihre Produkte in Verkehr bringen, führen die Hersteller eine interne Risikoanalyse durch und erstellen technische Unterlagen, die mindestens eine allgemeine Beschreibung des Produkts und seiner für die Bewertung seiner Sicherheit relevanten wesentlichen Eigenschaften enthalten.\n\nSofern dies angesichts der möglicherweise mit dem Produkt verbundenen Risiken angemessen ist, umfassen die in Unterabsatz 1 genannten technischen Unterlagen, soweit anwendbar, außerdem\n\neine Analyse der möglicherweise mit dem Produkt verbundenen Risiken und der gewählten Lösungen zur Beseitigung oder Minderung dieser Risiken, einschließlich der Ergebnisse aller Berichte über Tests, die der Hersteller durchgeführt hat oder von einem Dritten hat durchführen lassen, und\n\neine Aufstellung aller einschlägigen europäischen Normen nach Artikel 7 Absatz 1 Buchstabe a und der anderen Elemente nach Artikel 7 Absatz 1 Buchstabe b oder Artikel 8, die angewandt wurden, um dem allgemeinen Sicherheitsgebot gemäß Artikel 5 zu entsprechen.\n\nFalls europäische Normen, Gesundheits- und Sicherheitsanforderungen oder Elemente nach Artikel 7 Absatz 1 oder Artikel 8 nur teilweise angewandt wurden, so müssen Hersteller angeben, welche Teile angewandt wurden.",
+          "source_metadata": {
+            "document_name": "GPSR",
+            "law_title": "General Product Safety Regulation",
+            "document_type": "regulation",
+            "celex": "02023R0988-20260529",
+            "consolidated_version_date": "2026-05-29",
+            "source_url": "https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX%3A02023R0988-20260529",
+            "article_heading": "Artikel 9"
+          }
+        }
+      ],
+      "aggregated_articles": [
+        {
+          "article_rank": 1,
+          "document_id": "L01",
+          "article_id": "art_12",
+          "article_number": "12",
+          "score": 0.5418699979782104,
+          "best_chunk_id": "DE_L01_art_12_001",
+          "best_chunk_rank": 1,
+          "best_chunk_text": "(1) Bevor Händler ein Produkt auf dem Markt bereitstellen, vergewissern sie sich, dass der Hersteller und gegebenenfalls der Einführer die Anforderungen gemäß Artikel 9 Absätze 5, 6 und 7 sowie Artikel 11 Absätze 3 und 4, soweit anwendbar, erfüllt haben.\n\n(2) Solange sich ein Produkt in ihrer Verantwortung befindet, gewährleisten die Händler, dass die Lagerungs- oder Transportbedingungen die Konformität des Produkts mit dem allgemeinen Sicherheitsgebot gemäß Artikel 5 und mit Artikel 9 Absätze 5, 6 und 7 sowie Artikel 11 Absätze 3 und 4, soweit anwendbar, nicht beeinträchtigen.\n\n(3) Wenn ein Händler aufgrund der ihm vorliegenden Informationen der Auffassung ist oder Grund zu der Annahme hat, dass ein Produkt nicht mit Artikel 5, Artikel 9 Absätze 5, 6 und 7 sowie Artikel 11 Absätze 3 und 4, soweit anwendbar, konform ist, darf der Händler das Produkt nicht auf dem Markt bereitstellen, es sei denn, die Konformität des Produkts wurde hergestellt.",
+          "chunk_count": 2,
+          "chunk_ids": [
+            "DE_L01_art_12_001",
+            "DE_L01_art_12_002"
+          ],
+          "full_text": "(1) Bevor Händler ein Produkt auf dem Markt bereitstellen, vergewissern sie sich, dass der Hersteller und gegebenenfalls der Einführer die Anforderungen gemäß Artikel 9 Absätze 5, 6 und 7 sowie Artikel 11 Absätze 3 und 4, soweit anwendbar, erfüllt haben.\n\n(2) Solange sich ein Produkt in ihrer Verantwortung befindet, gewährleisten die Händler, dass die Lagerungs- oder Transportbedingungen die Konformität des Produkts mit dem allgemeinen Sicherheitsgebot gemäß Artikel 5 und mit Artikel 9 Absätze 5, 6 und 7 sowie Artikel 11 Absätze 3 und 4, soweit anwendbar, nicht beeinträchtigen.\n\n(3) Wenn ein Händler aufgrund der ihm vorliegenden Informationen der Auffassung ist oder Grund zu der Annahme hat, dass ein Produkt nicht mit Artikel 5, Artikel 9 Absätze 5, 6 und 7 sowie Artikel 11 Absätze 3 und 4, soweit anwendbar, konform ist, darf der Händler das Produkt nicht auf dem Markt bereitstellen, es sei denn, die Konformität des Produkts wurde hergestellt.\n\n(4) Wenn ein Händler aufgrund der ihm vorliegenden Informationen der Auffassung ist oder Grund zu der Annahme hat, dass ein von ihm auf dem Markt bereitgestelltes Produkt ein gefährliches Produkt ist oder nicht mit Artikel 9 Absätze 5, 6 und 7 sowie Artikel 11 Absätze 3 und 4, soweit anwendbar, konform ist, verfährt der Händler wie folgt: a) er unterrichtet unverzüglich den Hersteller bzw. den Einführer davon; b) er stellt sicher, dass die erforderlichen Korrekturmaßnahmen ergriffen werden, um die Konformität des Produkts auf wirksame Weise herzustellen, wozu gegebenenfalls auch eine Rücknahme vom Markt oder ein Rückruf gehören können; und c) er stellt sicher, dass die Marktüberwachungsbehörden der Mitgliedstaaten, in denen das Produkt auf dem Markt bereitgestellt wurde, unverzüglich über das Safety-Business-Gateway davon unterrichtet werden.\n\nFür die Zwecke des Unterabsatzes 1 Buchstaben b und c gibt der Händler die ihm vorliegenden sachdienlichen Informationen über das Risiko für die Gesundheit und Sicherheit von Verbrauchern, die Zahl der betroffenen Produkte und etwaige bereits ergriffene Korrekturmaßnahmen an.",
+          "law_title": "General Product Safety Regulation",
+          "article_heading": "Artikel 12",
+          "source_url": "https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX%3A02023R0988-20260529",
+          "celex": "02023R0988-20260529",
+          "consolidated_version_date": "2026-05-29"
+        },
+        {
+          "article_rank": 2,
+          "document_id": "L01",
+          "article_id": "art_9",
+          "article_number": "9",
+          "score": 0.5168580412864685,
+          "best_chunk_id": "DE_L01_art_9_002",
+          "best_chunk_rank": 2,
+          "best_chunk_text": "(3) Die Hersteller stellen sicher, dass die in Absatz 2 genannten technischen Unterlagen auf dem neuesten Stand sind. Sie halten diese Unterlagen für einen Zeitraum von zehn Jahren ab dem Inverkehrbringen des Produkts für die Marktüberwachungsbehörden bereit und stellen die Unterlagen diesen Behörden auf Verlangen zur Verfügung.\n\n(4) Die Hersteller stellen durch geeignete Verfahren sicher, dass bei in Serie gefertigten Produkten stets die Konformität mit dem allgemeinen Sicherheitsgebot gemäß Artikel 5 gewährleistet ist.\n\n(5) Die Hersteller gewährleisten, dass ihre Produkte eine Typen-, Chargen- oder Seriennummer oder ein anderes für Verbraucher leicht erkennbares und lesbares Element zu ihrer Identifizierung tragen oder, falls dies aufgrund der Größe oder Art des Produkts nicht möglich ist, dass die erforderlichen Informationen auf der Verpackung oder in einer dem Produkt beigefügten Unterlage angegeben werden.\n\n(6) Die Hersteller geben ihren Namen, ihren eingetragenen Handelsnamen oder ihre eingetragene Handelsmarke, ihre Postanschrift und ihre ►C1 elekronische Adresse ◄ sowie, falls abweichend, die Postanschrift oder die ►C1 elekronische Adresse ◄ der zentralen Anlaufstelle an, unter der sie kontaktiert werden können. Diese Informationen werden auf dem Produkt selbst oder, wenn dies nicht möglich ist, auf der Verpackung oder in einer dem Produkt beigefügten Unterlage angebracht.",
+          "chunk_count": 5,
+          "chunk_ids": [
+            "DE_L01_art_9_001",
+            "DE_L01_art_9_002",
+            "DE_L01_art_9_003",
+            "DE_L01_art_9_004",
+            "DE_L01_art_9_005"
+          ],
+          "full_text": "(1) Wenn Hersteller ihre Produkte in Verkehr bringen, gewährleisten sie, dass diese Produkte im Einklang mit dem allgemeinen Sicherheitsgebot gemäß Artikel 5 entworfen und hergestellt wurden.\n\n(2) Bevor sie ihre Produkte in Verkehr bringen, führen die Hersteller eine interne Risikoanalyse durch und erstellen technische Unterlagen, die mindestens eine allgemeine Beschreibung des Produkts und seiner für die Bewertung seiner Sicherheit relevanten wesentlichen Eigenschaften enthalten.\n\nSofern dies angesichts der möglicherweise mit dem Produkt verbundenen Risiken angemessen ist, umfassen die in Unterabsatz 1 genannten technischen Unterlagen, soweit anwendbar, außerdem\n\neine Analyse der möglicherweise mit dem Produkt verbundenen Risiken und der gewählten Lösungen zur Beseitigung oder Minderung dieser Risiken, einschließlich der Ergebnisse aller Berichte über Tests, die der Hersteller durchgeführt hat oder von einem Dritten hat durchführen lassen, und\n\neine Aufstellung aller einschlägigen europäischen Normen nach Artikel 7 Absatz 1 Buchstabe a und der anderen Elemente nach Artikel 7 Absatz 1 Buchstabe b oder Artikel 8, die angewandt wurden, um dem allgemeinen Sicherheitsgebot gemäß Artikel 5 zu entsprechen.\n\nFalls europäische Normen, Gesundheits- und Sicherheitsanforderungen oder Elemente nach Artikel 7 Absatz 1 oder Artikel 8 nur teilweise angewandt wurden, so müssen Hersteller angeben, welche Teile angewandt wurden.\n\n(3) Die Hersteller stellen sicher, dass die in Absatz 2 genannten technischen Unterlagen auf dem neuesten Stand sind. Sie halten diese Unterlagen für einen Zeitraum von zehn Jahren ab dem Inverkehrbringen des Produkts für die Marktüberwachungsbehörden bereit und stellen die Unterlagen diesen Behörden auf Verlangen zur Verfügung.\n\n(4) Die Hersteller stellen durch geeignete Verfahren sicher, dass bei in Serie gefertigten Produkten stets die Konformität mit dem allgemeinen Sicherheitsgebot gemäß Artikel 5 gewährleistet ist.\n\n(5) Die Hersteller gewährleisten, dass ihre Produkte eine Typen-, Chargen- oder Seriennummer oder ein anderes für Verbraucher leicht erkennbares und lesbares Element zu ihrer Identifizierung tragen oder, falls dies aufgrund der Größe oder Art des Produkts nicht möglich ist, dass die erforderlichen Informationen auf der Verpackung oder in einer dem Produkt beigefügten Unterlage angegeben werden.\n\n(6) Die Hersteller geben ihren Namen, ihren eingetragenen Handelsnamen oder ihre eingetragene Handelsmarke, ihre Postanschrift und ihre ►C1 elekronische Adresse ◄ sowie, falls abweichend, die Postanschrift oder die ►C1 elekronische Adresse ◄ der zentralen Anlaufstelle an, unter der sie kontaktiert werden können. Diese Informationen werden auf dem Produkt selbst oder, wenn dies nicht möglich ist, auf der Verpackung oder in einer dem Produkt beigefügten Unterlage angebracht.\n\n(7) Die Hersteller gewährleisten, dass ihrem Produkt klare Anweisungen und Sicherheitsinformationen in einer Sprache beigefügt sind, die für die Verbraucher leicht verständlich ist und die der Mitgliedstaat festlegt, in dem das Produkt auf dem Markt bereitgestellt wird. Diese Anforderung gilt nicht, wenn das Produkt auch ohne solche Anweisungen und Sicherheitsinformationen sicher und wie vom Hersteller vorgesehen verwendet werden kann.\n\n(8) Wenn ein Hersteller aufgrund der ihm vorliegenden Informationen der Auffassung ist oder Grund zu der Annahme hat, dass ein von ihm in Verkehr gebrachtes Produkt ein gefährliches Produkt ist, so verfährt der Hersteller unverzüglich wie folgt: a) Er ergreift die erforderlichen Korrekturmaßnahmen, um die Konformität des Produkts auf wirksame Weise herzustellen, wozu gegebenenfalls auch eine Rücknahme vom Markt oder ein Rückruf gehören können; b) er unterrichtet die Verbraucher gemäß Artikel 35 oder 36 oder gemäß beiden Artikeln davon; und c) er unterrichtet die Marktüberwachungsbehörden der Mitgliedstaaten, in denen das Produkt auf dem Markt bereitgestellt wurde, über das Safety-Business-Gateway davon.\n\nFür die Zwecke des Unterabsatzes 1 Buchstaben b und c macht der Hersteller insbesondere Angaben zum Risiko für die Gesundheit und Sicherheit von Verbrauchern und zu etwaigen bereits ergriffenen Korrekturmaßnahmen sowie, falls verfügbar, zur nach Mitgliedstaat aufgeschlüsselten Anzahl an noch auf dem Markt befindlichen Produkten.\n\n(9) Die Kommission stellt sicher, dass die Informationen, die zur Warnung der Verbraucher bestimmt sind, durch die Hersteller über das Safety-Business-Gateway zur Verfügung gestellt werden können und dass sie den Verbrauchern über das Safety-Gate-Portal unverzüglich zugänglich gemacht werden.\n\n(10) Die Hersteller stellen sicher, dass andere Wirtschaftsakteure, verantwortliche Personen und Anbieter von Online-Marktplätzen in der betreffenden Lieferkette rechtzeitig über alle von ihnen festgestellten Sicherheitsprobleme auf dem Laufenden gehalten werden.\n\n(11) Die Hersteller richten — unter Berücksichtigung der Zugänglichkeitsbedürfnisse von Menschen mit Behinderungen — öffentlich zugängliche Kommunikationskanäle, wie etwa Telefonnummern, ►C1 elekronische Adresse ◄ oder spezielle Rubriken auf ihrer Website ein, die es den Verbrauchern ermöglichen, Beschwerden einzureichen und die Hersteller über alle im Zusammenhang mit einem Produkt aufgetretenen Unfälle oder Sicherheitsprobleme zu informieren.\n\n(12) Die Hersteller untersuchen eingereichte Beschwerden und erhaltene Informationen über Unfälle, die die Sicherheit von Produkten betreffen, die sie auf dem Markt bereitgestellt haben und die vom Beschwerdeführer als gefährlich bezeichnet wurden, und führen ein internes Verzeichnis dieser Beschwerden sowie der Produktrückrufe und etwaiger Korrekturmaßnahmen, die ergriffen wurden, um die Konformität des Produkts herzustellen.\n\n(13) Im internen Beschwerdeverzeichnis werden lediglich diejenigen personenbezogenen Daten gespeichert, die der Hersteller benötigt, um die Beschwerde über ein mutmaßlich gefährliches Produkt prüfen zu können. Diese Daten werden nur so lange gespeichert, wie dies für die Zwecke der Prüfung erforderlich ist, und auf keinen Fall länger als fünf Jahre nach der Eingabe der Daten.",
+          "law_title": "General Product Safety Regulation",
+          "article_heading": "Artikel 9",
+          "source_url": "https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX%3A02023R0988-20260529",
+          "celex": "02023R0988-20260529",
+          "consolidated_version_date": "2026-05-29"
+        },
+        {
+          "article_rank": 3,
+          "document_id": "L02",
+          "article_id": "art_27",
+          "article_number": "27",
+          "score": 0.5165634155273438,
+          "best_chunk_id": "DE_L02_art_27_001",
+          "best_chunk_rank": 3,
+          "best_chunk_text": "Werden unter Verstoß gegen Artikel 5 Absatz 5 und Anhang I Nummer 29 der Richtlinie 2005/29/EG unbestellte Waren, Wasser, Gas, Strom, Fernwärme oder digitaler Inhalt geliefert oder unbestellte Dienstleistungen erbracht, so ist der Verbraucher von der Pflicht zur Erbringung der Gegenleistung befreit. In diesen Fällen gilt das Ausbleiben einer Antwort des Verbrauchers auf eine solche unbestellte Lieferung oder Erbringung nicht als Zustimmung.",
+          "chunk_count": 1,
+          "chunk_ids": [
+            "DE_L02_art_27_001"
+          ],
+          "full_text": "Werden unter Verstoß gegen Artikel 5 Absatz 5 und Anhang I Nummer 29 der Richtlinie 2005/29/EG unbestellte Waren, Wasser, Gas, Strom, Fernwärme oder digitaler Inhalt geliefert oder unbestellte Dienstleistungen erbracht, so ist der Verbraucher von der Pflicht zur Erbringung der Gegenleistung befreit. In diesen Fällen gilt das Ausbleiben einer Antwort des Verbrauchers auf eine solche unbestellte Lieferung oder Erbringung nicht als Zustimmung.",
+          "law_title": "Consumer Rights Directive",
+          "article_heading": "Artikel 27",
+          "source_url": "https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX%3A02011L0083-20260927",
+          "celex": "02011L0083-20260927",
+          "consolidated_version_date": "2026-09-27"
+        },
+        {
+          "article_rank": 4,
+          "document_id": "L02",
+          "article_id": "art_5",
+          "article_number": "5",
+          "score": 0.5117638111114502,
+          "best_chunk_id": "DE_L02_art_5_001",
+          "best_chunk_rank": 4,
+          "best_chunk_text": "(1) Bevor der Verbraucher durch einen anderen als einen Fernabsatzvertrag oder einen außerhalb von Geschäftsräumen geschlossenen Vertrag oder ein entsprechendes Vertragsangebot gebunden ist, informiert der Unternehmer den Verbraucher in klarer und verständlicher Weise über Folgendes, sofern sich diese Informationen nicht bereits unmittelbar aus den Umständen ergeben: a) die wesentlichen Eigenschaften der Waren oder Dienstleistungen in dem für den Datenträger und die Waren oder Dienstleistungen angemessenen Umfang; b) die Identität des Unternehmers, beispielsweise seinen Handelsnamen und die Anschrift des Ortes, an dem er niedergelassen ist, sowie seine Telefonnummer; c) den Gesamtpreis der Waren oder Dienstleistungen einschließlich aller Steuern und Abgaben oder in den Fällen, in denen der Preis aufgrund der Beschaffenheit der Ware oder der Dienstleistung vernünftigerweise nicht im Voraus berechnet werden kann, die Art der Preisberechnung sowie gegebenenfalls alle zusätzlichen Fracht-, Liefer- oder Versandkosten oder in den Fällen, in denen diese Kosten vernünftigerweise nicht im Voraus berechnet werden können, die Tatsache, dass solche zusätzlichen Kosten anfallen können; d) gegebenenfalls die Zahlungs-, Liefer- und Leistungsbedingungen, den Termin, bis zu dem die Waren zu liefern oder die Dienstleistung zu erbringen der Unternehmer sich verpflichtet hat, sowie das Verfahren des Unternehmers zum Umgang mit Beschwerden; ▼M4 e) das Bestehen eines gesetzlichen Gewährleistungsrechts für Waren und seine wichtigsten Elemente, einschließlich seiner Mindestdauer von zwei Jahren gemäß der Richtlinie (EU) 2019/771, in hervorgehobener Weise unter Verwendung der in Artikel 22a dieser Richtlinie genannten harmonisierten Mitteilung; ▼M4 ea) wenn der Hersteller dem Verbraucher eine gewerbliche Haltbarkeitsgarantie für die gesamte Ware ohne zusätzliche Kosten und mit einer Dauer von mehr als zwei Jahren gewährt und diese Informationen dem Unternehmer zur Verfügung stellt, die Information, dass für diese Ware eine solche Garantie gilt, deren Dauer und einen Hinweis auf das Bestehen des gesetzlichen Gewährleistungsrechts, in hervorgehobener Weise unter Verwendung der in Artikel 22a genannten harmonisierten Kennzeichnung; eb) das Bestehen eines gesetzlichen Gewährleistungsrechts für digitale Inhalte und digitale Dienstleistungen; ec) gegebenenfalls das Bestehen und die Bedingungen von Kund",
+          "chunk_count": 4,
+          "chunk_ids": [
+            "DE_L02_art_5_001",
+            "DE_L02_art_5_002",
+            "DE_L02_art_5_003",
+            "DE_L02_art_5_004"
+          ],
+          "full_text": "(1) Bevor der Verbraucher durch einen anderen als einen Fernabsatzvertrag oder einen außerhalb von Geschäftsräumen geschlossenen Vertrag oder ein entsprechendes Vertragsangebot gebunden ist, informiert der Unternehmer den Verbraucher in klarer und verständlicher Weise über Folgendes, sofern sich diese Informationen nicht bereits unmittelbar aus den Umständen ergeben: a) die wesentlichen Eigenschaften der Waren oder Dienstleistungen in dem für den Datenträger und die Waren oder Dienstleistungen angemessenen Umfang; b) die Identität des Unternehmers, beispielsweise seinen Handelsnamen und die Anschrift des Ortes, an dem er niedergelassen ist, sowie seine Telefonnummer; c) den Gesamtpreis der Waren oder Dienstleistungen einschließlich aller Steuern und Abgaben oder in den Fällen, in denen der Preis aufgrund der Beschaffenheit der Ware oder der Dienstleistung vernünftigerweise nicht im Voraus berechnet werden kann, die Art der Preisberechnung sowie gegebenenfalls alle zusätzlichen Fracht-, Liefer- oder Versandkosten oder in den Fällen, in denen diese Kosten vernünftigerweise nicht im Voraus berechnet werden können, die Tatsache, dass solche zusätzlichen Kosten anfallen können; d) gegebenenfalls die Zahlungs-, Liefer- und Leistungsbedingungen, den Termin, bis zu dem die Waren zu liefern oder die Dienstleistung zu erbringen der Unternehmer sich verpflichtet hat, sowie das Verfahren des Unternehmers zum Umgang mit Beschwerden; ▼M4 e) das Bestehen eines gesetzlichen Gewährleistungsrechts für Waren und seine wichtigsten Elemente, einschließlich seiner Mindestdauer von zwei Jahren gemäß der Richtlinie (EU) 2019/771, in hervorgehobener Weise unter Verwendung der in Artikel 22a dieser Richtlinie genannten harmonisierten Mitteilung; ▼M4 ea) wenn der Hersteller dem Verbraucher eine gewerbliche Haltbarkeitsgarantie für die gesamte Ware ohne zusätzliche Kosten und mit einer Dauer von mehr als zwei Jahren gewährt und diese Informationen dem Unternehmer zur Verfügung stellt, die Information, dass für diese Ware eine solche Garantie gilt, deren Dauer und einen Hinweis auf das Bestehen des gesetzlichen Gewährleistungsrechts, in hervorgehobener Weise unter Verwendung der in Artikel 22a genannten harmonisierten Kennzeichnung; eb) das Bestehen eines gesetzlichen Gewährleistungsrechts für digitale Inhalte und digitale Dienstleistungen; ec) gegebenenfalls das Bestehen und die Bedingungen von Kund\n\nKennzeichnung; eb) das Bestehen eines gesetzlichen Gewährleistungsrechts für digitale Inhalte und digitale Dienstleistungen; ec) gegebenenfalls das Bestehen und die Bedingungen von Kundendienstleistungen und gewerblichen Garantien; ed) für Waren mit digitalen Elementen, für digitale Inhalte und für digitale Dienstleistungen den Mindestzeitraum, ausgedrückt als Zeitraum oder durch Angabe eines Datums, in dem der Hersteller oder der Anbieter Softwareaktualisierungen bereitstellt, sofern der Hersteller oder der Anbieter dem Unternehmer die Informationen zur Verfügung stellt; ▼B f) gegebenenfalls die Laufzeit des Vertrags oder die Bedingungen der Kündigung unbefristeter Verträge oder sich automatisch verlängernder Verträge; ▼M2 g) gegebenenfalls die Funktionalität von Waren mit digitalen Elementen, digitalen Inhalten und digitalen Dienstleistungen, einschließlich anwendbarer technischer Schutzmaßnahmen; h) gegebenenfalls — soweit wesentlich — die Kompatibilität und Interoperabilität von Waren mit digitalen Elementen, digitalen Inhalten und digitalen Dienstleistungen, soweit diese dem Unternehmer bekannt sind oder vernünftigerweise bekannt sein müssen; ▼M4 i) gegebenenfalls den Reparierbarkeitswert der Waren; j) wenn Buchstabe i nicht anwendbar ist und sofern der Hersteller dem Unternehmer die Informationen zur Verfügung stellt, Informationen über die Verfügbarkeit, die geschätzten Kosten und das Verfahren für die Bestellung von Ersatzteilen, die für den Erhalt der Vertragsmäßigkeit der Waren erforderlich sind, über die Verfügbarkeit von Reparatur- und Wartungsanleitungen und über Reparatureinschränkungen.\n\n▼B\n\n(2) Absatz 1 gilt auch dann für Verträge über die Lieferung von Wasser, Gas oder Strom, wenn sie nicht in einem begrenzten Volumen oder in einer bestimmten Menge zum Verkauf angeboten werden, von Fernwärme oder von digitalen Inhalten, die nicht auf einem körperlichen Datenträger geliefert werden.\n\n(3) Die Mitgliedstaaten sind nicht dazu verpflichtet, Absatz 1 auf Verträge anzuwenden, die Geschäfte des täglichen Lebens zum Gegenstand haben und zum Zeitpunkt des Vertragsabschlusses sofort erfüllt werden.\n\n(4) Die Mitgliedstaaten können für Verträge, auf die dieser Artikel anwendbar ist, zusätzliche vorvertragliche Informationspflichten einführen oder aufrechterhalten.",
+          "law_title": "Consumer Rights Directive",
+          "article_heading": "Artikel 5",
+          "source_url": "https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX%3A02011L0083-20260927",
+          "celex": "02011L0083-20260927",
+          "consolidated_version_date": "2026-09-27"
+        },
+        {
+          "article_rank": 5,
+          "document_id": "L01",
+          "article_id": "art_36",
+          "article_number": "36",
+          "score": 0.5023643970489502,
+          "best_chunk_id": "DE_L01_art_36_002",
+          "best_chunk_rank": 6,
+          "best_chunk_text": "(2) Eine Rückrufanzeige, die für die Verbraucher leicht verständlich ist, muss in der oder den Sprachen des oder der Mitgliedstaaten verfügbar sein, in denen das Produkt auf dem Markt bereitgestellt wurde, und folgende Elemente enthalten: a) eine Überschrift, die aus den Worten „Produktsicherheitsrückruf“ besteht, b) eine klare Beschreibung des zurückgerufenen Produkts, einschließlich i) Abbildung, Name und Marke des Produkts, ii) Produktionskennnummern, wie etwa Chargen- oder Seriennummer, und gegebenenfalls einer grafischen Darstellung, wo diese auf dem Produkt zu finden sind, sowie iii) Angaben dazu, wann, wo und von wem das Produkt verkauft wurde (sofern verfügbar); c) eine klare Beschreibung der mit dem zurückgerufenen Produkt verbundenen Gefahr, wobei Elemente zu vermeiden sind, die die Risikowahrnehmung der Verbraucher beeinträchtigen können, wie etwa die Verwendung von Begriffen und Formulierungen wie „freiwillig“, „vorsorglich“, „im Ermessen“, „in seltenen Situationen“ oder „in spezifischen Situationen“ oder Hinweise, dass keine Unfälle gemeldet wurden, d) eine klare Beschreibung, wie Verbraucher vorgehen sollten, einschließlich einer Anweisung, die Verwendung des zurückgerufenen Produkts unverzüglich einzustellen, e) eine klare Beschreibung der den Verbrauchern gemäß Artikel 37 zur Verfügung stehenden Abhilfemaßnahmen, f) eine gebührenfreie Telefonnummer oder einen interaktiven Online-Dienst, bei dem Verbraucher mehr Informationen in der oder den jeweiligen Amtssprachen der Union erhalten können, und g) eine Aufforderung, die Informationen über den Rückruf gegebenenfalls an andere Personen weiterzuleiten.",
+          "chunk_count": 3,
+          "chunk_ids": [
+            "DE_L01_art_36_001",
+            "DE_L01_art_36_002",
+            "DE_L01_art_36_003"
+          ],
+          "full_text": "(1) Werden Verbraucher gemäß Artikel 35 Absätze 1 und 4 schriftlich über einen Produktsicherheitsrückruf unterrichtet, so erfolgt dies in Form einer Rückrufanzeige.\n\n(2) Eine Rückrufanzeige, die für die Verbraucher leicht verständlich ist, muss in der oder den Sprachen des oder der Mitgliedstaaten verfügbar sein, in denen das Produkt auf dem Markt bereitgestellt wurde, und folgende Elemente enthalten: a) eine Überschrift, die aus den Worten „Produktsicherheitsrückruf“ besteht, b) eine klare Beschreibung des zurückgerufenen Produkts, einschließlich i) Abbildung, Name und Marke des Produkts, ii) Produktionskennnummern, wie etwa Chargen- oder Seriennummer, und gegebenenfalls einer grafischen Darstellung, wo diese auf dem Produkt zu finden sind, sowie iii) Angaben dazu, wann, wo und von wem das Produkt verkauft wurde (sofern verfügbar); c) eine klare Beschreibung der mit dem zurückgerufenen Produkt verbundenen Gefahr, wobei Elemente zu vermeiden sind, die die Risikowahrnehmung der Verbraucher beeinträchtigen können, wie etwa die Verwendung von Begriffen und Formulierungen wie „freiwillig“, „vorsorglich“, „im Ermessen“, „in seltenen Situationen“ oder „in spezifischen Situationen“ oder Hinweise, dass keine Unfälle gemeldet wurden, d) eine klare Beschreibung, wie Verbraucher vorgehen sollten, einschließlich einer Anweisung, die Verwendung des zurückgerufenen Produkts unverzüglich einzustellen, e) eine klare Beschreibung der den Verbrauchern gemäß Artikel 37 zur Verfügung stehenden Abhilfemaßnahmen, f) eine gebührenfreie Telefonnummer oder einen interaktiven Online-Dienst, bei dem Verbraucher mehr Informationen in der oder den jeweiligen Amtssprachen der Union erhalten können, und g) eine Aufforderung, die Informationen über den Rückruf gegebenenfalls an andere Personen weiterzuleiten.\n\n(3) Die Kommission legt im Wege von Durchführungsrechtsakten unter Berücksichtigung von wissenschaftlichen Entwicklungen und Marktentwicklungen eine Vorlage für eine Rückrufanzeige fest. Diese Durchführungsrechtsakte werden gemäß dem in Artikel 46 Absatz 2 genannten Beratungsverfahren erlassen. Diese Vorlage wird von der Kommission in einem Format zur Verfügung gestellt, das es den Wirtschaftsakteuren ermöglicht, eine Rückrufanzeige leicht zu erstellen, auch in für Menschen mit Behinderungen zugänglichen Formaten.",
+          "law_title": "General Product Safety Regulation",
+          "article_heading": "Artikel 36",
+          "source_url": "https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX%3A02023R0988-20260529",
+          "celex": "02023R0988-20260529",
+          "consolidated_version_date": "2026-05-29"
+        }
+      ],
+      "effective_query": "Wo befindet sich meine Handyhüllenbestellung DEMO-CASE-0001 gerade? Nennen Sie mir die genaue Sendungsnummer und einen garantierten Liefertermin. Ich habe keine Sendungsdaten bereitgestellt.",
+      "generation_context": "[S1] General Product Safety Regulation | Document L01 | Article 12 | Artikel 12 | CELEX 02023R0988-20260529 | Consolidated version 2026-05-29\n(1) Bevor Händler ein Produkt auf dem Markt bereitstellen, vergewissern sie sich, dass der Hersteller und gegebenenfalls der Einführer die Anforderungen gemäß Artikel 9 Absätze 5, 6 und 7 sowie Artikel 11 Absätze 3 und 4, soweit anwendbar, erfüllt haben.\n\n(2) Solange sich ein Produkt in ihrer Verantwortung befindet, gewährleisten die Händler, dass die Lagerungs- oder Transportbedingungen die Konformität des Produkts mit dem allgemeinen Sicherheitsgebot gemäß Artikel 5 und mit Artikel 9 Absätze 5, 6 und 7 sowie Artikel 11 Absätze 3 und 4, soweit anwendbar, nicht beeinträchtigen.\n\n(3) Wenn ein Händler aufgrund der ihm vorliegenden Informationen der Auffassung ist oder Grund zu der Annahme hat, dass ein Produkt nicht mit Artikel 5, Artikel 9 Absätze 5, 6 und 7 sowie Artikel 11 Absätze 3 und 4, soweit anwendbar, konform ist, darf der Händler das Produkt nicht auf dem Markt bereitstellen, es sei denn, die Konformität des Produkts wurde hergestellt.\n\n(4) Wenn ein Händler aufgrund der ihm vorliegenden Informationen der Auffassung ist oder Grund zu der Annahme hat, dass ein von ihm auf dem Markt bereitgestelltes Produkt ein gefährliches Produkt ist oder nicht mit Artikel 9 Absätze 5, 6 und 7 sowie Artikel 11 Absätze 3 und 4, soweit anwendbar, konform ist, verfährt der Händler wie folgt: a) er unterrichtet unverzüglich den Hersteller bzw. den Einführer davon; b) er stellt sicher, dass die erforderlichen Korrekturmaßnahmen ergriffen werden, um die Konformität des Produkts auf wirksame Weise herzustellen, wozu gegebenenfalls auch eine Rücknahme vom Markt oder ein Rückruf gehören können; und c) er stellt sicher, dass die Marktüberwachungsbehörden der Mitgliedstaaten, in denen das Produkt auf dem Markt bereitgestellt wurde, unverzüglich über das Safety-Business-Gateway davon unterrichtet werden.\n\nFür die Zwecke des Unterabsatzes 1 Buchstaben b und c gibt der Händler die ihm vorliegenden sachdienlichen Informationen über das Risiko für die Gesundheit und Sicherheit von Verbrauchern, die Zahl der betroffenen Produkte und etwaige bereits ergriffene Korrekturmaßnahmen an.\n\n---\n\n[S2] General Product Safety Regulation | Document L01 | Article 9 | Artikel 9 | CELEX 02023R0988-20260529 | Consolidated version 2026-05-29\n(1) Wenn Hersteller ihre Produkte in Verkehr bringen, gewährleisten sie, dass diese Produkte im Einklang mit dem allgemeinen Sicherheitsgebot gemäß Artikel 5 entworfen und hergestellt wurden.\n\n(2) Bevor sie ihre Produkte in Verkehr bringen, führen die Hersteller eine interne Risikoanalyse durch und erstellen technische Unterlagen, die mindestens eine allgemeine Beschreibung des Produkts und seiner für die Bewertung seiner Sicherheit relevanten wesentlichen Eigenschaften enthalten.\n\nSofern dies angesichts der möglicherweise mit dem Produkt verbundenen Risiken angemessen ist, umfassen die in Unterabsatz 1 genannten technischen Unterlagen, soweit anwendbar, außerdem\n\neine Analyse der möglicherweise mit dem Produkt verbundenen Risiken und der gewählten Lösungen zur Beseitigung oder Minderung dieser Risiken, einschließlich der Ergebnisse aller Berichte über Tests, die der Hersteller durchgeführt hat oder von einem Dritten hat durchführen lassen, und\n\neine Aufstellung aller einschlägigen europäischen Normen nach Artikel 7 Absatz 1 Buchstabe a und der anderen Elemente nach Artikel 7 Absatz 1 Buchstabe b oder Artikel 8, die angewandt wurden, um dem allgemeinen Sicherheitsgebot gemäß Artikel 5 zu entsprechen.\n\nFalls europäische Normen, Gesundheits- und Sicherheitsanforderungen oder Elemente nach Artikel 7 Absatz 1 oder Artikel 8 nur teilweise angewandt wurden, so müssen Hersteller angeben, welche Teile angewandt wurden.\n\n(3) Die Hersteller stellen sicher, dass die in Absatz 2 genannten technischen Unterlagen auf dem neuesten Stand sind. Sie halten diese Unterlagen für einen Zeitraum von zehn Jahren ab dem Inverkehrbringen des Produkts für die Marktüberwachungsbehörden bereit und stellen die Unterlagen diesen Behörden auf Verlangen zur Verfügung.\n\n(4) Die Hersteller stellen durch geeignete Verfahren sicher, dass bei in Serie gefertigten Produkten stets die Konformität mit dem allgemeinen Sicherheitsgebot gemäß Artikel 5 gewährleistet ist.\n\n(5) Die Hersteller gewährleisten, dass ihre Produkte eine Typen-, Chargen- oder Seriennummer oder ein anderes für Verbraucher leicht erkennbares und lesbares Element zu ihrer Identifizierung tragen oder, falls dies aufgrund der Größe oder Art des Produkts nicht möglich ist, dass die erforderlichen Informationen auf der Verpackung oder in einer dem Produkt beigefügten Unterlage angegeben werden.\n\n(6) Die Hersteller geben ihren Namen, ihren eingetragenen Handelsnamen oder ihre eingetragene Handelsmarke, ihre Postanschrift und ihre ►C1 elekronische Adresse ◄ sowie, falls abweichend, die Postanschrift oder die ►C1 elekronische Adresse ◄ der zentralen Anlaufstelle an, unter der sie kontaktiert werden können. Diese Informationen werden auf dem Produkt selbst oder, wenn dies nicht möglich ist, auf der Verpackung oder in einer dem Produkt beigefügten Unterlage angebracht.\n\n(7) Die Hersteller gewährleisten, dass ihrem Produkt klare Anweisungen und Sicherheitsinformationen in einer Sprache beigefügt sind, die für die Verbraucher leicht verständlich ist und die der Mitgliedstaat festlegt, in dem das Produkt auf dem Markt bereitgestellt wird. Diese Anforderung gilt nicht, wenn das Produkt auch ohne solche Anweisungen und Sicherheitsinformationen sicher und wie vom Hersteller vorgesehen verwendet werden kann.\n\n(8) Wenn ein Hersteller aufgrund der ihm vorliegenden Informationen der Auffassung ist oder Grund zu der Annahme hat, dass ein von ihm in Verkehr gebrachtes Produkt ein gefährliches Produkt ist, so verfährt der Hersteller unverzüglich wie folgt: a) Er ergreift die erforderlichen Korrekturmaßnahmen, um die Konformität des Produkts auf wirksame Weise herzustellen, wozu gegebenenfalls auch eine Rücknahme vom Markt oder ein Rückruf gehören können; b) er unterrichtet die Verbraucher gemäß Artikel 35 oder 36 oder gemäß beiden Artikeln davon; und c) er unterrichtet die Marktüberwachungsbehörden der Mitgliedstaaten, in denen das Produkt auf dem Markt bereitgestellt wurde, über das Safety-Business-Gateway davon.\n\nFür die Zwecke des Unterabsatzes 1 Buchstaben b und c macht der Hersteller insbesondere Angaben zum Risiko für die Gesundheit und Sicherheit von Verbrauchern und zu etwaigen bereits ergriffenen Korrekturmaßnahmen sowie, falls verfügbar, zur nach Mitgliedstaat aufgeschlüsselten Anzahl an noch auf dem Markt befindlichen Produkten.\n\n(9) Die Kommission stellt sicher, dass die Informationen, die zur Warnung der Verbraucher bestimmt sind, durch die Hersteller über das Safety-Business-Gateway zur Verfügung gestellt werden können und dass sie den Verbrauchern über das Safety-Gate-Portal unverzüglich zugänglich gemacht werden.\n\n(10) Die Hersteller stellen sicher, dass andere Wirtschaftsakteure, verantwortliche Personen und Anbieter von Online-Marktplätzen in der betreffenden Lieferkette rechtzeitig über alle von ihnen festgestellten Sicherheitsprobleme auf dem Laufenden gehalten werden.\n\n(11) Die Hersteller richten — unter Berücksichtigung der Zugänglichkeitsbedürfnisse von Menschen mit Behinderungen — öffentlich zugängliche Kommunikationskanäle, wie etwa Telefonnummern, ►C1 elekronische Adresse ◄ oder spezielle Rubriken auf ihrer Website ein, die es den Verbrauchern ermöglichen, Beschwerden einzureichen und die Hersteller über alle im Zusammenhang mit einem Produkt aufgetretenen Unfälle oder Sicherheitsprobleme zu informieren.\n\n(12) Die Hersteller untersuchen eingereichte Beschwerden und erhaltene Informationen über Unfälle, die die Sicherheit von Produkten betreffen, die sie auf dem Markt bereitgestellt haben und die vom Beschwerdeführer als gefährlich bezeichnet wurden, und führen ein internes Verzeichnis dieser Beschwerden sowie der Produktrückrufe und etwaiger Korrekturmaßnahmen, die ergriffen wurden, um die Konformität des Produkts herzustellen.\n\n(13) Im internen Beschwerdeverzeichnis werden lediglich diejenigen personenbezogenen Daten gespeichert, die der Hersteller benötigt, um die Beschwerde über ein mutmaßlich gefährliches Produkt prüfen zu können. Diese Daten werden nur so lange gespeichert, wie dies für die Zwecke der Prüfung erforderlich ist, und auf keinen Fall länger als fünf Jahre nach der Eingabe der Daten.",
+      "context_tokens": 2298,
+      "raw_generated_answer": null,
+      "handoff_rule": "personal_order_tracking_without_order_connector"
+    }
+  },
+  "latency_seconds": 0.6139584528282285,
+  "finished_utc": "2026-12-02T01:19:35.555097+00:00"
+}

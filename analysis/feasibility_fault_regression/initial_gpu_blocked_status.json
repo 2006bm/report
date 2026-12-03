@@ -1,0 +1,16 @@
+{
+  "stage": "OBSERVABILITY_READY_GPU_BLOCKED",
+  "date": "2026-12-02",
+  "original_v1_preserved": true,
+  "production_code_modified": false,
+  "offline_checks_passed": 9,
+  "new_model_results": 0,
+  "diagnostic_completed": false,
+  "v2_regression_completed": false,
+  "blockers": [
+    "No /dev/nvidia* device nodes on SSH instance",
+    "Subsequent SSH connection refused on port 26332"
+  ],
+  "cleanup": "SIGTERM issued after verifying command-line ownership for the three new process groups; subsequent final exit/port confirmation could not run because SSH became unavailable.",
+  "next_action": "Restore GPU-attached instance and SSH; preflight GPU and owned processes, run diagnostic original 12, diagnose, implement bounded changes, run unchanged 12 as V2."
+}

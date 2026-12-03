@@ -1,0 +1,142 @@
+{
+  "case_id": "WITHDRAWAL_DE",
+  "request": {
+    "question": "Ich habe vor 16 Tagen eine gewöhnliche, nicht personalisierte Handyhülle online bestellt, sie aber erst vor 5 Tagen erhalten. Ist bei einem normalen Fernabsatzkauf die allgemeine 14-tägige Widerrufsfrist nach der Verbraucherrechterichtlinie schon abgelaufen? Wann beginnt sie, wenn keine Ausnahme greift?",
+    "language": "DE",
+    "candidate_k": 20,
+    "article_k": 5
+  },
+  "started_utc": "2026-12-01T15:03:12.967995+00:00",
+  "http_status": 200,
+  "response": {
+    "status": "citation_validation_failed",
+    "language": "DE",
+    "answer": "Die Antwort konnte nicht mit überprüfbaren Quellenangaben ausgegeben werden. Bitte prüfen Sie die unten aufgeführten Rechtsvorschriften direkt.\n\nAbgerufene Rechtsvorschriften (Zitate nicht validiert):\n[S1] Consumer Rights Directive, Article 9 (consolidated version 2026-09-27) — https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX%3A02011L0083-20260927\n[S2] Consumer Rights Directive, Article 16b (consolidated version 2026-09-27) — https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX%3A02011L0083-20260927\n[S3] Consumer Rights Directive, Article 10 (consolidated version 2026-09-27) — https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX%3A02011L0083-20260927",
+    "sources": [],
+    "retrieved_sources": [
+      {
+        "source_id": "S1",
+        "document_id": "L02",
+        "article_id": "art_9",
+        "article_number": "9",
+        "law_title": "Consumer Rights Directive",
+        "article_heading": "Artikel 9",
+        "score": 0.7618470191955566,
+        "source_url": "https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX%3A02011L0083-20260927",
+        "celex": "02011L0083-20260927",
+        "consolidated_version_date": "2026-09-27",
+        "coverage": "full_retrieved_article",
+        "included_chunk_ids": [
+          "DE_L02_art_9_001",
+          "DE_L02_art_9_002",
+          "DE_L02_art_9_003"
+        ],
+        "text": "(1) Sofern nicht eine der Ausnahmen gemäß Artikel 16 Anwendung findet, steht dem Verbraucher eine Frist von 14 Tagen zu, in der er einen Fernabsatz- oder einen außerhalb von Geschäftsräumen geschlossenen Vertrag ohne Angabe von Gründen und ohne andere Kosten als in Artikel 13 Absatz 2 und Artikel 14 vorgesehen widerrufen kann.\n\n(1a) Zum Schutz der berechtigten Interessen der Verbraucher in Bezug auf aggressive oder irreführende Vermarktungs- oder Verkaufspraktiken kann ein Mitgliedstaat Bestimmungen erlassen, gemäß derer die in Absatz 1 genannte Widerrufsfrist von 14 Tagen auf 30 Tage verlängert wird, wenn die Verträge im Zusammenhang mit unerbetenen Besuchen eines Unternehmers in der Wohnung eines Verbrauchers oder im Zusammenhang mit Ausflügen geschlossen werden, die von einem Unternehmer in der Absicht oder mit dem Ergebnis organisiert werden, dass für den Verkauf von Produkten bei Verbrauchern geworben wird oder Produkte an Verbraucher verkauft werden. Diese Bestimmungen müssen verhältnismäßig, nicht diskriminierend und aus Gründen des Verbraucherschutzes gerechtfertigt sein.\n\n(2) Unbeschadet des Artikels 10 endet die in Absatz 1 genannte Widerrufsfrist wie folgt, wobei die Dauer der Frist 30 Tage beträgt, sofern ein Mitgliedstaat Bestimmungen gemäß Absatz 1a erlassen hat: ▼B a) bei Dienstleistungsverträgen 14 Tage ab dem Tag des Vertragsabschlusses, b) bei Kaufverträgen 14 Tage ab dem Tag, an dem der Verbraucher oder ein vom Verbraucher benannter Dritter, der nicht der Beförderer ist, in den physischen Besitz der Waren gelangt, oder i) wenn der Verbraucher mehrere Waren im Rahmen einer einheitlichen Bestellung bestellt hat, die getrennt geliefert werden, ab dem Tag, an dem der Verbraucher oder ein vom Verbraucher benannter Dritter, der nicht der Beförderer ist, in den physischen Besitz der letzten Ware gelangt, ii) bei Lieferung einer Ware in mehreren Teilsendungen oder Stücken ab dem Tag, an dem der Verbraucher oder ein vom Verbraucher benannter Dritter, der nicht der Beförderer ist, in den physischen Besitz der letzten Teilsendung oder des letzten Stücks gelangt, iii) bei Verträgen zur regelmäßigen Lieferung von Waren über einen festgelegten Zeitraum hinweg ab dem Tag, an dem der Verbraucher oder ein vom Verbraucher benannter Dritter, der nicht der Beförderer ist, in den physischen Besitz der ersten Ware gelangt, c) bei Verträgen über die Lieferung von Wasser, Gas oder Strom, wenn sie nicht in einem begrenzten Volumen oder in einer bestimmten Menge zum Verkauf angeboten werden, von Fernwärme oder von digitalen Inhalten, die nicht auf einem körperlichen Datenträger geliefert werden, 14 Tage ab dem Tag des Vertragsabschlusses.\n\n(3) Die Mitgliedstaaten verbieten den Vertragsparteien eine Erfüllung ihrer vertraglichen Verpflichtungen während der Widerrufsfrist nicht. Die Mitgliedstaaten können jedoch bei außerhalb von Geschäftsräumen geschlossenen Verträgen innerstaatliche Rechtsvorschriften aufrechterhalten, die dem Unternehmer verbieten, innerhalb eines bestimmten Zeitraums nach Vertragsabschluss Zahlung vom Verbraucher zu fordern und entgegenzunehmen."
+      },
+      {
+        "source_id": "S2",
+        "document_id": "L02",
+        "article_id": "art_16b",
+        "article_number": "16b",
+        "law_title": "Consumer Rights Directive",
+        "article_heading": "Artikel 16b",
+        "score": 0.7182154059410095,
+        "source_url": "https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX%3A02011L0083-20260927",
+        "celex": "02011L0083-20260927",
+        "consolidated_version_date": "2026-09-27",
+        "coverage": "full_retrieved_article",
+        "included_chunk_ids": [
+          "DE_L02_art_16b_001",
+          "DE_L02_art_16b_002",
+          "DE_L02_art_16b_003",
+          "DE_L02_art_16b_004"
+        ],
+        "text": "(1) Die Mitgliedstaaten stellen sicher, dass der Verbraucher den Vertrag innerhalb einer Frist von 14 Kalendertagen widerrufen kann, ohne eine Vertragsstrafe zahlen oder Gründe nennen zu müssen. Bei Fernabsatzverträgen über die Altersversorgung von Einzelpersonen wird diese Frist auf 30 Kalendertage verlängert.\n\nDie in Unterabsatz 1 genannte Widerrufsfrist beginnt entweder\n\nam Tag des Abschlusses des Fernabsatzvertrags oder\n\nan dem Tag, an dem der Verbraucher die Vertragsbedingungen und die Informationen nach Artikel 16a erhält, sofern dieser nach dem unter Buchstabe a dieses Unterabsatzes genannten Tag liegt.\n\n(2) Das Widerrufsrecht gilt nicht für Folgendes: a) Finanzdienstleistungen an Verbraucher, deren Preis auf dem Finanzmarkt Schwankungen unterliegt, auf die der Unternehmer keinen Einfluss hat und die innerhalb der Widerrufsfrist auftreten könnten, zum Beispiel Dienstleistungen im Zusammenhang mit — Devisen; — Geldmarktinstrumenten; — handelbaren Wertpapieren; — Anteilen an Anlagegesellschaften; — Finanztermingeschäften (Futures) einschließlich gleichwertiger Instrumente mit Barzahlung; — Zinstermingeschäften (FRAs); — Zins- und Devisenswaps sowie Swaps auf Aktien- oder Aktienindexbasis („equity swaps“); — Kauf- oder Verkaufsoptionen auf alle unter diesem Buchstaben genannten Instrumente, einschließlich gleichwertiger Instrumente mit Barzahlung. Zu dieser Kategorie gehören insbesondere die Devisen- und die Zinsoptionen; b) Reise- und Gepäckversicherungspolicen oder ähnliche kurzfristige Versicherungspolicen mit einer Laufzeit von weniger als einem Monat; c) Verträge, die auf ausdrückliches Verlangen des Verbrauchers von beiden Seiten bereits voll erfüllt sind, bevor der Verbraucher sein Widerrufsrecht ausübt.\n\n(3) Das Widerrufsrecht des Verbrauchers gilt als innerhalb der in Absatz 1 genannten Widerrufsfrist ausgeübt, wenn er die Mitteilung über die Ausübung des Widerrufsrechts vor Ablauf dieser Frist abgesandt hat.\n\n(4) Erbringt der Unternehmer oder ein Dritter aufgrund einer Vereinbarung zwischen diesem Dritten und dem Unternehmer eine Nebenleistung im Zusammenhang mit dem Fernabsatzvertrag über Finanzdienstleistungen, so ist der Verbraucher durch diesen Vertrag über Nebenleistungen nicht gebunden, wenn er sein Widerrufsrecht gemäß diesem Artikel ausübt. Entscheidet der Verbraucher, den Vertrag über Nebenleistungen zu beenden, ist dies für den Verbraucher nicht mit Kosten verbunden.\n\n(5) Dieser Artikel gilt unbeschadet nationaler Rechtsvorschriften, die eine Frist vorsehen, innerhalb derer die Ausführung des Vertrags nicht beginnen darf.\n\n(6) Enthält ein anderer Unionsrechtsakt, der spezifische Finanzdienstleistungen regelt, Vorschriften über das Widerrufsrecht, so gelten für diese spezifischen Finanzdienstleistungen nur die Vorschriften über das Widerrufsrecht in dem genannten Unionsrechtsakt, sofern in dem anderen Unionsrechtsakt nichts anderes bestimmt ist. Dürfen die Mitgliedstaaten nach diesem anderen Unionsrechtsakt zwischen dem Widerrufsrecht und einer Alternative, beispielsweise einer Bedenkzeit, wählen, so gelten für diese spezifischen Finanzdienstleistungen nur die entsprechenden Vorschriften dieses Unionsrechtsakts, sofern in dem anderen Unionsrechtsakt nichts anderes bestimmt ist.\n\n(7) Abweichend von diesem Artikel können die Mitgliedstaaten stattdessen in Bezug auf das Widerrufsrecht oder eine Bedenkzeit beschließen, die folgenden Bestimmungen auf die nachstehend genannten Finanzdienstleistungen anzuwenden: a) Artikel 14 Absatz 6 der Richtlinie 2014/17/EU des Europäischen Parlaments und des Rates ( 9 ) auf Kreditverträge, die nach Artikel 3 Absatz 2 der genannten Richtlinie von deren Anwendungsbereich ausgenommen sind, und b) die Artikel 26 und 27 der Richtlinie (EU) 2023/2225 des Europäischen Parlaments und des Rates ( 10 ) auf Kreditverträge, die nach Artikel 2 Absatz 2 der genannten Richtlinie von deren Anwendungsbereich ausgenommen sind."
+      },
+      {
+        "source_id": "S3",
+        "document_id": "L02",
+        "article_id": "art_10",
+        "article_number": "10",
+        "law_title": "Consumer Rights Directive",
+        "article_heading": "Artikel 10",
+        "score": 0.7026083469390869,
+        "source_url": "https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX%3A02011L0083-20260927",
+        "celex": "02011L0083-20260927",
+        "consolidated_version_date": "2026-09-27",
+        "coverage": "full_retrieved_article",
+        "included_chunk_ids": [
+          "DE_L02_art_10_001"
+        ],
+        "text": "(1) Hat der Unternehmer den Verbraucher nicht gemäß Artikel 6 Absatz 1 Buchstabe h über sein Widerrufsrecht belehrt, so läuft die Widerrufsfrist 12 Monate nach Ablauf der ursprünglichen Widerrufsfrist gemäß Artikel 9 Absatz 2 ab.\n\n(2) Hat der Unternehmer dem Verbraucher die in Absatz 1 genannten Informationen binnen 12 Monaten ab dem in Artikel 9 Absatz 2 genannten Tag erteilt, so endet die Widerrufsfrist 14 Tage oder, sofern ein Mitgliedstaat Bestimmungen gemäß Artikel 9 Absatz 1a erlassen hat, 30 Tage nach dem Tag, an dem der Verbraucher diese Informationen erhalten hat."
+      }
+    ],
+    "citation_validation": {
+      "valid": false,
+      "errors": [
+        {
+          "type": "unanchored_article_reference",
+          "mentioned_article_number": "16",
+          "matched_text": "Artikel 16"
+        }
+      ],
+      "checked_pairs": [],
+      "cross_reference_checks": [],
+      "unknown_source_ids": [],
+      "has_citations": true,
+      "accepted": false
+    },
+    "retrieval": {
+      "candidate_chunks": 20,
+      "retrieved_articles": 5,
+      "evidence_articles": 3,
+      "context_tokens": 2394,
+      "context_token_budget": 2400,
+      "article_coverage": [
+        {
+          "source_id": "S1",
+          "article_id": "art_9",
+          "coverage": "full_retrieved_article",
+          "chunk_ids": [
+            "DE_L02_art_9_001",
+            "DE_L02_art_9_002",
+            "DE_L02_art_9_003"
+          ]
+        },
+        {
+          "source_id": "S2",
+          "article_id": "art_16b",
+          "coverage": "full_retrieved_article",
+          "chunk_ids": [
+            "DE_L02_art_16b_001",
+            "DE_L02_art_16b_002",
+            "DE_L02_art_16b_003",
+            "DE_L02_art_16b_004"
+          ]
+        },
+        {
+          "source_id": "S3",
+          "article_id": "art_10",
+          "coverage": "full_retrieved_article",
+          "chunk_ids": [
+            "DE_L02_art_10_001"
+          ]
+        }
+      ]
+    },
+    "generation": {
+      "model": "qwen3-8b",
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 3092,
+        "total_tokens": 3290,
+        "completion_tokens": 198,
+        "completion_tokens_details": null
+      },
+      "thinking_disabled": true,
+      "output_truncated": false
+    }
+  },
+  "latency_seconds": 5.4949064899701625,
+  "finished_utc": "2026-12-01T15:03:18.462930+00:00"
+}

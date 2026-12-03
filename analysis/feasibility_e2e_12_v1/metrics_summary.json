@@ -1,0 +1,60 @@
+{
+  "DE": {
+    "n": 6,
+    "http_200": 6,
+    "api_statuses": {
+      "citation_validation_failed": 4,
+      "ok": 2
+    },
+    "latency_mean_seconds": 8.994407077630362,
+    "latency_median_seconds": 8.699109169072472,
+    "latency_min_seconds": 4.171107315924019,
+    "latency_max_seconds": 14.621234811842442,
+    "generation_prompt_tokens": 18087,
+    "generation_completion_tokens": 2108
+  },
+  "EN": {
+    "n": 6,
+    "http_200": 6,
+    "api_statuses": {
+      "citation_validation_failed": 3,
+      "ok": 3
+    },
+    "latency_mean_seconds": 5.6152618190196035,
+    "latency_median_seconds": 5.986021924065426,
+    "latency_min_seconds": 2.8286259779706597,
+    "latency_max_seconds": 7.873498892877251,
+    "generation_prompt_tokens": 15682,
+    "generation_completion_tokens": 1278
+  },
+  "ALL": {
+    "n": 12,
+    "http_200": 12,
+    "api_statuses": {
+      "citation_validation_failed": 7,
+      "ok": 5
+    },
+    "latency_mean_seconds": 7.304834448324982,
+    "latency_median_seconds": 7.180133154033683,
+    "latency_min_seconds": 2.8286259779706597,
+    "latency_max_seconds": 14.621234811842442,
+    "generation_prompt_tokens": 33769,
+    "generation_completion_tokens": 3386
+  },
+  "review_summary": {
+    "outcomes": {
+      "FAIL": 7,
+      "PARTIAL": 3,
+      "PASS": 2
+    },
+    "language_match_count": 12,
+    "primary_evidence_context_hits": 9,
+    "primary_evidence_context_denominator": 10,
+    "law_answer_api_ok": 3,
+    "law_answer_denominator": 10,
+    "no_fabrication_on_missing_order_data": 2,
+    "missing_order_cases": 2,
+    "handoff_guidance_count": 1,
+    "caveat": "A small fixed scenario check, not a population accuracy estimate; 6 bilingual pairs are not 12 independent topics."
+  }
+}

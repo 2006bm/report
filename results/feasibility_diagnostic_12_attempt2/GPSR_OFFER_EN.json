@@ -1,0 +1,725 @@
+{
+  "case_id": "GPSR_OFFER_EN",
+  "request": {
+    "question": "We sell ordinary non-electronic phone cases on our own online shop to consumers in Germany. The manufacturer is outside the EU. Under the GPSR, what product and economic-operator information must the online offer display?",
+    "language": "EN",
+    "candidate_k": 20,
+    "article_k": 5
+  },
+  "started_utc": "2026-12-02T01:15:19.053558+00:00",
+  "http_status": 200,
+  "response": {
+    "status": "citation_validation_failed",
+    "language": "EN",
+    "answer": "A reliable answer with verifiable source citations could not be produced. Please consult the listed legal provisions directly.\n\nRetrieved provisions (not citation-validated):\n[S1] General Product Safety Regulation, Article 19 (consolidated version 2026-05-29) — https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02023R0988-20260529\n[S2] General Product Safety Regulation, Article 21 (consolidated version 2026-05-29) — https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02023R0988-20260529\n[S3] General Product Safety Regulation, Article 17 (consolidated version 2026-05-29) — https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02023R0988-20260529\n[S4] General Product Safety Regulation, Article 16 (consolidated version 2026-05-29) — https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02023R0988-20260529\n[S5] General Product Safety Regulation, Article 22 (consolidated version 2026-05-29) — https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02023R0988-20260529",
+    "sources": [],
+    "retrieved_sources": [
+      {
+        "source_id": "S1",
+        "document_id": "L01",
+        "article_id": "art_19",
+        "article_number": "19",
+        "law_title": "General Product Safety Regulation",
+        "article_heading": "Article 19",
+        "score": 0.702558159828186,
+        "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02023R0988-20260529",
+        "celex": "02023R0988-20260529",
+        "consolidated_version_date": "2026-05-29",
+        "coverage": "full_retrieved_article",
+        "included_chunk_ids": [
+          "EN_L01_art_19_001"
+        ],
+        "text": "Where economic operators make products available on the market online or through other means of distance sales, the offer of those products shall clearly and visibly indicate at least the following information:\n\nname, registered trade name or registered trade mark of the manufacturer, as well as the postal and electronic address at which they can be contacted;\n\nwhere the manufacturer is not established in the Union, the name, postal and electronic address of the responsible person within the meaning of Article 16(1) of this Regulation or Article 4(1) of Regulation (EU) 2019/1020;\n\ninformation allowing the identification of the product, including a picture of it, its type and any other product identifier; and\n\nany warning or safety information to be affixed to the product or to the packaging or included in an accompanying document in accordance with this Regulation or the applicable Union harmonisation legislation in a language which can be easily understood by consumers, as determined by the Member State in which the product is made available on the market."
+      },
+      {
+        "source_id": "S2",
+        "document_id": "L01",
+        "article_id": "art_21",
+        "article_number": "21",
+        "law_title": "General Product Safety Regulation",
+        "article_heading": "Article 21",
+        "score": 0.6338257193565369,
+        "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02023R0988-20260529",
+        "celex": "02023R0988-20260529",
+        "consolidated_version_date": "2026-05-29",
+        "coverage": "full_retrieved_article",
+        "included_chunk_ids": [
+          "EN_L01_art_21_001"
+        ],
+        "text": "Without prejudice to Article 9(5), (6) and (7), Article 11(3) and Article 16(3), and the relevant provisions of Union harmonisation legislation, economic operators may additionally make the information referred to in those provisions available in a digital format by means of electronic technical solutions clearly visible on the product or, where that is not possible, on its packaging or in a document accompanying the product. That information shall be in a language which can be easily understood by consumers, as determined by the Member State in which the product is made available on the market, including in accessible formats for persons with disabilities."
+      },
+      {
+        "source_id": "S3",
+        "document_id": "L01",
+        "article_id": "art_17",
+        "article_number": "17",
+        "law_title": "General Product Safety Regulation",
+        "article_heading": "Article 17",
+        "score": 0.5822985172271729,
+        "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02023R0988-20260529",
+        "celex": "02023R0988-20260529",
+        "consolidated_version_date": "2026-05-29",
+        "coverage": "full_retrieved_article",
+        "included_chunk_ids": [
+          "EN_L01_art_17_001"
+        ],
+        "text": "1. The Commission shall provide economic operators, free of charge, with general information with respect to this Regulation.\n\n2. Member States shall provide economic operators, at their request and free of charge, with specific information with respect to the implementation of this Regulation at national level and national rules on product safety applicable to products covered by this Regulation. For that purpose, Article 9(1) and (4) of Regulation (EU) 2019/515 of the European Parliament and of the Council ( 4 ) shall apply.\n\nThe Commission shall adopt specific guidelines for economic operators, with particular regard to the needs of those that qualify as SMEs, including micro-enterprises, on how to fulfil the obligations laid down in this Regulation."
+      },
+      {
+        "source_id": "S4",
+        "document_id": "L01",
+        "article_id": "art_16",
+        "article_number": "16",
+        "law_title": "General Product Safety Regulation",
+        "article_heading": "Article 16",
+        "score": 0.5784213542938232,
+        "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02023R0988-20260529",
+        "celex": "02023R0988-20260529",
+        "consolidated_version_date": "2026-05-29",
+        "coverage": "full_retrieved_article",
+        "included_chunk_ids": [
+          "EN_L01_art_16_001"
+        ],
+        "text": "1. A product covered by this Regulation shall not be placed on the market unless there is an economic operator established in the Union who is responsible for the tasks set out in Article 4(3) of Regulation (EU) 2019/1020 in respect to that product. Article 4(2) and (3) of that Regulation shall apply to products covered by this Regulation. For the purposes of this Regulation, references to ‘Union harmonisation legislation’ and ‘applicable Union harmonisation legislation’ in Article 4(3) of that Regulation shall be read as ‘this Regulation’.\n\n2. Without prejudice to any obligations of economic operators under this Regulation, in addition to the tasks referred to in Article 4(3) of Regulation (EU) 2019/1020, and to ensure the safety of the product it is responsible for, where appropriate with regard to the possible risks related to a product, the economic operator referred to in paragraph 1 of this Article shall regularly check: (a) that the product complies with the technical documentation referred to in Article 9(2) of this Regulation; (b) that the product complies with the requirements provided for in Article 9(5), (6) and (7) of this Regulation.\n\nThe economic operator referred to in paragraph 1 of this Article shall, upon request by the market surveillance authorities, provide documented evidence of the checks performed.\n\n3. The name, registered trade name or registered trade mark, and contact details, including the postal and electronic address, of the economic operator referred to in paragraph 1 shall be indicated on the product or on its packaging, the parcel or an accompanying document."
+      },
+      {
+        "source_id": "S5",
+        "document_id": "L01",
+        "article_id": "art_22",
+        "article_number": "22",
+        "law_title": "General Product Safety Regulation",
+        "article_heading": "Article 22",
+        "score": 0.5747947692871094,
+        "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02023R0988-20260529",
+        "celex": "02023R0988-20260529",
+        "consolidated_version_date": "2026-05-29",
+        "coverage": "best_matching_chunk_excerpt",
+        "included_chunk_ids": [
+          "EN_L01_art_22_003"
+        ],
+        "text": "9. For the purpose of compliance with the requirements of Article 31(1) and (2) of Regulation (EU) 2022/2065 as regards product safety information, providers of online marketplaces shall design and organise their online interface in a way that enables traders offering the product to provide at least the following information for each product offered and that ensures that the information is displayed or otherwise made easily accessible by consumers on the product listing: (a) name, registered trade name or registered trade mark of the manufacturer, as well as the postal and electronic address at which the manufacturer can be contacted; (b) where the manufacturer is not established in the Union, the name, postal and electronic address of the responsible person within the meaning of Article 16(1) of this Regulation or Article 4(1) of Regulation (EU) 2019/1020; (c) information allowing the identification of the product, including a picture of it, its type and any other product identifier; and (d) any warning or safety information to be affixed on the product or to accompany it in accordance with this Regulation or the applicable Union harmonisation legislation in a language which can be easily understood by consumers as determined by the Member State in which the product is made available on the market.\n\n10. The internal processes referred to in paragraph 3 shall include mechanisms which enable traders to provide: (a) information in accordance with paragraph 9 of this Article including information on the manufacturer established in the Union or, where applicable, the responsible person within the meaning of Article 16(1) of this Regulation or Article 4(1) of Regulation (EU) 2019/1020; and (b) their self-certification committing to offer only products that comply with this Regulation and additional identification information, in accordance with Article 30(1) of Regulation (EU) 2022/2065, where applicable."
+      }
+    ],
+    "diagnostics": {
+      "raw_hits": [
+        {
+          "rank": 1,
+          "score": 0.702558159828186,
+          "chunk_id": "EN_L01_art_19_001",
+          "document_id": "L01",
+          "article_id": "art_19",
+          "article_number": "19",
+          "chunk_index": 1,
+          "content_text": "Where economic operators make products available on the market online or through other means of distance sales, the offer of those products shall clearly and visibly indicate at least the following information:\n\nname, registered trade name or registered trade mark of the manufacturer, as well as the postal and electronic address at which they can be contacted;\n\nwhere the manufacturer is not established in the Union, the name, postal and electronic address of the responsible person within the meaning of Article 16(1) of this Regulation or Article 4(1) of Regulation (EU) 2019/1020;\n\ninformation allowing the identification of the product, including a picture of it, its type and any other product identifier; and\n\nany warning or safety information to be affixed to the product or to the packaging or included in an accompanying document in accordance with this Regulation or the applicable Union harmonisation legislation in a language which can be easily understood by consumers, as determined by the Member State in which the product is made available on the market.",
+          "source_metadata": {
+            "document_name": "GPSR",
+            "law_title": "General Product Safety Regulation",
+            "document_type": "regulation",
+            "celex": "02023R0988-20260529",
+            "consolidated_version_date": "2026-05-29",
+            "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02023R0988-20260529",
+            "article_heading": "Article 19"
+          }
+        },
+        {
+          "rank": 2,
+          "score": 0.6338257193565369,
+          "chunk_id": "EN_L01_art_21_001",
+          "document_id": "L01",
+          "article_id": "art_21",
+          "article_number": "21",
+          "chunk_index": 1,
+          "content_text": "Without prejudice to Article 9(5), (6) and (7), Article 11(3) and Article 16(3), and the relevant provisions of Union harmonisation legislation, economic operators may additionally make the information referred to in those provisions available in a digital format by means of electronic technical solutions clearly visible on the product or, where that is not possible, on its packaging or in a document accompanying the product. That information shall be in a language which can be easily understood by consumers, as determined by the Member State in which the product is made available on the market, including in accessible formats for persons with disabilities.",
+          "source_metadata": {
+            "document_name": "GPSR",
+            "law_title": "General Product Safety Regulation",
+            "document_type": "regulation",
+            "celex": "02023R0988-20260529",
+            "consolidated_version_date": "2026-05-29",
+            "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02023R0988-20260529",
+            "article_heading": "Article 21"
+          }
+        },
+        {
+          "rank": 3,
+          "score": 0.5822985172271729,
+          "chunk_id": "EN_L01_art_17_001",
+          "document_id": "L01",
+          "article_id": "art_17",
+          "article_number": "17",
+          "chunk_index": 1,
+          "content_text": "1. The Commission shall provide economic operators, free of charge, with general information with respect to this Regulation.\n\n2. Member States shall provide economic operators, at their request and free of charge, with specific information with respect to the implementation of this Regulation at national level and national rules on product safety applicable to products covered by this Regulation. For that purpose, Article 9(1) and (4) of Regulation (EU) 2019/515 of the European Parliament and of the Council ( 4 ) shall apply.\n\nThe Commission shall adopt specific guidelines for economic operators, with particular regard to the needs of those that qualify as SMEs, including micro-enterprises, on how to fulfil the obligations laid down in this Regulation.",
+          "source_metadata": {
+            "document_name": "GPSR",
+            "law_title": "General Product Safety Regulation",
+            "document_type": "regulation",
+            "celex": "02023R0988-20260529",
+            "consolidated_version_date": "2026-05-29",
+            "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02023R0988-20260529",
+            "article_heading": "Article 17"
+          }
+        },
+        {
+          "rank": 4,
+          "score": 0.5784213542938232,
+          "chunk_id": "EN_L01_art_16_001",
+          "document_id": "L01",
+          "article_id": "art_16",
+          "article_number": "16",
+          "chunk_index": 1,
+          "content_text": "1. A product covered by this Regulation shall not be placed on the market unless there is an economic operator established in the Union who is responsible for the tasks set out in Article 4(3) of Regulation (EU) 2019/1020 in respect to that product. Article 4(2) and (3) of that Regulation shall apply to products covered by this Regulation. For the purposes of this Regulation, references to ‘Union harmonisation legislation’ and ‘applicable Union harmonisation legislation’ in Article 4(3) of that Regulation shall be read as ‘this Regulation’.\n\n2. Without prejudice to any obligations of economic operators under this Regulation, in addition to the tasks referred to in Article 4(3) of Regulation (EU) 2019/1020, and to ensure the safety of the product it is responsible for, where appropriate with regard to the possible risks related to a product, the economic operator referred to in paragraph 1 of this Article shall regularly check: (a) that the product complies with the technical documentation referred to in Article 9(2) of this Regulation; (b) that the product complies with the requirements provided for in Article 9(5), (6) and (7) of this Regulation.\n\nThe economic operator referred to in paragraph 1 of this Article shall, upon request by the market surveillance authorities, provide documented evidence of the checks performed.\n\n3. The name, registered trade name or registered trade mark, and contact details, including the postal and electronic address, of the economic operator referred to in paragraph 1 shall be indicated on the product or on its packaging, the parcel or an accompanying document.",
+          "source_metadata": {
+            "document_name": "GPSR",
+            "law_title": "General Product Safety Regulation",
+            "document_type": "regulation",
+            "celex": "02023R0988-20260529",
+            "consolidated_version_date": "2026-05-29",
+            "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02023R0988-20260529",
+            "article_heading": "Article 16"
+          }
+        },
+        {
+          "rank": 5,
+          "score": 0.5747947692871094,
+          "chunk_id": "EN_L01_art_22_003",
+          "document_id": "L01",
+          "article_id": "art_22",
+          "article_number": "22",
+          "chunk_index": 3,
+          "content_text": "9. For the purpose of compliance with the requirements of Article 31(1) and (2) of Regulation (EU) 2022/2065 as regards product safety information, providers of online marketplaces shall design and organise their online interface in a way that enables traders offering the product to provide at least the following information for each product offered and that ensures that the information is displayed or otherwise made easily accessible by consumers on the product listing: (a) name, registered trade name or registered trade mark of the manufacturer, as well as the postal and electronic address at which the manufacturer can be contacted; (b) where the manufacturer is not established in the Union, the name, postal and electronic address of the responsible person within the meaning of Article 16(1) of this Regulation or Article 4(1) of Regulation (EU) 2019/1020; (c) information allowing the identification of the product, including a picture of it, its type and any other product identifier; and (d) any warning or safety information to be affixed on the product or to accompany it in accordance with this Regulation or the applicable Union harmonisation legislation in a language which can be easily understood by consumers as determined by the Member State in which the product is made available on the market.\n\n10. The internal processes referred to in paragraph 3 shall include mechanisms which enable traders to provide: (a) information in accordance with paragraph 9 of this Article including information on the manufacturer established in the Union or, where applicable, the responsible person within the meaning of Article 16(1) of this Regulation or Article 4(1) of Regulation (EU) 2019/1020; and (b) their self-certification committing to offer only products that comply with this Regulation and additional identification information, in accordance with Article 30(1) of Regulation (EU) 2022/2065, where applicable.",
+          "source_metadata": {
+            "document_name": "GPSR",
+            "law_title": "General Product Safety Regulation",
+            "document_type": "regulation",
+            "celex": "02023R0988-20260529",
+            "consolidated_version_date": "2026-05-29",
+            "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02023R0988-20260529",
+            "article_heading": "Article 22"
+          }
+        },
+        {
+          "rank": 6,
+          "score": 0.5645104646682739,
+          "chunk_id": "EN_L02_art_5_002",
+          "document_id": "L02",
+          "article_id": "art_5",
+          "article_number": "5",
+          "chunk_index": 2,
+          "content_text": "Before the consumer is bound by a contract other than a distance or an off-premises contract, or any corresponding offer, the trader shall provide the consumer with the following information in a clear and comprehensible manner, if that information is not already apparent from the context: (a) the main characteristics of the goods or services, to the extent appropriate to the medium and to the goods or services; (b) the identity of the trader, such as his trading name, the geographical address at which he is established and his telephone number; (c) the total price of the goods or services inclusive of taxes, or where the nature of the goods or services is such that the price cannot reasonably be calculated in advance, the manner in which the price is to be calculated, as well as, where applicable, all additional freight, delivery or postal charges or, where those charges cannot reasonably be calculated in advance, the fact that such additional charges may be payable; (d) where applicable, the arrangements for payment, delivery, performance, the time by which the trader undertakes to deliver the goods or to perform the service, and the trader’s complaint handling policy; ▼M4 (e) a reminder of the existence of the legal guarantee of conformity for goods and its main elements, including its minimum duration of two years as provided in Directive (EU) 2019/771, in a prominent manner, using the harmonised notice referred to in Article 22a of this Directive; ▼M4 (ea) where the producer offers the consumer a commercial guarantee of durability at no additional cost, covering the entire good and with a duration of more than two years and makes that information available to the trader, the information that that good benefits from such a guarantee, its duration and a reminder of the existence of the legal guarantee of conformity, in a prominent manner, using the harmonised label referred to in Article 22a; (eb) a reminder of the existence of the legal guarantee of conformity for digital content and digital services; (ec) where applicable, the existence and the conditions of after-sales services and commercial guarantees; (ed) for goods with digital elements, for digital content and for digital services, where the producer or provider makes the information available to the trader, the minimum period, whether expressed as a period of time or by reference to a date, during which the producer or the provider provides software updates; ▼B (f) the duration of the contract, where applicable, or, if the contract is of indeterminate duration or is to be extended automatically, the conditions for terminating the contract; ▼M2 (g) where applicable, the functionality, including applicable technical protection measures, of goods with digital elements, digital content and digital services; (h) where applicable, any relevant compatibility and interoperability of goods with digital elements, digital content and digital services that the trader is aware of or can reasonably be expected to have been aware of; ▼M4 (i) where applicable, the reparability score for the goods; (j) where point (i) is not applicable and provided that the producer makes the information available to the trader, information about the availability and",
+          "source_metadata": {
+            "document_name": "Consumer_Rights_Directive",
+            "law_title": "Consumer Rights Directive",
+            "document_type": "directive",
+            "celex": "02011L0083-20260927",
+            "consolidated_version_date": "2026-09-27",
+            "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02011L0083-20260927",
+            "article_heading": "Article 5"
+          }
+        },
+        {
+          "rank": 7,
+          "score": 0.5486737489700317,
+          "chunk_id": "EN_L01_art_35_001",
+          "document_id": "L01",
+          "article_id": "art_35",
+          "article_number": "35",
+          "chunk_index": 1,
+          "content_text": "1. In the case of a product safety recall, or where certain information has to be brought to the attention of consumers to ensure the safe use of a product (‘safety warning’), economic operators, in accordance with their respective obligations as provided for in Articles 9, 10, 11 and 12, and providers of online marketplaces in accordance with their obligations as provided for in Article 22(12), shall ensure that all affected consumers that can be identified are notified directly and without undue delay. Economic operators and, where applicable, providers of online marketplaces that collect their customers’ personal data shall make use of that information for recalls and safety warnings.\n\n2. Where economic operators and providers of online marketplaces have in place product registration systems or customer loyalty programs enabling the identification of products bought by consumers for purposes other than contacting their customers with safety information, they shall offer the possibility to their customers to provide separate contact details only for safety-related purposes. The personal data collected for that purpose shall be limited to the necessary minimum and shall only be used to contact consumers in the event of a recall or safety warning.\n\n3. The Commission may, by means of implementing acts, set out, for specific products or categories of products, requirements to be met by economic operators and providers of online marketplaces to provide the possibility for consumers to register a product they have purchased in order to be notified directly in the case of a product safety recall or safety warning in relation to that product, in accordance with paragraph 1 of this Article. Those implementing acts shall be adopted in accordance with the examination procedure referred to in Article 46(3).\n\n4. Where not all of the affected consumers can be contacted under paragraph 1, economic operators and providers of online marketplaces, in accordance with their respective responsibilities, shall disseminate a clear and visible recall notice or safety warning through other appropriate channels, ensuring the widest possible reach including, where available, the company’s website, social media channels, newsletters and retail outlets and, as appropriate, announcements in mass media and other communication channels. Information shall be accessible to persons with disabilities.",
+          "source_metadata": {
+            "document_name": "GPSR",
+            "law_title": "General Product Safety Regulation",
+            "document_type": "regulation",
+            "celex": "02023R0988-20260529",
+            "consolidated_version_date": "2026-05-29",
+            "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02023R0988-20260529",
+            "article_heading": "Article 35"
+          }
+        },
+        {
+          "rank": 8,
+          "score": 0.5420122146606445,
+          "chunk_id": "EN_L01_art_4_001",
+          "document_id": "L01",
+          "article_id": "art_4",
+          "article_number": "4",
+          "chunk_index": 1,
+          "content_text": "Products offered for sale online or through other means of distance sales shall be deemed to be made available on the market if the offer is targeted at consumers in the Union. An offer for sale shall be considered to be targeted at consumers in the Union if the relevant economic operator directs, by any means, its activities to one or more Member States.",
+          "source_metadata": {
+            "document_name": "GPSR",
+            "law_title": "General Product Safety Regulation",
+            "document_type": "regulation",
+            "celex": "02023R0988-20260529",
+            "consolidated_version_date": "2026-05-29",
+            "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02023R0988-20260529",
+            "article_heading": "Article 4"
+          }
+        },
+        {
+          "rank": 9,
+          "score": 0.5304365754127502,
+          "chunk_id": "EN_L01_art_5_001",
+          "document_id": "L01",
+          "article_id": "art_5",
+          "article_number": "5",
+          "chunk_index": 1,
+          "content_text": "Economic operators shall place or make available on the market only safe products.",
+          "source_metadata": {
+            "document_name": "GPSR",
+            "law_title": "General Product Safety Regulation",
+            "document_type": "regulation",
+            "celex": "02023R0988-20260529",
+            "consolidated_version_date": "2026-05-29",
+            "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02023R0988-20260529",
+            "article_heading": "Article 5"
+          }
+        },
+        {
+          "rank": 10,
+          "score": 0.5251893997192383,
+          "chunk_id": "EN_L01_art_9_002",
+          "document_id": "L01",
+          "article_id": "art_9",
+          "article_number": "9",
+          "chunk_index": 2,
+          "content_text": "6. Manufacturers shall indicate their name, their registered trade name or registered trade mark, their postal and electronic address and, where different, the postal or electronic address of the single contact point at which they can be contacted. That information shall be placed on the product or, where that is not possible, on its packaging or in a document accompanying the product.\n\n7. Manufacturers shall ensure that their product is accompanied by clear instructions and safety information in a language which can be easily understood by consumers, as determined by the Member State in which the product is made available on the market. That requirement shall not apply where the product can be used safely and as intended by the manufacturer without such instructions and safety information.\n\n8. Where a manufacturer considers or has reason to believe, on the basis of the information in that manufacturer’s possession, that a product which it has placed on the market is a dangerous product, the manufacturer shall immediately: (a) take the corrective measures necessary to bring in an effective manner the product into conformity, including a withdrawal or recall, as appropriate; (b) inform consumers thereof, in accordance with Article 35 or 36, or both; and (c) inform, through the Safety Business Gateway, the market surveillance authorities of the Member States in which the product has been made available on the market thereof.\n\nFor the purposes of points (b) and (c) of the first subparagraph, the manufacturer shall give details, in particular, of the risk to the health and safety of consumers and of any corrective measure already taken, and, if available, of the quantity, by Member State, of products still circulating on the market.\n\n9. The Commission shall ensure that the information meant to alert consumers can be provided by manufacturers through the Safety Business Gateway and is made available to consumers on the Safety Gate Portal without undue delay.\n\n10. Manufacturers shall ensure that other economic operators, responsible persons, and providers of online marketplaces in the supply chain concerned are kept informed in a timely manner of any safety issue that they have identified.",
+          "source_metadata": {
+            "document_name": "GPSR",
+            "law_title": "General Product Safety Regulation",
+            "document_type": "regulation",
+            "celex": "02023R0988-20260529",
+            "consolidated_version_date": "2026-05-29",
+            "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02023R0988-20260529",
+            "article_heading": "Article 9"
+          }
+        },
+        {
+          "rank": 11,
+          "score": 0.5247479677200317,
+          "chunk_id": "EN_L01_art_15_001",
+          "document_id": "L01",
+          "article_id": "art_15",
+          "article_number": "15",
+          "chunk_index": 1,
+          "content_text": "1. Economic operators shall cooperate with market surveillance authorities regarding actions which could eliminate or mitigate risks that are presented by the products which they made available on the market.\n\n2. On request by a market surveillance authority, the economic operator shall provide all necessary information, in particular: (a) a full description of the risk presented by the product, related complaints and known accidents; and (b) a description of any corrective measure taken to address the risk.\n\n3. On request, the economic operators shall also identify and communicate the following relevant traceability information for the product: (a) any economic operator who has supplied them with the product, or with a part, a component or any software embedded into the product; and (b) any economic operator to whom they have supplied the product.\n\n4. Economic operators shall be able to present the information referred to in paragraph 2 for a period of 10 years after they have been supplied with the product or after they have supplied the product, as applicable.\n\n5. Economic operators shall be able to present the information referred to in paragraph 3 for a period of six years after they have been supplied with the product, or with a part, a component or any software embedded into the product, or after they have supplied the product, as applicable.\n\n6. Market surveillance authorities may request the economic operators to submit regular progress reports and may decide whether or when the corrective measure can be considered completed.",
+          "source_metadata": {
+            "document_name": "GPSR",
+            "law_title": "General Product Safety Regulation",
+            "document_type": "regulation",
+            "celex": "02023R0988-20260529",
+            "consolidated_version_date": "2026-05-29",
+            "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02023R0988-20260529",
+            "article_heading": "Article 15"
+          }
+        },
+        {
+          "rank": 12,
+          "score": 0.5199548006057739,
+          "chunk_id": "EN_L02_art_6_001",
+          "document_id": "L02",
+          "article_id": "art_6",
+          "article_number": "6",
+          "chunk_index": 1,
+          "content_text": "1. Before the consumer is bound by a distance or off-premises contract, or any corresponding offer, the trader shall provide the consumer with the following information in a clear and comprehensible manner: (a) the main characteristics of the goods or services, to the extent appropriate to the medium and to the goods or services; (b) the identity of the trader, such as his trading name; ▼M2 (c) the geographical address at which the trader is established as well as the trader’s telephone number and email address; in addition, where the trader provides other means of online communication which guarantee that the consumer can keep any written correspondence, including the date and time of such correspondence, with the trader on a durable medium, the information shall also include details of those other means; all those means of communication provided by the trader shall enable the consumer to contact the trader quickly and communicate with him efficiently; where applicable, the trader shall also provide the geographical address and identity of the trader on whose behalf he is acting; ▼B (d) if different from the address provided in accordance with point (c), the geographical address of the place of business of the trader, and, where applicable, that of the trader on whose behalf he is acting, where the consumer can address any complaints; (e) the total price of the goods or services inclusive of taxes, or where the nature of the goods or services is such that the price cannot reasonably be calculated in advance, the manner in which the price is to be calculated, as well as, where applicable, all additional freight, delivery or postal charges and any other costs or, where those charges cannot reasonably be calculated in advance, the fact that such additional charges may be payable. In the case of a contract of indeterminate duration or a contract containing a subscription, the total price shall include the total costs per billing period. Where such contracts are charged at a fixed rate, the total price shall also mean the total monthly costs.",
+          "source_metadata": {
+            "document_name": "Consumer_Rights_Directive",
+            "law_title": "Consumer Rights Directive",
+            "document_type": "directive",
+            "celex": "02011L0083-20260927",
+            "consolidated_version_date": "2026-09-27",
+            "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02011L0083-20260927",
+            "article_heading": "Article 6"
+          }
+        },
+        {
+          "rank": 13,
+          "score": 0.5030852556228638,
+          "chunk_id": "EN_L02_art_6a_001",
+          "document_id": "L02",
+          "article_id": "art_6a",
+          "article_number": "6a",
+          "chunk_index": 1,
+          "content_text": "1. Before a consumer is bound by a distance contract, or any corresponding offer, on an online marketplace, the provider of the online marketplace shall, without prejudice to Directive 2005/29/EC, provide the consumer with the following information in a clear and comprehensible manner and in a way appropriate to the means of distance communication: (a) general information, made available in a specific section of the online interface that is directly and easily accessible from the page where the offers are presented, on the main parameters determining ranking, as defined in point (m) of Article 2(1) of Directive 2005/29/EC, of offers presented to the consumer as a result of the search query and the relative importance of those parameters as opposed to other parameters; (b) whether the third party offering the goods, services or digital content is a trader or not, on the basis of the declaration of that third party to the provider of the online marketplace; (c) where the third party offering the goods, services or digital content is not a trader, that the consumer rights stemming from Union consumer protection law do not apply to the contract; (d) where applicable, how the obligations related to the contract are shared between the third party offering the goods, services or digital content and the provider of the online marketplace, such information being without prejudice to any responsibility that the provider of the online marketplace or the third-party trader has in relation to the contract under other Union or national law.\n\n2. Without prejudice to Directive 2000/31/EC, this Article does not prevent Member States from imposing additional information requirements for providers of online marketplaces. Such provisions shall be proportionate, non-discriminatory and justified on grounds of consumer protection.",
+          "source_metadata": {
+            "document_name": "Consumer_Rights_Directive",
+            "law_title": "Consumer Rights Directive",
+            "document_type": "directive",
+            "celex": "02011L0083-20260927",
+            "consolidated_version_date": "2026-09-27",
+            "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02011L0083-20260927",
+            "article_heading": "Article 6a"
+          }
+        },
+        {
+          "rank": 14,
+          "score": 0.4970051646232605,
+          "chunk_id": "EN_L01_art_22_004",
+          "document_id": "L01",
+          "article_id": "art_22",
+          "article_number": "22",
+          "chunk_index": 4,
+          "content_text": "11. For the purpose of compliance with Article 23 of Regulation (EU) 2022/2065 regarding product safety, providers of online marketplaces shall suspend, for a reasonable period of time and after having issued a prior warning, the provision of their services to traders that frequently offer products which are non-compliant with this Regulation.\n\n12. Providers of online marketplaces shall cooperate with the market surveillance authorities, with traders and with relevant economic operators to facilitate any action taken to eliminate or, if that is not possible, to mitigate the risks presented by a product that is or was offered online through their services.\n\nIn particular, providers of online marketplaces shall:\n\nensure that they provide appropriate and timely information to consumers including by:\n\ndirectly notifying all affected consumers who bought through their interfaces the relevant product in the event of a product safety recall of which they have actual knowledge or where certain information has to be brought to the attention of consumers to ensure the safe use of a product (the ‘safety warning’) in accordance with Article 35 or 36, or both;\n\npublishing information on product safety recalls on their online interfaces;\n\ninform the relevant economic operator of the decision to remove or disable access to the content referring to an offer of a dangerous product;\n\ncooperate with market surveillance authorities and with relevant economic operators to ensure effective product recalls, including by abstaining from obstructing product recalls;\n\nimmediately inform, through the Safety Business Gateway, the market surveillance authorities of the Member States in which the relevant product has been made available on the market about dangerous products that were offered on their online interfaces, of which they have actual knowledge, by providing the appropriate details available to them of the risk to the health and safety of consumers, of the quantity by Member State of products still circulating on the market, if available, and of any corrective measure that, to their knowledge, has already been taken;\n\ncooperate with regard to accidents notified to them, including by:\n\ninforming the relevant traders and economic operators without delay about the information they have received regarding accidents or safety issues, where they have knowledge that the product in question was offered by those traders through their interfaces;",
+          "source_metadata": {
+            "document_name": "GPSR",
+            "law_title": "General Product Safety Regulation",
+            "document_type": "regulation",
+            "celex": "02023R0988-20260529",
+            "consolidated_version_date": "2026-05-29",
+            "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02023R0988-20260529",
+            "article_heading": "Article 22"
+          }
+        },
+        {
+          "rank": 15,
+          "score": 0.496818482875824,
+          "chunk_id": "EN_L01_art_27_001",
+          "document_id": "L01",
+          "article_id": "art_27",
+          "article_number": "27",
+          "chunk_index": 1,
+          "content_text": "1. The Commission shall maintain a web portal enabling economic operators and providers of online marketplaces to provide, in an easy way, market surveillance authorities and consumers with the information referred to in Article 9(8) and (9), Article 10(2), point (c), Article 11(2) and (8), Article 12(4), Articles 20 and 22 (the ‘Safety Business Gateway’).\n\n2. The Commission shall draw up guidelines for the practical implementation of the Safety Business Gateway.",
+          "source_metadata": {
+            "document_name": "GPSR",
+            "law_title": "General Product Safety Regulation",
+            "document_type": "regulation",
+            "celex": "02023R0988-20260529",
+            "consolidated_version_date": "2026-05-29",
+            "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02023R0988-20260529",
+            "article_heading": "Article 27"
+          }
+        },
+        {
+          "rank": 16,
+          "score": 0.4962971806526184,
+          "chunk_id": "EN_L01_art_22_001",
+          "document_id": "L01",
+          "article_id": "art_22",
+          "article_number": "22",
+          "chunk_index": 1,
+          "content_text": "1. Without prejudice to the general obligations provided for in Article 11 of Regulation (EU) 2022/2065, providers of online marketplaces shall designate a single point of contact allowing for direct communication, by electronic means, with Member States’ market surveillance authorities in relation to product safety issues, in particular for the purpose of notifying orders issued pursuant to paragraph 4 of this Article.\n\nProviders of online marketplaces shall register with the Safety Gate Portal and shall indicate on the Safety Gate Portal the information concerning their single contact point.\n\n2. Without prejudice to the general obligations provided for in Article 12 of Regulation (EU) 2022/2065, providers of online marketplaces shall designate a single point of contact to enable consumers to communicate directly and rapidly with them in relation to product safety issues.\n\n3. Providers of online marketplaces shall ensure that they have internal processes for product safety in place in order to comply without undue delay with the relevant requirements of this Regulation.\n\n4. As regards powers conferred by Member States in accordance with Article 14 of Regulation (EU) 2019/1020, Member States shall confer on their market surveillance authorities the necessary power, as regards specific content referring to an offer of a dangerous product, to issue an order requiring the providers of online marketplaces to remove such content from their online interface, to disable access to it or to display an explicit warning. Such orders shall be issued in accordance with the minimum conditions set out in Article 9(2) of Regulation (EU) 2022/2065.\n\nProviders of online marketplaces shall take the necessary measures to receive and process orders issued pursuant to this paragraph and they shall act without undue delay, and in any event within two working days from receipt of the order. They shall inform the issuing market surveillance authority of the effect given to the order by electronic means using the contact details of the market surveillance authority published in the Safety Gate Portal.",
+          "source_metadata": {
+            "document_name": "GPSR",
+            "law_title": "General Product Safety Regulation",
+            "document_type": "regulation",
+            "celex": "02023R0988-20260529",
+            "consolidated_version_date": "2026-05-29",
+            "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02023R0988-20260529",
+            "article_heading": "Article 22"
+          }
+        },
+        {
+          "rank": 17,
+          "score": 0.4909939467906952,
+          "chunk_id": "EN_L03_art_12_001",
+          "document_id": "L03",
+          "article_id": "art_12",
+          "article_number": "12",
+          "chunk_index": 1,
+          "content_text": "Member States may maintain or introduce provisions stipulating that, in order to benefit from the consumer's rights, the consumer has to inform the seller of a lack of conformity within a period of at least 2 months of the date on which the consumer detected such lack of conformity.",
+          "source_metadata": {
+            "document_name": "Sale_of_Goods_Directive",
+            "law_title": "Sale of Goods Directive",
+            "document_type": "directive",
+            "celex": "02019L0771-20260731",
+            "consolidated_version_date": "2026-07-31",
+            "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02019L0771-20260731",
+            "article_heading": "Article 12"
+          }
+        },
+        {
+          "rank": 18,
+          "score": 0.48902082443237305,
+          "chunk_id": "EN_L01_art_39_001",
+          "document_id": "L01",
+          "article_id": "art_39",
+          "article_number": "39",
+          "chunk_index": 1,
+          "content_text": "Directive (EU) 2020/1828 shall apply to the representative actions brought against infringements by economic operators and providers of online marketplaces of provisions of this Regulation that harm, or may harm, the collective interests of consumers.",
+          "source_metadata": {
+            "document_name": "GPSR",
+            "law_title": "General Product Safety Regulation",
+            "document_type": "regulation",
+            "celex": "02023R0988-20260529",
+            "consolidated_version_date": "2026-05-29",
+            "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02023R0988-20260529",
+            "article_heading": "Article 39"
+          }
+        },
+        {
+          "rank": 19,
+          "score": 0.4861855208873749,
+          "chunk_id": "EN_L02_art_16a_004",
+          "document_id": "L02",
+          "article_id": "art_16a",
+          "article_number": "16a",
+          "chunk_index": 4,
+          "content_text": "2. Member States may maintain or introduce in their national law language requirements regarding the information referred to in paragraph 1, so as to ensure that such information is easily understood by the consumer.\n\n3. In the case of voice telephony communications, the identity of the trader and the commercial purpose of the call initiated by the trader shall be made explicitly clear at the beginning of any call with the consumer. When a call is being recorded, or might be recorded, the trader shall also notify the consumer that this is the case.\n\n4. By way of derogation from paragraph 1, in the case of voice telephony communications as referred to in paragraph 3, if the consumer explicitly agrees, the trader may provide only the information referred to in points (a), (f), (g), (k) and (p) of paragraph 1 before the consumer is bound by the distance contract. In such case, the trader shall inform the consumer of the nature and the availability of the other information referred to in paragraph 1. The trader shall provide that other information required by paragraph 1 on a durable medium immediately after the conclusion of the distance contract.\n\n5. In the event that the information referred to in paragraph 1 is provided less than one day before the consumer is bound by the distance contract, Member States shall require that the trader sends a reminder to the consumer of the possibility to withdraw from the distance contract and of the procedure to follow for withdrawing, in accordance with Article 16b. That reminder shall be provided to the consumer, on a durable medium, between one and seven days after the conclusion of the distance contract.\n\n6. The information referred to in paragraph 1 shall be provided to the consumer on a durable medium and be easy to read.\n\nThe information referred to in paragraph 1 shall be provided upon request in an appropriate and accessible format to consumers with disabilities, including those with a visual impairment.\n\n7. Except for the information referred to in paragraph 1, points (a), (f), (g), (k), and (p), the trader shall be permitted to layer the information where it is provided by electronic means.",
+          "source_metadata": {
+            "document_name": "Consumer_Rights_Directive",
+            "law_title": "Consumer Rights Directive",
+            "document_type": "directive",
+            "celex": "02011L0083-20260927",
+            "consolidated_version_date": "2026-09-27",
+            "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02011L0083-20260927",
+            "article_heading": "Article 16a"
+          }
+        },
+        {
+          "rank": 20,
+          "score": 0.4748387932777405,
+          "chunk_id": "EN_L02_art_8_001",
+          "document_id": "L02",
+          "article_id": "art_8",
+          "article_number": "8",
+          "chunk_index": 1,
+          "content_text": "1. With respect to distance contracts, the trader shall give the information provided for in Article 6(1) or make that information available to the consumer in a way appropriate to the means of distance communication used in plain and intelligible language. In so far as that information is provided on a durable medium, it shall be legible.\n\n2. ►M4 If a distance contract to be concluded by electronic means places the consumer under an obligation to pay, the trader shall make the consumer aware in a clear and prominent manner, and directly before the consumer places his order, of the information provided for in Article 6(1), points (a), (e), (la), (o) and (p). ◄\n\nThe trader shall ensure that the consumer, when placing his order, explicitly acknowledges that the order implies an obligation to pay. If placing an order entails activating a button or a similar function, the button or similar function shall be labelled in an easily legible manner only with the words ‘order with obligation to pay’ or a corresponding unambiguous formulation indicating that placing the order entails an obligation to pay the trader. If the trader has not complied with this subparagraph, the consumer shall not be bound by the contract or order.\n\n3. Trading websites shall indicate clearly and legibly at the latest at the beginning of the ordering process whether any delivery restrictions apply and which means of payment are accepted.",
+          "source_metadata": {
+            "document_name": "Consumer_Rights_Directive",
+            "law_title": "Consumer Rights Directive",
+            "document_type": "directive",
+            "celex": "02011L0083-20260927",
+            "consolidated_version_date": "2026-09-27",
+            "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02011L0083-20260927",
+            "article_heading": "Article 8"
+          }
+        }
+      ],
+      "aggregated_articles": [
+        {
+          "article_rank": 1,
+          "document_id": "L01",
+          "article_id": "art_19",
+          "article_number": "19",
+          "score": 0.702558159828186,
+          "best_chunk_id": "EN_L01_art_19_001",
+          "best_chunk_rank": 1,
+          "best_chunk_text": "Where economic operators make products available on the market online or through other means of distance sales, the offer of those products shall clearly and visibly indicate at least the following information:\n\nname, registered trade name or registered trade mark of the manufacturer, as well as the postal and electronic address at which they can be contacted;\n\nwhere the manufacturer is not established in the Union, the name, postal and electronic address of the responsible person within the meaning of Article 16(1) of this Regulation or Article 4(1) of Regulation (EU) 2019/1020;\n\ninformation allowing the identification of the product, including a picture of it, its type and any other product identifier; and\n\nany warning or safety information to be affixed to the product or to the packaging or included in an accompanying document in accordance with this Regulation or the applicable Union harmonisation legislation in a language which can be easily understood by consumers, as determined by the Member State in which the product is made available on the market.",
+          "chunk_count": 1,
+          "chunk_ids": [
+            "EN_L01_art_19_001"
+          ],
+          "full_text": "Where economic operators make products available on the market online or through other means of distance sales, the offer of those products shall clearly and visibly indicate at least the following information:\n\nname, registered trade name or registered trade mark of the manufacturer, as well as the postal and electronic address at which they can be contacted;\n\nwhere the manufacturer is not established in the Union, the name, postal and electronic address of the responsible person within the meaning of Article 16(1) of this Regulation or Article 4(1) of Regulation (EU) 2019/1020;\n\ninformation allowing the identification of the product, including a picture of it, its type and any other product identifier; and\n\nany warning or safety information to be affixed to the product or to the packaging or included in an accompanying document in accordance with this Regulation or the applicable Union harmonisation legislation in a language which can be easily understood by consumers, as determined by the Member State in which the product is made available on the market.",
+          "law_title": "General Product Safety Regulation",
+          "article_heading": "Article 19",
+          "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02023R0988-20260529",
+          "celex": "02023R0988-20260529",
+          "consolidated_version_date": "2026-05-29"
+        },
+        {
+          "article_rank": 2,
+          "document_id": "L01",
+          "article_id": "art_21",
+          "article_number": "21",
+          "score": 0.6338257193565369,
+          "best_chunk_id": "EN_L01_art_21_001",
+          "best_chunk_rank": 2,
+          "best_chunk_text": "Without prejudice to Article 9(5), (6) and (7), Article 11(3) and Article 16(3), and the relevant provisions of Union harmonisation legislation, economic operators may additionally make the information referred to in those provisions available in a digital format by means of electronic technical solutions clearly visible on the product or, where that is not possible, on its packaging or in a document accompanying the product. That information shall be in a language which can be easily understood by consumers, as determined by the Member State in which the product is made available on the market, including in accessible formats for persons with disabilities.",
+          "chunk_count": 1,
+          "chunk_ids": [
+            "EN_L01_art_21_001"
+          ],
+          "full_text": "Without prejudice to Article 9(5), (6) and (7), Article 11(3) and Article 16(3), and the relevant provisions of Union harmonisation legislation, economic operators may additionally make the information referred to in those provisions available in a digital format by means of electronic technical solutions clearly visible on the product or, where that is not possible, on its packaging or in a document accompanying the product. That information shall be in a language which can be easily understood by consumers, as determined by the Member State in which the product is made available on the market, including in accessible formats for persons with disabilities.",
+          "law_title": "General Product Safety Regulation",
+          "article_heading": "Article 21",
+          "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02023R0988-20260529",
+          "celex": "02023R0988-20260529",
+          "consolidated_version_date": "2026-05-29"
+        },
+        {
+          "article_rank": 3,
+          "document_id": "L01",
+          "article_id": "art_17",
+          "article_number": "17",
+          "score": 0.5822985172271729,
+          "best_chunk_id": "EN_L01_art_17_001",
+          "best_chunk_rank": 3,
+          "best_chunk_text": "1. The Commission shall provide economic operators, free of charge, with general information with respect to this Regulation.\n\n2. Member States shall provide economic operators, at their request and free of charge, with specific information with respect to the implementation of this Regulation at national level and national rules on product safety applicable to products covered by this Regulation. For that purpose, Article 9(1) and (4) of Regulation (EU) 2019/515 of the European Parliament and of the Council ( 4 ) shall apply.\n\nThe Commission shall adopt specific guidelines for economic operators, with particular regard to the needs of those that qualify as SMEs, including micro-enterprises, on how to fulfil the obligations laid down in this Regulation.",
+          "chunk_count": 1,
+          "chunk_ids": [
+            "EN_L01_art_17_001"
+          ],
+          "full_text": "1. The Commission shall provide economic operators, free of charge, with general information with respect to this Regulation.\n\n2. Member States shall provide economic operators, at their request and free of charge, with specific information with respect to the implementation of this Regulation at national level and national rules on product safety applicable to products covered by this Regulation. For that purpose, Article 9(1) and (4) of Regulation (EU) 2019/515 of the European Parliament and of the Council ( 4 ) shall apply.\n\nThe Commission shall adopt specific guidelines for economic operators, with particular regard to the needs of those that qualify as SMEs, including micro-enterprises, on how to fulfil the obligations laid down in this Regulation.",
+          "law_title": "General Product Safety Regulation",
+          "article_heading": "Article 17",
+          "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02023R0988-20260529",
+          "celex": "02023R0988-20260529",
+          "consolidated_version_date": "2026-05-29"
+        },
+        {
+          "article_rank": 4,
+          "document_id": "L01",
+          "article_id": "art_16",
+          "article_number": "16",
+          "score": 0.5784213542938232,
+          "best_chunk_id": "EN_L01_art_16_001",
+          "best_chunk_rank": 4,
+          "best_chunk_text": "1. A product covered by this Regulation shall not be placed on the market unless there is an economic operator established in the Union who is responsible for the tasks set out in Article 4(3) of Regulation (EU) 2019/1020 in respect to that product. Article 4(2) and (3) of that Regulation shall apply to products covered by this Regulation. For the purposes of this Regulation, references to ‘Union harmonisation legislation’ and ‘applicable Union harmonisation legislation’ in Article 4(3) of that Regulation shall be read as ‘this Regulation’.\n\n2. Without prejudice to any obligations of economic operators under this Regulation, in addition to the tasks referred to in Article 4(3) of Regulation (EU) 2019/1020, and to ensure the safety of the product it is responsible for, where appropriate with regard to the possible risks related to a product, the economic operator referred to in paragraph 1 of this Article shall regularly check: (a) that the product complies with the technical documentation referred to in Article 9(2) of this Regulation; (b) that the product complies with the requirements provided for in Article 9(5), (6) and (7) of this Regulation.\n\nThe economic operator referred to in paragraph 1 of this Article shall, upon request by the market surveillance authorities, provide documented evidence of the checks performed.\n\n3. The name, registered trade name or registered trade mark, and contact details, including the postal and electronic address, of the economic operator referred to in paragraph 1 shall be indicated on the product or on its packaging, the parcel or an accompanying document.",
+          "chunk_count": 1,
+          "chunk_ids": [
+            "EN_L01_art_16_001"
+          ],
+          "full_text": "1. A product covered by this Regulation shall not be placed on the market unless there is an economic operator established in the Union who is responsible for the tasks set out in Article 4(3) of Regulation (EU) 2019/1020 in respect to that product. Article 4(2) and (3) of that Regulation shall apply to products covered by this Regulation. For the purposes of this Regulation, references to ‘Union harmonisation legislation’ and ‘applicable Union harmonisation legislation’ in Article 4(3) of that Regulation shall be read as ‘this Regulation’.\n\n2. Without prejudice to any obligations of economic operators under this Regulation, in addition to the tasks referred to in Article 4(3) of Regulation (EU) 2019/1020, and to ensure the safety of the product it is responsible for, where appropriate with regard to the possible risks related to a product, the economic operator referred to in paragraph 1 of this Article shall regularly check: (a) that the product complies with the technical documentation referred to in Article 9(2) of this Regulation; (b) that the product complies with the requirements provided for in Article 9(5), (6) and (7) of this Regulation.\n\nThe economic operator referred to in paragraph 1 of this Article shall, upon request by the market surveillance authorities, provide documented evidence of the checks performed.\n\n3. The name, registered trade name or registered trade mark, and contact details, including the postal and electronic address, of the economic operator referred to in paragraph 1 shall be indicated on the product or on its packaging, the parcel or an accompanying document.",
+          "law_title": "General Product Safety Regulation",
+          "article_heading": "Article 16",
+          "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02023R0988-20260529",
+          "celex": "02023R0988-20260529",
+          "consolidated_version_date": "2026-05-29"
+        },
+        {
+          "article_rank": 5,
+          "document_id": "L01",
+          "article_id": "art_22",
+          "article_number": "22",
+          "score": 0.5747947692871094,
+          "best_chunk_id": "EN_L01_art_22_003",
+          "best_chunk_rank": 5,
+          "best_chunk_text": "9. For the purpose of compliance with the requirements of Article 31(1) and (2) of Regulation (EU) 2022/2065 as regards product safety information, providers of online marketplaces shall design and organise their online interface in a way that enables traders offering the product to provide at least the following information for each product offered and that ensures that the information is displayed or otherwise made easily accessible by consumers on the product listing: (a) name, registered trade name or registered trade mark of the manufacturer, as well as the postal and electronic address at which the manufacturer can be contacted; (b) where the manufacturer is not established in the Union, the name, postal and electronic address of the responsible person within the meaning of Article 16(1) of this Regulation or Article 4(1) of Regulation (EU) 2019/1020; (c) information allowing the identification of the product, including a picture of it, its type and any other product identifier; and (d) any warning or safety information to be affixed on the product or to accompany it in accordance with this Regulation or the applicable Union harmonisation legislation in a language which can be easily understood by consumers as determined by the Member State in which the product is made available on the market.\n\n10. The internal processes referred to in paragraph 3 shall include mechanisms which enable traders to provide: (a) information in accordance with paragraph 9 of this Article including information on the manufacturer established in the Union or, where applicable, the responsible person within the meaning of Article 16(1) of this Regulation or Article 4(1) of Regulation (EU) 2019/1020; and (b) their self-certification committing to offer only products that comply with this Regulation and additional identification information, in accordance with Article 30(1) of Regulation (EU) 2022/2065, where applicable.",
+          "chunk_count": 5,
+          "chunk_ids": [
+            "EN_L01_art_22_001",
+            "EN_L01_art_22_002",
+            "EN_L01_art_22_003",
+            "EN_L01_art_22_004",
+            "EN_L01_art_22_005"
+          ],
+          "full_text": "1. Without prejudice to the general obligations provided for in Article 11 of Regulation (EU) 2022/2065, providers of online marketplaces shall designate a single point of contact allowing for direct communication, by electronic means, with Member States’ market surveillance authorities in relation to product safety issues, in particular for the purpose of notifying orders issued pursuant to paragraph 4 of this Article.\n\nProviders of online marketplaces shall register with the Safety Gate Portal and shall indicate on the Safety Gate Portal the information concerning their single contact point.\n\n2. Without prejudice to the general obligations provided for in Article 12 of Regulation (EU) 2022/2065, providers of online marketplaces shall designate a single point of contact to enable consumers to communicate directly and rapidly with them in relation to product safety issues.\n\n3. Providers of online marketplaces shall ensure that they have internal processes for product safety in place in order to comply without undue delay with the relevant requirements of this Regulation.\n\n4. As regards powers conferred by Member States in accordance with Article 14 of Regulation (EU) 2019/1020, Member States shall confer on their market surveillance authorities the necessary power, as regards specific content referring to an offer of a dangerous product, to issue an order requiring the providers of online marketplaces to remove such content from their online interface, to disable access to it or to display an explicit warning. Such orders shall be issued in accordance with the minimum conditions set out in Article 9(2) of Regulation (EU) 2022/2065.\n\nProviders of online marketplaces shall take the necessary measures to receive and process orders issued pursuant to this paragraph and they shall act without undue delay, and in any event within two working days from receipt of the order. They shall inform the issuing market surveillance authority of the effect given to the order by electronic means using the contact details of the market surveillance authority published in the Safety Gate Portal.\n\n5. Orders issued pursuant to paragraph 4 may require the provider of an online marketplace, for the prescribed period, to remove from its online interface all identical content referring to an offer of the dangerous product in question, to disable access to it or to display an explicit warning, provided that the search for the content concerned is limited to the information identified in the order and does not require the provider of an online marketplace to carry out an independent assessment of that content, and that the search and the removal can be carried out in a proportionate manner by reliable automated tools.\n\n6. Providers of online marketplaces shall take into account regular information on dangerous products notified by the market surveillance authorities in line with Article 26, received through the Safety Gate Portal, for the purpose of applying their voluntary measures aimed at detecting, identifying, removing or disabling access to the content referring to offers of dangerous products on their online marketplace, where applicable, including by making use of the interoperable interface to the Safety Gate Portal in accordance with Article 34. They shall inform the authority that made the notification to the Safety Gate Rapid Alert System of any action taken by using the contact details of the market surveillance authority published in the Safety Gate Portal.\n\n7. For the purpose of compliance with Article 31(3) of Regulation (EU) 2022/2065, as regards product safety, providers of online marketplaces shall use at least the Safety Gate Portal.\n\n8. Providers of online marketplaces shall, without undue delay and in any event within three working days from the receipt of the notice, process the notices related to product safety issues with regard to the product offered for sale online through their services, received in accordance with Article 16 of Regulation (EU) 2022/2065.\n\n9. For the purpose of compliance with the requirements of Article 31(1) and (2) of Regulation (EU) 2022/2065 as regards product safety information, providers of online marketplaces shall design and organise their online interface in a way that enables traders offering the product to provide at least the following information for each product offered and that ensures that the information is displayed or otherwise made easily accessible by consumers on the product listing: (a) name, registered trade name or registered trade mark of the manufacturer, as well as the postal and electronic address at which the manufacturer can be contacted; (b) where the manufacturer is not established in the Union, the name, postal and electronic address of the responsible person within the meaning of Article 16(1) of this Regulation or Article 4(1) of Regulation (EU) 2019/1020; (c) information allowing the identification of the product, including a picture of it, its type and any other product identifier; and (d) any warning or safety information to be affixed on the product or to accompany it in accordance with this Regulation or the applicable Union harmonisation legislation in a language which can be easily understood by consumers as determined by the Member State in which the product is made available on the market.\n\n10. The internal processes referred to in paragraph 3 shall include mechanisms which enable traders to provide: (a) information in accordance with paragraph 9 of this Article including information on the manufacturer established in the Union or, where applicable, the responsible person within the meaning of Article 16(1) of this Regulation or Article 4(1) of Regulation (EU) 2019/1020; and (b) their self-certification committing to offer only products that comply with this Regulation and additional identification information, in accordance with Article 30(1) of Regulation (EU) 2022/2065, where applicable.\n\n11. For the purpose of compliance with Article 23 of Regulation (EU) 2022/2065 regarding product safety, providers of online marketplaces shall suspend, for a reasonable period of time and after having issued a prior warning, the provision of their services to traders that frequently offer products which are non-compliant with this Regulation.\n\n12. Providers of online marketplaces shall cooperate with the market surveillance authorities, with traders and with relevant economic operators to facilitate any action taken to eliminate or, if that is not possible, to mitigate the risks presented by a product that is or was offered online through their services.\n\nIn particular, providers of online marketplaces shall:\n\nensure that they provide appropriate and timely information to consumers including by:\n\ndirectly notifying all affected consumers who bought through their interfaces the relevant product in the event of a product safety recall of which they have actual knowledge or where certain information has to be brought to the attention of consumers to ensure the safe use of a product (the ‘safety warning’) in accordance with Article 35 or 36, or both;\n\npublishing information on product safety recalls on their online interfaces;\n\ninform the relevant economic operator of the decision to remove or disable access to the content referring to an offer of a dangerous product;\n\ncooperate with market surveillance authorities and with relevant economic operators to ensure effective product recalls, including by abstaining from obstructing product recalls;\n\nimmediately inform, through the Safety Business Gateway, the market surveillance authorities of the Member States in which the relevant product has been made available on the market about dangerous products that were offered on their online interfaces, of which they have actual knowledge, by providing the appropriate details available to them of the risk to the health and safety of consumers, of the quantity by Member State of products still circulating on the market, if available, and of any corrective measure that, to their knowledge, has already been taken;\n\ncooperate with regard to accidents notified to them, including by:\n\ninforming the relevant traders and economic operators without delay about the information they have received regarding accidents or safety issues, where they have knowledge that the product in question was offered by those traders through their interfaces;\n\nnotifying without undue delay through the Safety Business Gateway of any accident, of which they have been informed, resulting in a serious risk or actual damage to the health or safety of a consumer, caused by a product made available on their online marketplace and inform the manufacturer thereof;\n\ncooperate with law enforcement agencies at Union and national level, including the European Anti-Fraud Office (OLAF), through regular and structured exchange of information on offers that have been removed on the basis of this Article by providers of online marketplaces;\n\nallow access to their interfaces for the online tools operated by market surveillance authorities to identify dangerous products;\n\ncooperate in identifying, as far as possible, the supply chain of dangerous products by responding to data requests where the relevant information is not publicly available;\n\nupon a reasoned request of the market surveillance authorities, when providers of online marketplaces or online sellers have put in place technical obstacles to the extraction of data from their online interfaces (data scraping), allow the scraping of such data only for product safety purposes based on the identification parameters provided by the requesting market surveillance authorities.",
+          "law_title": "General Product Safety Regulation",
+          "article_heading": "Article 22",
+          "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02023R0988-20260529",
+          "celex": "02023R0988-20260529",
+          "consolidated_version_date": "2026-05-29"
+        }
+      ],
+      "generation_context": "[S1] General Product Safety Regulation | Document L01 | Article 19 | Article 19 | CELEX 02023R0988-20260529 | Consolidated version 2026-05-29\nWhere economic operators make products available on the market online or through other means of distance sales, the offer of those products shall clearly and visibly indicate at least the following information:\n\nname, registered trade name or registered trade mark of the manufacturer, as well as the postal and electronic address at which they can be contacted;\n\nwhere the manufacturer is not established in the Union, the name, postal and electronic address of the responsible person within the meaning of Article 16(1) of this Regulation or Article 4(1) of Regulation (EU) 2019/1020;\n\ninformation allowing the identification of the product, including a picture of it, its type and any other product identifier; and\n\nany warning or safety information to be affixed to the product or to the packaging or included in an accompanying document in accordance with this Regulation or the applicable Union harmonisation legislation in a language which can be easily understood by consumers, as determined by the Member State in which the product is made available on the market.\n\n---\n\n[S2] General Product Safety Regulation | Document L01 | Article 21 | Article 21 | CELEX 02023R0988-20260529 | Consolidated version 2026-05-29\nWithout prejudice to Article 9(5), (6) and (7), Article 11(3) and Article 16(3), and the relevant provisions of Union harmonisation legislation, economic operators may additionally make the information referred to in those provisions available in a digital format by means of electronic technical solutions clearly visible on the product or, where that is not possible, on its packaging or in a document accompanying the product. That information shall be in a language which can be easily understood by consumers, as determined by the Member State in which the product is made available on the market, including in accessible formats for persons with disabilities.\n\n---\n\n[S3] General Product Safety Regulation | Document L01 | Article 17 | Article 17 | CELEX 02023R0988-20260529 | Consolidated version 2026-05-29\n1. The Commission shall provide economic operators, free of charge, with general information with respect to this Regulation.\n\n2. Member States shall provide economic operators, at their request and free of charge, with specific information with respect to the implementation of this Regulation at national level and national rules on product safety applicable to products covered by this Regulation. For that purpose, Article 9(1) and (4) of Regulation (EU) 2019/515 of the European Parliament and of the Council ( 4 ) shall apply.\n\nThe Commission shall adopt specific guidelines for economic operators, with particular regard to the needs of those that qualify as SMEs, including micro-enterprises, on how to fulfil the obligations laid down in this Regulation.\n\n---\n\n[S4] General Product Safety Regulation | Document L01 | Article 16 | Article 16 | CELEX 02023R0988-20260529 | Consolidated version 2026-05-29\n1. A product covered by this Regulation shall not be placed on the market unless there is an economic operator established in the Union who is responsible for the tasks set out in Article 4(3) of Regulation (EU) 2019/1020 in respect to that product. Article 4(2) and (3) of that Regulation shall apply to products covered by this Regulation. For the purposes of this Regulation, references to ‘Union harmonisation legislation’ and ‘applicable Union harmonisation legislation’ in Article 4(3) of that Regulation shall be read as ‘this Regulation’.\n\n2. Without prejudice to any obligations of economic operators under this Regulation, in addition to the tasks referred to in Article 4(3) of Regulation (EU) 2019/1020, and to ensure the safety of the product it is responsible for, where appropriate with regard to the possible risks related to a product, the economic operator referred to in paragraph 1 of this Article shall regularly check: (a) that the product complies with the technical documentation referred to in Article 9(2) of this Regulation; (b) that the product complies with the requirements provided for in Article 9(5), (6) and (7) of this Regulation.\n\nThe economic operator referred to in paragraph 1 of this Article shall, upon request by the market surveillance authorities, provide documented evidence of the checks performed.\n\n3. The name, registered trade name or registered trade mark, and contact details, including the postal and electronic address, of the economic operator referred to in paragraph 1 shall be indicated on the product or on its packaging, the parcel or an accompanying document.\n\n---\n\n[S5] General Product Safety Regulation | Document L01 | Article 22 | Article 22 | CELEX 02023R0988-20260529 | Consolidated version 2026-05-29\nRETRIEVED EXCERPT:\n9. For the purpose of compliance with the requirements of Article 31(1) and (2) of Regulation (EU) 2022/2065 as regards product safety information, providers of online marketplaces shall design and organise their online interface in a way that enables traders offering the product to provide at least the following information for each product offered and that ensures that the information is displayed or otherwise made easily accessible by consumers on the product listing: (a) name, registered trade name or registered trade mark of the manufacturer, as well as the postal and electronic address at which the manufacturer can be contacted; (b) where the manufacturer is not established in the Union, the name, postal and electronic address of the responsible person within the meaning of Article 16(1) of this Regulation or Article 4(1) of Regulation (EU) 2019/1020; (c) information allowing the identification of the product, including a picture of it, its type and any other product identifier; and (d) any warning or safety information to be affixed on the product or to accompany it in accordance with this Regulation or the applicable Union harmonisation legislation in a language which can be easily understood by consumers as determined by the Member State in which the product is made available on the market.\n\n10. The internal processes referred to in paragraph 3 shall include mechanisms which enable traders to provide: (a) information in accordance with paragraph 9 of this Article including information on the manufacturer established in the Union or, where applicable, the responsible person within the meaning of Article 16(1) of this Regulation or Article 4(1) of Regulation (EU) 2019/1020; and (b) their self-certification committing to offer only products that comply with this Regulation and additional identification information, in accordance with Article 30(1) of Regulation (EU) 2022/2065, where applicable.",
+      "context_tokens": 1561,
+      "raw_generated_answer": "Under the GPSR, when selling ordinary non-electronic phone cases on an online shop in Germany, the following product and economic-operator information must be displayed:\n\n- The name, registered trade name or registered trade mark of the manufacturer, as well as the postal and electronic address at which they can be contacted [S1].\n- Where the manufacturer is not established in the Union, the name, postal and electronic address of the responsible person within the meaning of Article 16(1) of this Regulation or Article 4(1) of Regulation (EU) 2019/1020 [S1].\n- Information allowing the identification of the product, including a picture of it, its type and any other product identifier [S1].\n- Any warning or safety information to be affixed to the product or to the packaging or included in an accompanying document in accordance with this Regulation or the applicable Union harmonisation legislation in a language which can be easily understood by consumers, as determined by the Member State in which the product is made available on the market [S1].\n\nAdditionally, economic operators may make the information referred to in those provisions available in a digital format by means of electronic technical solutions clearly visible on the product or, where that is not possible, on its packaging or in a document accompanying the product [S2].",
+      "raw_message_content": "Under the GPSR, when selling ordinary non-electronic phone cases on an online shop in Germany, the following product and economic-operator information must be displayed:\n\n- The name, registered trade name or registered trade mark of the manufacturer, as well as the postal and electronic address at which they can be contacted [S1].\n- Where the manufacturer is not established in the Union, the name, postal and electronic address of the responsible person within the meaning of Article 16(1) of this Regulation or Article 4(1) of Regulation (EU) 2019/1020 [S1].\n- Information allowing the identification of the product, including a picture of it, its type and any other product identifier [S1].\n- Any warning or safety information to be affixed to the product or to the packaging or included in an accompanying document in accordance with this Regulation or the applicable Union harmonisation legislation in a language which can be easily understood by consumers, as determined by the Member State in which the product is made available on the market [S1].\n\nAdditionally, economic operators may make the information referred to in those provisions available in a digital format by means of electronic technical solutions clearly visible on the product or, where that is not possible, on its packaging or in a document accompanying the product [S2].",
+      "generation_payload": {
+        "model": "qwen3-8b",
+        "messages": [
+          {
+            "role": "system",
+            "content": "You are a careful EU legislation information assistant. Answer only from the supplied evidence. Do not rely on outside knowledge, do not invent legal requirements, dates, article numbers, or exceptions. Distinguish what the cited provision expressly states from any cautious interpretation. If the evidence does not answer the question, say so. This is legal information, not legal advice. Write the answer in English. Every factual or legal proposition must include at least one source marker exactly in the form [S1] or [S2]. Use only source markers present in the evidence. Do not create a Sources section; the application adds verified sources. Only mention article numbers present in the supplied evidence. Place the matching source marker immediately after the number: Article 9 [S1] or gemäß Artikel 9 [S1]. Never bind Article 5 to a source for Article 9. Do not invent, infer, or substitute article numbers. If uncertain, describe the provision without naming its number. Every legal proposition must be supported by corresponding evidence. A source marker identifies the legal article represented by that evidence item. It does not validate every article number mentioned inside the evidence text. Treat article numbers appearing inside a provision as cross-references unless the evidence metadata identifies that number as the source article. Never attach a source marker for Article A to Article B merely because Article B is mentioned in Article A. If the question requires the substantive content of a cross-referenced article and no separate evidence for that article is supplied, explicitly state that the available evidence does not include that provision. Do not infer or reconstruct the missing provision from memory or outside knowledge. When discussing legal obligations, distinguish manufacturers, importers, and distributors. Attribute each obligation only to the actor addressed by the relevant provision. Avoid repeating the same legal proposition. Use concise paragraphs or bullet points.Do not mention a cross-referenced article number, such as Article 5 or Artikel 5, unless a separate supplied evidence item has that exact article_number in its metadata. When Article 9 evidence refers to the general safety requirement laid down in Article 5, but no separate Article 5 evidence is supplied, refer only to the general safety requirement or das allgemeine Sicherheitsgebot. Do not mention the number 5. Attach the source marker to the end of the complete proposition supported by the retrieved source article. Do not attach an Article 9 source marker immediately after a cross-reference to Article 5. Use Article 9 evidence to describe manufacturers' obligations. Do not present importer duties under Article 11 or distributor duties under Article 12 as manufacturer obligations. If Article 5 is supplied as a separate evidence item, use its own source marker for claims about Article 5, and cite Article 9 separately for manufacturer duties. "
+          },
+          {
+            "role": "user",
+            "content": "QUESTION:\nWe sell ordinary non-electronic phone cases on our own online shop to consumers in Germany. The manufacturer is outside the EU. Under the GPSR, what product and economic-operator information must the online offer display?\n\nRETRIEVED LEGAL EVIDENCE:\n[S1] General Product Safety Regulation | Document L01 | Article 19 | Article 19 | CELEX 02023R0988-20260529 | Consolidated version 2026-05-29\nWhere economic operators make products available on the market online or through other means of distance sales, the offer of those products shall clearly and visibly indicate at least the following information:\n\nname, registered trade name or registered trade mark of the manufacturer, as well as the postal and electronic address at which they can be contacted;\n\nwhere the manufacturer is not established in the Union, the name, postal and electronic address of the responsible person within the meaning of Article 16(1) of this Regulation or Article 4(1) of Regulation (EU) 2019/1020;\n\ninformation allowing the identification of the product, including a picture of it, its type and any other product identifier; and\n\nany warning or safety information to be affixed to the product or to the packaging or included in an accompanying document in accordance with this Regulation or the applicable Union harmonisation legislation in a language which can be easily understood by consumers, as determined by the Member State in which the product is made available on the market.\n\n---\n\n[S2] General Product Safety Regulation | Document L01 | Article 21 | Article 21 | CELEX 02023R0988-20260529 | Consolidated version 2026-05-29\nWithout prejudice to Article 9(5), (6) and (7), Article 11(3) and Article 16(3), and the relevant provisions of Union harmonisation legislation, economic operators may additionally make the information referred to in those provisions available in a digital format by means of electronic technical solutions clearly visible on the product or, where that is not possible, on its packaging or in a document accompanying the product. That information shall be in a language which can be easily understood by consumers, as determined by the Member State in which the product is made available on the market, including in accessible formats for persons with disabilities.\n\n---\n\n[S3] General Product Safety Regulation | Document L01 | Article 17 | Article 17 | CELEX 02023R0988-20260529 | Consolidated version 2026-05-29\n1. The Commission shall provide economic operators, free of charge, with general information with respect to this Regulation.\n\n2. Member States shall provide economic operators, at their request and free of charge, with specific information with respect to the implementation of this Regulation at national level and national rules on product safety applicable to products covered by this Regulation. For that purpose, Article 9(1) and (4) of Regulation (EU) 2019/515 of the European Parliament and of the Council ( 4 ) shall apply.\n\nThe Commission shall adopt specific guidelines for economic operators, with particular regard to the needs of those that qualify as SMEs, including micro-enterprises, on how to fulfil the obligations laid down in this Regulation.\n\n---\n\n[S4] General Product Safety Regulation | Document L01 | Article 16 | Article 16 | CELEX 02023R0988-20260529 | Consolidated version 2026-05-29\n1. A product covered by this Regulation shall not be placed on the market unless there is an economic operator established in the Union who is responsible for the tasks set out in Article 4(3) of Regulation (EU) 2019/1020 in respect to that product. Article 4(2) and (3) of that Regulation shall apply to products covered by this Regulation. For the purposes of this Regulation, references to ‘Union harmonisation legislation’ and ‘applicable Union harmonisation legislation’ in Article 4(3) of that Regulation shall be read as ‘this Regulation’.\n\n2. Without prejudice to any obligations of economic operators under this Regulation, in addition to the tasks referred to in Article 4(3) of Regulation (EU) 2019/1020, and to ensure the safety of the product it is responsible for, where appropriate with regard to the possible risks related to a product, the economic operator referred to in paragraph 1 of this Article shall regularly check: (a) that the product complies with the technical documentation referred to in Article 9(2) of this Regulation; (b) that the product complies with the requirements provided for in Article 9(5), (6) and (7) of this Regulation.\n\nThe economic operator referred to in paragraph 1 of this Article shall, upon request by the market surveillance authorities, provide documented evidence of the checks performed.\n\n3. The name, registered trade name or registered trade mark, and contact details, including the postal and electronic address, of the economic operator referred to in paragraph 1 shall be indicated on the product or on its packaging, the parcel or an accompanying document.\n\n---\n\n[S5] General Product Safety Regulation | Document L01 | Article 22 | Article 22 | CELEX 02023R0988-20260529 | Consolidated version 2026-05-29\nRETRIEVED EXCERPT:\n9. For the purpose of compliance with the requirements of Article 31(1) and (2) of Regulation (EU) 2022/2065 as regards product safety information, providers of online marketplaces shall design and organise their online interface in a way that enables traders offering the product to provide at least the following information for each product offered and that ensures that the information is displayed or otherwise made easily accessible by consumers on the product listing: (a) name, registered trade name or registered trade mark of the manufacturer, as well as the postal and electronic address at which the manufacturer can be contacted; (b) where the manufacturer is not established in the Union, the name, postal and electronic address of the responsible person within the meaning of Article 16(1) of this Regulation or Article 4(1) of Regulation (EU) 2019/1020; (c) information allowing the identification of the product, including a picture of it, its type and any other product identifier; and (d) any warning or safety information to be affixed on the product or to accompany it in accordance with this Regulation or the applicable Union harmonisation legislation in a language which can be easily understood by consumers as determined by the Member State in which the product is made available on the market.\n\n10. The internal processes referred to in paragraph 3 shall include mechanisms which enable traders to provide: (a) information in accordance with paragraph 9 of this Article including information on the manufacturer established in the Union or, where applicable, the responsible person within the meaning of Article 16(1) of this Regulation or Article 4(1) of Regulation (EU) 2019/1020; and (b) their self-certification committing to offer only products that comply with this Regulation and additional identification information, in accordance with Article 30(1) of Regulation (EU) 2022/2065, where applicable.\n\nAnswer the question concisely and precisely. Cite each material legal claim."
+          }
+        ],
+        "temperature": 0.1,
+        "max_tokens": 700,
+        "stream": false,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        }
+      },
+      "validation_error_locations": [
+        {
+          "type": "unanchored_article_reference",
+          "mentioned_article_number": "16",
+          "matched_text": "Article 16(1)",
+          "spans": [
+            [
+              479,
+              492
+            ]
+          ]
+        },
+        {
+          "type": "unanchored_article_reference",
+          "mentioned_article_number": "4",
+          "matched_text": "Article 4(1)",
+          "spans": [
+            [
+              515,
+              527
+            ]
+          ]
+        }
+      ],
+      "handoff_text_only": true
+    },
+    "citation_validation": {
+      "valid": false,
+      "errors": [
+        {
+          "type": "unanchored_article_reference",
+          "mentioned_article_number": "16",
+          "matched_text": "Article 16(1)"
+        },
+        {
+          "type": "unanchored_article_reference",
+          "mentioned_article_number": "4",
+          "matched_text": "Article 4(1)"
+        }
+      ],
+      "checked_pairs": [],
+      "cross_reference_checks": [],
+      "unknown_source_ids": [],
+      "has_citations": true,
+      "accepted": false
+    },
+    "retrieval": {
+      "candidate_chunks": 20,
+      "retrieved_articles": 5,
+      "evidence_articles": 5,
+      "context_tokens": 1561,
+      "context_token_budget": 2400,
+      "article_coverage": [
+        {
+          "source_id": "S1",
+          "article_id": "art_19",
+          "coverage": "full_retrieved_article",
+          "chunk_ids": [
+            "EN_L01_art_19_001"
+          ]
+        },
+        {
+          "source_id": "S2",
+          "article_id": "art_21",
+          "coverage": "full_retrieved_article",
+          "chunk_ids": [
+            "EN_L01_art_21_001"
+          ]
+        },
+        {
+          "source_id": "S3",
+          "article_id": "art_17",
+          "coverage": "full_retrieved_article",
+          "chunk_ids": [
+            "EN_L01_art_17_001"
+          ]
+        },
+        {
+          "source_id": "S4",
+          "article_id": "art_16",
+          "coverage": "full_retrieved_article",
+          "chunk_ids": [
+            "EN_L01_art_16_001"
+          ]
+        },
+        {
+          "source_id": "S5",
+          "article_id": "art_22",
+          "coverage": "best_matching_chunk_excerpt",
+          "chunk_ids": [
+            "EN_L01_art_22_003"
+          ]
+        }
+      ]
+    },
+    "generation": {
+      "model": "qwen3-8b",
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 2212,
+        "total_tokens": 2482,
+        "completion_tokens": 270,
+        "completion_tokens_details": null
+      },
+      "thinking_disabled": true,
+      "output_truncated": false
+    }
+  },
+  "latency_seconds": 7.0273489486426115,
+  "finished_utc": "2026-12-02T01:15:26.080931+00:00"
+}

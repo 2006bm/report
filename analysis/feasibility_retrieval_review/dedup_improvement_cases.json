@@ -1,0 +1,458 @@
+[
+  {
+    "test_id": "CRD-01-DE",
+    "query_text": "Welche vorvertraglichen Informationen muss ein Unternehmer einem Verbraucher bei einem Fernabsatzvertrag bereitstellen?",
+    "raw_metrics": {
+      "label_version": "original_labels",
+      "test_id": "CRD-01-DE",
+      "language": "DE",
+      "method": "Chunk Retrieval",
+      "query_text": "Welche vorvertraglichen Informationen muss ein Unternehmer einem Verbraucher bei einem Fernabsatzvertrag bereitstellen?",
+      "reference_articles": [
+        "art_6"
+      ],
+      "Recall@5": 0.0,
+      "HitRate@5": 0,
+      "MRR@5": 0.0,
+      "top5_article_keys": [
+        "L02::art_8",
+        "L02::art_5",
+        "L02::art_16a",
+        "L02::art_16a",
+        "L02::art_16a"
+      ]
+    },
+    "deduplicated_metrics": {
+      "label_version": "original_labels",
+      "test_id": "CRD-01-DE",
+      "language": "DE",
+      "method": "Article-level Deduplication",
+      "query_text": "Welche vorvertraglichen Informationen muss ein Unternehmer einem Verbraucher bei einem Fernabsatzvertrag bereitstellen?",
+      "reference_articles": [
+        "art_6"
+      ],
+      "Recall@5": 1.0,
+      "HitRate@5": 1,
+      "MRR@5": 0.25,
+      "top5_article_keys": [
+        "L02::art_8",
+        "L02::art_5",
+        "L02::art_16a",
+        "L02::art_6",
+        "L02::art_6a"
+      ]
+    },
+    "top20_chunks": [
+      {
+        "rank": 1,
+        "score": 0.8202508687973022,
+        "chunk_id": "DE_L02_art_8_001",
+        "document_id": "L02",
+        "article_id": "art_8",
+        "article_number": "8",
+        "content_preview": "(1) Bei Fernabsatzverträgen erteilt der Unternehmer die in Artikel 6 Absatz 1 vorgeschriebenen Informationen dem Verbraucher in klarer und verständlicher Sprache in einer den benutzten Fernkommunikationsmitteln angepassten Weise bzw. stellt diese Informationen entsprechend zur Verfügung. Soweit diese Informationen auf einem dauerhaften Datenträger "
+      },
+      {
+        "rank": 2,
+        "score": 0.7990469932556152,
+        "chunk_id": "DE_L02_art_5_001",
+        "document_id": "L02",
+        "article_id": "art_5",
+        "article_number": "5",
+        "content_preview": "(1) Bevor der Verbraucher durch einen anderen als einen Fernabsatzvertrag oder einen außerhalb von Geschäftsräumen geschlossenen Vertrag oder ein entsprechendes Vertragsangebot gebunden ist, informiert der Unternehmer den Verbraucher in klarer und verständlicher Weise über Folgendes, sofern sich diese Informationen nicht bereits unmittelbar aus den"
+      },
+      {
+        "rank": 3,
+        "score": 0.792494535446167,
+        "chunk_id": "DE_L02_art_16a_001",
+        "document_id": "L02",
+        "article_id": "art_16a",
+        "article_number": "16a",
+        "content_preview": "(1) Rechtzeitig bevor der Verbraucher durch einen Fernabsatzvertrag oder ein entsprechendes Vertragsangebot gebunden ist, informiert der Unternehmer den Verbraucher in klarer und verständlicher Weise über Folgendes: a) die Identität und die Hauptgeschäftstätigkeit des Unternehmers und gegebenenfalls die Identität und die Hauptgeschäftstätigkeit des"
+      },
+      {
+        "rank": 4,
+        "score": 0.7768480777740479,
+        "chunk_id": "DE_L02_art_16a_005",
+        "document_id": "L02",
+        "article_id": "art_16a",
+        "article_number": "16a",
+        "content_preview": "(2) Die Mitgliedstaaten können Anforderungen hinsichtlich der zu verwendenden Sprache in Bezug auf die Informationen gemäß Absatz 1 in ihrem nationalen Recht beibehalten oder einführen, um sicherzustellen, dass diese Informationen vom Verbraucher ohne Weiteres verstanden werden.\n\n(3) Bei der fernmündlichen Kommunikation werden die Identität des Unt"
+      },
+      {
+        "rank": 5,
+        "score": 0.7716211080551147,
+        "chunk_id": "DE_L02_art_16a_006",
+        "document_id": "L02",
+        "article_id": "art_16a",
+        "article_number": "16a",
+        "content_preview": "(5) Für den Fall, dass die in Absatz 1 genannten Informationen weniger als einen Tag vor dem Zeitpunkt, zu dem der Verbraucher durch den Fernabsatzvertrag gebunden ist, bereitgestellt werden, schreiben die Mitgliedstaaten vor, dass der Unternehmer den Verbraucher an die Möglichkeit des Widerrufs des Fernabsatzvertrags nach Artikel 16b sowie an das "
+      },
+      {
+        "rank": 6,
+        "score": 0.770733654499054,
+        "chunk_id": "DE_L02_art_8_002",
+        "document_id": "L02",
+        "article_id": "art_8",
+        "article_number": "8",
+        "content_preview": "(4) Wird der Vertrag mittels eines Fernkommunikationsmittels geschlossen, bei dem für die Darstellung der Informationen nur begrenzter Raum beziehungsweise begrenzte Zeit zur Verfügung steht, so hat der Unternehmer auf dem Wege des jeweiligen Fernkommunikationsmittels vor dem Abschluss des Vertrags zumindest diejenigen vorvertraglichen Informatione"
+      },
+      {
+        "rank": 7,
+        "score": 0.7673823833465576,
+        "chunk_id": "DE_L02_art_6_001",
+        "document_id": "L02",
+        "article_id": "art_6",
+        "article_number": "6",
+        "content_preview": "(1) Bevor der Verbraucher durch einen Vertrag im Fernabsatz oder einen außerhalb von Geschäftsräumen geschlossenen Vertrag oder ein entsprechendes Vertragsangebot gebunden ist, informiert der Unternehmer den Verbraucher in klarer und verständlicher Weise über Folgendes: a) die wesentlichen Eigenschaften der Waren oder Dienstleistungen, in dem für d"
+      },
+      {
+        "rank": 8,
+        "score": 0.7564982175827026,
+        "chunk_id": "DE_L02_art_6a_001",
+        "document_id": "L02",
+        "article_id": "art_6a",
+        "article_number": "6a",
+        "content_preview": "(1) Bevor ein Verbraucher durch einen Fernabsatzvertrag oder ein entsprechendes Vertragsangebot auf einem Online-Marktplatz gebunden ist, informiert der Anbieter des Online-Marktplatzes den Verbraucher, unbeschadet der Richtlinie 2005/29/EG, in klarer, verständlicher und in einer den benutzten Fernkommunikationsmitteln angepassten Weise über Folgen"
+      },
+      {
+        "rank": 9,
+        "score": 0.7176862955093384,
+        "chunk_id": "DE_L02_art_8_003",
+        "document_id": "L02",
+        "article_id": "art_8",
+        "article_number": "8",
+        "content_preview": "(6) Für Fernabsatzverträge, die telefonisch geschlossen werden, können die Mitgliedstaaten vorsehen, dass der Unternehmer dem Verbraucher das Angebot bestätigen muss und der Verbraucher erst dann gebunden ist, wenn er das Angebot unterzeichnet oder sein schriftliches Einverständnis übermittelt hat. Die Mitgliedstaaten können ferner vorsehen, dass s"
+      },
+      {
+        "rank": 10,
+        "score": 0.7154733538627625,
+        "chunk_id": "DE_L02_art_6_007",
+        "document_id": "L02",
+        "article_id": "art_6",
+        "article_number": "6",
+        "content_preview": "(2) Absatz 1 gilt auch dann für Verträge über die Lieferung von Wasser, Gas oder Strom, wenn sie nicht in einem begrenzten Volumen oder in einer bestimmten Menge zum Verkauf angeboten werden, von Fernwärme oder von digitalen Inhalten, die nicht auf einem körperlichen Datenträger geliefert werden.\n\n(3) Im Falle einer öffentlichen Versteigerung könne"
+      },
+      {
+        "rank": 11,
+        "score": 0.7022581100463867,
+        "chunk_id": "DE_L02_art_7_001",
+        "document_id": "L02",
+        "article_id": "art_7",
+        "article_number": "7",
+        "content_preview": "(1) Bei Verträgen, die außerhalb von Geschäftsräumen geschlossen werden, stellt der Unternehmer die in Artikel 6 Absatz 1 vorgeschriebenen Informationen dem Verbraucher auf Papier oder, sofern der Verbraucher dem zustimmt, auf einem anderen dauerhaften Datenträger bereit. Diese Informationen müssen lesbar und in klarer und verständlicher Sprache ab"
+      },
+      {
+        "rank": 12,
+        "score": 0.6870183944702148,
+        "chunk_id": "DE_L02_art_16d_001",
+        "document_id": "L02",
+        "article_id": "art_16d",
+        "article_number": "16d",
+        "content_preview": "(1) Die Mitgliedstaaten stellen sicher, dass Unternehmer verpflichtet sind, dem Verbraucher angemessene Erläuterungen zu den angebotenen Finanzdienstleistungsverträgen zu geben, damit der Verbraucher beurteilen kann, ob der angebotene Vertrag und die Nebenleistungen seinen Bedürfnissen und seiner finanziellen Situation entsprechen. Diese Erläuterun"
+      },
+      {
+        "rank": 13,
+        "score": 0.65398770570755,
+        "chunk_id": "DE_L02_art_16a_003",
+        "document_id": "L02",
+        "article_id": "art_16a",
+        "article_number": "16a",
+        "content_preview": "äß diesem Absatz zur Verfügung gestellten Informationen gültig sind; m) Einzelheiten hinsichtlich der Zahlung und der Erfüllung; n) etwaige spezifische zusätzliche Kosten, die der Verbraucher für die Benutzung des Fernkommunikationsmittels zu tragen hat, wenn solche zusätzlichen Kosten in Rechnung gestellt werden; o) wenn ökologische oder soziale F"
+      },
+      {
+        "rank": 14,
+        "score": 0.642775297164917,
+        "chunk_id": "DE_L02_art_6_008",
+        "document_id": "L02",
+        "article_id": "art_6",
+        "article_number": "6",
+        "content_preview": "(6) Ist der Unternehmer seiner Pflicht zur Information über die zusätzlichen und sonstigen Kosten gemäß Absatz 1 Buchstabe e oder über die Kosten für die Rücksendung der Waren gemäß Absatz 1 Buchstabe i nicht nachgekommen, so hat der Verbraucher die zusätzlichen und sonstigen Kosten nicht zu tragen.\n\n(7) Die Mitgliedstaaten können sprachliche Anfor"
+      },
+      {
+        "rank": 15,
+        "score": 0.6332747936248779,
+        "chunk_id": "DE_L02_art_16a_007",
+        "document_id": "L02",
+        "article_id": "art_16a",
+        "article_number": "16a",
+        "content_preview": "(9) Die Mitgliedstaaten können strengere als die im vorliegenden Artikel genannten Bestimmungen über vorvertragliche Informationspflichten einführen oder beibehalten, sofern diese mit dem Unionsrecht vereinbar sind.\n\n(10) Enthält ein anderer Unionsrechtsakt, der spezifische Finanzdienstleistungen regelt, Vorschriften über die Informationen, die dem"
+      },
+      {
+        "rank": 16,
+        "score": 0.6283355951309204,
+        "chunk_id": "DE_L01_art_19_001",
+        "document_id": "L01",
+        "article_id": "art_19",
+        "article_number": "19",
+        "content_preview": "Stellt ein Wirtschaftsakteur Produkte online oder über eine andere Form des Fernabsatzes auf dem Markt bereit, so muss das Angebot dieser Produkte mindestens die folgenden eindeutigen und gut sichtbaren Angaben enthalten:\n\nden Namen, den eingetragenen Handelsnamen oder die eingetragene Handelsmarke des Herstellers sowie die Postanschrift und die ►C"
+      },
+      {
+        "rank": 17,
+        "score": 0.6281495690345764,
+        "chunk_id": "DE_L02_art_2_002",
+        "document_id": "L02",
+        "article_id": "art_2",
+        "article_number": "2",
+        "content_preview": "„Fernabsatzvertrag“ jeden Vertrag, der zwischen dem Unternehmer und dem Verbraucher ohne gleichzeitige körperliche Anwesenheit des Unternehmers und des Verbrauchers im Rahmen eines für den Fernabsatz organisierten Vertriebs- bzw. Dienstleistungssystems geschlossen wird, wobei bis einschließlich zum Zeitpunkt des Vertragsabschlusses ausschließlich e"
+      },
+      {
+        "rank": 18,
+        "score": 0.6237237453460693,
+        "chunk_id": "DE_L02_art_5_004",
+        "document_id": "L02",
+        "article_id": "art_5",
+        "article_number": "5",
+        "content_preview": "(2) Absatz 1 gilt auch dann für Verträge über die Lieferung von Wasser, Gas oder Strom, wenn sie nicht in einem begrenzten Volumen oder in einer bestimmten Menge zum Verkauf angeboten werden, von Fernwärme oder von digitalen Inhalten, die nicht auf einem körperlichen Datenträger geliefert werden.\n\n(3) Die Mitgliedstaaten sind nicht dazu verpflichte"
+      },
+      {
+        "rank": 19,
+        "score": 0.6153106689453125,
+        "chunk_id": "DE_L02_art_16_001",
+        "document_id": "L02",
+        "article_id": "art_16",
+        "article_number": "16",
+        "content_preview": "Die Mitgliedstaaten sehen bei Fernabsatzverträgen und außerhalb von Geschäftsräumen geschlossenen Verträgen kein Widerrufsrecht nach den Artikeln 9 bis 15 vor, wenn\n\nbei Dienstleistungsverträgen die Dienstleistung vollständig erbracht worden ist ab, sofern der Vertrag den Verbraucher zur Zahlung verpflichtet, nur wenn der Unternehmer die Erbringung"
+      },
+      {
+        "rank": 20,
+        "score": 0.6124578714370728,
+        "chunk_id": "DE_L02_art_7_002",
+        "document_id": "L02",
+        "article_id": "art_7",
+        "article_number": "7",
+        "content_preview": "(4) Wenn der Verbraucher bei Verträgen, die außerhalb von Geschäftsräumen geschlossen werden, ausdrücklich die Dienste des Unternehmers zur Ausführung von Reparatur- oder Instandhaltungsarbeiten angefordert hat, der Unternehmer und der Verbraucher ihre vertraglichen Verpflichtungen sofort erfüllen und das vom Verbraucher zu zahlende Entgelt 200 EUR"
+      }
+    ]
+  },
+  {
+    "test_id": "GDPR-05-DE",
+    "query_text": "Welche allgemeinen Voraussetzungen gelten für die Übermittlung personenbezogener Daten in Drittländer, einschließlich Angemessenheitsbeschlüssen und geeigneter Garantien?",
+    "raw_metrics": {
+      "label_version": "original_labels",
+      "test_id": "GDPR-05-DE",
+      "language": "DE",
+      "method": "Chunk Retrieval",
+      "query_text": "Welche allgemeinen Voraussetzungen gelten für die Übermittlung personenbezogener Daten in Drittländer, einschließlich Angemessenheitsbeschlüssen und geeigneter Garantien?",
+      "reference_articles": [
+        "art_44",
+        "art_45",
+        "art_46"
+      ],
+      "Recall@5": 0.6666666666666666,
+      "HitRate@5": 1,
+      "MRR@5": 1.0,
+      "top5_article_keys": [
+        "L04::art_46",
+        "L04::art_49",
+        "L04::art_44",
+        "L04::art_40",
+        "L04::art_49"
+      ]
+    },
+    "deduplicated_metrics": {
+      "label_version": "original_labels",
+      "test_id": "GDPR-05-DE",
+      "language": "DE",
+      "method": "Article-level Deduplication",
+      "query_text": "Welche allgemeinen Voraussetzungen gelten für die Übermittlung personenbezogener Daten in Drittländer, einschließlich Angemessenheitsbeschlüssen und geeigneter Garantien?",
+      "reference_articles": [
+        "art_44",
+        "art_45",
+        "art_46"
+      ],
+      "Recall@5": 1.0,
+      "HitRate@5": 1,
+      "MRR@5": 1.0,
+      "top5_article_keys": [
+        "L04::art_46",
+        "L04::art_49",
+        "L04::art_44",
+        "L04::art_40",
+        "L04::art_45"
+      ]
+    },
+    "top20_chunks": [
+      {
+        "rank": 1,
+        "score": 0.8221494555473328,
+        "chunk_id": "DE_L04_art_46_001",
+        "document_id": "L04",
+        "article_id": "art_46",
+        "article_number": "46",
+        "content_preview": "(1) Falls kein Beschluss nach Artikel 45 Absatz 3 vorliegt, darf ein Verantwortlicher oder ein Auftragsverarbeiter personenbezogene Daten an ein Drittland oder eine internationale Organisation nur übermitteln, sofern der Verantwortliche oder der Auftragsverarbeiter geeignete Garantien vorgesehen hat und sofern den betroffenen Personen durchsetzbare"
+      },
+      {
+        "rank": 2,
+        "score": 0.8036536574363708,
+        "chunk_id": "DE_L04_art_49_001",
+        "document_id": "L04",
+        "article_id": "art_49",
+        "article_number": "49",
+        "content_preview": "(1) Falls weder ein Angemessenheitsbeschluss nach Artikel 45 Absatz 3 vorliegt noch geeignete Garantien nach Artikel 46, einschließlich verbindlicher interner Datenschutzvorschriften, bestehen, ist eine Übermittlung oder eine Reihe von Übermittlungen personenbezogener Daten an ein Drittland oder an eine internationale Organisation nur unter einer d"
+      },
+      {
+        "rank": 3,
+        "score": 0.7495191097259521,
+        "chunk_id": "DE_L04_art_44_001",
+        "document_id": "L04",
+        "article_id": "art_44",
+        "article_number": "44",
+        "content_preview": "Jedwede Übermittlung personenbezogener Daten, die bereits verarbeitet werden oder nach ihrer Übermittlung an ein Drittland oder eine internationale Organisation verarbeitet werden sollen, ist nur zulässig, wenn der Verantwortliche und der Auftragsverarbeiter die in diesem Kapitel niedergelegten Bedingungen einhalten und auch die sonstigen Bestimmun"
+      },
+      {
+        "rank": 4,
+        "score": 0.7440387606620789,
+        "chunk_id": "DE_L04_art_40_003",
+        "document_id": "L04",
+        "article_id": "art_40",
+        "article_number": "40",
+        "content_preview": "(3) Zusätzlich zur Einhaltung durch die unter diese Verordnung fallenden Verantwortlichen oder Auftragsverarbeiter können Verhaltensregeln, die gemäß Absatz 5 des vorliegenden Artikels genehmigt wurden und gemäß Absatz 9 des vorliegenden Artikels allgemeine Gültigkeit besitzen, auch von Verantwortlichen oder Auftragsverarbeitern, die gemäß Artikel "
+      },
+      {
+        "rank": 5,
+        "score": 0.7305071353912354,
+        "chunk_id": "DE_L04_art_49_002",
+        "document_id": "L04",
+        "article_id": "art_49",
+        "article_number": "49",
+        "content_preview": "Falls die Übermittlung nicht auf eine Bestimmung der Artikel 45 oder 46 — einschließlich der verbindlichen internen Datenschutzvorschriften — gestützt werden könnte und keine der Ausnahmen für einen bestimmten Fall gemäß dem ersten Unterabsatz anwendbar ist, darf eine Übermittlung an ein Drittland oder eine internationale Organisation nur dann erfo"
+      },
+      {
+        "rank": 6,
+        "score": 0.7269833087921143,
+        "chunk_id": "DE_L04_art_45_001",
+        "document_id": "L04",
+        "article_id": "art_45",
+        "article_number": "45",
+        "content_preview": "(1) Eine Übermittlung personenbezogener Daten an ein Drittland oder eine internationale Organisation darf vorgenommen werden, wenn die Kommission beschlossen hat, dass das betreffende Drittland, ein Gebiet oder ein oder mehrere spezifische Sektoren in diesem Drittland oder die betreffende internationale Organisation ein angemessenes Schutzniveau bi"
+      },
+      {
+        "rank": 7,
+        "score": 0.7259081602096558,
+        "chunk_id": "DE_L04_art_15_002",
+        "document_id": "L04",
+        "article_id": "art_15",
+        "article_number": "15",
+        "content_preview": "(2) Werden personenbezogene Daten an ein Drittland oder an eine internationale Organisation übermittelt, so hat die betroffene Person das Recht, über die geeigneten Garantien gemäß Artikel 46 im Zusammenhang mit der Übermittlung unterrichtet zu werden.\n\n(3) Der Verantwortliche stellt eine Kopie der personenbezogenen Daten, die Gegenstand der Verarb"
+      },
+      {
+        "rank": 8,
+        "score": 0.7245404720306396,
+        "chunk_id": "DE_L04_art_48_001",
+        "document_id": "L04",
+        "article_id": "art_48",
+        "article_number": "48",
+        "content_preview": "Jegliches Urteil eines Gerichts eines Drittlands und jegliche Entscheidung einer Verwaltungsbehörde eines Drittlands, mit denen von einem Verantwortlichen oder einem Auftragsverarbeiter die Übermittlung oder Offenlegung personenbezogener Daten verlangt wird, dürfen unbeschadet anderer Gründe für die Übermittlung gemäß diesem Kapitel jedenfalls nur "
+      },
+      {
+        "rank": 9,
+        "score": 0.7070925831794739,
+        "chunk_id": "DE_L04_art_49_003",
+        "document_id": "L04",
+        "article_id": "art_49",
+        "article_number": "49",
+        "content_preview": "(3) Absatz 1 Unterabsatz 1 Buchstaben a, b und c und sowie Absatz 1 Unterabsatz 2 gelten nicht für Tätigkeiten, die Behörden in Ausübung ihrer hoheitlichen Befugnisse durchführen.\n\n(4) Das öffentliche Interesse im Sinne des Absatzes 1 Unterabsatz 1 Buchstabe d muss im Unionsrecht oder im Recht des Mitgliedstaats, dem der Verantwortliche unterliegt,"
+      },
+      {
+        "rank": 10,
+        "score": 0.6974246501922607,
+        "chunk_id": "DE_L04_art_28_003",
+        "document_id": "L04",
+        "article_id": "art_28",
+        "article_number": "28",
+        "content_preview": "dieses andere Rechtsinstrument sieht insbesondere vor, dass der Auftragsverarbeiter a) die personenbezogenen Daten nur auf dokumentierte Weisung des Verantwortlichen — auch in Bezug auf die Übermittlung personenbezogener Daten an ein Drittland oder eine internationale Organisation — verarbeitet, sofern er nicht durch das Recht der Union oder der Mi"
+      },
+      {
+        "rank": 11,
+        "score": 0.6937127113342285,
+        "chunk_id": "DE_L04_art_46_002",
+        "document_id": "L04",
+        "article_id": "art_46",
+        "article_number": "46",
+        "content_preview": "(3) Vorbehaltlich der Genehmigung durch die zuständige Aufsichtsbehörde können die geeigneten Garantien gemäß Absatz 1 auch insbesondere bestehen in a) Vertragsklauseln, die zwischen dem Verantwortlichen oder dem Auftragsverarbeiter und dem Verantwortlichen, dem Auftragsverarbeiter oder dem Empfänger der personenbezogenen Daten im Drittland oder de"
+      },
+      {
+        "rank": 12,
+        "score": 0.6702033281326294,
+        "chunk_id": "DE_L04_art_96_001",
+        "document_id": "L04",
+        "article_id": "art_96",
+        "article_number": "96",
+        "content_preview": "Internationale Übereinkünfte, die die Übermittlung personenbezogener Daten an Drittländer oder internationale Organisationen mit sich bringen, die von den Mitgliedstaaten vor dem 24. Mai 2016 abgeschlossen wurden und die im Einklang mit dem vor diesem Tag geltenden Unionsrecht stehen, bleiben in Kraft, bis sie geändert, ersetzt oder gekündigt werde"
+      },
+      {
+        "rank": 13,
+        "score": 0.6605265736579895,
+        "chunk_id": "DE_L04_art_14_001",
+        "document_id": "L04",
+        "article_id": "art_14",
+        "article_number": "14",
+        "content_preview": "(1) Werden personenbezogene Daten nicht bei der betroffenen Person erhoben, so teilt der Verantwortliche der betroffenen Person Folgendes mit: a) den Namen und die Kontaktdaten des Verantwortlichen sowie gegebenenfalls seines Vertreters; b) zusätzlich die Kontaktdaten des Datenschutzbeauftragten; c) die Zwecke, für die die personenbezogenen Daten v"
+      },
+      {
+        "rank": 14,
+        "score": 0.6334273815155029,
+        "chunk_id": "DE_L04_art_13_001",
+        "document_id": "L04",
+        "article_id": "art_13",
+        "article_number": "13",
+        "content_preview": "(1) Werden personenbezogene Daten bei der betroffenen Person erhoben, so teilt der Verantwortliche der betroffenen Person zum Zeitpunkt der Erhebung dieser Daten Folgendes mit: a) den Namen und die Kontaktdaten des Verantwortlichen sowie gegebenenfalls seines Vertreters; b) gegebenenfalls die Kontaktdaten des Datenschutzbeauftragten; c) die Zwecke,"
+      },
+      {
+        "rank": 15,
+        "score": 0.6242497563362122,
+        "chunk_id": "DE_L04_art_97_001",
+        "document_id": "L04",
+        "article_id": "art_97",
+        "article_number": "97",
+        "content_preview": "(1) Bis zum 25. Mai 2020 und danach alle vier Jahre legt die Kommission dem Europäischen Parlament und dem Rat einen Bericht über die Bewertung und Überprüfung dieser Verordnung vor. Die Berichte werden öffentlich gemacht.\n\n(2) Im Rahmen der Bewertungen und Überprüfungen nach Absatz 1 prüft die Kommission insbesondere die Anwendung und die Wirkungs"
+      },
+      {
+        "rank": 16,
+        "score": 0.6220235824584961,
+        "chunk_id": "DE_L04_art_20_001",
+        "document_id": "L04",
+        "article_id": "art_20",
+        "article_number": "20",
+        "content_preview": "(1) Die betroffene Person hat das Recht, die sie betreffenden personenbezogenen Daten, die sie einem Verantwortlichen bereitgestellt hat, in einem strukturierten, gängigen und maschinenlesbaren Format zu erhalten, und sie hat das Recht, diese Daten einem anderen Verantwortlichen ohne Behinderung durch den Verantwortlichen, dem die personenbezogenen"
+      },
+      {
+        "rank": 17,
+        "score": 0.618072509765625,
+        "chunk_id": "DE_L04_art_90_001",
+        "document_id": "L04",
+        "article_id": "art_90",
+        "article_number": "90",
+        "content_preview": "(1) Die Mitgliedstaaten können die Befugnisse der Aufsichtsbehörden im Sinne des Artikels 58 Absatz 1 Buchstaben e und f gegenüber den Verantwortlichen oder den Auftragsverarbeitern, die nach Unionsrecht oder dem Recht der Mitgliedstaaten oder nach einer von den zuständigen nationalen Stellen erlassenen Verpflichtung dem Berufsgeheimnis oder einer "
+      },
+      {
+        "rank": 18,
+        "score": 0.6158877611160278,
+        "chunk_id": "DE_L04_art_85_001",
+        "document_id": "L04",
+        "article_id": "art_85",
+        "article_number": "85",
+        "content_preview": "(1) Die Mitgliedstaaten bringen durch Rechtsvorschriften das Recht auf den Schutz personenbezogener Daten gemäß dieser Verordnung mit dem Recht auf freie Meinungsäußerung und Informationsfreiheit, einschließlich der Verarbeitung zu journalistischen Zwecken und zu wissenschaftlichen, künstlerischen oder literarischen Zwecken, in Einklang.\n\n(2) Für d"
+      },
+      {
+        "rank": 19,
+        "score": 0.6090664863586426,
+        "chunk_id": "DE_L04_art_15_001",
+        "document_id": "L04",
+        "article_id": "art_15",
+        "article_number": "15",
+        "content_preview": "(1) Die betroffene Person hat das Recht, von dem Verantwortlichen eine Bestätigung darüber zu verlangen, ob sie betreffende personenbezogene Daten verarbeitet werden; ist dies der Fall, so hat sie ein Recht auf Auskunft über diese personenbezogenen Daten und auf folgende Informationen: a) die Verarbeitungszwecke; b) die Kategorien personenbezogener"
+      },
+      {
+        "rank": 20,
+        "score": 0.6086210012435913,
+        "chunk_id": "DE_L04_art_4_006",
+        "document_id": "L04",
+        "article_id": "art_4",
+        "article_number": "4",
+        "content_preview": "„verbindliche interne Datenschutzvorschriften“ Maßnahmen zum Schutz personenbezogener Daten, zu deren Einhaltung sich ein im Hoheitsgebiet eines Mitgliedstaats niedergelassener Verantwortlicher oder Auftragsverarbeiter verpflichtet im Hinblick auf Datenübermittlungen oder eine Kategorie von Datenübermittlungen personenbezogener Daten an einen Veran"
+      }
+    ]
+  }
+]

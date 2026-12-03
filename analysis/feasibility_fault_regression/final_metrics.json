@@ -1,0 +1,57 @@
+{
+  "v1": {
+    "requests": 12,
+    "statuses": {
+      "citation_validation_failed": 7,
+      "ok": 5
+    },
+    "latency_mean_seconds": 7.304834448324982,
+    "generation_calls": 12,
+    "generation_path_mean_seconds": 7.304834448324982,
+    "prompt_tokens": 33769,
+    "completion_tokens": 3386
+  },
+  "diagnostic": {
+    "requests": 12,
+    "statuses": {
+      "citation_validation_failed": 7,
+      "ok": 5
+    },
+    "latency_mean_seconds": 7.4491835675823195,
+    "generation_calls": 12,
+    "generation_path_mean_seconds": 7.4491835675823195,
+    "prompt_tokens": 33769,
+    "completion_tokens": 3386
+  },
+  "v2": {
+    "requests": 12,
+    "statuses": {
+      "citation_validation_failed": 8,
+      "ok": 2,
+      "human_handoff_required": 2
+    },
+    "latency_mean_seconds": 6.35768425076579,
+    "generation_calls": 10,
+    "generation_path_mean_seconds": 7.520039794500917,
+    "prompt_tokens": 25631,
+    "completion_tokens": 2899
+  },
+  "v2_review": {
+    "FAIL": 8,
+    "PASS": 3,
+    "PARTIAL": 1
+  },
+  "v1_review": {
+    "FAIL": 7,
+    "PARTIAL": 3,
+    "PASS": 2
+  },
+  "v2_primary_evidence_context_coverage": {
+    "hits": 10,
+    "n": 10
+  },
+  "overall_regression_acceptance": "FAIL",
+  "adopt_v2": false,
+  "reason": "WITHDRAWAL_EN regressed; citation delivery and legal qualification issues persist.",
+  "price_and_actual_cost": null
+}

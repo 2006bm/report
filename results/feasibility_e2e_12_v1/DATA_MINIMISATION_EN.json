@@ -1,0 +1,189 @@
+{
+  "case_id": "DATA_MINIMISATION_EN",
+  "request": {
+    "question": "Our support chatbot only needs to answer an order-status enquiry. Should we send the customer's full payment-card number and home address to the language model by default? Explain the GDPR data-minimisation requirement without assuming any order-system access.",
+    "language": "EN",
+    "candidate_k": 20,
+    "article_k": 5
+  },
+  "started_utc": "2026-12-01T15:03:52.975467+00:00",
+  "http_status": 200,
+  "response": {
+    "status": "citation_validation_failed",
+    "language": "EN",
+    "answer": "A reliable answer with verifiable source citations could not be produced. Please consult the listed legal provisions directly.\n\nRetrieved provisions (not citation-validated):\n[S1] General Data Protection Regulation, Article 5 (consolidated version 2016-05-04) — https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02016R0679-20160504\n[S2] General Data Protection Regulation, Article 25 (consolidated version 2016-05-04) — https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02016R0679-20160504\n[S3] General Data Protection Regulation, Article 49 (consolidated version 2016-05-04) — https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02016R0679-20160504\n[S4] General Data Protection Regulation, Article 29 (consolidated version 2016-05-04) — https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02016R0679-20160504\n[S5] General Data Protection Regulation, Article 14 (consolidated version 2016-05-04) — https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02016R0679-20160504",
+    "sources": [],
+    "retrieved_sources": [
+      {
+        "source_id": "S1",
+        "document_id": "L04",
+        "article_id": "art_5",
+        "article_number": "5",
+        "law_title": "General Data Protection Regulation",
+        "article_heading": "Article 5",
+        "score": 0.5079659819602966,
+        "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02016R0679-20160504",
+        "celex": "02016R0679-20160504",
+        "consolidated_version_date": "2016-05-04",
+        "coverage": "full_retrieved_article",
+        "included_chunk_ids": [
+          "EN_L04_art_5_001"
+        ],
+        "text": "1. Personal data shall be: (a) processed lawfully, fairly and in a transparent manner in relation to the data subject (‘lawfulness, fairness and transparency’); (b) collected for specified, explicit and legitimate purposes and not further processed in a manner that is incompatible with those purposes; further processing for archiving purposes in the public interest, scientific or historical research purposes or statistical purposes shall, in accordance with Article 89(1), not be considered to be incompatible with the initial purposes (‘purpose limitation’); (c) adequate, relevant and limited to what is necessary in relation to the purposes for which they are processed (‘data minimisation’); (d) accurate and, where necessary, kept up to date; every reasonable step must be taken to ensure that personal data that are inaccurate, having regard to the purposes for which they are processed, are erased or rectified without delay (‘accuracy’); (e) kept in a form which permits identification of data subjects for no longer than is necessary for the purposes for which the personal data are processed; personal data may be stored for longer periods insofar as the personal data will be processed solely for archiving purposes in the public interest, scientific or historical research purposes or statistical purposes in accordance with Article 89(1) subject to implementation of the appropriate technical and organisational measures required by this Regulation in order to safeguard the rights and freedoms of the data subject (‘storage limitation’); (f) processed in a manner that ensures appropriate security of the personal data, including protection against unauthorised or unlawful processing and against accidental loss, destruction or damage, using appropriate technical or organisational measures (‘integrity and confidentiality’).\n\n2. The controller shall be responsible for, and be able to demonstrate compliance with, paragraph 1 (‘accountability’)."
+      },
+      {
+        "source_id": "S2",
+        "document_id": "L04",
+        "article_id": "art_25",
+        "article_number": "25",
+        "law_title": "General Data Protection Regulation",
+        "article_heading": "Article 25",
+        "score": 0.5016218423843384,
+        "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02016R0679-20160504",
+        "celex": "02016R0679-20160504",
+        "consolidated_version_date": "2016-05-04",
+        "coverage": "full_retrieved_article",
+        "included_chunk_ids": [
+          "EN_L04_art_25_001"
+        ],
+        "text": "1. Taking into account the state of the art, the cost of implementation and the nature, scope, context and purposes of processing as well as the risks of varying likelihood and severity for rights and freedoms of natural persons posed by the processing, the controller shall, both at the time of the determination of the means for processing and at the time of the processing itself, implement appropriate technical and organisational measures, such as pseudonymisation, which are designed to implement data-protection principles, such as data minimisation, in an effective manner and to integrate the necessary safeguards into the processing in order to meet the requirements of this Regulation and protect the rights of data subjects.\n\n2. The controller shall implement appropriate technical and organisational measures for ensuring that, by default, only personal data which are necessary for each specific purpose of the processing are processed. That obligation applies to the amount of personal data collected, the extent of their processing, the period of their storage and their accessibility. In particular, such measures shall ensure that by default personal data are not made accessible without the individual's intervention to an indefinite number of natural persons.\n\n3. An approved certification mechanism pursuant to Article 42 may be used as an element to demonstrate compliance with the requirements set out in paragraphs 1 and 2 of this Article."
+      },
+      {
+        "source_id": "S3",
+        "document_id": "L04",
+        "article_id": "art_49",
+        "article_number": "49",
+        "law_title": "General Data Protection Regulation",
+        "article_heading": "Article 49",
+        "score": 0.5005501508712769,
+        "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02016R0679-20160504",
+        "celex": "02016R0679-20160504",
+        "consolidated_version_date": "2016-05-04",
+        "coverage": "full_retrieved_article",
+        "included_chunk_ids": [
+          "EN_L04_art_49_001",
+          "EN_L04_art_49_002"
+        ],
+        "text": "1. In the absence of an adequacy decision pursuant to Article 45(3), or of appropriate safeguards pursuant to Article 46, including binding corporate rules, a transfer or a set of transfers of personal data to a third country or an international organisation shall take place only on one of the following conditions: (a) the data subject has explicitly consented to the proposed transfer, after having been informed of the possible risks of such transfers for the data subject due to the absence of an adequacy decision and appropriate safeguards; (b) the transfer is necessary for the performance of a contract between the data subject and the controller or the implementation of pre-contractual measures taken at the data subject's request; (c) the transfer is necessary for the conclusion or performance of a contract concluded in the interest of the data subject between the controller and another natural or legal person; (d) the transfer is necessary for important reasons of public interest; (e) the transfer is necessary for the establishment, exercise or defence of legal claims; (f) the transfer is necessary in order to protect the vital interests of the data subject or of other persons, where the data subject is physically or legally incapable of giving consent; (g) the transfer is made from a register which according to Union or Member State law is intended to provide information to the public and which is open to consultation either by the public in general or by any person who can demonstrate a legitimate interest, but only to the extent that the conditions laid down by Union or Member State law for consultation are fulfilled in the particular case.\n\nWhere a transfer could not be based on a provision in Article 45 or 46, including the provisions on binding corporate rules, and none of the derogations for a specific situation referred to in the first subparagraph of this paragraph is applicable, a transfer to a third country or an international organisation may take place only if the transfer is not repetitive, concerns only a limited number of data subjects, is necessary for the purposes of compelling legitimate interests pursued by the controller which are not overridden by the interests or rights and freedoms of the data subject, and the controller has assessed all the circumstances surrounding the data transfer and has on the basis of that assessment provided suitable safeguards with regard to the protection of personal data. The controller shall inform the supervisory authority of the transfer. The controller shall, in addition to providing the information referred to in Articles 13 and 14, inform the data subject of the transfer and on the compelling legitimate interests pursued.\n\n2. A transfer pursuant to point (g) of the first subparagraph of paragraph 1 shall not involve the entirety of the personal data or entire categories of the personal data contained in the register. Where the register is intended for consultation by persons having a legitimate interest, the transfer shall be made only at the request of those persons or if they are to be the recipients.\n\n3. Points (a), (b) and (c) of the first subparagraph of paragraph 1 and the second subparagraph thereof shall not apply to activities carried out by public authorities in the exercise of their public powers.\n\n4. The public interest referred to in point (d) of the first subparagraph of paragraph 1 shall be recognised in Union law or in the law of the Member State to which the controller is subject.\n\n5. In the absence of an adequacy decision, Union or Member State law may, for important reasons of public interest, expressly set limits to the transfer of specific categories of personal data to a third country or an international organisation. Member States shall notify such provisions to the Commission.\n\n6. The controller or processor shall document the assessment as well as the suitable safeguards referred to in the second subparagraph of paragraph 1 of this Article in the records referred to in Article 30."
+      },
+      {
+        "source_id": "S4",
+        "document_id": "L04",
+        "article_id": "art_29",
+        "article_number": "29",
+        "law_title": "General Data Protection Regulation",
+        "article_heading": "Article 29",
+        "score": 0.4950062930583954,
+        "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02016R0679-20160504",
+        "celex": "02016R0679-20160504",
+        "consolidated_version_date": "2016-05-04",
+        "coverage": "full_retrieved_article",
+        "included_chunk_ids": [
+          "EN_L04_art_29_001"
+        ],
+        "text": "The processor and any person acting under the authority of the controller or of the processor, who has access to personal data, shall not process those data except on instructions from the controller, unless required to do so by Union or Member State law."
+      },
+      {
+        "source_id": "S5",
+        "document_id": "L04",
+        "article_id": "art_14",
+        "article_number": "14",
+        "law_title": "General Data Protection Regulation",
+        "article_heading": "Article 14",
+        "score": 0.49275609850883484,
+        "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02016R0679-20160504",
+        "celex": "02016R0679-20160504",
+        "consolidated_version_date": "2016-05-04",
+        "coverage": "best_matching_chunk_excerpt",
+        "included_chunk_ids": [
+          "EN_L04_art_14_001"
+        ],
+        "text": "1. Where personal data have not been obtained from the data subject, the controller shall provide the data subject with the following information: (a) the identity and the contact details of the controller and, where applicable, of the controller's representative; (b) the contact details of the data protection officer, where applicable; (c) the purposes of the processing for which the personal data are intended as well as the legal basis for the processing; (d) the categories of personal data concerned; (e) the recipients or categories of recipients of the personal data, if any; (f) where applicable, that the controller intends to transfer personal data to a recipient in a third country or international organisation and the existence or absence of an adequacy decision by the Commission, or in the case of transfers referred to in Article 46 or 47, or the second subparagraph of Article 49(1), reference to the appropriate or suitable safeguards and the means to obtain a copy of them or where they have been made available."
+      }
+    ],
+    "citation_validation": {
+      "valid": false,
+      "errors": [
+        {
+          "type": "unanchored_article_reference",
+          "mentioned_article_number": "5",
+          "matched_text": "Article 5(1)(c)"
+        },
+        {
+          "type": "unanchored_article_reference",
+          "mentioned_article_number": "25",
+          "matched_text": "Article 25(2)"
+        }
+      ],
+      "checked_pairs": [],
+      "cross_reference_checks": [],
+      "unknown_source_ids": [],
+      "has_citations": true,
+      "accepted": false
+    },
+    "retrieval": {
+      "candidate_chunks": 20,
+      "retrieved_articles": 5,
+      "evidence_articles": 5,
+      "context_tokens": 1964,
+      "context_token_budget": 2400,
+      "article_coverage": [
+        {
+          "source_id": "S1",
+          "article_id": "art_5",
+          "coverage": "full_retrieved_article",
+          "chunk_ids": [
+            "EN_L04_art_5_001"
+          ]
+        },
+        {
+          "source_id": "S2",
+          "article_id": "art_25",
+          "coverage": "full_retrieved_article",
+          "chunk_ids": [
+            "EN_L04_art_25_001"
+          ]
+        },
+        {
+          "source_id": "S3",
+          "article_id": "art_49",
+          "coverage": "full_retrieved_article",
+          "chunk_ids": [
+            "EN_L04_art_49_001",
+            "EN_L04_art_49_002"
+          ]
+        },
+        {
+          "source_id": "S4",
+          "article_id": "art_29",
+          "coverage": "full_retrieved_article",
+          "chunk_ids": [
+            "EN_L04_art_29_001"
+          ]
+        },
+        {
+          "source_id": "S5",
+          "article_id": "art_14",
+          "coverage": "best_matching_chunk_excerpt",
+          "chunk_ids": [
+            "EN_L04_art_14_001"
+          ]
+        }
+      ]
+    },
+    "generation": {
+      "model": "qwen3-8b",
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 2621,
+        "total_tokens": 2913,
+        "completion_tokens": 292,
+        "completion_tokens_details": null
+      },
+      "thinking_disabled": true,
+      "output_truncated": false
+    }
+  },
+  "latency_seconds": 7.425872151972726,
+  "finished_utc": "2026-12-01T15:04:00.401367+00:00"
+}

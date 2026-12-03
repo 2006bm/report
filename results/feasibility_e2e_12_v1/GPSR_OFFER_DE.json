@@ -1,0 +1,196 @@
+{
+  "case_id": "GPSR_OFFER_DE",
+  "request": {
+    "question": "Wir verkaufen gewöhnliche Handyhüllen ohne Elektronik über unseren eigenen Onlineshop an Verbraucher in Deutschland. Der Hersteller sitzt außerhalb der EU. Welche Produktinformationen und Angaben zu Wirtschaftsakteuren muss das Onlineangebot nach der GPSR anzeigen?",
+    "language": "DE",
+    "candidate_k": 20,
+    "article_k": 5
+  },
+  "started_utc": "2026-12-01T15:02:39.626349+00:00",
+  "http_status": 200,
+  "response": {
+    "status": "citation_validation_failed",
+    "language": "DE",
+    "answer": "Die Antwort konnte nicht mit überprüfbaren Quellenangaben ausgegeben werden. Bitte prüfen Sie die unten aufgeführten Rechtsvorschriften direkt.\n\nAbgerufene Rechtsvorschriften (Zitate nicht validiert):\n[S1] General Product Safety Regulation, Article 19 (consolidated version 2026-05-29) — https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX%3A02023R0988-20260529\n[S2] General Product Safety Regulation, Article 22 (consolidated version 2026-05-29) — https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX%3A02023R0988-20260529\n[S3] Consumer Rights Directive, Article 6a (consolidated version 2026-09-27) — https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX%3A02011L0083-20260927\n[S4] General Product Safety Regulation, Article 16 (consolidated version 2026-05-29) — https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX%3A02023R0988-20260529\n[S5] General Product Safety Regulation, Article 21 (consolidated version 2026-05-29) — https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX%3A02023R0988-20260529",
+    "sources": [],
+    "retrieved_sources": [
+      {
+        "source_id": "S1",
+        "document_id": "L01",
+        "article_id": "art_19",
+        "article_number": "19",
+        "law_title": "General Product Safety Regulation",
+        "article_heading": "Artikel 19",
+        "score": 0.6717574596405029,
+        "source_url": "https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX%3A02023R0988-20260529",
+        "celex": "02023R0988-20260529",
+        "consolidated_version_date": "2026-05-29",
+        "coverage": "full_retrieved_article",
+        "included_chunk_ids": [
+          "DE_L01_art_19_001"
+        ],
+        "text": "Stellt ein Wirtschaftsakteur Produkte online oder über eine andere Form des Fernabsatzes auf dem Markt bereit, so muss das Angebot dieser Produkte mindestens die folgenden eindeutigen und gut sichtbaren Angaben enthalten:\n\nden Namen, den eingetragenen Handelsnamen oder die eingetragene Handelsmarke des Herstellers sowie die Postanschrift und die ►C1 elekronische Adresse ◄ , unter denen er kontaktiert werden kann,\n\nfalls der Hersteller nicht in der Union niedergelassen ist: den Namen, die Postanschrift und die ►C1 elekronische Adresse ◄ der verantwortlichen Person im Sinne des Artikels 16 Absatz 1 dieser Verordnung oder des Artikels 4 Absatz 1 der Verordnung (EU) 2019/1020,\n\nAngaben, die die Identifizierung des Produkts ermöglichen, einschließlich einer Abbildung des Produkts, seiner Art und sonstiger Produktidentifikatoren, und\n\netwaige Warnhinweise oder Sicherheitsinformationen, die gemäß dieser Verordnung oder den anwendbaren Harmonisierungsrechtsvorschriften der Union in einer Sprache, die für die Verbraucher leicht verständlich ist und die der Mitgliedstaat festlegt, in dem das Produkt auf dem Markt bereitgestellt wird, auf dem Produkt oder auf der Verpackung anzubringen oder in einer Begleitunterlage beizufügen sind."
+      },
+      {
+        "source_id": "S2",
+        "document_id": "L01",
+        "article_id": "art_22",
+        "article_number": "22",
+        "law_title": "General Product Safety Regulation",
+        "article_heading": "Artikel 22",
+        "score": 0.663832426071167,
+        "source_url": "https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX%3A02023R0988-20260529",
+        "celex": "02023R0988-20260529",
+        "consolidated_version_date": "2026-05-29",
+        "coverage": "best_matching_chunk_excerpt",
+        "included_chunk_ids": [
+          "DE_L01_art_22_005"
+        ],
+        "text": "(9) Um den Anforderungen des Artikels 31 Absätze 1 und 2 der Verordnung (EU) 2022/2065 hinsichtlich Informationen über die Produktsicherheit nachzukommen, gestalten und strukturieren die Anbieter von Online-Marktplätzen ihre Online-Schnittstelle so, dass Unternehmer, die das Produkt anbieten, für jedes angebotene Produkt mindestens die folgenden Informationen bereitstellen können und dass sichergestellt ist, dass die Informationen den Verbrauchern in der Produktliste angezeigt werden oder auf andere Weise leicht zugänglich sind: a) den Namen, den eingetragenen Handelsnamen oder die eingetragene Handelsmarke des Herstellers sowie die Postanschrift und die ►C1 elekronische Adresse ◄ , unter denen der Hersteller kontaktiert werden kann, b) falls der Hersteller nicht in der Union niedergelassen ist: den Namen, die Postanschrift und die ►C1 elekronische Adresse ◄ der verantwortlichen Person im Sinne des Artikels 16 Absatz 1 dieser Verordnung oder des Artikels 4 Absatz 1 der Verordnung (EU) 2019/1020, c) Angaben, die die Identifizierung des Produkts ermöglichen, einschließlich einer Abbildung des Produkts, seiner Art und sonstiger Produktidentifikatoren, und d) etwaige Warnhinweise oder Sicherheitsinformationen, die gemäß dieser Verordnung oder den anwendbaren Harmonisierungsrechtsvorschriften der Union in einer Sprache, die für die Verbraucher leicht verständlich ist und die der Mitgliedstaat festlegt, in dem das Produkt auf dem Markt bereitgestellt wird, auf dem Produkt anzubringen oder ihm beizufügen sind."
+      },
+      {
+        "source_id": "S3",
+        "document_id": "L02",
+        "article_id": "art_6a",
+        "article_number": "6a",
+        "law_title": "Consumer Rights Directive",
+        "article_heading": "Artikel 6a",
+        "score": 0.5686172842979431,
+        "source_url": "https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX%3A02011L0083-20260927",
+        "celex": "02011L0083-20260927",
+        "consolidated_version_date": "2026-09-27",
+        "coverage": "full_retrieved_article",
+        "included_chunk_ids": [
+          "DE_L02_art_6a_001",
+          "DE_L02_art_6a_002"
+        ],
+        "text": "(1) Bevor ein Verbraucher durch einen Fernabsatzvertrag oder ein entsprechendes Vertragsangebot auf einem Online-Marktplatz gebunden ist, informiert der Anbieter des Online-Marktplatzes den Verbraucher, unbeschadet der Richtlinie 2005/29/EG, in klarer, verständlicher und in einer den benutzten Fernkommunikationsmitteln angepassten Weise über Folgendes: a) allgemeine Informationen, die die Hauptparameter zur Festlegung des Rankings der Angebote gemäß der Definition in Artikel 2 Absatz 1 Buchstabe m der Richtlinie 2005/29/EG, die dem Verbraucher als Ergebnis seiner Suchanfrage auf dem Online-Marktplatz präsentiert werden, sowie die relative Gewichtung dieser Parameter im Vergleich zu anderen Parametern betreffen und die in einem bestimmten Bereich der Online-Benutzeroberfläche zur Verfügung gestellt werden, der von der Seite, auf der die Angebote angezeigt werden, unmittelbar und leicht zugänglich ist; b) ob es sich bei dem Dritten, der die Waren, Dienstleistungen oder digitalen Inhalte anbietet, um einen Unternehmer handelt oder nicht, auf der Grundlage der Erklärung dieses Dritten gegenüber dem Anbieter des Online-Marktplatzes; c) sofern der Dritte, der die Waren, Dienstleistungen oder digitalen Inhalte anbietet, kein Unternehmer ist, dass die im Verbraucherschutzrecht der Union verankerten Verbraucherrechte auf den Vertrag keine Anwendung finden; d) gegebenenfalls wie die sich aus dem Vertrag ergebenden Verpflichtungen zwischen dem Dritten, der die Waren, Dienstleistungen oder digitalen Inhalte anbietet, und dem Anbieter des Online-Marktplatzes aufgeteilt werden, wobei diese Information die Verantwortung, die der Anbieter des Online-Marktplatzes oder der dritte Unternehmer in Bezug auf den Vertrag im Rahmen anderer Vorschriften des Unionsrechts oder des nationalen Rechts hat, nicht berührt.\n\n(2) Unbeschadet der Richtlinie 2000/31/EG hindert dieser Artikel die Mitgliedstaaten nicht daran, zusätzliche Informationspflichten für Anbieter von Online-Marktplätzen vorzusehen. Diese Bestimmungen müssen verhältnismäßig, nicht diskriminierend und aus Gründen des Verbraucherschutzes gerechtfertigt sein."
+      },
+      {
+        "source_id": "S4",
+        "document_id": "L01",
+        "article_id": "art_16",
+        "article_number": "16",
+        "law_title": "General Product Safety Regulation",
+        "article_heading": "Artikel 16",
+        "score": 0.5677595734596252,
+        "source_url": "https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX%3A02023R0988-20260529",
+        "celex": "02023R0988-20260529",
+        "consolidated_version_date": "2026-05-29",
+        "coverage": "full_retrieved_article",
+        "included_chunk_ids": [
+          "DE_L01_art_16_001",
+          "DE_L01_art_16_002"
+        ],
+        "text": "(1) Ein unter diese Verordnung fallendes Produkt darf nicht in Verkehr gebracht werden, es sei denn, es gibt einen in der Union niedergelassenen Wirtschaftsakteur, der in Bezug auf jenes Produkt für die in Artikel 4 Absatz 3 der Verordnung (EU) 2019/1020 genannten Aufgaben verantwortlich ist. Artikel 4 Absätze 2 und 3 jener Verordnung findet auf Produkte Anwendung, die unter die vorliegende Verordnung fallen. Für die Zwecke der vorliegenden Verordnung sind Bezugnahmen auf „Harmonisierungsrechtsvorschriften der Union“ und „anwendbare Harmonisierungsrechtsvorschriften der Union“ in Artikel 4 Absatz 3 jener Verordnung als „die vorliegende Verordnung“ zu verstehen.\n\n(2) Unbeschadet jeglicher Pflichten der Wirtschaftsakteure nach der vorliegenden Verordnung überprüft der Wirtschaftsakteur nach Absatz 1 des vorliegenden Artikels, zusätzlich zu den Aufgaben nach Artikel 4 Absatz 3 der Verordnung (EU) 2019/1020 und um die Sicherheit des Produkts zu gewährleisten, für das er verantwortlich ist, sofern dies angesichts der möglicherweise mit einem Produkt verbundenen Risiken angemessen ist, regelmäßig, a) dass das Produkt den technischen Unterlagen nach Artikel 9 Absatz 2 der vorliegenden Verordnung entspricht; b) dass das Produkt den Anforderungen nach Artikel 9 Absätze 5, 6 und 7 dieser Verordnung entspricht.\n\nDer Wirtschaftsakteur nach Absatz 1 des vorliegenden Artikels stellt auf Verlangen der Marktüberwachungsbehörden dokumentierte Nachweise über die durchgeführten Überprüfungen bereit.\n\n(3) Auf dem Produkt oder auf seiner Verpackung, auf dem Paket oder in einer Begleitunterlage werden der Name, der eingetragene Handelsname oder die eingetragene Handelsmarke und die Kontaktdaten, einschließlich der Postanschrift und der ►C1 elekronische Adresse ◄ , des Wirtschaftsakteurs nach Absatz 1 angegeben."
+      },
+      {
+        "source_id": "S5",
+        "document_id": "L01",
+        "article_id": "art_21",
+        "article_number": "21",
+        "law_title": "General Product Safety Regulation",
+        "article_heading": "Artikel 21",
+        "score": 0.5675792694091797,
+        "source_url": "https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX%3A02023R0988-20260529",
+        "celex": "02023R0988-20260529",
+        "consolidated_version_date": "2026-05-29",
+        "coverage": "full_retrieved_article",
+        "included_chunk_ids": [
+          "DE_L01_art_21_001"
+        ],
+        "text": "Unbeschadet des Artikels 9 Absätze 5, 6 und 7, des Artikels 11 Absatz 3 und des Artikels 16 Absatz 3 sowie der einschlägigen Bestimmungen der Harmonisierungsrechtsvorschriften der Union können die Wirtschaftsakteure die in jenen Bestimmungen genannten Informationen zusätzlich in digitaler Form mittels elektronischer technischer Lösungen bereitstellen, die auf dem Produkt oder, wenn dies nicht möglich ist, auf seiner Verpackung oder in einer dem Produkt beigefügten Unterlage deutlich sichtbar sind. Diese Informationen werden in einer Sprache, die für Verbraucher leicht verständlich ist und die der Mitgliedstaat festlegt, in dem das Produkt auf dem Markt bereitgestellt wird, verfasst, auch in für Menschen mit Behinderungen zugänglichen Formaten."
+      }
+    ],
+    "citation_validation": {
+      "valid": false,
+      "errors": [
+        {
+          "type": "unanchored_article_reference",
+          "mentioned_article_number": "16",
+          "matched_text": "Artikel 16"
+        },
+        {
+          "type": "unanchored_article_reference",
+          "mentioned_article_number": "4",
+          "matched_text": "Artikel 4"
+        },
+        {
+          "type": "unanchored_article_reference",
+          "mentioned_article_number": "21",
+          "matched_text": "Artikel 21"
+        }
+      ],
+      "checked_pairs": [],
+      "cross_reference_checks": [],
+      "unknown_source_ids": [],
+      "has_citations": true,
+      "accepted": false
+    },
+    "retrieval": {
+      "candidate_chunks": 20,
+      "retrieved_articles": 5,
+      "evidence_articles": 5,
+      "context_tokens": 2368,
+      "context_token_budget": 2400,
+      "article_coverage": [
+        {
+          "source_id": "S1",
+          "article_id": "art_19",
+          "coverage": "full_retrieved_article",
+          "chunk_ids": [
+            "DE_L01_art_19_001"
+          ]
+        },
+        {
+          "source_id": "S2",
+          "article_id": "art_22",
+          "coverage": "best_matching_chunk_excerpt",
+          "chunk_ids": [
+            "DE_L01_art_22_005"
+          ]
+        },
+        {
+          "source_id": "S3",
+          "article_id": "art_6a",
+          "coverage": "full_retrieved_article",
+          "chunk_ids": [
+            "DE_L02_art_6a_001",
+            "DE_L02_art_6a_002"
+          ]
+        },
+        {
+          "source_id": "S4",
+          "article_id": "art_16",
+          "coverage": "full_retrieved_article",
+          "chunk_ids": [
+            "DE_L01_art_16_001",
+            "DE_L01_art_16_002"
+          ]
+        },
+        {
+          "source_id": "S5",
+          "article_id": "art_21",
+          "coverage": "full_retrieved_article",
+          "chunk_ids": [
+            "DE_L01_art_21_001"
+          ]
+        }
+      ]
+    },
+    "generation": {
+      "model": "qwen3-8b",
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 3043,
+        "total_tokens": 3391,
+        "completion_tokens": 348,
+        "completion_tokens_details": null
+      },
+      "thinking_disabled": true,
+      "output_truncated": false
+    }
+  },
+  "latency_seconds": 9.036733218003064,
+  "finished_utc": "2026-12-01T15:02:48.663110+00:00"
+}

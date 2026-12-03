@@ -1,0 +1,14 @@
+{
+  "checks": {
+    "direct_matching_reference_accepted": true,
+    "mismatched_reference_rejected": true,
+    "unknown_source_rejected": true,
+    "cross_reference_with_verified_parent_accepted": true,
+    "unsupported_cross_reference_rejected": true,
+    "unanchored_reference_rejected": true,
+    "prompt_and_generation_parameters_unchanged": true,
+    "validator_unchanged": true,
+    "context_builder_unchanged": true
+  },
+  "scope": "Static and original-validator unit checks only; not GPU inference or regression results."
+}
